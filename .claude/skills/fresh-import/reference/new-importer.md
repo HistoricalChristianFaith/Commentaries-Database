@@ -83,6 +83,7 @@ All in `scripts/`; `RUNS.md` has an account of each run, if this checkout has on
 | Selective, bold chapter headings and a printed apparatus to drop | `process_eusebius_commentary.py` |
 | Questions and answers | `process_basil_commentary.py` |
 | Letters, one file per letter | `process_athanasius_commentary.py`; many short letters packed into pieces: `process_basil_letters_commentary.py`; sermons packed likewise: `process_leo_commentary.py`; orations with section numerals at paragraph starts: `process_gregory_nazianzus_commentary.py` |
+| An anthology of letters in ONE file (one url), `<h2>` groups and one `<h3>` per letter (numbered, or unnumbered with only an address), selective, titled per letter | `process_isidore_pelusium_commentary.py` (key `IsiPelLetters`; a copy of Timothy's): one section per letter, its `<h2>`/`<h3>` kept in the html the agent sees (so the pieces reassemble) but not in the body; `chapter_title` maps letters to "…, Letter N" or "…, To X" from fixed `NUMBERS`/`ROBERTS` lists that `load_work` checks the headings against; the prompt lists each letter's title. |
 | Several works in one file sharing one url | `process_aphrahat_commentary.py` (`block_is_mine`) |
 | A glossary with no verses (names per book), imported as a CURATED selection: the session finds the candidates, the prompt shows them per piece as hints, one entry per block | `process_jerome_names_commentary.py` (`HebNames`; `locate_block` matches a block inside the list its title names, since entries recur verbatim across lists) |
 
