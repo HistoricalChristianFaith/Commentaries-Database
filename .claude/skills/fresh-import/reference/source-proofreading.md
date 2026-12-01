@@ -10,7 +10,9 @@ the Writings-Database only with the user's OK, and commit there only when the us
   standard-format file first (renumber the footnotes 1..k, check the visible text is the inputs
   joined), so the import has one url and one `WORKS` entry.
 - An unconverted Pearse page: the Writings-Database's `standardization/pearse_transform.py --file …
-  --dry-run` says why it failed closed.
+  --dry-run` says why it failed closed. A note cited twice fails it as `fn-imbalance`: with the
+  user's OK, convert with `transform_pearse()` directly, give the repeated ref `id="rN-2"`, and
+  word-diff the result against the raw page before committing it.
 
 **Against an authoritative copy**
 - An OCR'd source with an authoritative transcription (CCEL's NPNF pages): word-diff against it
