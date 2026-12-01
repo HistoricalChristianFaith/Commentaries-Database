@@ -31,6 +31,7 @@ the Writings-Database only with the user's OK, and commit there only when the us
 - A fresh translation: compare it with its Latin section by section (note markers, length ratio,
   notes' references), then two read-only subagents proofread half each against the Latin for
   substantive errors.
+- A transcription said to be checked against the print can still hold page-break splits ("con gratulated", "W hat"), stray scan specks ("a .field", "let ,the") and margin line numbers ("of 5 these"): diff it against the archive.org djvu text anyway, and search for single capitals and bare digits mid-sentence.
 - A transcription can move a paragraph's last words into a footnote at a page break: look for
   stray text at the end of notes and for paragraphs ending without punctuation.
 
