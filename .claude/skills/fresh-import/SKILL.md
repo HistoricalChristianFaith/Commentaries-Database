@@ -234,7 +234,10 @@ abc1234. Next: Phase 3 (pilot).**", so the run can resume after a pause or a con
    the user.
 3. **Gather the facts** and show them in one short block:
    - father (top folder), title (`<h1>`), KJV book (from `book_names.json`), `WORKS` key (the
-     book name, as in existing entries); size and `<h2>` section count;
+     book name, as in existing entries); size and `<h2>` section count. A work in a
+     `<Father>/Pseudo-<X>/` subfolder: ask which Commentaries-Database folder it goes in (the
+     main father's, as Pseudo-Cyprian's did, or a `Pseudo-<X>/` folder, as Pseudo-Basil's did);
+     the importer's `FATHER` is that folder, the url keeps the Writings-Database path;
    - the source_url exactly as `source_url_for()` builds it, compared with the old blocks' url;
    - the importer: Jerome's, or the father's own. **No importer fits** (a father with none, a
      layout none handles): read `reference/new-importer.md`;
