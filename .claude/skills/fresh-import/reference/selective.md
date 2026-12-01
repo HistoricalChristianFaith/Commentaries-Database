@@ -23,6 +23,8 @@ project `CLAUDE.md` welcomes this), but never two overlapping blocks of the work
 
 **Hybrid works.** A treatise can mix parts that follow a book verse by verse (import in full) with parts that don't (selective): ask the user part by part in Phase 0. Ambrose's importer supports this with WORKS `parts` (`reference/new-importer.md`, *Models by layout*).
 
+**A single sermon of unchecked authorship** (the Pearse harvest's are often spuria): before Phase 0's questions, identify it (Greek or Latin incipit, CPG number) and search the Writings-Database for its opening words in OTHER translations under other fathers -- Chrysostom's *Homily for Palm Sunday* was Methodius's ANF "Oration on the Psalms", already imported. Ask the folder question with that in hand.
+
 **Phase 0 questions** for the user, beyond "selective?": which parts to skip (letters written TO
 the father, untranslated or duplicate parts, an editor's introduction), the title form, and, for
 a history or anthology, whether documents the father quotes are imported.
