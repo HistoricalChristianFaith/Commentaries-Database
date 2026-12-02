@@ -87,7 +87,7 @@ All in `scripts/`; `RUNS.md` has an account of each run, if this checkout has on
 | Selective, one file per book, chapters/sections numbered at paragraph starts | `process_salvian_commentary.py`, `process_augustine_harmony_commentary.py`, `process_eusebius_history_commentary.py`, `process_augustine_trinity_commentary.py` (15 books, Arabic `Chapter N.—` with a `Preface` as chapter 0; section numbers may start at 2 or read "N.—"/"N.<sup>") |
 | Selective, bold chapter headings and a printed apparatus to drop | `process_eusebius_commentary.py` |
 | Questions and answers | `process_basil_commentary.py` |
-| Letters, one file per letter | `process_athanasius_commentary.py`; many short letters packed into pieces: `process_basil_letters_commentary.py`; sermons packed likewise: `process_leo_commentary.py`; orations with section numerals at paragraph starts: `process_gregory_nazianzus_commentary.py` |
+| Letters, one file per letter | `process_athanasius_commentary.py`; many short letters packed into pieces: `process_basil_letters_commentary.py`; several letters in ONE file under one url (cut at bold "LETTER XIX." headings, a block's letter told by url + title prefix, a second translation for some letters): `process_ambrose_letters_commentary.py`; sermons packed likewise: `process_leo_commentary.py`; orations with section numerals at paragraph starts: `process_gregory_nazianzus_commentary.py` |
 | An anthology of letters in ONE file (one url), `<h2>` groups and one `<h3>` per letter (numbered, or unnumbered with only an address), selective, titled per letter | `process_isidore_pelusium_commentary.py` (key `IsiPelLetters`; a copy of Timothy's): one section per letter, its `<h2>`/`<h3>` kept in the html the agent sees (so the pieces reassemble) but not in the body; `chapter_title` maps letters to "…, Letter N" or "…, To X" from fixed `NUMBERS`/`ROBERTS` lists that `load_work` checks the headings against; the prompt lists each letter's title. |
 | One short treatise in ONE file, a translator's `<h2>Introduction</h2>` and `<h2>Appendix 1</h2>` around one titled `<h2>` whose chapters open with bold numbers `<b>3.</b>`, endnote markers `<sup><a href="#fnN">`, selective, titled per chapter, filed in a `Pseudo-<X>` folder | `process_pseudo_jerome_commentary.py` (key `PsJerLetter149`; a copy of the Didascalia importer, `FATHER = "Pseudo-Jerome"`, the url keeping the Writings-Database path): `load_work` keeps only the text between the title `<h2>` and the Appendix, splits on the bold numbers (dropped from the body, shown as `<h2>Chapter N</h2>`), and shows each note as a `[note: …]` hint cut to `NOTE_CHARS`, refusing unless the markers run consecutively and all pair with a note. |
 | Several works in one file sharing one url | `process_aphrahat_commentary.py` (`block_is_mine`) |
@@ -119,6 +119,9 @@ All in `scripts/`; `RUNS.md` has an account of each run, if this checkout has on
   1..n (with an explicit list of exceptions), so a misprint or a lost heading surfaces. Bare numbers
   mid-sentence: cut only at a number continuing the chapter's sequence (prev < v <= prev+5), after
   surveying each chapter for misprints and numbers glued to the word before.
+- Pearse transcriptions put spaces before punctuation and inside quotes ("of God ;", "eyes ' as"),
+  which agents close up: let `_norm` close them up too, and normalise the source as one joined
+  text, or a quote mark at a section boundary fails the verbatim check.
 - Check NFC handling in the copy's `_norm` (`reference/source-proofreading.md`, *Greek*).
 
 ## Pieces
