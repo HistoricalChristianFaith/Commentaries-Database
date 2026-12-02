@@ -101,7 +101,9 @@ prompt 2 with no per-piece checks (`reference/new-importer.md`). A `WORKS` entry
   explicit list (`git add --pathspec-from-file=<list>`), never `git add -A`/`-u`/`.` on a folder.
   A glob doesn't match deleted files: build the deletion's list from the dry run. Read
   `git diff --cached --stat` before each commit. A shared file goes in only if all its changes
-  since HEAD are this work's blocks.
+  since HEAD are this work's blocks; when another session has also changed it, stage HEAD's text
+  plus only this work's blocks (`git hash-object -w --stdin` the built text, then `git
+  update-index --cacheinfo 100644,<sha>,<path>`), parse-checked, leaving its changes unstaged.
 
 ## 3. Standing rules (approved by the user)
 

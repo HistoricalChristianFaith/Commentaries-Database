@@ -15,6 +15,9 @@ the Writings-Database only with the user's OK, and commit there only when the us
   word-diff the result against the raw page before committing it.
 
 **Against an authoritative copy**
+- A file from the old CCEL "fathers2" mirror (ANF/NPNF; hyphens for dashes, beta-code Greek, its
+  `git log` shows no "collate against print" commit): run the Writings-Database's `collate-fathers`
+  skill on it first (one lead agent per file for a multi-file work), with the user's OK.
 - An OCR'd source with an authoritative transcription (CCEL's NPNF pages): word-diff against it
   (tokenise both, `difflib`, map each difference back to an html offset so a fix keeps the file's
   markup). Strip CCEL's `<span class="pb">` first and reject CCEL's page-break word splits and own
