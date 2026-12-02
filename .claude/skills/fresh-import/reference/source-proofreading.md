@@ -39,6 +39,11 @@ the Writings-Database only with the user's OK, and commit there only when the us
 - A transcription said to be checked against the print can still hold page-break splits ("con gratulated", "W hat"), stray scan specks ("a .field", "let ,the") and margin line numbers ("of 5 these"): diff it against the archive.org djvu text anyway, and search for single capitals and bare digits mid-sentence.
 - A transcription can move a paragraph's last words into a footnote at a page break: look for
   stray text at the end of notes and for paragraphs ending without punctuation.
+- A Pearse page can print a run twice right after a nested note mark (`<i>X</i> <i>X</i>`, a whole
+  verse repeated): search every file for adjacent repeated word runs; the scan diff shows them
+  only as source-only runs.
+- An OCR'd small-caps phrase loses its "OF" to "or" ("THE WORD or GOD"): grep capitals around a
+  lower-case "or".
 
 **Footnotes**
 - Check that markers and notes pair 1..n, and that each note's reference matches the words
