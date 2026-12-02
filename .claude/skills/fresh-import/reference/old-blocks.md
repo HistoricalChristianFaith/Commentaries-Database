@@ -16,6 +16,12 @@ origin), and in Phase 5 when `import_checks.py oldranges` lists misses to judge.
   by text (overlap with each `<h2>` section of the anthology) in a scratch script on
   `delete_commentaries.split_blocks`, with its round-trip check: url + title can't separate them.
 
+- Old excerpts can carry ANOTHER work's url: ACCS excerpts of a sermon collection given the url of a
+  different translation of the same sermons, or of a later author who quotes them (Rabanus Maurus).
+  Search every block of the father (and other urls) for the work's sermon numbers, in both numberings
+  ("SERMON 93.5" Benedictine, "SERMON 68 (118)" NPNF), and for verbatim runs of the source; keep the
+  other collection's own text, which a probe of its file finds.
+
 **Identifying**
 - Identify each excerpt by its text, not its title: a rarity-weighted word overlap (windowed for
   long works) against every section of the father's works, then read the low scorers and every
