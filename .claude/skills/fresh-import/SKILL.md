@@ -184,12 +184,32 @@ prompt 2 with no per-piece checks (`reference/new-importer.md`). A `WORKS` entry
     - With no issue, leave out ` (#N)` / `, #N`.
     - Autonomous mode: make these commits yourself; checkpoint mode: ask before the import and
       skill commits (the user sometimes makes and pushes them). Either way check `git log`
-      first. Never commit in the Writings-Database.
+      first. In the Writings-Database, commit only source fixes (rule 14).
 13. **What to import from a selective work:** a stretch where the father quotes or plainly refers
     to a specific verse AND DOES SOMETHING WITH IT; never a verse quoted in passing, a bare
     proof-text, a chain of proof-texts or a mere mention. One continuous verbatim stretch per
     block, under the smallest range it addresses, never two overlapping blocks of the work in one
     file. The full approved wording is in `reference/selective.md`.
+14. **Source fixes go into the Writings-Database.** An error found in the base text during a run
+    is fixed in the Writings-Database file and committed there, without asking, in both run
+    modes. This covers transcription and OCR slips, misread or misplaced section numbers,
+    footnote markers that are broken or misaligned, conversion damage, a lost paragraph break,
+    and non-NFC Greek.
+    - Confirm each fix against the print or an authoritative copy
+      (`reference/source-proofreading.md`). Never change the author's or translator's own text:
+      period spellings, and the printer's own misprints (every scan agrees), stay unless the
+      user asks.
+    - Still the user's decision: structural changes (merging or splitting files, moving or
+      renaming a work, removing a duplicate copy of a work from another file), retranslation,
+      and a `collate-fathers` run.
+    - Fix before the pilot when you can, so the pieces and checks see the fixed text. A fix made
+      after blocks exist must be carried into those blocks too (they stay verbatim), then re-run
+      `--check` on everything already imported.
+    - Commit directly on the Writings-Database's `master`, never pushed by you, staging only the
+      work's file(s) by explicit path (other sessions work there too). Use one commit per kind of
+      fix, in that repo's style: `<Father>, <Work>: correct N transcription slips against <what>
+      (<the slips>)`. Name the commit in the final report, the issue's closing comment and the
+      run's `RUNS.md` entry.
 
 ## 4. The process
 
@@ -204,7 +224,9 @@ ask only:
 - for the user's decisions: dedicatory or autobiographical prologues, book prefaces and closing
   notes (rules 5-7; a prologue introducing the book's content needs none); old blocks of unclear
   identity (strays under the father, possible excerpts of another work, out-of-book blocks you
-  can't match); a fix to the Writings-Database source; a change to a standing rule;
+  can't match); a structural change to a Writings-Database file or a correction of the
+  printer's own misprints (rule 14; ordinary source fixes need no asking); a change to a
+  standing rule;
 - when the pilot or a run isn't clean.
 
 Ask everything in one go, with the facts needed, then carry on.
@@ -216,7 +238,8 @@ raise nothing the notes didn't foresee. If a pilot shows only that the notes nee
 instruction, roll it back (Phase 3), amend the notes and run it again; stop and ask if the second
 pilot isn't clean either.
 
-The run ends with one report: the Phase 5 summary, the commits, the issue's closing comment.
+The run ends with one report: the Phase 5 summary, the commits (Writings-Database source fixes
+included, rule 14), the issue's closing comment.
 
 **Checkpoints** (when asked: "with checkpoints", "stop at each stage", "let me review each
 step"): stop at every ⏸, ask before the import and skill commits, and ask (AskUserQuestion)
@@ -266,7 +289,9 @@ abc1234. Next: Phase 3 (pilot).**", so the run can resume after a pause or a con
    numbering, footnotes/`<sup>`, inline references like "(Matt 7:7)"; compare with the
    translator's note.
    - **OCR'd, an unchecked fresh translation, split over several files, or with footnotes or
-     Greek to verify:** read `reference/source-proofreading.md` and proofread now.
+     Greek to verify:** read `reference/source-proofreading.md` and proofread now. Fix what you
+     find in the Writings-Database and commit it there before the pilot (rule 14). Do the same
+     for errors any later step turns up.
    - Add a skeleton `WORKS` entry (html, book, source_title, empty notes); for anything more
      (many short chapters, lemma-only sections, a lead-in before lemmas, chapter headings,
      editorial marks to strip) read `reference/works-keys.md`. `--dry-run` then prints the pieces.
@@ -397,7 +422,8 @@ this work's files: every new or changed `<Father>/` file since BASE holding this
 never another session's; check every other block in each is unchanged since HEAD; `git add
 --pathspec-from-file=<list>`. With an issue, close it:
 `gh issue close N --repo HistoricalChristianFaith/Commentaries-Database --comment "…"`, ONE
-paragraph in the style of #35, #36 and #37 (`gh issue view N --comments`): both commits; what was
+paragraph in the style of #35, #36 and #37 (`gh issue view N --comments`): both commits (and any
+Writings-Database source-fix commit, with what it fixed); what was
 deleted (counts, out-of-book blocks, url-less excerpts); what was imported (blocks and files,
 cross-references with the notable verses and why); where the prologue and kept prefaces went;
 what was left out; a sentence on lemmas and heading quirks; ending "Blocks from other works in
