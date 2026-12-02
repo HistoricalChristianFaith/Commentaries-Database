@@ -33,6 +33,9 @@ user's OK.
   (shall/shalt, hut, arc, "1" for "I") finds what the diff misses.
 - With neither, two read-only subagents proofread half the text each (exact unique snippet,
   correction, confidence); check each finding in context.
+- A word diff can't see stray punctuation between words ("which is. absolute", "race of, men",
+  "name,but"): sweep for a period or comma between lower-case words and a missing space after
+  punctuation, and read the agents' "kept as printed" lists after each run.
 - A word diff can't see punctuation: dashes typed as single hyphens and quotes on the wrong side of
   their space need a character-level alignment against CCEL, and a lost paragraph break shows up
   only at `--check`.
