@@ -31,6 +31,7 @@ user's OK.
   source, it is the printer's own misprint: keep it, unless the user asks for the misprints whose
   intended word is certain to be corrected (as for Ambrose's Letters). A pattern sweep
   (shall/shalt, hut, arc, "1" for "I") finds what the diff misses.
+- A Pearse translation released on archive.org often has his own Word file in the item (`https://archive.org/metadata/<id>` lists it): convert it with `textutil -convert txt` and word-diff against that, the authoritative copy.
 - With neither, two read-only subagents proofread half the text each (exact unique snippet,
   correction, confidence); check each finding in context.
 - A word diff can't see stray punctuation between words ("which is. absolute", "race of, men",
