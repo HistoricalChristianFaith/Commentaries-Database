@@ -68,6 +68,8 @@ LAYOUT. The cross-reference and filename checks (BAD FILENAME, PSALM NEIGHBOUR, 
 XREF CONTEXT?) run in selective mode too. `audit … --headings` lists the chapters with their
 sizes and footnoted references. Where plain search gives a false MULTI-MATCH (an entry that
 recurs verbatim), give the importer a `locate_block` hook (`reference/works-keys.md`).
+`import_checks.py oldranges` compares one work key's new blocks only: for a work spread over
+many urls (one key per book), compare each old verse with ALL the work's new blocks yourself.
 
 **Reviewing:** the agents are generous (one stretch under several verses, thin one-sentence
 blocks); that has been kept unless the user decided otherwise. One exposition copied whole under

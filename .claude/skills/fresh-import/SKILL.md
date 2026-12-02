@@ -104,6 +104,8 @@ prompt 2 with no per-piece checks (`reference/new-importer.md`). A `WORKS` entry
   since HEAD are this work's blocks; when another session has also changed it, stage HEAD's text
   plus only this work's blocks (`git hash-object -w --stdin` the built text, then `git
   update-index --cacheinfo 100644,<sha>,<path>`), parse-checked, leaving its changes unstaged.
+  Read HEAD at staging time, not earlier: if the other session commits that file in between,
+  the working copy then differs from HEAD only in block order; restore it once the sets match.
 
 ## 3. Standing rules (approved by the user)
 
