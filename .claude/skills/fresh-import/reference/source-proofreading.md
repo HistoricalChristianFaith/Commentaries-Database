@@ -36,6 +36,9 @@ user's OK.
 - A word diff can't see stray punctuation between words ("which is. absolute", "race of, men",
   "name,but"): sweep for a period or comma between lower-case words and a missing space after
   punctuation, and read the agents' "kept as printed" lists after each run.
+- In fathers2 NPNF files the Scripture-reference footnotes are inlined as "[Ps. 45:10]": check their
+  positions against CCEL's ThML notes (the words before each reference vs the note there), since a whole letter's
+  references can sit one note late; realign from the ThML note positions, keeping the text unchanged.
 - A word diff can't see punctuation: dashes typed as single hyphens and quotes on the wrong side of
   their space need a character-level alignment against CCEL, and a lost paragraph break shows up
   only at `--check`.
