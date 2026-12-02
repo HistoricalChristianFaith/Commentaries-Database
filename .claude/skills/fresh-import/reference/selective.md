@@ -73,4 +73,6 @@ many urls (one key per book), compare each old verse with ALL the work's new blo
 
 **Reviewing:** the agents are generous (one stretch under several verses, thin one-sentence
 blocks); that has been kept unless the user decided otherwise. One exposition copied whole under
-each verse of one passage is a scope slip: merge it into a range file.
+each verse of one passage is a scope slip: merge it into a range file. Compare like cases across
+pieces (long quotations framed only by a sentence naming their subject): agents of different pieces
+judge them differently, and an inconsistency between pieces goes to the user.

@@ -11,6 +11,10 @@ origin), and in Phase 5 when `import_checks.py oldranges` lists misses to judge.
   volume title (FC's *Exegetic Homilies* for the Hexaemeron), plus strays by other authors
   misfiled under the father. Survey every title form, and search the url-less text for the
   work's name.
+- A work split out of an anthology file into its own Writings-Database file: its old import sits
+  under the ANTHOLOGY's url, its titles shared with the anthology's other works. Pick those blocks
+  by text (overlap with each `<h2>` section of the anthology) in a scratch script on
+  `delete_commentaries.split_blocks`, with its round-trip check: url + title can't separate them.
 
 **Identifying**
 - Identify each excerpt by its text, not its title: a rarity-weighted word overlap (windowed for
