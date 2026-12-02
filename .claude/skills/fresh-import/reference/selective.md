@@ -71,6 +71,8 @@ recurs verbatim), give the importer a `locate_block` hook (`reference/works-keys
 `import_checks.py oldranges` compares one work key's new blocks only: for a work spread over
 many urls (one key per book), compare each old verse with ALL the work's new blocks yourself.
 
+**Paragraph breaks:** where sections start mid-paragraph, agents copying across a section join tend to put a paragraph break there; `--check` and the audit collapse whitespace and can't see it. Sweep every block spanning sections against the source's paragraphing and rejoin.
+
 **Reviewing:** the agents are generous (one stretch under several verses, thin one-sentence
 blocks); that has been kept unless the user decided otherwise. One exposition copied whole under
 each verse of one passage is a scope slip: merge it into a range file. Say so in the prompt with examples
