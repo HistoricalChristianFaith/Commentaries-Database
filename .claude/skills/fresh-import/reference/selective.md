@@ -50,7 +50,7 @@ a history or anthology, whether documents the father quotes are imported.
 - Tell the agents to change nothing outside the father's folder and to report a check they think
   is a false positive: left unsaid, an agent "fixed" a PSALM NEIGHBOUR line by editing the
   importer's WORKS entry mid-run.
-- A heresiology or a refutation reports the heretics' own exegesis: tell the agents in the prompt
+- A heresiology, a refutation or a dialogue reports the opponents' own exegesis: tell the agents in the prompt
   that a reported reading is never the father's (README FAQ), with examples from the work, and
   read every block for whose voice it is in.
 - A collection can reuse a passage in two of its works (sermons, orations): survey every pair of
