@@ -95,6 +95,7 @@ entries' comments and `load_work`) before copying it.
 | Layout | Importer to copy (keys) |
 |---|---|
 | Homily series, one file per sermon, no lemmas | `process_augustine_commentary.py` (Tractates, `homily`), `process_jerome_psalms_commentary.py`, `process_basil_psalms_commentary.py`, `process_basil_hexaemeron_commentary.py` |
+| Homily series, one NPNF file per homily: an italic lemma line, "[N.]" sections, "Ver. N." labels opening paragraphs, each homily ending in a moral exhortation | `process_john_chrysostom_john_commentary.py` (`ChrysJohn01` … `ChrysJohn88`; the exhortation selective from a fixed opening sentence, `MORAL_FROM`, found by read-only agents in Phase 1; per-piece checks; parallel chains) |
 | One file per homily, lemmas in CAPITALS, numbered sections | `process_origen_commentary.py` (`OrSongHom1`, `OrSongHom2`) |
 | Homily series in ONE file, `<h3>` chapters | `process_ambrose_hexameron_commentary.py` |
 | A treatise expounding a passage in order, `<h2>Chapter N</h2>` (or books of chapters), titled per chapter | `process_ambrose_hexameron_commentary.py` (`"kind": "chapters"`: `AmbParadise`; `books`: `AmbCain`; `para_dot`: `AmbJoseph`) |
@@ -166,7 +167,9 @@ entries' comments and `load_work`) before copying it.
   summary.
 - Make `load_work` refuse every departure from the layout it expects: section and paragraph
   numbers running 1..n (with an explicit list of the print's own skips and repeats), the counts of
-  rubrics, labels, lemmas and note markers, each `strip`/drop rule matching. A misprint, a lost
+  rubrics, labels, lemmas and note markers, each `strip`/drop rule matching (survey label forms
+  case-insensitively, abbreviations included: "Chap. viii. ver. 12.", "Ch. xvi. ver. 1.", and
+  refuse a paragraph still opening with one). A misprint, a lost
   heading or a chapter starting inside a section then surfaces before the pilot, not at `--check`.
   Section and paragraph numbers are dropped from the body; the agent sees them only as a heading
   or hint label. Bare numbers

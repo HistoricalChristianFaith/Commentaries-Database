@@ -97,6 +97,9 @@ and targeted prompt 2 (`grep -l check_piece scripts/process_*_commentary.py` lis
   file you merged or renamed as DELETED (HARD) and the run aborts. Note fixes, apply them after.
 - The audit and `import_checks.py` import EVERY importer, so one another session is still writing
   can crash them: run them through a wrapper that drops that file from `glob.glob`'s results.
+- The audit and `piece_review.py` import every `process_*_commentary.py`: another session's
+  half-written importer makes them crash. Don't edit it: run the tool through a scratch wrapper
+  that puts a stub module (`WORKS = {}`) in `sys.modules` under its name.
 - **Concurrent imports:** assume the user has other imports running, maybe in the same father
   folder and the same `WORKS`. Scope `git status`, the audit's changed files and any rollback by
   this work's source_url; never blanket-checkout or delete untracked files; edit only your own
@@ -415,7 +418,9 @@ checking each file first (*Concurrent imports*).
 1. `process_jerome_commentary.py <Work> --check`, on EVERY `WORKS` key of a work imported under
    several (a key left out of every chain shows up only there). Expected failures: skipped prefaces (start and
    end probes), cut closing notes (end probe), dropped labels like "19 d." (start probe), a
-   preface filed in another book (checked only in the book's own files). Anything else is real.
+   preface filed in another book (checked only in the book's own files), a block boundary inside
+   a paragraph's first or last 8 words (a lead-in sentence opening the next verse's block: confirm
+   the audit's coverage). Anything else is real.
 2. `audit_jerome_import.py <Work> <BASE> --all`: every gap an intended skip; no HARD line; every
    SOFT flag checked, every LEMMA VERSES UNFILED line classified, every XREF OPENINGS line read
    (§5); the `<Book> 1_1` blocks in the right order.
