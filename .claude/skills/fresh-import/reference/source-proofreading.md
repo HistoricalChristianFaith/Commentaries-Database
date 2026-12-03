@@ -36,6 +36,7 @@ user's OK.
   intended word is certain to be corrected (as for Ambrose's Letters). A pattern sweep
   (shall/shalt, hut, arc, "1" for "I") finds what the diff misses.
 - A Pearse translation released on archive.org often has his own Word file in the item (`https://archive.org/metadata/<id>` lists it): convert it with `textutil -convert txt` and word-diff against that, the authoritative copy.
+- A Gutenberg-derived e-text can be a LATER revision of the print you diff it against (the Summa's: American spellings, "Objection" for "Obj.", reworked references, revised wording): a diff then shows mostly editorial differences. Fix only the slips whose intended word is certain (nonsense in ours where both scans agree: "For it" for "if", "form God", a dropped "be"), and keep the revision's own readings, including where it corrects the print.
 - With neither, two read-only subagents proofread half the text each (exact unique snippet,
   correction, confidence); check each finding in context.
 - A word diff can't see stray punctuation between words ("which is. absolute", "race of, men",
