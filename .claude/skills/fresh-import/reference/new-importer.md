@@ -13,7 +13,8 @@ below) to `scripts/process_<father>[_<work>]_commentary.py`, change `FATHER`, th
 folder prefix, the prompt wording and `WORKS`, and keep the two-prompt flow and `--check`. The
 audit and `import_checks.py` load every `process_*_commentary.py` and use the one whose `WORKS`
 has the work key, so a key must not be in two importers (Ambrosiaster's are `AmbGal` etc.,
-because Jerome's importer has `Galatians`). Keep the copy's paths relative to the skill folder,
+because Jerome's importer has `Galatians`). Number keys with two digits when a work has ten or more (`HilTrin01`): the range argument
+(`HilTrin01-HilTrin12`) is expanded over the keys sorted as strings. Keep the copy's paths relative to the skill folder,
 so it works on any checkout. Adding a work to an existing importer (a `"kind"` can pick
 work-specific prompt wording): compare an earlier work's parsed bodies and `--dry-run` prompt
 before and after any change to shared code.
@@ -108,7 +109,7 @@ entries' comments and `load_work`) before copying it.
 | Layout | Importer to copy (keys) |
 |---|---|
 | Chapters under `<h2>`, with or without summary lines | `process_cassian_commentary.py` (the original), `process_damascene_commentary.py`, `process_novatian_commentary.py`, `process_basil_spirit_commentary.py`, `process_augustine_grace_commentary.py`, `process_isaac_commentary.py`; an Ambrose treatise: `process_ambrose_hexameron_commentary.py` (`AmbDeath`, `AmbNaboth`) |
-| One file per book, NPNF section numbers at paragraph starts (chapters as `<h2>` or numbered) | `process_salvian_commentary.py`, `process_augustine_harmony_commentary.py`, `process_eusebius_history_commentary.py`, `process_augustine_trinity_commentary.py`; a print that skips and repeats numbers: `process_ambrose_milan_spirit_commentary.py` (`AmbSpirit1`-`AmbSpirit3`; `section_runs`); a prayer weaving Scripture into every sentence: `process_augustine_confessions_commentary.py` (`AugConf11`-`AugConf13`) |
+| One file per book, NPNF section numbers at paragraph starts (chapters as `<h2>` or numbered) | `process_salvian_commentary.py`, `process_augustine_harmony_commentary.py`, `process_eusebius_history_commentary.py`, `process_augustine_trinity_commentary.py`; a print that skips and repeats numbers: `process_ambrose_milan_spirit_commentary.py` (`AmbSpirit1`-`AmbSpirit3`; `section_runs`); a prayer weaving Scripture into every sentence: `process_augustine_confessions_commentary.py` (`AugConf11`-`AugConf13`); section numbers only, no headings at all (Hilary's twelve Books): `process_hilary_poitiers_trinity_commentary.py` (`HilTrin01`-`HilTrin12`) |
 | One file per book, roman `<h2>Chapter IV.</h2>` + the editor's italic synopsis paragraph (shown as a hint, not imported), NPNF section numbers | `process_ambrose_milan_faith_commentary.py` (`AmbFaith1`-`AmbFaith5`) |
 | Several files (one per Discourse), section numbers, `<h2>` chapters + summaries between sections, chapters starting inside a section | `process_athanasius_arians_commentary.py` (`AthAr1` … `AthAr4`; `--only`, `--start-after`, `--through`) |
 | A polemic quoting the opponent at length, one file per book | `process_jerome_jovinian_commentary.py` (`Jovin1`, `Jovin2`); one file with an `<h2>` and the editor's introduction before chapter 1: `process_jerome_helvidius_commentary.py` (`Helvidius`); each book opening with the opponent's chapter, never imported: `process_augustine_faustus_commentary.py` (`Faustus1` … `Faustus33`) |
