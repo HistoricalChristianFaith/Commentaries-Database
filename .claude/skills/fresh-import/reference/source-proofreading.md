@@ -37,6 +37,7 @@ user's OK.
   and keep it as printed if there is any doubt. A pattern sweep
   (shall/shalt, hut, arc, "1" for "I") finds what the diff misses.
 - A Pearse translation released on archive.org often has his own Word file in the item (`https://archive.org/metadata/<id>` lists it): convert it with `textutil -convert txt` and word-diff against that, the authoritative copy.
+- A Pearse transcription may be MODERNISED ("I have also removed Thou and Thee": You for Thou, "near to" for "nigh unto", "is right for" for "behoves", a footnote's "Lit." reading moved into the text): the scan diff is then mostly his edits, which stay; filter them out and fix only slips (OCR-like misreads, doubled words his substitutions made, orphan note marks).
 - A Gutenberg-derived e-text can be a LATER revision of the print you diff it against (the Summa's: American spellings, "Objection" for "Obj.", reworked references, revised wording): a diff then shows mostly editorial differences. Fix only the slips whose intended word is certain (nonsense in ours where both scans agree: "For it" for "if", "form God", a dropped "be"), and keep the revision's own readings, including where it corrects the print.
 - With neither, two read-only subagents proofread half the text each (exact unique snippet,
   correction, confidence); check each finding in context.
