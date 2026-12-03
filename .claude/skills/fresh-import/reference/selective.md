@@ -51,6 +51,8 @@ a history or anthology, whether documents the father quotes are imported.
 - A collection can reuse a passage in two of its works (sermons, orations): survey every pair of
   sections by loose word overlap, not only shared n-grams (a looser translation of the same text
   hides from n-grams), and ask the user which work files it before the pilot.
+- The agents take a note's "passing quotation" label as a decision: label only chains and proof-texts you are sure of, and
+  leave the rest to their judgment (Clement's John 1:17, argued from "servant" vs "Son", was skipped that way and found by `oldranges`).
 - The prompt asks each agent to end with a list of the blocks it wrote and of the expositions it
   considered and left out, with the reason: read those lists when reviewing, since no GAP check
   can tell you what was missed. Most misses in the old-excerpt comparison turn out to be on those
