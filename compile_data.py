@@ -192,6 +192,7 @@ def to_sqlite(toml_data: Dict, out_path: Path):
         cursor.execute('''CREATE INDEX idx_commentary_book ON commentary (book);''')
         cursor.execute('''CREATE INDEX idx_commentary_location_start ON commentary (location_start);''')
         cursor.execute('''CREATE INDEX idx_commentary_location_end ON commentary (location_end);''')
+        cursor.execute('''CREATE INDEX idx_commentary_book_loc ON commentary (book, location_start, location_end);''')
 
         sqlite_insert_query = """INSERT INTO father_meta
                             (name, default_year, wiki_url, father_category, condemned_by_council)
