@@ -101,7 +101,7 @@ entries' comments and `load_work`) before copying it.
 | A treatise whose parts need different treatment: selective parts, full parts under different books | `process_ambrose_hexameron_commentary.py` (WORKS `parts`: `AmbJacob`, `AmbJobDavid`, `AmbApologyDavid`; split a part spanning two books into one per book, or a piece crosses the book heading) |
 | One short homily, no headings, after a translator's note, filed in a folder other than the Writings-Database's | `process_pseudo_basil_commentary.py` (`PsBasParadise`, `FATHER = "Pseudo-Basil"`) |
 | One headingless homily whose opening is off the passage: that part selective, the rest in full | `process_eusebius_cappadocia_commentary.py` (`EusCapCanaanite`) |
-| One homily with roman chapter numbers at paragraph starts: an introduction (one block), a passage expounded in order (full), an exhortation (selective) | `process_clement_alexandria_commentary.py` (`ClemRichMan`) |
+| One homily with roman chapter numbers at paragraph starts: an introduction (one block), a passage expounded in order (full), an exhortation (selective) | `process_clement_alexandria_commentary.py` (`ClemRichMan`); a treatise with `<h2>` chapters, only some of them a passage's exposition: `process_origen_alexandria_prayer_commentary.py` (`OrPrayer`; `full`) |
 | A sermon collection, one Pearse file per sermon, some sermons full and some selective | `process_asterius_commentary.py` (`AstSermon1` … `AstSermon5`) |
 
 **Selective works**

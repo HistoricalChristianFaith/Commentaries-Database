@@ -38,7 +38,9 @@ user's OK.
 - A Pearse transcription may be MODERNISED ("I have also removed Thou and Thee": You for Thou, "near to" for "nigh unto", "is right for" for "behoves", a footnote's "Lit." reading moved into the text): the scan diff is then mostly his edits, which stay; filter them out and fix only slips (OCR-like misreads, doubled words his substitutions made, orphan note marks).
 - A Gutenberg-derived e-text can be a LATER revision of the print you diff it against (the Summa's: American spellings, "Objection" for "Obj.", reworked references, revised wording): a diff then shows mostly editorial differences. Fix only the slips whose intended word is certain (nonsense in ours where both scans agree: "For it" for "if", "form God", a dropped "be"), and keep the revision's own readings, including where it corrects the print.
 - With neither, two read-only subagents proofread half the text each (exact unique snippet,
-  correction, confidence); check each finding in context.
+  correction, confidence); check each finding in context. When the original is online
+  (First1KGreek on GitHub has many Greek texts), give each agent its stretch of it: only that shows an
+  uploader's interpolations and misread words that still make sense.
 - A word diff can't see stray punctuation between words ("which is. absolute", "race of, men",
   "name,but"): sweep for a period or comma between lower-case words and a missing space after
   punctuation, and read the agents' "kept as printed" lists after each run.
