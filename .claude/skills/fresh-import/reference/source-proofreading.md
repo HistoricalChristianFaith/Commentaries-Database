@@ -53,7 +53,7 @@ user's OK.
 - A fresh translation: compare it with its Latin section by section (note markers, length ratio,
   notes' references), then two read-only subagents proofread half each against the Latin for
   substantive errors.
-- A transcription said to be checked against the print can still hold page-break splits ("con gratulated", "W hat"), stray scan specks ("a .field", "let ,the") and margin line numbers ("of 5 these"): diff it against the archive.org djvu text anyway, and search for single capitals and bare digits mid-sentence.
+- A transcription said to be checked against the print can still hold page-break splits ("con gratulated", "W hat"), stray scan specks ("a .field", "let ,the") and margin line numbers ("of 5 these"): diff it against the archive.org djvu text anyway, and search for single capitals and bare digits mid-sentence. Two-column OCR interleaves its lines and hides slips from a linear diff: look up each word, and the punctuation after it, by its neighbouring words in the OCR instead.
 - A work spread over many files can lose a file's last section or stop mid-sentence (six of the
   Catechetical Lectures' files lacked their final section): compare every file's section count
   and closing words with another copy of the print (newadvent's numbering, CCEL's text) in Phase 1.
