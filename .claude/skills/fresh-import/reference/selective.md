@@ -78,6 +78,8 @@ many urls (one key per book), compare each old verse with ALL the work's new blo
 
 **Paragraph breaks:** where sections start mid-paragraph, agents copying across a section join tend to put a paragraph break there; `--check` and the audit collapse whitespace and can't see it. Sweep every block spanning sections against the source's paragraphing and rejoin.
 
+**Piece boundaries:** an exposition that starts in the last section of one piece and runs into the next can be left by BOTH agents, each expecting the other to take it: look in the answers for sections said to belong to the next or previous piece, and check they were filed.
+
 **Reviewing:** the agents are generous (one stretch under several verses, thin one-sentence
 blocks); that has been kept unless the user decided otherwise. One exposition copied whole under
 each verse of one passage is a scope slip: merge it into a range file. Say so in the prompt with examples

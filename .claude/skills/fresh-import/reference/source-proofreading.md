@@ -24,6 +24,9 @@ user's OK.
   import of NPNF1-1, though its links show `npnf1-01-NN.htm`): call `prep.main()` from a scratch script
   with `detect_vol` patched, with `--vol` and `--scan`, and set the leaf ranges by hand. After the build,
   check `unicodedata.is_normalized('NFC', …)`: notes rebuilt from ThML can carry oxia Greek.
+- A fathers2 file with backtick opening quotes (`` `word ``): most of analyze's hunks are only that (CCEL drops the
+  opening quote). Drop those from the packets before launching adjudicators and settle them with one hand fix per
+  file (backtick → '); check the leftover text-only hunks first. It cut one work's review items by ~80%.
 - collate-fathers diffs against CCEL, so it can't see errors CCEL shares with ours ("it has" for "it is", a
   dropped "a", a stray period, a heading's note mark moved to its end); its reviewers catch some near their
   sampled items. After building, word-diff the text against BOTH djvu OCRs of the print: a reading the two
