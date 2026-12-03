@@ -134,7 +134,11 @@ prompt 2 with no per-piece checks (`reference/new-importer.md`). A `WORKS` entry
 4. **Smaller is better, but no fragments.** Split by verse where the text really moves verse by
    verse. Keep a range when a pass sweeps the verses as one argument (Jerome usually expounds a
    lemma twice: historically, then spiritually). Overlapping ranges are fine when one sentence
-   crosses a verse boundary; no text is ever duplicated within the book.
+   crosses a verse boundary; no text is duplicated within one passage of the book. A stretch
+   that also expounds a DISTANT passage of the same book (over 20 verses away: Origen's comment
+   on Matthew 19:9 in 5:32's exact wording) may be filed there too, as a cross-reference (rule
+   8; the audit treats it as one). The importers' prompts forbid in-book copies: allow one in
+   the notes.
 5. **Prologue:** a prologue that introduces the book's content goes in WHOLE, without asking, as
    the first block of `<Book> 1_1`, before the 1:1 commentary and after any existing blocks
    (Jerome's separate Vulgate "Prologue to <Book>" stays first), even if it discusses a later
@@ -157,7 +161,7 @@ prompt 2 with no per-piece checks (`reference/new-importer.md`). A `WORKS` entry
    book (Ezekiel's end of Book Eleven: "Thus far we have spoken…"). Short transitions ("let us
    pass on to…", "We have touched briefly on the obvious things…") are kept.
 8. **Cross-references** stay on: a stretch that genuinely QUOTES AND EXPOUNDS another book's verse
-   is also filed under that verse. It must be the father's OWN exposition of that verse: not a
+   (or a distant one of the same book, rule 4) is also filed under that verse. It must be the father's OWN exposition of that verse: not a
    reading he reports and leaves unresolved, not a passing proof-text. The excerpt starts at a
    sentence a reader of THAT verse can follow, never at one whose "here", "this passage" or "he
    says" means the host book. Its filename covers every KJV verse the quoted words span, matched
