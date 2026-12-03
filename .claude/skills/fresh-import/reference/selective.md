@@ -76,6 +76,6 @@ many urls (one key per book), compare each old verse with ALL the work's new blo
 **Reviewing:** the agents are generous (one stretch under several verses, thin one-sentence
 blocks); that has been kept unless the user decided otherwise. One exposition copied whole under
 each verse of one passage is a scope slip: merge it into a range file. Say so in the prompt with examples
-from the work ("file it ONCE under the range covering them"), or agents keep doing it. Compare like cases across
+from the work ("file it ONCE under the range covering them"), or agents keep doing it. The opposite slip: a chapter that walks through a passage clause by clause (Theophilus's Gen 1:1-10) filed whole under the passage's range; name the stages in the notes and ask for a split where the exposition moves on to the next verse. Compare like cases across
 pieces (long quotations framed only by a sentence naming their subject): agents of different pieces
 judge them differently, and an inconsistency between pieces goes to the user.
