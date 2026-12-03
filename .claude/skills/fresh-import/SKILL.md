@@ -527,4 +527,6 @@ rearrange or cut the block texts, re-join, parse, and assert the result equals t
 - **A wrong source_url or source_title** on this work's block: fix the string in place.
 - **A misnamed file** (BAD FILENAME, PSALM NEIGHBOUR, a narrowed range): `mv` it; if the target
   exists, append the blocks to it instead.
+- **A new file opening with a blank line** (agents that write files by script leave one; the audit
+  doesn't flag it): check every new file's first line before the commit and strip it.
 - Re-run the audit on the affected pieces (or `piece_review.py`) after any fix.
