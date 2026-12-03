@@ -20,6 +20,10 @@ user's OK.
 - A file from the old CCEL "fathers2" mirror (ANF/NPNF; hyphens for dashes, beta-code Greek, its
   `git log` shows no "collate against print" commit): run the Writings-Database's `collate-fathers`
   skill on it first (one lead agent per file for a multi-file work), with the user's OK.
+- collate-fathers diffs against CCEL, so it can't see errors CCEL shares with ours ("it has" for "it is", a
+  dropped "a", a stray period, a heading's note mark moved to its end); its reviewers catch some near their
+  sampled items. After building, word-diff the text against BOTH djvu OCRs of the print: a reading the two
+  agree on against ours is a shared error to check in the page image.
 - An OCR'd source with an authoritative transcription (CCEL's NPNF pages): word-diff against it
   (tokenise both, `difflib`, map each difference back to an html offset so a fix keeps the file's
   markup). Strip CCEL's `<span class="pb">` first and reject CCEL's page-break word splits and own
