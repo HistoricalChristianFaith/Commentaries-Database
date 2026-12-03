@@ -267,7 +267,9 @@ abc1234. Next: Phase 3 (pilot).**", so the run can resume after a pause or a con
      main father's, as Pseudo-Cyprian's did, or a `Pseudo-<X>/` folder, as Pseudo-Basil's did);
      the importer's `FATHER` is that folder, the url keeps the Writings-Database path;
    - name a new importer by the father's full name (`process_macarius_egypt_…`): two fathers can share a first
-     name, and another session may be writing the short name at the same time;
+     name, and another session may be writing the short name at the same time; add the work
+     (`process_thomas_aquinas_jeremiah_…`) when the father has other works another session may be importing,
+     and check the name is still free just before writing the file;
    - the source_url exactly as `source_url_for()` builds it, compared with the old blocks' url;
    - the importer: Jerome's, or the father's own. **No importer fits** (a father with none, a
      layout none handles): read `reference/new-importer.md`;
