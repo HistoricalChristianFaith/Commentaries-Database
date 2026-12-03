@@ -45,8 +45,9 @@ origin), and in Phase 5 when `import_checks.py oldranges` lists misses to judge.
   the new import didn't make, or strays deleted with it), and old filenames that aren't KJV
   verses (read those by hand). Paste its output into the review.
 - A work imported under several WORKS keys (one per book or file) after ONE deletion commit: each key's
-  `oldranges` reads every block deleted in BASE as its old import, so its list holds the other keys' verses
-  too. The real misses are the files in EVERY key's list (intersect them), less blocks filed by hand.
+  `oldranges` reads every block deleted in BASE as its old import but compares it with that key's new
+  blocks only. The real misses are the files in EVERY key's list (intersect them), less blocks filed by
+  hand; or compare each old verse with all the work's new blocks in a scratch script.
 - Judge every miss: genuine (a real exposition of that verse the import left out, or a range
   narrowed too far), covered (at a neighbouring verse, under the right number where the old
   file was misnumbered), or passing (a proof-text). With many misses, have read-only subagents

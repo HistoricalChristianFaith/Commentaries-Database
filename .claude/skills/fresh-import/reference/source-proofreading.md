@@ -19,18 +19,9 @@ user's OK.
 **Against an authoritative copy**
 - A file from the old CCEL "fathers2" mirror (ANF/NPNF; hyphens for dashes, beta-code Greek, its
   `git log` shows no "collate against print" commit): run the Writings-Database's `collate-fathers`
-  skill on it first (one lead agent per file for a multi-file work), with the user's OK.
-  prep refuses a file whose first version's header lacks `fathers2/<VOL>/` (the 2024 "augustine part 1"
-  import of NPNF1-1, though its links show `npnf1-01-NN.htm`): call `prep.main()` from a scratch script
-  with `detect_vol` patched, with `--vol` and `--scan`, and set the leaf ranges by hand. After the build,
-  check `unicodedata.is_normalized('NFC', …)`: notes rebuilt from ThML can carry oxia Greek.
-- A fathers2 file with backtick opening quotes (`` `word ``): most of analyze's hunks are only that (CCEL drops the
-  opening quote). Drop those from the packets before launching adjudicators and settle them with one hand fix per
-  file (backtick → '); check the leftover text-only hunks first. It cut one work's review items by ~80%.
-- collate-fathers diffs against CCEL, so it can't see errors CCEL shares with ours ("it has" for "it is", a
-  dropped "a", a stray period, a heading's note mark moved to its end); its reviewers catch some near their
-  sampled items. After building, word-diff the text against BOTH djvu OCRs of the print: a reading the two
-  agree on against ours is a shared error to check in the page image.
+  skill on it first (one lead agent per file for a multi-file work), with the user's OK. Its own
+  lessons (prep's quirks, the backtick pre-filter, errors shared with CCEL, an NFC check after the
+  build) are in that skill's `VOLUMES.md`, *General*.
 - An OCR'd source with an authoritative transcription (CCEL's NPNF pages): word-diff against it
   (tokenise both, `difflib`, map each difference back to an html offset so a fix keeps the file's
   markup). Strip CCEL's `<span class="pb">` first and reject CCEL's page-break word splits and own
@@ -87,9 +78,7 @@ user's OK.
 **Greek**
 - Check `unicodedata.is_normalized`. Oxia forms (U+1F73) get retyped as tonos (U+03AD) by the
   agents. The verbatim checks (`--check`, the audit, `piece_review.py`) compare through the
-  importer's `_norm`: in the newer copies (those that `import unicodedata`: Ambrose's Hexameron,
-  Aphrahat, Athanasius, Augustine's Grace/Harmony/Psalms, Basil's Rules/Hexaemeron/Letters/Spirit,
-  Damascene, Eusebius's History, Gregory, Isaac, Jerome's *Hebrew Names*, Leo, Novatian, Salvian)
-  it NFC-normalizes both sides; in Jerome's commentary importer and the older copies it does not,
+  importer's `_norm`: in the copies that `import unicodedata` (grep `scripts/`) it NFC-normalizes
+  both sides; in Jerome's commentary importer and the older copies it does not,
   so a non-NFC source there shows up as NOT VERBATIM wherever an agent retypes the Greek:
   normalize the source (rule 14) or teach that importer's `_norm` to.

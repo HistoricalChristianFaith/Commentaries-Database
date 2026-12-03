@@ -33,6 +33,8 @@ a history or anthology, whether documents the father quotes are imported.
 - Mark the work's `WORKS` entry `"selective": True`, `"book": None`. `load_work` returns one
   section per chapter (or whatever unit the source has), with `chapter` None and a `chapter_no`,
   and `make_units` packs runs of whole chapters into pieces up to `SPLIT_CHARS`.
+- A unit that is never imported (an opponent's chapter, an objection): make `chapter_title` return
+  an impossible title for a block touching it, so `--check` and the audit fail the block.
 - A work whose parts are separate files with their own urls gets one `WORKS` entry per file; a
   dedicatory preface file gets none (rule 6), nor does an untranslated part.
 - **source_title** carries the unit: `"<work title>, Chapter N"`, or `"Chapters N-M"` for a block
@@ -54,15 +56,17 @@ a history or anthology, whether documents the father quotes are imported.
 - A collection can reuse a passage in two of its works (sermons, orations): survey every pair of
   sections by loose word overlap, not only shared n-grams (a looser translation of the same text
   hides from n-grams), and ask the user which work files it before the pilot.
+- A homily drawing on all four Gospels: tell the agents to file under the Gospel whose wording or
+  distinctive detail is used, and under every parallel only when nothing points to one.
 - The agents take a note's "passing quotation" label as a decision: label only chains and proof-texts you are sure of, and
   leave the rest to their judgment (Clement's John 1:17, argued from "servant" vs "Son", was skipped that way and found by `oldranges`).
 - The prompt asks each agent to end with a list of the blocks it wrote and of the expositions it
   considered and left out, with the reason: read those lists when reviewing, since no GAP check
   can tell you what was missed. Most misses in the old-excerpt comparison turn out to be on those
   lists (chains of proof-texts, a verse used as one instance within the exposition of another).
-- The selective importers still use the old generic prompt 2 ("Double check…"); if one adopts
-  `piece_review.py`, its targeted review needs a selective wording for step (b), since "a verse
-  of another book" doesn't fit (`reference/new-importer.md`, *Prompt 2*).
+  An exposition crossing a piece boundary can be left by BOTH agents, each expecting the other
+  to take it: look in the answers for any section said to belong to the next or previous piece,
+  and check it was filed.
 
 **Checks:** there is no coverage, lemma or placement check. `--check` and `audit … <BASE>
 <pieces>|--all` (which branches to `selective_main` for these works) test that every block is
@@ -73,12 +77,10 @@ LAYOUT. The cross-reference and filename checks (BAD FILENAME, PSALM NEIGHBOUR, 
 XREF CONTEXT?) run in selective mode too. `audit … --headings` lists the chapters with their
 sizes and footnoted references. Where plain search gives a false MULTI-MATCH (an entry that
 recurs verbatim), give the importer a `locate_block` hook (`reference/works-keys.md`).
-`import_checks.py oldranges` compares one work key's new blocks only: for a work spread over
-many urls (one key per book), compare each old verse with ALL the work's new blocks yourself.
+`import_checks.py oldranges` compares one work key's new blocks only: for a work under several
+keys, see `reference/old-blocks.md`, *Comparing after the import*.
 
 **Paragraph breaks:** where sections start mid-paragraph, agents copying across a section join tend to put a paragraph break there; `--check` and the audit collapse whitespace and can't see it. Sweep every block spanning sections against the source's paragraphing and rejoin.
-
-**Piece boundaries:** an exposition that starts in the last section of one piece and runs into the next can be left by BOTH agents, each expecting the other to take it: look in the answers for sections said to belong to the next or previous piece, and check they were filed.
 
 **Reviewing:** the agents are generous (one stretch under several verses, thin one-sentence
 blocks); that has been kept unless the user decided otherwise. One exposition copied whole under

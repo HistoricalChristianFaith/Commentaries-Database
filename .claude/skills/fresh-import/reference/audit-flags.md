@@ -3,16 +3,15 @@
 Read this when a HARD line survives into your review (an `error` record in the run log, an
 `ABORTING` piece, or a HARD line in the audit of a batch or of `--all`), when the audit prints a
 code SKILL.md §5 doesn't explain, or when you need the run log's record format. Prompt 2 asks
-the piece agents to fix HARD lines themselves, so in a run of Jerome's importer they rarely
-reach you; with an importer that still uses the old prompt 2 they all do.
+the piece agents to fix HARD lines themselves, so with the per-piece checks they rarely reach
+you; with an importer that still uses the old prompt 2 they all do.
 
 **The run log** (`work/jerome_<work>_import_logs/run-*.jsonl`): per piece, each prompt's answer
 (`unit`, `sections`, `prompt` 1 or 2, `output`; prompt 2 adds `prompt2_kind` fix/review/legacy
 and `prompt2_text`) and, after each prompt, a check record `{unit, check: "after prompt N", base,
 counts{hard,soft,info}, coverage, hard[], soft[], lemma_unfiled[], xref_openings (a count),
 info[], duration_seconds}` (lists capped at 60 lines). An aborted piece adds `{unit, error}`
-naming the HARD lines left. A new audit problem code must be added to `PROBLEM_CLASSES` in
-`piece_review.py`; until then it counts as SOFT.
+naming the HARD lines left.
 
 **HARD codes**
 - **NOT VERBATIM** often means the agent silently mended source debris or dropped an inline
@@ -20,10 +19,9 @@ naming the HARD lines left. A new audit problem code must be added to `PROBLEM_C
   `strip`) when the agent was right, the block when it copied a misprint. After any source or
   `load_work` change, re-run `--check` on everything already imported. Greek retyped in another
   Unicode form also shows here (`reference/source-proofreading.md`, *Greek*).
-- **LEMMA [x]** (no block starts at the section start) is expected right after an `attach_next`
-  section when the lemma-only section's block runs on past x's lemma: the per-piece checks mark
-  it INFO "(expected: joined to the lemma-only section before it)", but the audit itself still
-  lists it among its problems. Anywhere else it is two sections joined (SKILL.md §6) or a lost start.
+- **LEMMA [x]** (no block starts at the section start): expected right after an `attach_next`
+  section (`reference/works-keys.md`); anywhere else it is two sections joined (SKILL.md §6) or a
+  lost start.
 - **LEMMA CUT:** the first block ends inside the lemma (rule 3). **START** (homily works): no
   block starts at the sermon's start. **JOINED?** (`label_sections`): a block runs on over a
   verse label into a file whose range doesn't include it.
@@ -52,16 +50,11 @@ naming the HARD lines left. A new audit problem code must be added to `PROBLEM_C
   `TOML PARSE ERROR <file>` instead of dropping it) repair the file's syntax; restore a file that
   existed before the piece; run the `piece_review.py` command to see why the checks failed.
 
-**Not checked by Jerome's importer**
-- A new file opening with a blank line: only some per-father importers' `--check` flags it
-  (grep "starts with a blank line" in `scripts/`). List them with
-  `awk 'FNR==1 && /^$/ {print FILENAME}' <Father>/*.toml` and remove the line.
-
 **Limits of the hints**
 - LEMMA VERSES UNFILED looks within ±3 verses of the heading (the whole chapter for paragraph
   lemmas: Matthew, Jeremiah) and gives a few wrong matches on very short lemmas.
 - XREF CONTEXT? is a word test: about one in twenty is a false alarm (a "this sense" pointing
   forward; "the prophet says" meaning another book's author). XREF OPENINGS lists every
   cross-ref, so it is long for a big work.
-- `oldranges` reads the old import as `BASE^` vs `BASE` (works for a merge commit too): every
-  deletion must be in the one BASE commit.
+- `oldranges` reads the old import as `BASE^` vs `BASE` (works for a merge commit too;
+  `reference/old-blocks.md`, *Deleting*).

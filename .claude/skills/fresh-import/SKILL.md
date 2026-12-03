@@ -75,8 +75,9 @@ All in `scripts/`; read them before using them.
 | `kjv_lookup.py "<Book> <C>:<V>[-<V>]"` | KJV text (`kjv.sqlite`, which the audit also reads). The prompt tells the agents to use it. |
 
 Other fathers have their own importers (`process_<father>[_<work>]_commentary.py`); the audit and
-`import_checks.py` use the one whose `WORKS` has the work key. They still send the old generic
-prompt 2 with no per-piece checks (`reference/new-importer.md`). A `WORKS` entry holds `html`,
+`import_checks.py` use the one whose `WORKS` has the work key. Only some run the per-piece checks
+and targeted prompt 2 (`grep -l check_piece scripts/process_*_commentary.py` lists them); the rest send the old generic prompt 2
+(`reference/new-importer.md`). A `WORKS` entry holds `html`,
 `book`, `source_title` and `notes`, plus optional layout keys (`reference/works-keys.md`).
 
 **Gotchas**
@@ -186,9 +187,10 @@ prompt 2 with no per-piece checks (`reference/new-importer.md`). A `WORKS` entry
       general lesson; Phase 7): `fresh-import: <what changed>`. A routine run makes no skill
       commit: `RUNS.md`, `WORKS` and `scripts/` are gitignored.
     - With no issue, leave out ` (#N)` / `, #N`.
-    - Autonomous mode: make these commits yourself; checkpoint mode: ask before the import and
-      skill commits (the user sometimes makes and pushes them). Either way check `git log`
-      first. In the Writings-Database, commit only source fixes (rule 14).
+    - Autonomous mode: make these commits yourself; checkpoint mode: ask before the import,
+      skill and `VOLUMES.md` commits (the user sometimes makes and pushes them). Either way check `git log`
+      first. In the Writings-Database, commit only source fixes (rule 14) and Phase 7's
+      `VOLUMES.md` lessons.
 13. **What to import from a selective work:** a stretch where the father quotes or plainly refers
     to a specific verse AND DOES SOMETHING WITH IT; never a verse quoted in passing, a bare
     proof-text, a chain of proof-texts or a mere mention. One continuous verbatim stretch per
@@ -247,7 +249,7 @@ The run ends with one report: the Phase 5 summary, the commits (Writings-Databas
 included, rule 14), the issue's closing comment.
 
 **Checkpoints** (when asked: "with checkpoints", "stop at each stage", "let me review each
-step"): stop at every ⏸, ask before the import and skill commits, and ask (AskUserQuestion)
+step"): stop at every ⏸, ask before the import, skill and `VOLUMES.md` commits, and ask (AskUserQuestion)
 whether the user or you runs the pilot and each chunk.
 
 Start every ⏸ message with where you are and what's next, e.g. "**Phase 2 (deletion) done, BASE =
@@ -367,7 +369,8 @@ trimmed file holds exactly its other blocks (parsed, vs `git show HEAD:<path>` m
 ones). Commit only those `<Father>/` files, staged by list, with rule 12's message, in ONE commit,
 never with skill edits. That commit is **BASE** for the audit and `oldranges`, and must exist
 before the pilot: Jerome's importer finds it by message (or `--base`) and won't run without it;
-`--dry-run` shows the one it found.
+`--dry-run` shows the one it found. With no old blocks there is no deletion: BASE is the HEAD
+before the import (pass `--base`).
 
 ### Phase 3: Pilot
 
@@ -407,7 +410,8 @@ checking each file first (*Concurrent imports*).
 
 ### Phase 5: Final review
 
-1. `process_jerome_commentary.py <Work> --check`. Expected failures: skipped prefaces (start and
+1. `process_jerome_commentary.py <Work> --check`, on EVERY `WORKS` key of a work imported under
+   several (a key left out of every chain shows up only there). Expected failures: skipped prefaces (start and
    end probes), cut closing notes (end probe), dropped labels like "19 d." (start probe), a
    preface filed in another book (checked only in the book's own files). Anything else is real.
 2. `audit_jerome_import.py <Work> <BASE> --all`: every gap an intended skip; no HARD line; every
@@ -448,9 +452,21 @@ The `WORKS` entry (with its final notes) is the record a later import models its
    output (`oldranges`, the audit, `--check`), never from a hand-written check.
 2. **Edit the docs only for what is general:** a new or changed rule (with the user's approval),
    a tool's changed behaviour, a *Models by layout* row, or a lesson any future run should check
-   for (one to three lines, no counts or dates): in `SKILL.md` if every run needs it, else in the
-   `reference/` file for its case. Nothing about this run alone.
-3. If the docs changed, make the skill commit (rule 12). Then send the final report.
+   for: in `SKILL.md` if every run needs it, else in the `reference/` file for its case. Nothing
+   about this run alone (that is `RUNS.md`). Keep the docs from growing:
+   - a lesson is one or two sentences (about 250 characters), no counts or dates; first look for a
+     lesson it extends or repeats, in any of the files, and merge the two rather than add one;
+     delete a lesson once a check or tool catches its problem;
+   - a new *Models by layout* row only when no row's layout fits (else add the keys to that row),
+     one or two sentences: the layout's distinguishing features and the importer and keys to copy.
+     How it parses belongs in the importer's docstring, but a rule anyone copying it must follow
+     stays in the tracked docs (`scripts/` is gitignored);
+   - never a hand-kept list of importers that do something: give the `grep` that finds them;
+   - a lesson about running `collate-fathers` goes in that skill's `VOLUMES.md` in the
+     Writings-Database, not here.
+3. If the docs changed, make the skill commit (rule 12). Commit a `VOLUMES.md` change in the
+   Writings-Database on its own; if another session has also changed that file, stage HEAD's text
+   plus only your lines (*Concurrent imports*). Then send the final report.
 
 ## Run history
 
@@ -528,5 +544,6 @@ rearrange or cut the block texts, re-join, parse, and assert the result equals t
 - **A misnamed file** (BAD FILENAME, PSALM NEIGHBOUR, a narrowed range): `mv` it; if the target
   exists, append the blocks to it instead.
 - **A new file opening with a blank line** (agents that write files by script leave one; the audit
-  doesn't flag it): check every new file's first line before the commit and strip it.
+  and Jerome's `--check` don't flag it): before the commit, list them with
+  `awk 'FNR==1 && /^$/ {print FILENAME}' <Father>/*.toml` and strip the line.
 - Re-run the audit on the affected pieces (or `piece_review.py`) after any fix.
