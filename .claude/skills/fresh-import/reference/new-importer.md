@@ -118,7 +118,7 @@ entries' comments and `load_work`) before copying it.
 | Bold chapter headings and a printed apparatus to drop | `process_eusebius_commentary.py` |
 | Questions and answers | `process_basil_commentary.py` |
 | A scholastic treatise, one file per question, `<h2>Whether…?</h2>` articles with Objection/Reply labels | `process_thomas_aquinas_commentary.py` (`AqSixDays65` … `AqSixDays74`; a whole article may go under its one passage, never an Objection alone (the user's choice); agents skip a reply to an objection that quotes the verse without naming it, so compare with the old excerpts) |
-| One treatise, no headings, each chapter one paragraph opening "N. " | `process_hippolytus_commentary.py` (`HipAntichrist`) |
+| One treatise, no headings, each chapter one paragraph opening "N. " | `process_hippolytus_commentary.py` (`HipAntichrist`); a Pearse page in this layout with a chapter starting mid-paragraph (`RUN_IN`), notes numbered out of order (markers checked as a set) and the print's marks for omitted notes (`<SUP>4</SUP>`, empty `<SUP> </SUP>`) as gaps: `process_irenaeus_demonstration_commentary.py` (`IrenDemonstration`) |
 | One short treatise between a translator's Introduction and Appendix, bold chapter numbers, filed in a `Pseudo-<X>` folder | `process_pseudo_jerome_commentary.py` (`PsJerLetter149`) |
 | One book of an ANF apology, `<h2>Chapter IV.—Title.</h2>` | `process_theophilus_antioch_commentary.py` (`TheoAutolycus2`); a whole ANF letter in this layout: `process_epistle_barnabas_commentary.py` (`Barnabas`) |
 | One treatise, chapter and section numbers inline in brackets ("[VII.1]"), red rubrics | `process_methodius_olympus_commentary.py` (`MethCibis`) |

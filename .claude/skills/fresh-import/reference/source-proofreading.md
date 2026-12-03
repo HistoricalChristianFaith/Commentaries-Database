@@ -60,6 +60,8 @@ user's OK.
 - A Pearse page can print a run twice right after a nested note mark (`<i>X</i> <i>X</i>`, a whole
   verse repeated): search every file for adjacent repeated word runs; the scan diff shows them
   only as source-only runs.
+- A Pearse OCR can read a note mark as punctuation (`reign" to`, `the cross, And`, `Lord .passed`): read the scans where
+  our text has a stray quote, a comma before a capital or a period before a lower-case word.
 - An OCR'd small-caps phrase loses its "OF" to "or" ("THE WORD or GOD"): grep capitals around a
   lower-case "or".
 
