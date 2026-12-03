@@ -73,7 +73,7 @@ entries' comments and `load_work`) before copying it.
 | Verse labels at paragraph starts (`7:36-50. <i>…</i>`, `(1 Cor. 1:1) <i>…</i>`) | `process_cyril_commentary.py`; `process_ambrosiaster_commentary.py` (`Amb1Cor` … `AmbPhil`) |
 | Bare verse numbers mid-sentence | `process_theodoret_commentary.py` (`label_sections`) |
 | Numbered propositions, no verse labels | `process_augustine_romans_commentary.py` (`intro_lemmas`) |
-| No verse labels: the edition's numbered paragraphs under `<h2>` books, each paragraph's verse GUESSED as an audit hint | `process_ambrose_luke_commentary.py` (`AmbLuke`; `guessed`, `nonverse`) |
+| No verse labels: the edition's numbered paragraphs under `<h2>` books, each paragraph's verse GUESSED as an audit hint | `process_ambrose_luke_commentary.py` (`AmbLuke`; `guessed`, `nonverse`); NPNF, one file per book with roman `<h2>` chapters, the Gospel in double quotes (no italics), Scripture-reference notes: `process_augustine_sermon_mount_commentary.py` (`AugMount1`, `AugMount2`; guesses from quoted runs and the notes' references; `close_note` for a book's closing sentence) |
 | A compiler's roman `<h2>Chapter I</h2>`, numbered paragraphs, the editors' Vulgate "(Verse 3.)" labels, a Prologue | `process_ambrose_song_commentary.py` (`AmbSong`; labels cut from the body, mapped to the KJV as hints) |
 | ONE file, `<h2>Tome I (Daniel 1)</h2>` per chapter, no labels, the Greek additions under other books | `process_theodoret_daniel_commentary.py` (`TheoDan`; `own_books`) |
 | ONE file, `<h2>Discourse N (range)</h2>` + `<h3>` chapters, every lemma a whole italic paragraph | `process_andreas_caesarea_commentary.py` (`AndApoc`; one section per lemma, guessed ranges; prompt 2's LEMMA/OUTSIDE legends must say the headings are guesses) |
