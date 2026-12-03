@@ -129,7 +129,7 @@ entries' comments and `load_work`) before copying it.
 | One short sermon, no headings, only section numbers, titled plainly | `process_ambrose_hexameron_commentary.py` (`AmbCreed`, WORKS `single`) |
 | One headingless homily after a translator's note, titled plainly | `process_chrysostom_commentary.py` (`ChrysPalmSunday`); `process_severian_commentary.py` (`SevPassion`); a commentary on the Creed: `process_abu_majdalus_commentary.py` (`MajdalusCreed`) |
 | One NPNF homily, `<h1>` only, section numbers "N. " at paragraph starts, footnotes, titled per section | `process_ephrem_syrian_our_lord_commentary.py` (`EphremOurLord`) |
-| Homilies in ONE file, bare `<h2>Chapter I.</h2>` of 30-60k with synopses and rubrics | `process_theodore_mopsuestia_sacraments_commentary.py` (`TheoMopsSacraments`; chapters cut into parts) |
+| Homilies in ONE file, bare `<h2>Chapter I.</h2>` of 30-60k with synopses and rubrics | `process_theodore_mopsuestia_sacraments_commentary.py` (`TheoMopsSacraments`; chapters cut into parts); sermons as `<h2>Book I</h2>` with `<h3>` chapters and section numbers restarting per Book: `process_ambrose_milan_sacraments_commentary.py` (`AmbSacraments`; one piece per Book) |
 | Hymns, numbered stanzas, titled per stanza | `process_ephrem_commentary.py` (`EphremHaer2324`) |
 | Catechetical lectures, one file per lecture, section numbers, topic `<h2>`s | `process_cyril_jerusalem_commentary.py` (`CyrJerCat00` … `CyrJerCat23`) |
 | Sermons, one file per sermon, NPNF section numbers | `process_augustine_lessons_commentary.py` (`AugLesson01` … `AugLesson97`; a per-process units folder and log stamp, so chains over disjoint pieces can run in parallel; most importers share one units folder per key) |
