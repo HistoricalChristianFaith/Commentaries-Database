@@ -197,8 +197,10 @@ prompt 2 with no per-piece checks (`reference/new-importer.md`). A `WORKS` entry
     and non-NFC Greek.
     - Confirm each fix against the print or an authoritative copy
       (`reference/source-proofreading.md`). Never change the author's or translator's own text:
-      period spellings, and the printer's own misprints (every scan agrees), stay unless the
-      user asks.
+      period spellings stay. The printer's own misprints (every scan agrees) are corrected when
+      the misprint is obvious and the intended reading certain (a dropped, transposed or broken
+      letter, "tom an's" for "to man's", a doubled word, a verse number you can verify); any
+      that is less than certain stays as printed. Name each correction in the commit message.
     - Still the user's decision: structural changes (merging or splitting files, moving or
       renaming a work, removing a duplicate copy of a work from another file), retranslation,
       and a `collate-fathers` run.
@@ -224,9 +226,8 @@ ask only:
 - for the user's decisions: dedicatory or autobiographical prologues, book prefaces and closing
   notes (rules 5-7; a prologue introducing the book's content needs none); old blocks of unclear
   identity (strays under the father, possible excerpts of another work, out-of-book blocks you
-  can't match); a structural change to a Writings-Database file or a correction of the
-  printer's own misprints (rule 14; ordinary source fixes need no asking); a change to a
-  standing rule;
+  can't match); a structural change to a Writings-Database file (rule 14; ordinary source
+  fixes and obvious misprints need no asking); a change to a standing rule;
 - when the pilot or a run isn't clean.
 
 Ask everything in one go, with the facts needed, then carry on.

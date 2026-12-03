@@ -32,8 +32,9 @@ user's OK.
 - With no transcription, diff against archive.org scans of the print (drop running headers and
   hyphenated line ends; long scan-only runs are footnotes), then a second pass against the CLEANER
   scan alone, since a noisy scan shares the source's misreads. Where every scan agrees with the
-  source, it is the printer's own misprint: keep it, unless the user asks for the misprints whose
-  intended word is certain to be corrected (as for Ambrose's Letters). A pattern sweep
+  source, it is the printer's own misprint: correct it when it is obvious and the intended word
+  is certain (as for Ambrose's Letters; check how CCEL, other editions or the original read it),
+  and keep it as printed if there is any doubt. A pattern sweep
   (shall/shalt, hut, arc, "1" for "I") finds what the diff misses.
 - A Pearse translation released on archive.org often has his own Word file in the item (`https://archive.org/metadata/<id>` lists it): convert it with `textutil -convert txt` and word-diff against that, the authoritative copy.
 - A Gutenberg-derived e-text can be a LATER revision of the print you diff it against (the Summa's: American spellings, "Objection" for "Obj.", reworked references, revised wording): a diff then shows mostly editorial differences. Fix only the slips whose intended word is certain (nonsense in ours where both scans agree: "For it" for "if", "form God", a dropped "be"), and keep the revision's own readings, including where it corrects the print.
@@ -68,7 +69,9 @@ user's OK.
   before its marker (score at shift 0 and ±1..6, per file and per run of ten markers; a one-note
   swap doesn't move the score, so compare with an authoritative copy as well). CCEL swaps notes
   too: read the text before a marker before moving its note. The low scorers are often the
-  editor's misprinted references; name each in the notes.
+  editor's misprinted references: correct one whose intended verse is certain (the wording
+  quoted settles it), and name in the notes any that is less than certain (a loose or
+  deliberate reference, as Hippolytus's "Rev. xi. 3" pointing to the 1260 days).
 - Repeated note references carry their own ids (`id="r18-2"`): make sure the marker regex catches
   them, and compare the body with the visible text using a LOOSER regex than the importer's (the
   reassembly check uses the importer's own and can't see this).
