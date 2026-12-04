@@ -68,7 +68,7 @@ entries' comments and `load_work`) before copying it.
 
 | Layout | Importer to copy (keys) |
 |---|---|
-| Verse sections under `<h2>`, Hebrew lemma then `LXX:` | `process_jerome_commentary.py` (the original) |
+| Verse sections under `<h2>`, Hebrew lemma then `LXX:` | `process_jerome_commentary.py` (the original); one lemma, a paragraph of its own, and one file per book of the Bible: `process_cyril_alexandria_prophets_commentary.py` (`CyrHos` … `CyrMal`) |
 | Bold verse labels inside chapters; text before the first label is a preface | `process_berengaudus_commentary.py` |
 | Verse labels at paragraph starts (`7:36-50. <i>…</i>`, `(1 Cor. 1:1) <i>…</i>`) | `process_cyril_commentary.py`; `process_ambrosiaster_commentary.py` (`Amb1Cor` … `AmbPhil`) |
 | Bare verse numbers mid-sentence | `process_theodoret_commentary.py` (`label_sections`) |

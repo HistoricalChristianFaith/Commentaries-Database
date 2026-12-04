@@ -95,6 +95,8 @@ and targeted prompt 2 (`grep -l check_piece scripts/process_*_commentary.py` lis
 - Never re-serialize TOML (rtoml, tomlkit): edit the text and verify by re-parsing.
 - Don't fix files in the father's folder while a run is going: the running piece's snapshot sees a
   file you merged or renamed as DELETED (HARD) and the run aborts. Note fixes, apply them after.
+  Parallel chains do it to each other (an agent renames or drops its own new file): if the file
+  isn't in HEAD and its remover is in the logs, resume with `--start-after` the aborted piece.
 - The audit and `import_checks.py` import EVERY importer, so one another session is still writing
   can crash them: run them through a wrapper that drops that file from `glob.glob`'s results.
 - The audit and `piece_review.py` import every `process_*_commentary.py`: another session's
