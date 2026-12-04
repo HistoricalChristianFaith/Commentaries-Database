@@ -53,6 +53,8 @@ user's OK.
 - A word diff can't see punctuation: dashes typed as single hyphens and quotes on the wrong side of
   their space need a character-level alignment against CCEL, and a lost paragraph break shows up
   only at `--check`.
+- A passage the translator left in Latin (ANF prints some chapters so): with the user's OK, translate it from the Greek, not from the Latin version, and have
+  a second reader check it against the Greek.
 - A fresh translation: compare it with its Latin section by section (note markers, length ratio,
   notes' references), then two read-only subagents proofread half each against the Latin for
   substantive errors.
