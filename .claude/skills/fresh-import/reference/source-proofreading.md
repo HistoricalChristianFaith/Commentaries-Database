@@ -27,6 +27,8 @@ user's OK.
   markup). Strip CCEL's `<span class="pb">` first and reject CCEL's page-break word splits and own
   typos. Review every difference, stage the fixes in the scratchpad, re-diff, then write and
   commit them (rule 14).
+- An independent transcription of another edition of the same translation (Project Gutenberg's; archive.org mirrors it) finds
+  the errors CCEL shares: word-diff against it and let the print's OCRs vote on each difference.
 - With no transcription, diff against archive.org scans of the print (drop running headers and
   hyphenated line ends; long scan-only runs are footnotes), then a second pass against the CLEANER
   scan alone, since a noisy scan shares the source's misreads. Where every scan agrees with the
