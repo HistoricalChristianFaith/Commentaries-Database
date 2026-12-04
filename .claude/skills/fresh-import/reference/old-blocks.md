@@ -22,6 +22,8 @@ origin), and in Phase 5 when `import_checks.py oldranges` lists misses to judge.
   ("SERMON 93.5" Benedictine, "SERMON 68 (118)" NPNF), and for verbatim runs of the source; keep the
   other collection's own text, which a probe of its file finds.
 
+- Before asking to delete, see how old the blocks' text is (`git log -S'<url part>' -- <Father>`, then compare with an earlier commit): what a task line calls an old import may have been rewritten since by the user's own cleanups, which is theirs to weigh.
+
 **Identifying**
 - Identify each excerpt by its text, not its title: a rarity-weighted word overlap (windowed for
   long works) against every section of the father's works, then read the low scorers and every
