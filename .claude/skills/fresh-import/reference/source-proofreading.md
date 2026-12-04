@@ -46,7 +46,8 @@ user's OK.
   uploader's interpolations and misread words that still make sense.
 - A word diff can't see stray punctuation between words ("which is. absolute", "race of, men",
   "name,but"): sweep for a period or comma between lower-case words and a missing space after
-  punctuation, and read the agents' "kept as printed" lists after each run.
+  punctuation, and read the agents' "kept as printed" lists after each run. Glued words that CCEL shares
+  ("notthe", "ofthe") show up as words of ours that no scan's vocabulary holds.
 - In fathers2 NPNF files the Scripture-reference footnotes are inlined as "[Ps. 45:10]": check their
   positions against CCEL's ThML notes (the words before each reference vs the note there), since a whole letter's
   references can sit one note late; realign from the ThML note positions, keeping the text unchanged.
