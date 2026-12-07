@@ -113,7 +113,7 @@ entries' comments and `load_work`) before copying it.
 | One file per book, NPNF section numbers at paragraph starts (chapters as `<h2>` or numbered) | `process_salvian_commentary.py`, `process_augustine_harmony_commentary.py`, `process_eusebius_history_commentary.py`, `process_augustine_trinity_commentary.py`; a print that skips and repeats numbers: `process_ambrose_milan_spirit_commentary.py` (`AmbSpirit1`-`AmbSpirit3`; `section_runs`); a prayer weaving Scripture into every sentence: `process_augustine_confessions_commentary.py` (`AugConf11`-`AugConf13`); section numbers only, no headings at all (Hilary's twelve Books): `process_hilary_poitiers_trinity_commentary.py` (`HilTrin01`-`HilTrin12`) |
 | One file per book, roman `<h2>Chapter IV.</h2>` + the editor's italic synopsis paragraph (shown as a hint, not imported), NPNF section numbers | `process_ambrose_milan_faith_commentary.py` (`AmbFaith1`-`AmbFaith5`) |
 | Several files (one per Discourse), section numbers, `<h2>` chapters + summaries between sections, chapters starting inside a section | `process_athanasius_arians_commentary.py` (`AthAr1` … `AthAr4`; `--only`, `--start-after`, `--through`) |
-| A polemic quoting the opponent at length, one file per book | `process_jerome_jovinian_commentary.py` (`Jovin1`, `Jovin2`); one file with an `<h2>` and the editor's introduction before chapter 1: `process_jerome_helvidius_commentary.py` (`Helvidius`); each book opening with the opponent's chapter, never imported: `process_augustine_faustus_commentary.py` (`Faustus1` … `Faustus33`) |
+| A polemic quoting the opponent at length, one file per book | `process_jerome_jovinian_commentary.py` (`Jovin1`, `Jovin2`); one file with an `<h2>` and the editor's introduction before chapter 1: `process_jerome_helvidius_commentary.py` (`Helvidius`); each book opening with the opponent's chapter, never imported: `process_augustine_faustus_commentary.py` (`Faustus1` … `Faustus33`); Pearse's LFC pages with `&sect;N.` at paragraph starts after an unnumbered opening, the opponent quoted in paragraphs of his own (a hint flags them), titled by Tome and §: `process_cyril_alexandria_five_tomes_commentary.py` (`CyrTomes1` … `CyrTomes5`) |
 | One file per book (Pearse), bold section numbers `<b>12.</b>`, italic rubrics | `process_eusebius_theophania_commentary.py` (`Theo1` … `Theo5`) |
 | Roman `<h2>CHAPTER IV</h2>` + italic summary, a transcriber's page, section and verse marks and bracketed references | `process_didascalia_commentary.py` (`Didascalia`) |
 | A chronicle with only the print's page marks (`|17`) in the text, titled by page | `process_agapius_commentary.py` (`AgapUH1`, `AgapUH2`) |
@@ -153,7 +153,8 @@ entries' comments and `load_work`) before copying it.
   (`make_body`/`_settle` in `process_eusebius_commentary.py`; `MARK_BEFORE_PAREN_RE`,
   `MARK_AFTER_OPEN_QUOTE_RE`, `GLUED_REF_RE` in later importers). Strip unlinked `<sup>` marks
   case-insensitively; mend broken markup (`<sup> </sup>`, an unclosed `<i>`) with `FIXUPS` or in
-  the source.
+  the source. An empty `<sup> </sup>` between two words stands for a space, even across italics
+  (`mixed</i><sup> </sup><i>in`).
 - Italics printed with inner spaces (`says Paul, <i> that I … myself </i>. And`) leave a space
   before the punctuation once the tags are stripped, which the agents rightly don't copy: move the
   spaces outside the tags in `load_work`, for the pieces and the body alike (Ambrose's
