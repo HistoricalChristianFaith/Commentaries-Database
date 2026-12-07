@@ -36,7 +36,9 @@ user's OK.
   source, it is the printer's own misprint: correct it when it is obvious and the intended word
   is certain (as for Ambrose's Letters; check how CCEL, other editions or the original read it),
   and keep it as printed if there is any doubt. A pattern sweep
-  (shall/shalt, hut, arc, "1" for "I") finds what the diff misses.
+  (shall/shalt, hut, arc, "1" for "I") finds what the diff misses, as does a sweep of the italics
+  for b/h and C/G swaps the text's own vocabulary prefers ("hare", "Gross"): the scans' OCR
+  misreads italics the same way, so the diff can't see them.
 - A Pearse translation released on archive.org often has his own Word file in the item (`https://archive.org/metadata/<id>` lists it): convert it with `textutil -convert txt` and word-diff against that, the authoritative copy.
 - A Pearse transcription may be MODERNISED ("I have also removed Thou and Thee": You for Thou, "near to" for "nigh unto", "is right for" for "behoves", a footnote's "Lit." reading moved into the text): the scan diff is then mostly his edits, which stay; filter them out and fix only slips (OCR-like misreads, doubled words his substitutions made, orphan note marks).
 - A Gutenberg-derived e-text can be a LATER revision of the print you diff it against (the Summa's: American spellings, "Objection" for "Obj.", reworked references, revised wording): a diff then shows mostly editorial differences. Fix only the slips whose intended word is certain (nonsense in ours where both scans agree: "For it" for "if", "form God", a dropped "be"), and keep the revision's own readings, including where it corrects the print.
@@ -66,7 +68,8 @@ user's OK.
   Catechetical Lectures' files lacked their final section): compare every file's section count
   and closing words with another copy of the print (newadvent's numbering, CCEL's text) in Phase 1.
 - A transcription can move a paragraph's last words into a footnote at a page break: look for
-  stray text at the end of notes and for paragraphs ending without punctuation.
+  stray text at the end of notes and for paragraphs ending without punctuation. The reverse too:
+  a note's text run into the body after a bare `<sup>b</sup>`: list every `<sup>` that isn't a linked marker.
 - A Pearse page can print a run twice right after a nested note mark (`<i>X</i> <i>X</i>`, a whole
   verse repeated): search every file for adjacent repeated word runs; the scan diff shows them
   only as source-only runs.

@@ -126,7 +126,7 @@ entries' comments and `load_work`) before copying it.
 | One book of an ANF apology, `<h2>Chapter IV.—Title.</h2>` | `process_theophilus_antioch_commentary.py` (`TheoAutolycus2`); a whole ANF letter in this layout: `process_epistle_barnabas_commentary.py` (`Barnabas`); a dialogue of 142 chapters in a folder shared with the father's other works (pieces cut at joints, `CUT_BEFORE`): `process_justin_martyr_dialogue_commentary.py` (`JustinDialogue`); a treatise with one file per Book: `process_clement_alexandria_instructor_commentary.py` (`ClemInstr1` … `ClemInstr3`); with the editors' italic subheadings inside chapters: `process_clement_alexandria_stromata_commentary.py` (`ClemStrom1` … `ClemStrom7`) |
 | One treatise, chapter and section numbers inline in brackets ("[VII.1]"), red rubrics | `process_methodius_olympus_commentary.py` (`MethCibis`) |
 | A dialogue merged from part files, discourses as `<h2>`, chapters as `<h3>` | `process_methodius_olympus_commentary.py` (`MethBanquet`, `"kind": "banquet"`) |
-| A dialogue with no headings, scribe's rubrics marking its days | `process_timothy_commentary.py` (`TimApology`) |
+| A dialogue with no headings, scribe's rubrics marking its days | `process_timothy_commentary.py` (`TimApology`); A./B. speeches with unlabelled continuation paragraphs, pieces cut at changes of subject (`piece_starts`): `process_cyril_alexandria_christ_one_commentary.py` (`CyrChristOne`) |
 | A dialogue of objections and answers in books, footnotes in a separate file | `process_macarius_commentary.py` (`MacApocriticus`) |
 | One short sermon, no headings, only section numbers, titled plainly | `process_ambrose_hexameron_commentary.py` (`AmbCreed`, WORKS `single`) |
 | One headingless homily after a translator's note, titled plainly | `process_chrysostom_commentary.py` (`ChrysPalmSunday`); `process_severian_commentary.py` (`SevPassion`); a commentary on the Creed: `process_abu_majdalus_commentary.py` (`MajdalusCreed`) |
@@ -157,7 +157,9 @@ entries' comments and `load_work`) before copying it.
 - Italics printed with inner spaces (`says Paul, <i> that I … myself </i>. And`) leave a space
   before the punctuation once the tags are stripped, which the agents rightly don't copy: move the
   spaces outside the tags in `load_work`, for the pieces and the body alike (Ambrose's
-  `italic_spaces`), and refuse if a space before punctuation is left.
+  `italic_spaces`), and refuse if a space before punctuation is left. Likewise a transcription that
+  sets a space before each note marker (`say <sup>1</sup>?`): drop the space with the marker, or the
+  body reads "say ?"; a marker with no space after it then glues two words, so check both sides.
 - Editorial matter the agent should see (chapter titles and summaries, rubrics, speaker labels, an
   edition's verse text, the edition's own numbers) is cut from the body and shown in an `<h2>`/`<h3>`
   or a `<sup>` hint marked NOT to import, or every block crossing it fails the check. Chapter
