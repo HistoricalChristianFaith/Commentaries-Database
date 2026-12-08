@@ -142,6 +142,7 @@ entries' comments and `load_work`) before copying it.
 | An anthology of letters in ONE file, an `<h3>` per letter | `process_isidore_pelusium_commentary.py` (`IsiPelLetters`) |
 | Several works in one file sharing one url | `process_aphrahat_commentary.py` (`block_is_mine`) |
 | A glossary with no verses, a curated selection | `process_jerome_names_commentary.py` (`HebNames`; `locate_block`) |
+| A few short fragments preserved by later authors (councils, catenae, chronicles), one file or several | no importer, no `WORKS` entry or pilot: you place them by hand in a `scripts/hand_<father>_fragments.py` table cutting each block verbatim by opening and closing words (`--write`, `--check`, prints what it leaves out); copy `hand_peter_alexandria_fragments.py`. Tag each block `append_to_author_name` " (as quoted by X, AD N)"; file a fragment given in two translations once, from the fuller text |
 
 ## Making the body match what the agents write
 
