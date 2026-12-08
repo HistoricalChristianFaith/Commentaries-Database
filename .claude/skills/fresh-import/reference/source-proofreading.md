@@ -14,7 +14,7 @@ user's OK.
 - An unconverted Pearse page: the Writings-Database's `standardization/pearse_transform.py --file …
   --dry-run` says why it failed closed. A note cited twice fails it as `fn-imbalance`: convert
   with `transform_pearse()` directly, give the repeated ref `id="rN-2"`, and
-  word-diff the result against the raw page before committing it.
+  word-diff the result against the raw page before committing it. Then tidy what the converter leaves: Pearse's footer credit folded into the last note, empty `<sup> </sup>` beside markers (the word space they held), and a line-break space before a marker that precedes punctuation.
 
 **Against an authoritative copy**
 - A file from the old CCEL "fathers2" mirror (ANF/NPNF; hyphens for dashes, beta-code Greek, its
