@@ -23,7 +23,7 @@ project `CLAUDE.md` welcomes this), but never two overlapping blocks of the work
 
 **Hybrid works.** A treatise can mix parts that follow a book verse by verse (import in full) with parts that don't (selective): ask the user part by part in Phase 0. Ambrose's importer supports this with WORKS `parts` (`reference/new-importer.md`, *Models by layout*).
 
-**A single sermon of unchecked authorship** (the Pearse harvest's are often spuria): before Phase 0's questions, identify it (Greek or Latin incipit, CPG number) and search the Writings-Database for its opening words under other fathers, in the same or another translation -- Chrysostom's *Homily for Palm Sunday* was Methodius's ANF "Oration on the Psalms", and Eusebius of Emesa's Passion homily the very Malan text filed under Severian, both already imported. Ask the folder question with that in hand.
+**A single sermon of unchecked authorship** (the Pearse harvest's are often spuria): before Phase 0's questions, identify it (Greek or Latin incipit, CPG number) and search the Writings-Database for its opening words under other fathers, in the same or another translation -- Chrysostom's *Homily for Palm Sunday* was Methodius's ANF "Oration on the Psalms", and Eusebius of Emesa's Passion homily the very Malan text filed under Severian, both already imported. Ask the folder question with that in hand. A file moved to its right father (the user's call) moves before the import, so the url follows it: rebuild `menu.html` with the WDB's `compile_menu.py` and stage only the move's hunks.
 
 **Phase 0 questions** for the user, beyond "selective?": which parts to skip (letters written TO
 the father, untranslated or duplicate parts, an editor's introduction), the title form, and, for
