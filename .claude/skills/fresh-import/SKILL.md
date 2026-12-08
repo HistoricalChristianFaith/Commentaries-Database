@@ -108,7 +108,9 @@ and targeted prompt 2 (`grep -l check_piece scripts/process_*_commentary.py` lis
   `WORKS` entry. Commit only your own changes, at the set times (Phase 2, Phase 6), staged by an
   explicit list (`git add --pathspec-from-file=<list>`), never `git add -A`/`-u`/`.` on a folder.
   A glob doesn't match deleted files: build the deletion's list from the dry run. Read
-  `git diff --cached --stat` before each commit. A shared file goes in only if all its changes
+  `git diff --cached --stat` before each commit: the index is shared, and another session may
+  have staged its own changes there, so commit with `git commit --pathspec-from-file=<list>`,
+  which leaves them staged. A shared file goes in only if all its changes
   since HEAD are this work's blocks; when another session has also changed it, stage HEAD's text
   plus only this work's blocks (`git hash-object -w --stdin` the built text, then `git
   update-index --cacheinfo 100644,<sha>,<path>`), parse-checked, leaving its changes unstaged.
