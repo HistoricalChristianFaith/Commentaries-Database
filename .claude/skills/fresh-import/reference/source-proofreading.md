@@ -21,7 +21,10 @@ user's OK.
   `git log` shows no "collate against print" commit): run the Writings-Database's `collate-fathers`
   skill on it first (one lead agent per file for a multi-file work), with the user's OK. Its own
   lessons (prep's quirks, the backtick pre-filter, errors shared with CCEL, an NFC check after the
-  build) are in that skill's `VOLUMES.md`, *General*.
+  build) are in that skill's `VOLUMES.md`, *General*. A collection of many short files (Leo's
+  165 letters) is quicker rebuilt whole from CCEL's ThML by a script kept in `scripts/`
+  (`build_leo_letters_from_ccel.py`), then word-diffed against several archive.org scans,
+  reviewing differences where three or more agree (the OCR reads a note mark as a trailing "s").
 - An OCR'd source with an authoritative transcription (CCEL's NPNF pages): word-diff against it
   (tokenise both, `difflib`, map each difference back to an html offset so a fix keeps the file's
   markup). Strip CCEL's `<span class="pb">` first and reject CCEL's page-break word splits and own
