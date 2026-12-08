@@ -162,8 +162,8 @@ entries' comments and `load_work`) before copying it.
   before the punctuation once the tags are stripped, which the agents rightly don't copy: move the
   spaces outside the tags in `load_work`, for the pieces and the body alike (Ambrose's
   `italic_spaces`), and refuse if a space before punctuation is left. Likewise a transcription that
-  sets a space before each note marker (`say <sup>1</sup>?`): drop the space with the marker, or the
-  body reads "say ?"; a marker with no space after it then glues two words, so check both sides.
+  sets a space before each note marker (`say <sup>1</sup>?`), or between a marker and the next
+  punctuation (`created"<sup>10</sup> ),`): drop the space with the marker, or the body reads "say ?"; a marker with no space after it then glues two words, so check both sides.
 - Editorial matter the agent should see (chapter titles and summaries, rubrics, speaker labels, an
   edition's verse text, the edition's own numbers) is cut from the body and shown in an `<h2>`/`<h3>`
   or a `<sup>` hint marked NOT to import, or every block crossing it fails the check. Chapter

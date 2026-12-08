@@ -66,7 +66,8 @@ a history or anthology, whether documents the father quotes are imported.
   lists (chains of proof-texts, a verse used as one instance within the exposition of another).
   An exposition crossing a piece boundary can be left by BOTH agents, each expecting the other
   to take it: look in the answers for any section said to belong to the next or previous piece,
-  and check it was filed.
+  and check it was filed. Or both file their halves as consecutive blocks in one file: merge them
+  into one "Chapters N-M" block.
 
 **Checks:** there is no coverage, lemma or placement check. `--check` and `audit … <BASE>
 <pieces>|--all` (which branches to `selective_main` for these works) test that every block is
