@@ -80,7 +80,7 @@ entries' comments and `load_work`) before copying it.
 | ONE file, `<h2>Tome I (Daniel 1)</h2>` per chapter, no labels, the Greek additions under other books | `process_theodoret_daniel_commentary.py` (`TheoDan`; `own_books`) |
 | ONE file, `<h2>Discourse N (range)</h2>` + `<h3>` chapters, every lemma a whole italic paragraph | `process_andreas_caesarea_commentary.py` (`AndApoc`; one section per lemma, guessed ranges; prompt 2's LEMMA/OUTSIDE legends must say the headings are guesses) |
 | One file per book, the editor's numbered `<h2>N. Title.</h2>` sections, some opening with a quoted lemma and its note | `process_origen_alexandria_matthew_commentary.py` (`OrMatt10` … `OrMatt14`; verses guessed from the notes); no lemma notes to guess from, a hand-made verse table, sections to skip: `process_origen_alexandria_john_commentary.py` (`OrJohn1` … `OrJohn10`; `skip`) |
-| Lectures: chapter and lecture `<h2>`s, the edition's verse lines (Vulgate division) before each lecture's numbered exposition, chapter-end "Collations" | `process_thomas_aquinas_jeremiah_commentary.py` (`AqJer`; the verse text shown NOT to import; `far_own`; aquinas.cc's other commentaries, Isaiah and Romans, share the layout) |
+| Lectures: chapter and lecture `<h2>`s, the edition's verse lines (Vulgate division) before each lecture's numbered exposition, chapter-end "Collations" | `process_thomas_aquinas_jeremiah_commentary.py` (`AqJer`; the verse text shown NOT to import; `far_own`; aquinas.cc's other commentaries, Isaiah and Romans, share the layout); the Magi Books Commentary on John's PROLOGUE.html (a modern Introduction dropped, paragraph numbers "1 " cut): `process_thomas_aquinas_john_commentary.py` (`AqJohnPrologue`) |
 
 **Psalms**
 
