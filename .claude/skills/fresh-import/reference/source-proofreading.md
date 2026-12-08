@@ -92,7 +92,7 @@ user's OK.
   reassembly check uses the importer's own and can't see this).
 
 **Greek**
-- Check `unicodedata.is_normalized`. Oxia forms (U+1F73) get retyped as tonos (U+03AD) by the
+- Check `unicodedata.is_normalized` on the UNESCAPED text: Pearse pages hold Greek as numeric entities (`&#x1F73;`), which pass on the raw html. Oxia forms (U+1F73) get retyped as tonos (U+03AD) by the
   agents. The verbatim checks (`--check`, the audit, `piece_review.py`) compare through the
   importer's `_norm`: in the copies that `import unicodedata` (grep `scripts/`) it NFC-normalizes
   both sides; in Jerome's commentary importer and the older copies it does not,
