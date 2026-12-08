@@ -3,7 +3,9 @@
 Read this in Phase 0 when no existing importer fits the work: another father with no importer,
 or a source layout none of the importers' `load_work` handles. (Another work of a father who
 already has an importer, in a layout it handles, is just a new `WORKS` entry: see
-`reference/works-keys.md`.) For a selective work read `reference/selective.md` as well.
+`reference/works-keys.md`. An importer built for one work often names it in its prompt (the
+work's outline, the other works to leave alone): read the new entry's whole `--dry-run` prompt
+and move such wording into `WORKS` keys.) For a selective work read `reference/selective.md` as well.
 
 ## Other fathers
 
