@@ -27,7 +27,9 @@ project `CLAUDE.md` welcomes this), but never two overlapping blocks of the work
 
 **Phase 0 questions** for the user, beyond "selective?": which parts to skip (letters written TO
 the father, untranslated or duplicate parts, an editor's introduction), the title form, and, for
-a history or anthology, whether documents the father quotes are imported.
+a history or anthology, whether documents the father quotes are imported, and, for an edition printing two
+versions of some chapters (Rufinus's Latin beside the Greek in De Principiis), which version to import: drop the other
+in `load_work`, so a block copying it fails the check.
 
 **Setting up**
 - Mark the work's `WORKS` entry `"selective": True`, `"book": None`. `load_work` returns one
