@@ -56,7 +56,8 @@ user's OK.
   references can sit one note late; realign from the ThML note positions, keeping the text unchanged.
 - A word diff can't see punctuation: dashes typed as single hyphens and quotes on the wrong side of
   their space need a character-level alignment against CCEL, and a lost paragraph break shows up
-  only at `--check`.
+  only at `--check`. fathers2 also runs fractions into their numbers ("3651/4" for 365¼): grep
+  `[0-9][1-9]/[248]`.
 - A passage the translator left in Latin (ANF prints some chapters so): with the user's OK, translate it from the Greek, not from the Latin version, and have
   a second reader check it against the Greek.
 - A fresh translation: compare it with its Latin section by section (note markers, length ratio,
