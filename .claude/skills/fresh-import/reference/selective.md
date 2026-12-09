@@ -54,7 +54,7 @@ in `load_work`, so a block copying it fails the check.
   importer's WORKS entry mid-run.
 - A heresiology, a refutation or a dialogue reports the opponents' own exegesis: tell the agents in the prompt
   that a reported reading is never the father's (README FAQ), with examples from the work, and
-  read every block for whose voice it is in.
+  read every block for whose voice it is in. The father quoting his OWN earlier work counts too: a reading he quotes to retract it (Augustine's Retractations on his Romans propositions) is filed only with his correction.
 - A collection can reuse a passage in two of its works (sermons, orations): survey every pair of
   sections by loose word overlap, not only shared n-grams (a looser translation of the same text
   hides from n-grams), and ask the user which work files it before the pilot.
