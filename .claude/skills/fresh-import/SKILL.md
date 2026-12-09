@@ -99,7 +99,9 @@ and targeted prompt 2 (`grep -l check_piece scripts/process_*_commentary.py` lis
 - Don't fix files in the father's folder while a run is going: the running piece's snapshot sees a
   file you merged or renamed as DELETED (HARD) and the run aborts. Note fixes, apply them after.
   Parallel chains do it to each other (an agent renames or drops its own new file): if the file
-  isn't in HEAD and its remover is in the logs, resume with `--start-after` the aborted piece.
+  isn't in HEAD and its remover is in the logs, resume with `--start-after` the aborted piece
+  (one rename stops every chain then running; an importer can filter these itself: `grep -l
+  _parallel_rename scripts/`).
   Agents also create new files by overwriting: before parallel chains, tell them in the prompt to
   re-read a file just before changing it, create with a no-clobber write and append, never rewrite.
   Chains of ONE work key share its units folder, which every run rewrites at its start and removes at

@@ -24,7 +24,7 @@ user's OK.
   lessons (prep's quirks, the backtick pre-filter, errors shared with CCEL, an NFC check after the
   build) are in that skill's `VOLUMES.md`, *General*. For your own word diff (rule 14) its `prep`/`analyze`/`build`
   are usable as tools, the review hunks settled by both OCRs' votes and only the undecided read (`scripts/collate_vote_celsus/`). Pilot no part whose file a lead is still rewriting: its blocks
-  go NOT VERBATIM and must be re-synced by hand. A collection of many short files (Leo's
+  go NOT VERBATIM and must be re-synced by hand; and re-check every fixed cut string (`moral_from`) and note quotation after it, since the leads turn ASCII Greek and hyphen-dashes into Greek and em dashes. A collection of many short files (Leo's
   165 letters) is quicker rebuilt whole from CCEL's ThML by a script kept in `scripts/`
   (`build_leo_letters_from_ccel.py`), then word-diffed against several archive.org scans,
   reviewing differences where three or more agree (the OCR reads a note mark as a trailing "s").
