@@ -296,7 +296,9 @@ abc1234. Next: Phase 3 (pilot).**", so the run can resume after a pause or a con
      `reference/selective.md`, then stop and ask whether to import it selectively, and which old
      blocks to delete;
    - an existing `WORKS` entry, or an earlier fresh import
-     (`git log --oneline -i --grep "on <book>: import fresh translation"`): stop and ask;
+     (`git log --oneline -i --grep "on <book>: import fresh translation"`): stop and ask. Grep
+     the father's blocks' source_titles for the work's title too: another translation may have
+     come in with a collection under its url (Ambrose's Sermon against Auxentius with his Letters);
    - **the issue:** `gh issue list --repo HistoricalChristianFaith/Commentaries-Database --state
      open --search "<Father> <Book>"`. A clear match is `#N`; none: say so (no number in the
      commits, nothing to close).
