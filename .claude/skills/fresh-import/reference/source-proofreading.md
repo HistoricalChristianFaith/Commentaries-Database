@@ -35,7 +35,8 @@ user's OK.
   (tokenise both, `difflib`, map each difference back to an html offset so a fix keeps the file's
   markup). Strip CCEL's `<span class="pb">` first and reject CCEL's page-break word splits and own
   typos. Review every difference, stage the fixes in the scratchpad, re-diff, then write and
-  commit them (rule 14).
+  commit them (rule 14). Then word-diff ours against both djvu OCRs of the print alone: where the two agree against
+  ours, CCEL shares the error ("let the point out" for "let me"), and a fathers2 file can have lost a whole closing section.
 - An independent transcription of another edition of the same translation (Project Gutenberg's; archive.org mirrors it) finds
   the errors CCEL shares: word-diff against it and let the print's OCRs vote on each difference. The scan OCR of an earlier single-column edition works
   as well, and finds whole lines lost from ours and CCEL's alike, which a vote on neighbouring words can't see.
