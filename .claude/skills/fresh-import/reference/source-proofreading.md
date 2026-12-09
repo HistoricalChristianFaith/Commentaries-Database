@@ -61,7 +61,8 @@ user's OK.
   ("notthe", "ofthe") show up as words of ours that no scan's vocabulary holds.
 - In fathers2 NPNF files the Scripture-reference footnotes are inlined as "[Ps. 45:10]": check their
   positions against CCEL's ThML notes (the words before each reference vs the note there), since a whole letter's
-  references can sit one note late; realign from the ThML note positions, keeping the text unchanged.
+  references can sit one note late, and whole runs of notes can be missing (compare the counts); realign or rebuild
+  them from the ThML note positions, keeping the text unchanged.
 - A word diff can't see punctuation: dashes typed as single hyphens and quotes on the wrong side of
   their space need a character-level alignment against CCEL, and a lost paragraph break shows up
   only at `--check`. fathers2 also runs fractions into their numbers ("3651/4" for 365¼): grep
