@@ -62,7 +62,8 @@ user's OK.
   ("notthe", "ofthe") show up as words of ours that no scan's vocabulary holds.
 - In fathers2 NPNF files the Scripture-reference footnotes are inlined as "[Ps. 45:10]": check their
   positions against CCEL's ThML notes (the words before each reference vs the note there), since a whole letter's
-  references can sit one note late, and whole runs of notes can be missing (compare the counts); realign or rebuild
+  references can sit one note late, and whole runs of notes can be missing (compare the counts) or belong elsewhere
+  (matching counts can hide the Preface's notes prepended to Homily 1's: compare the texts); realign or rebuild
   them from the ThML note positions, keeping the text unchanged.
 - A word diff can't see punctuation: dashes typed as single hyphens and quotes on the wrong side of
   their space need a character-level alignment against CCEL, and a lost paragraph break shows up
@@ -105,6 +106,8 @@ user's OK.
   reassembly check uses the importer's own and can't see this).
 
 **Greek**
+- CCEL's NPNF ThML can type the Greek of notes in a legacy font (`‡π™λαβεν` for ἀπέλαβεν: ‡ ἀ, ™ έ, € ά, ž ἔ,
+  › ἑ, ˆ ἄ, ƒ ἁ, š ὲ, ‚ ᾶ, ‹ ᾳ, Ž ᾷ, œ ἕ beside Greek); map it when rebuilding notes, checked against any beta code.
 - Check `unicodedata.is_normalized` on the UNESCAPED text: Pearse pages hold Greek as numeric entities (`&#x1F73;`), which pass on the raw html. Oxia forms (U+1F73) get retyped as tonos (U+03AD) by the
   agents. The verbatim checks (`--check`, the audit, `piece_review.py`) compare through the
   importer's `_norm`: in the copies that `import unicodedata` (grep `scripts/`) it NFC-normalizes
