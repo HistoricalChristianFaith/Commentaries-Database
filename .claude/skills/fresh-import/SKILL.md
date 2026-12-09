@@ -83,6 +83,9 @@ and targeted prompt 2 (`grep -l check_piece scripts/process_*_commentary.py` lis
 **Gotchas**
 - A run deletes the units folder when every piece succeeded, and keeps it on an abort. Only a run
   reaching the LAST piece runs `--check` by itself; otherwise run it yourself.
+- A usage limit ("You've hit your … limit") exhausts the driver's retries in a minute and aborts
+  mid-piece: after the reset, `--check` for the piece's partial blocks (roll them back), then
+  re-run that piece and the ones after it.
 - `--start-after A --through B` runs everything between A and B: chain ranges around the pilot
   pieces with `&&` so they aren't run twice.
 - The audit's "files added or changed since BASE" counts only tracked files; new files are
