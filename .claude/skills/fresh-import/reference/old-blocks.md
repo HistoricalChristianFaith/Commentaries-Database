@@ -36,6 +36,9 @@ origin), and in Phase 5 when `import_checks.py oldranges` lists misses to judge.
   source too (an old copy of the same translation under "TO JEROME" or "Letters, Letter 164"
   escapes a title rule), and match an excerpt on its distinctive words before deleting it: the
   edition may only summarise the passage (a letter quoting another the selection omits).
+- Url-less ACCS excerpts (taken from FC prints) matching a source "of unknown origin" nearly
+  verbatim, with its chapter.section numbering, mean the source IS that in-copyright print
+  (Chrysostom's Against the Jews was Harkins's FC 68): tell the user before importing.
 
 **Deleting**
 - Delete by url, `--title-prefix`, `--titles-file` (exact titles: one may be a prefix of
