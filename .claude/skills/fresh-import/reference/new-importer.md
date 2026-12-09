@@ -72,7 +72,7 @@ entries' comments and `load_work`) before copying it.
 |---|---|
 | Verse sections under `<h2>`, Hebrew lemma then `LXX:` | `process_jerome_commentary.py` (the original); one lemma, a paragraph of its own, and one file per book of the Bible: `process_cyril_alexandria_prophets_commentary.py` (`CyrHos` … `CyrMal`) |
 | Bold verse labels inside chapters; text before the first label is a preface | `process_berengaudus_commentary.py` |
-| Verse labels at paragraph starts (`7:36-50. <i>…</i>`, `(1 Cor. 1:1) <i>…</i>`) | `process_cyril_commentary.py`; `process_ambrosiaster_commentary.py` (`Amb1Cor` … `AmbPhil`) |
+| Verse labels at paragraph starts (`7:36-50. <i>…</i>`, `(1 Cor. 1:1) <i>…</i>`) | `process_cyril_commentary.py`; `process_ambrosiaster_commentary.py` (`Amb1Cor` … `AmbPhil`); ANF/NPNF `Ver. 1. "…"` labels, one paragraph per lemma verse, with the per-piece checks: `process_dionysius_alexandria_ecclesiastes_commentary.py` (`DionEccl`; the lemma wrapped in `<i>` for the audit, `a`/`b` headings for two lemmas on one verse) |
 | Bare verse numbers mid-sentence | `process_theodoret_commentary.py` (`label_sections`) |
 | Numbered propositions, no verse labels | `process_augustine_romans_commentary.py` (`intro_lemmas`) |
 | No verse labels: the edition's numbered paragraphs under `<h2>` books, each paragraph's verse GUESSED as an audit hint | `process_ambrose_luke_commentary.py` (`AmbLuke`; `guessed`, `nonverse`); NPNF, one file per book with roman `<h2>` chapters, the Gospel in double quotes (no italics), Scripture-reference notes: `process_augustine_sermon_mount_commentary.py` (`AugMount1`, `AugMount2`; guesses from quoted runs and the notes' references; `close_note` for a book's closing sentence) |
