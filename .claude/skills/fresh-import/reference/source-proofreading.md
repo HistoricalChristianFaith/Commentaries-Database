@@ -73,7 +73,8 @@ user's OK.
 - A transcription said to be checked against the print can still hold page-break splits ("con gratulated", "W hat"), stray scan specks ("a .field", "let ,the") and margin line numbers ("of 5 these"): diff it against the archive.org djvu text anyway, and search for single capitals and bare digits mid-sentence. Two-column OCR interleaves its lines and hides slips from a linear diff: look up each word, and the punctuation after it, by its neighbouring words in the OCR instead.
 - A work spread over many files can lose a file's last section or stop mid-sentence (six of the
   Catechetical Lectures' files lacked their final section): compare every file's section count
-  and closing words with another copy of the print (newadvent's numbering, CCEL's text) in Phase 1.
+  and closing words with another copy of the print (newadvent's numbering, CCEL's text) in Phase 1; check
+  too for an author's prologue to the series that no file holds (the 1 John Homilies' was in none).
 - A transcription can move a paragraph's last words into a footnote at a page break: look for
   stray text at the end of notes and for paragraphs ending without punctuation. The reverse too:
   a note's text run into the body after a bare `<sup>b</sup>`: list every `<sup>` that isn't a linked marker.
