@@ -114,7 +114,9 @@ and targeted prompt 2 (`grep -l check_piece scripts/process_*_commentary.py` lis
   A glob doesn't match deleted files: build the deletion's list from the dry run. Read
   `git diff --cached --stat` before each commit: the index is shared, and another session may
   have staged its own changes there, so commit with `git commit --pathspec-from-file=<list>`,
-  which leaves them staged. A shared file goes in only if all its changes
+  which leaves them staged. The reverse happens too (another session's plain `git commit`
+  swept up a staged deletion): verify the built files before staging, then stage and commit in
+  one command. A shared file goes in only if all its changes
   since HEAD are this work's blocks; when another session has also changed it, stage HEAD's text
   plus only this work's blocks (`git hash-object -w --stdin` the built text, then `git
   update-index --cacheinfo 100644,<sha>,<path>`), parse-checked, leaving its changes unstaged.

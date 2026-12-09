@@ -32,7 +32,10 @@ origin), and in Phase 5 when `import_checks.py oldranges` lists misses to judge.
   title/text disagreement. Different translations score low, and unrelated passages 0.3–0.5, so for
   loose paraphrases let the filing book or read-only judges decide. For an abridged edition, judge
   SAME / PARTIAL / ABSENT and keep excerpts of passages the edition lacks; keep excerpts of
-  untranslated parts and of other works.
+  untranslated parts and of other works. Sweep every url-less block for verbatim 8-grams of the
+  source too (an old copy of the same translation under "TO JEROME" or "Letters, Letter 164"
+  escapes a title rule), and match an excerpt on its distinctive words before deleting it: the
+  edition may only summarise the passage (a letter quoting another the selection omits).
 
 **Deleting**
 - Delete by url, `--title-prefix`, `--titles-file` (exact titles: one may be a prefix of

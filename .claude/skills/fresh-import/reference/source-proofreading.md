@@ -27,6 +27,9 @@ user's OK.
   165 letters) is quicker rebuilt whole from CCEL's ThML by a script kept in `scripts/`
   (`build_leo_letters_from_ccel.py`), then word-diffed against several archive.org scans,
   reviewing differences where three or more agree (the OCR reads a note mark as a trailing "s").
+  So is one file whose fathers2 text is half raw OCR without notes (Augustine's Letters). Count
+  OCRs that share an origin as one vote (two scans' OCRs of one printing; a later printing that
+  shares fathers2's misreads), and read each doubtful reading on the page image: ThML has its own slips.
 - An OCR'd source with an authoritative transcription (CCEL's NPNF pages): word-diff against it
   (tokenise both, `difflib`, map each difference back to an html offset so a fix keeps the file's
   markup). Strip CCEL's `<span class="pb">` first and reject CCEL's page-break word splits and own
