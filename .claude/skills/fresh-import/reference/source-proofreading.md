@@ -11,6 +11,7 @@ user's OK.
 - A work split over many Writings-Database files: with the user's OK, merge it into one
   standard-format file first (renumber the footnotes 1..k, check the visible text is the inputs
   joined), so the import has one url and one `WORKS` entry.
+- A full HTML document among fragments (a page restored from CCEL's marked-up edition, `<p class=…>` chapters, a note `<div>` after each paragraph): with the user's OK, convert it to the fragment format first and word-diff body and notes against the old version; CCEL's footnote references there are editor's and can still be misprinted.
 - An unconverted Pearse page: the Writings-Database's `standardization/pearse_transform.py --file …
   --dry-run` says why it failed closed. A note cited twice fails it as `fn-imbalance`: convert
   with `transform_pearse()` directly, give the repeated ref `id="rN-2"`, and
