@@ -99,6 +99,8 @@ and targeted prompt 2 (`grep -l check_piece scripts/process_*_commentary.py` lis
   isn't in HEAD and its remover is in the logs, resume with `--start-after` the aborted piece.
   Agents also create new files by overwriting: before parallel chains, tell them in the prompt to
   re-read a file just before changing it, create with a no-clobber write and append, never rewrite.
+  Chains of ONE work key share its units folder, which every run rewrites at its start and removes at
+  its end: give each chain its own (`grep -l UNITS_SUFFIX scripts/process_*.py`).
 - The audit and `import_checks.py` import EVERY importer, so one another session is still writing
   can crash them: run them through a wrapper that drops that file from `glob.glob`'s results.
 - The audit and `piece_review.py` import every `process_*_commentary.py`: another session's
