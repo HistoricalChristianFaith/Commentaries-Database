@@ -61,7 +61,7 @@ in `load_work`, so a block copying it fails the check.
 - A homily drawing on all four Gospels: tell the agents to file under the Gospel whose wording or
   distinctive detail is used, and under every parallel only when nothing points to one.
 - The agents take a note's "passing quotation" label as a decision: label only chains and proof-texts you are sure of, and
-  leave the rest to their judgment (Clement's John 1:17, argued from "servant" vs "Son", was skipped that way and found by `oldranges`).
+  leave the rest to their judgment (Clement's John 1:17, argued from "servant" vs "Son", was skipped that way and found by `oldranges`). Likewise a list of verses to file is read as complete: call it examples (Tertullian's Old Testament readings inside his Gospel and Pauline expositions were skipped until the notes said so). Cite a footnote by its text, never its number: the pieces show notes as `[note: …]` hints without numbers.
 - The prompt asks each agent to end with a list of the blocks it wrote and of the expositions it
   considered and left out, with the reason: read those lists when reviewing, since no GAP check
   can tell you what was missed. Most misses in the old-excerpt comparison turn out to be on those
