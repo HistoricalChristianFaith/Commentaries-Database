@@ -22,7 +22,8 @@ user's OK.
   `git log` shows no "collate against print" commit): run the Writings-Database's `collate-fathers`
   skill on it first (one lead agent per file for a multi-file work), with the user's OK. Its own
   lessons (prep's quirks, the backtick pre-filter, errors shared with CCEL, an NFC check after the
-  build) are in that skill's `VOLUMES.md`, *General*. Pilot no part whose file a lead is still rewriting: its blocks
+  build) are in that skill's `VOLUMES.md`, *General*. A short one (a few pages) needs no run: word-diff it against the volume's ThML and scan OCRs
+  already cached in the WDB's `standardization/collate/_cache/<vol>/`, rebuilding broken notes from the ThML. Pilot no part whose file a lead is still rewriting: its blocks
   go NOT VERBATIM and must be re-synced by hand; and re-check every fixed cut string (`moral_from`) and note quotation after it, since the leads turn ASCII Greek and hyphen-dashes into Greek and em dashes. A collection of many short files (Leo's
   165 letters) is quicker rebuilt whole from CCEL's ThML by a script kept in `scripts/`
   (`build_leo_letters_from_ccel.py`), then word-diffed against several archive.org scans,
