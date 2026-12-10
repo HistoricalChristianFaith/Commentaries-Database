@@ -76,6 +76,29 @@ def process_toml():
         elif file.suffix == '.toml':
             total_file_count += 1
 
+    # Every father folder needs a metadata.toml (default_year, wiki, father_category): without
+    # one the father has no father_meta row and his commentaries have no default year
+    metadata_problems = []
+    father_folders = {file.parent for file in file_list if file.name != 'metadata.toml'}
+    for folder in sorted(father_folders):
+        if not (folder / 'metadata.toml').is_file():
+            metadata_problems.append(f'{folder.relative_to(Path.cwd())}: no metadata.toml')
+    for file in file_list:
+        if file.name != 'metadata.toml':
+            continue
+        meta = father_meta_data[file.parent.name]
+        meta_path = file.relative_to(Path.cwd())
+        for key in ('default_year', 'wiki', 'father_category'):
+            if key not in meta:
+                metadata_problems.append(f'{meta_path}: "{key}" missing')
+        if 'default_year' in meta and not isinstance(meta['default_year'], int):
+            metadata_problems.append(f'{meta_path}: default_year must be an integer')
+    if metadata_problems:
+        raise ValueError(
+            'Father metadata problems (take default_year and wiki from the Writings-Database '
+            'metadata.toml; see README.md for father_category):\n  ' + '\n  '.join(metadata_problems)
+        )
+
     data_values = []
 
     # Then loop through all files, load them into an object
@@ -113,11 +136,7 @@ def process_toml():
                 source_url = c.get('source_url', '')
                 source_title = c.get('source_title', '')
 
-                time = 9999999
-                if father_name in father_meta_data:
-                    time = father_meta_data[father_name]['default_year']
-                if 'time' in c:
-                    time = c['time']
+                time = c.get('time', father_meta_data[father_name]['default_year'])
 
                 append_to_author_name = c.get('append_to_author_name', '')
 
