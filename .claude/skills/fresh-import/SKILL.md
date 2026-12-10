@@ -29,9 +29,9 @@ The rules were approved by the user across the series; follow them exactly. If a
 during a run, update the docs (Phase 7). Run every command from the Commentaries-Database root;
 `scripts/` means `.claude/skills/fresh-import/scripts/`.
 
-**Prerequisites:** Python 3.11+ (`tomllib`), the `claude` CLI on the PATH, `gh` logged in, and a
-checkout of `HistoricalChristianFaith/Writings-Database`, found next to this repo
-(`../Writings-Database`) or at `$WRITINGS_DB`.
+**Prerequisites:** Python 3.11+ (`tomllib`) with `rtoml` (for `compile_data.py`), the `claude`
+CLI on the PATH, `gh` logged in, and a checkout of `HistoricalChristianFaith/Writings-Database`,
+found next to this repo (`../Writings-Database`) or at `$WRITINGS_DB`.
 
 ---
 
@@ -250,7 +250,8 @@ deletion and its commit, the pilot, the rest if the pilot is clean, the final re
 commit, the issue's closing and the run record. A ⏸ is then a short status, not a stop. Stop and
 ask only:
 - where a step says so (Phase 0: an unresolvable path or url, a checkout behind and not clean, a
-  work that isn't verse-by-verse, an existing `WORKS` entry or earlier fresh import);
+  work that isn't verse-by-verse, an existing `WORKS` entry or earlier fresh import, a new
+  father whose year or wiki the Writings-Database lacks);
 - for the user's decisions: dedicatory or autobiographical prologues, book prefaces and closing
   notes (rules 5-7; a prologue introducing the book's content needs none); old blocks of unclear
   identity (strays under the father, possible excerpts of another work, out-of-book blocks you
@@ -298,6 +299,13 @@ abc1234. Next: Phase 3 (pilot).**", so the run can resume after a pause or a con
      name, and another session may be writing the short name at the same time; add the work
      (`process_thomas_aquinas_jeremiah_…`) when the father has other works another session may be importing,
      and check the name is still free just before writing the file;
+   - **a father new to the database** (the folder the work goes in, the importer's `FATHER`, has
+     no `metadata.toml`): draft one for Phase 2 and show it in this block. `default_year` and
+     `wiki` come from the Writings-Database's `<Father>/metadata.toml` (that copy missing or
+     lacking a key, as for a nested `Pseudo-<X>/` or `Pseudo-Augustine/`: ask); `father_category`
+     one already in use (`grep -h father_category */metadata.toml | sort | uniq -c`), that of
+     fathers of his time and tradition (a `Pseudo-<X>/` folder: `Pseudonymous Works`);
+     `condemned_by_council = true` only on the user's word. `compile_data.py` won't build without it;
    - the source_url exactly as `source_url_for()` builds it, compared with the old blocks' url;
    - the importer: Jerome's, or the father's own. **No importer fits** (a father with none, a
      layout none handles): read `reference/new-importer.md`;
@@ -396,6 +404,11 @@ before the pilot: Jerome's importer finds it by message (or `--base`) and won't 
 `--dry-run` shows the one it found. With no old blocks there is no deletion: BASE is the HEAD
 before the import (pass `--base`).
 
+A father new to the database: now write the `<Father>/metadata.toml` drafted in Phase 0 (the
+pilot lists the folder), checking just before that it is still missing. Write it as three lines
+with a final newline, not a copy of the Writings-Database file (most lack one). It goes in the
+import commit, not the deletion's.
+
 ### Phase 3: Pilot
 
 Choose 2–6 pieces covering the risks: Part001 (prologue, `<Book> 1_1`), half-verse or off
@@ -449,8 +462,8 @@ checking each file first (*Concurrent imports*).
    text to the user.
 4. `import_checks.py <Work> order`; spot-check the Psalm cross-references (number, verse by wording).
 5. Counts: blocks and files in the book; cross-ref blocks and files; new vs appended files
-   (`git status --porcelain --untracked-files=all -- <Father>`; `git diff --stat BASE --
-   <Father>` shows only insertions).
+   (`git status --porcelain --untracked-files=all -- <Father>`, not counting a new `metadata.toml`;
+   `git diff --stat BASE -- <Father>` shows only insertions).
 6. **⏸ Summarize** with a draft closing comment. Autonomous and clean: on to Phase 6, the summary
    going into the final report; not clean: stop and ask.
 
@@ -458,8 +471,11 @@ checking each file first (*Concurrent imports*).
 
 Commit the import (checkpoint mode: after approval; never if the user already did). Stage only
 this work's files: every new or changed `<Father>/` file since BASE holding this work's url,
-never another session's; check every other block in each is unchanged since HEAD; `git add
---pathspec-from-file=<list>`. With an issue, close it:
+never another session's, plus a `<Father>/metadata.toml` written in Phase 2; check every other
+block in each is unchanged since HEAD; `python3 compile_data.py dryrun` passes (it reads the
+working tree: a failure in another session's files, report it, don't fix it); `git add
+--pathspec-from-file=<list>`, then `git diff --cached --name-only` names a new `metadata.toml`.
+With an issue, close it:
 `gh issue close N --repo HistoricalChristianFaith/Commentaries-Database --comment "…"`, ONE
 paragraph in the style of #35, #36 and #37 (`gh issue view N --comments`): both commits (and any
 Writings-Database source-fix commit, with what it fixed); what was
