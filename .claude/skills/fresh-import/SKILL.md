@@ -235,8 +235,9 @@ and targeted prompt 2 (`grep -l check_piece scripts/process_*_commentary.py` lis
     - Fix before the pilot when you can, so the pieces and checks see the fixed text. A fix made
       after blocks exist must be carried into those blocks too (they stay verbatim), then re-run
       `--check` on everything already imported.
-    - Commit directly on the Writings-Database's `master`, never pushed by you, staging only the
-      work's file(s) by explicit path (other sessions work there too). Use one commit per kind of
+    - Commit directly on the Writings-Database's `master`, never pushed by you, staging AND committing
+      only the work's file(s) by explicit path (`git commit -- <paths>`: a plain `git commit`
+      sweeps up files another session has staged). Use one commit per kind of
       fix, in that repo's style: `<Father>, <Work>: correct N transcription slips against <what>
       (<the slips>)`. Name the commit in the final report, the issue's closing comment and the
       run's `RUNS.md` entry.
