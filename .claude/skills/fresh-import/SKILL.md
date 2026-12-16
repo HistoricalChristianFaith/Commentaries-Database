@@ -577,6 +577,9 @@ Edit the file text, never re-serialize: split at lines matching `^\[\[commentary
 rearrange or cut the block texts, re-join, parse, and assert the result equals the intended list.
 - **Two sections joined in one block:** split at the section start into two blocks with identical
   source fields, same file, in order.
+- **One comment cut by a piece boundary:** two blocks of this work in one file, consecutive in the source
+  and divided only at the seam between two pieces: join them. Read every block that starts at a seam: a
+  stretch cut mid-argument moves whole to one of the two files.
 - **Blocks out of source order:** reorder the block texts, only in files new since BASE (old blocks
   stay first in pre-existing files). In a pre-existing file, rebuild it as BASE's exact text plus
   this work's blocks in order: re-joining every block changes the old blocks' separators (NOT
