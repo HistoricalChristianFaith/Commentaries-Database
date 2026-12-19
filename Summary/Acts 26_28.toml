@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "68e5d01bf642927c"
+covering_hash = "68e5d01bf642927c"
+input_count = 6
+text = '''
+Two concerns run through these readings: what Agrippa's words show about Paul's effect on his hearer, which [Chrysostom](#c-51e2effc2f291ce8) dwells on, and what the Greek ἐν ὀλίγῳ ("almost") means, which [Chrysostom](#c-37564a472ee7cfa4) and [Oecumenius](#c-713c10d1eb612b79) explain differently.
+
+**The captive judge.** In a homily on the statues, [Chrysostom](#c-51e2effc2f291ce8) recounts how Paul, defending himself by telling how he had seen Jesus, been blinded and recovered sight, and by showing that the Law and the Prophets foretold these things, "captured the judge": "He came in to defend himself, and he departed taking the judge with him!" Such, he says, are holy men, who in danger strive "how they may capture their persecutors"; he wishes the visiting Prefect had likewise gone away admiring his congregation's good order. In a homily on 1 Corinthians, [Chrysostom](#c-a97a19b8c6a43c10) again says Paul "took captive his judge," who confessed the victory "with a loud voice in the presence of all."
+
+**"Almost."** [Chrysostom](#c-ce7adefb7891cfd3) glosses ἐν ὀλίγῳ as "Within a little, παρὰ μικρόν," and in another passage of the same homily [Chrysostom](#c-37564a472ee7cfa4) adds that Paul took it to mean ἐξ ὀλίγου, "with little cost or trouble," and answered accordingly: "so unlearned was he." [Oecumenius](#c-713c10d1eb612b79) reads the phrase otherwise: "In short, that is, with few words," "without much labor and continuous discussion." [Cassiodorus](#c-9615f4092e66a622) has Agrippa reply "delightfully" that Paul wanted "quickly" to make him a Christian.
+'''

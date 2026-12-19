@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "625fe251a18e8d82"
+covering_hash = "625fe251a18e8d82"
+input_count = 4
+text = '''
+[Chrysostom](#c-92a606fcedecdb33) takes it with the hoped-for bribe of the previous verse: by leaving Paul bound "willing to show the Jews a pleasure", Felix showed "he not only coveted money, but also glory", though he adds that after governing so long it was "but natural" that he wished to please them. In another passage [Chrysostom](#c-1335be6f97238f4b) is sharper: succeeded in office, Felix "ought to have put an end to the business: but he leaves him, by way of gratifying them." [Cassiodorus](#c-7648e17612f2bc11) simply restates that Felix left Paul in bonds "to please the Jews".
+
+[Bede](#c-5695db31845398fc) asks what the "two years" measure: "the two years of Paul's stay in Caesarea, not Felix's procuratorship," since Felix had already judged the nation many years. He adds, from "the histories", that Paul was sent to Rome in Nero's second year and that Claudius had made Felix procurator of Samaria, Galilee and the region across the Jordan.
+'''

@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "757792bfa4fd9b99"
+covering_hash = "757792bfa4fd9b99"
+input_count = 5
+text = '''
+Paul's appeal to "this one voice" draws two kinds of comment: on his restraint as a defendant, and on why the resurrection was the real issue. In [Chrysostom](#c-cdbcca6070fa796f)'s reading, the cry in the council also shows the accusers' violence, yet Paul only clears himself: "do you observe how he keeps his tongue from evil-speaking," seeking not to incriminate them except as his defence required. Chrysostom compares Christ's "I have not a devil." In another passage [Chrysostom](#c-2fefb3a1aa988cf0) notes that Paul says nothing of the conspiracy, the violent detention or the ambush: "he is silent, and only defends himself, though he had very much to say."
+
+**Touching the resurrection of the dead.** [Chrysostom](#c-a8c978e1b48f7709) explains why Paul names this charge: "it was on this account they were sore troubled from the first, because he preached the Resurrection," and once that was proved, the claim that Christ had risen could easily follow. [Theophylact](#c-c4ce8917dadb1dda) follows him closely: "after this preaching it was easy to add also what pertains to Christ — that He rose from the dead." [Cassiodorus](#c-d15e5f6c834b8dc1) paraphrases the cry and stresses common ground: Paul was being judged over "the resurrection of the dead, which ye too believe in."
+'''

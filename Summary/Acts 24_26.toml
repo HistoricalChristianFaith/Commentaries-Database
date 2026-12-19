@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "8567370b950c9a31"
+covering_hash = "8567370b950c9a31"
+input_count = 5
+text = '''
+Felix's hope of a bribe is read by [Chrysostom](#c-92a606fcedecdb33), [Theophylact](#c-7cd6d5d2ef70b3c5) and [Cassiodorus](#c-7648e17612f2bc11) as a window on the judge's mind, while [Tertullian](#c-d29b7247efc26e67) turns it into a precedent for persecuted Christians.
+
+**"He hoped also that money should have been given him."** [Chrysostom](#c-92a606fcedecdb33) sees in it Felix's "hardness of heart": after hearing Paul reason of temperance, he still looked for money from the very man who preached against such things. "How, O wretch, canst thou look for money from a man who preaches the contrary?" He notes that Felix "did not dare" to ask, only hoped, and that he plainly got nothing, since he would have loosed Paul had he been paid.
+
+**"He sent for him the oftener."** On why, [Chrysostom](#c-1335be6f97238f4b) says it was not that he admired Paul, praised his words or wished to believe, but that he expected money; the text "does not hide here the mind of the judge." He adds that, had Felix condemned him, he would not have wished to hear a man "condemned and of evil character." [Theophylact](#c-7cd6d5d2ef70b3c5) follows him closely, drawing the same three denials and calling the passage an instance of the "truthfulness" that "breathes in what is written." [Cassiodorus](#c-7648e17612f2bc11) puts it more plainly: Felix expected to take money "as was done in secular matters".
+
+**Paying for release.** [Tertullian](#c-d29b7247efc26e67), arguing in On Flight in Persecution that Christians must not buy their way out of persecution, cites the episode as precedent: Felix hoped to receive money for Paul "from the disciples" and dealt with the apostle about it in private, yet Paul "certainly neither paid it himself, nor did the disciples for him."
+'''

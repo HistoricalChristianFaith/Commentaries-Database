@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "0f9b529e57644dbb"
+covering_hash = "0f9b529e57644dbb"
+input_count = 5
+text = '''
+The comments on this verse focus on how Tertullus opens with flattery of Felix. [Chrysostom](#c-8bd0df276f7fdd6b) observes that "from the very outset" Tertullus "with his praises seeks to gain the judge beforehand", and his Catena excerpt makes the same point, that Tertullus "approaches the judge with praises from the start" ([Chrysostom](#c-935888cd03611c1e)). [Theophylact](#c-090a5926193393f7), close to Chrysostom, says the orator "predisposes the judge in his favor with praises", and adds that he tries to portray Paul as an innovator and troublemaker. [Cassiodorus](#c-1f40a492f1913867) stresses the speaker's motive: Tertullus, "overconfident in human eloquence, began maliciously to attack Paul".
+
+**The compliments and Luke's report**: [Lewis](#c-f0c9e4720a8d766d), in the 20th century, reads the speech as a piece of reporting. Of its eighty-odd Greek words "forty are taken up with preliminary compliments to the bench", which a précis that short ought not to contain. He infers that Luke, "though an excellent narrator, was no good as a reporter": he began to take down the exordium verbatim, in a style only "a practising rhetor" would use, then was defeated and gave the rest as an abstract without saying so, which makes Tertullus seem to give a performance that "would have spelled professional ruin."
+'''

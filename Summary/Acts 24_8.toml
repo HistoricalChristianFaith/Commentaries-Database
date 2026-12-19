@@ -1,0 +1,11 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "f70965899e6f6879"
+covering_hash = "ad1dc3416f4e2301"
+input_count = 4
+text = '''
+[Chrysostom](#c-cf80307d0ab80481) says Tertullus "neither dares to accuse" the tribune "nor does he wholly pass it by"; then, "lest he should seem to be lying, he adduces Paul himself as his own accuser," Paul being the one by examining whom Felix may learn the facts. The Catena excerpt of [Chrysostom](#c-5058cc6f1a5c81ac) puts it the same way: Tertullus "puts Paul in the position to become his own accuser." [Bede](#c-095fc12caea14e76) notes that only some Latin codices carry this passage, which he gives as it reads in Greek: Lysias was "ordering his accusers to come before you," so that Felix could know "by judging all these things." [Lewis](#c-f0c9e4720a8d766d), in the 20th century, holds that Luke reduced everything in Tertullus's speech after the opening compliments to "a ludicrously inadequate abstract" without saying so.
+'''

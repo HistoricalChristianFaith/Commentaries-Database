@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "fd359107125c56aa"
+covering_hash = "fd359107125c56aa"
+input_count = 4
+text = '''
+Paul's mention of alms and offerings is read as part of his defence and as a clue to his journey. [Chrysostom](#c-be15a39721963e43) has Paul argue from his errand: "How then should I have troubled those, for the bringing offerings to whom I had come so long a journey?" In a second passage [Chrysostom](#c-a0d7c690dbbb3569) sums up Paul's purpose as "To worship... to do alms," concluding: "This was not the act of a factious person." [Cassiodorus](#c-d15e5f6c834b8dc1) likewise says Paul came "to adore the Lord and bring alms to his nation."
+
+[Bede](#c-b76705bfe1099f9e) separates the two terms. The alms are the gifts Paul "had brought for the use of the saints, of which he makes frequent mention in his Epistles"; the offerings and vows are what he offered in the temple "at the urging of James and the elders" (he notes that the Greek does not add "vows"). Luke's narrative never said Paul brought alms from Greece to Jerusalem, Bede observes, but the words he reports from Paul here show that he did.
+'''
