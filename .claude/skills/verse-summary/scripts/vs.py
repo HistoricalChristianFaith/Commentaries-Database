@@ -855,7 +855,7 @@ def cmd_apply(a):
         path = line[3:].strip().strip('"')
         if path not in own:
             dirty.add(path.split('/')[0])
-    done = {e['signature'] for e in ledger() if e['status'] in ('applied', 'rejected')}
+    done = {e['signature'] for e in ledger() if e['status'] in ('applied', 'rejected', 'superseded')}
     touched, applied, rejected, skipped = set(), 0, 0, []
     today = datetime.date.today().isoformat()
     with LEDGER.open('a') as led:
@@ -876,6 +876,16 @@ def cmd_apply(a):
                 skipped.append(f'{pid}: {folder}/ has uncommitted changes (another session?)')
                 continue
             src = ROOT / p['file']
+            # An earlier proposal of this run (or a later edit) may already have moved or deleted
+            # the block (two approved proposals on one block): record it, don't crash.
+            if p['action'] != 'flag' and not (src.is_file() and any(
+                    quote_hash(parse_block(x)['quote']) == p['hash']
+                    for x in split_blocks(src.read_text(encoding='utf-8'))[1])):
+                print(f'SUPERSEDED {pid}: block {p["hash"]} is no longer in {p["file"]}')
+                led.write(json.dumps({'date': today, 'status': 'superseded', 'signature': p['signature'],
+                                      **{k: p[k] for k in ('action', 'file', 'hash', 'targets', 'reason')}},
+                                     ensure_ascii=False) + '\n')
+                continue
             if p['action'] == 'copy':
                 _, texts = split_blocks(src.read_text(encoding='utf-8'))
                 t = next(x for x in texts if quote_hash(parse_block(x)['quote']) == p['hash'])
@@ -1450,6 +1460,10 @@ def cmd_review_packets(a):
                  f'writings_path: {writings_path(b["source_url"]) or "(none)"}',
                  f'also filed in: ' + (', '.join(f'{b["father"]}/{st}.toml' for st in sorted(set(
                      filings.get((b['father'], p['hash']), [])) - {Path(p['file']).stem})) or '(nowhere else)'),
+                 'other proposals on this block (reviewed separately; if one is applied first, this one may '
+                 'no longer make sense): ' + ('; '.join(
+                     f'{q["id"]} {q["action"].upper()} {q["file"]}' + (' -> ' + ' + '.join(q['targets']) if q['targets'] else '')
+                     for q in props if q['hash'] == p['hash'] and q['id'] != p['id'] and q['action'] != 'flag') or '(none)'),
                  '<<<', b['quote'], '>>>', '']
         if n:
             lines.append('## What the notes pass said the block treats (per verse)')
