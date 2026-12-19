@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "c7f138760f96ba42"
+covering_hash = "c7f138760f96ba42"
+input_count = 2
+text = '''
+[Gregory](#c-eede1bd7de18cf7f) reads the verse as a figure of choosing rulers in the Church. Saul, promised "tomorrow" in 9:16, is seen on the second day: preachers first behold the great works of the elect, and only then, "as if by the Lord's indication," recognize the one to be set over others. "Samuel therefore sees on the following day, when the preacher beholds the one who is to be promoted in the great light of his manner of life."
+
+[Bede](#c-3fef37461edb0df7) instead makes Samuel a figure of John the Baptist: as Samuel knew Saul at the Lord's word, John, "instructed by the Holy Spirit," recognized Jesus coming to him as the Lamb of God and as the ruler in Israel whom Micah foretold.
+'''

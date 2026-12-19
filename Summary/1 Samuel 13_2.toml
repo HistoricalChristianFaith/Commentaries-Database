@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "2aeb7af50e236166"
+covering_hash = "2aeb7af50e236166"
+input_count = 4
+text = '''
+Gregory and Bede read Saul's three thousand chosen men allegorically, as the Church's strong members or teachers. [Jerome](#c-4f85e5a0978df8ad) gives only the meaning of the place name: "Machemas [Michmash]: humility, or handled."
+
+[Gregory](#c-fe18197d3addca9a) takes the three thousand as three kinds of elect: virgins, the continent and the defenders of truth. Saul ("petition") is the preacher of truth, who should be "the very petition itself", and Jonathan the preachers' helpers, their spiritual sons. Jonathan ("gift of the dove") holds the height of Gibeah with a thousand: these are the virgins. Saul has two thousand. In Michmash ("humility") are the continent. On Bethel ("house of God") are those who defend the Church against the powers of this world. The weak are sent home to their tents.
+
+[Bede](#c-303ba16fc2bc93ce) also has the Church choose its strongest and send the weak home. But where Gregory's Saul is the preacher of truth, Bede makes Saul and Jonathan two orders of believers or preachers: Saul stands for the reprobate, and Jonathan for those with "dove-like simplicity". The numbers teach "that the more perfect they are, the fewer they are", or else the two thousand are faith and hope and the thousand are charity. Elsewhere [Bede](#c-241c2379a711d020) makes the three thousand teachers of faith, hope and charity, both the Church's ancient teachers and new ones appointed daily.
+'''

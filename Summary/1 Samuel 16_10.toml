@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "51e57e91d825843f"
+covering_hash = "51e57e91d825843f"
+input_count = 4
+text = '''
+[Jerome](#c-717b0f676643827d) sees Samuel taking each son of Jesse for the one the Lord sought and being reproved each time, "giving evidence of the weakness of the human mind."
+
+[Gregory](#c-96ac79bc04e68cda) and [Bede](#c-c7c194729c2417e2) both take the seven as the perfect of the old dispensation. For Gregory they are "all the perfect ones of the Synagogue," brought forward so that, comparing great men with the Redeemer, we see how far his dignity surpasses theirs: "He is therefore not found among the others, because they are mere men." For Bede seven fits the law because of the sabbath, as eight fits the Gospel because of the resurrection, so that none "perfect according to the law," however high in merit, can suffice to save the world.
+
+In another passage [Gregory](#c-47bbf4c7ffe1dd8b) applies the number to the Church's ministry. Seven signifies the perfection the Spirit gives, yet to many that grace is "given for living well, but is not given for teaching"; they govern themselves strongly but cannot protect others through doctrine, so none is chosen "for the governance of souls." From Samuel's persistence he urges the ordainer to keep seeking the hidden elect and never, by any dispensation, to raise the unworthy: the ignorant, the irreligious though learned, or those devoted to secular affairs.
+'''

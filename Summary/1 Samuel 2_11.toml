@@ -1,0 +1,11 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "3f05ed3e1c398e80"
+covering_hash = "3f05ed3e1c398e80"
+input_count = 3
+text = '''
+[Gregory](#c-84aa616aa180568e) and [Bede](#c-776d8965d3dd5b7f) read the verse as allegory: Elkanah is Christ, Ramah his heavenly house, and the child Samuel the newly called Gentile people serving God. For Gregory, Elkanah going home after Hannah's canticle shows Christ at times withdrawing from the Church to test her while always present to the heavenly citizens; Samuel alone ministering hints at the rejection of Judea, and "before Eli" means the ancient teachers foresaw and prophesied the Gentiles' conversion. Bede has Christ going to enlighten the hearts of his saints, while the Gentiles serve him humbly, "seen by and wondered at by the Jewish priesthood." In a moral reading [Gregory](#c-b6461f7cf93318b2) says ministering "before the face of Eli" shows "not the perfection of ministry, but of humility": unlike the perfect, taught by God within, Samuel serves under his instructor's judgment, an example that subjects should not act against their superiors.
+'''

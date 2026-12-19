@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "6cc5026c6d8e7bbd"
+covering_hash = "babd6eefd24e4675"
+input_count = 3
+text = '''
+[Caesarius](#c-fa593cf314731e7d) and [Bede](#c-71d88e717c64f759) both read the ten cheeses through the Decalogue. For Caesarius, "In the ten little cheeses we recognize the decalogue of the Old Testament": David coming to his embattled brothers with cheeses and three measures foreshadows Christ coming with the law and the Trinity to free humanity from the devil. Bede makes the cheeses for the captain a step beyond the loaves, from the "milk-like tenderness" of the Decalogue to spiritual understanding: having shown the Jewish magistrates an example of patience and humility and fulfilled rather than abolished the law, Christ "opened the minds of His disciples," the Church's leaders, to understand the Scriptures.
+
+In a separate note on "you will visit your brothers," [Bede](#c-d89eb38fc732c601) sees Christ in the flesh attending to his own "if they acted rightly," and still doing so through his members, separating good from bad. He links the errand to Israel's prayer for that visit in Psalm 80: "visit this vineyard."
+'''

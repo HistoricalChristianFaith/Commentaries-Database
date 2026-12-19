@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "405946b9c290923e"
+covering_hash = "00d993373d738e07"
+input_count = 3
+text = '''
+[Chrysostom](#c-cc4ba3e906ed659a) condemns Saul's oath as rash; [Gregory](#c-b094125c081b53b9), in the historical sense, praises the zeal behind it.
+
+For [Chrysostom](#c-cc4ba3e906ed659a), "Perceiving that his first oath had been transgressed, he does not even then learn self-control, but adds again a second." The devil, knowing that the sight of the son might make the father relent, held Saul by "a kind of double bond," so that he passed sentence before the culprit was found. In the next section [Chrysostom](#c-5a029dbcdc51f942) reads the people's silence as fear: the threat defeated its own aim, since people less afraid would more readily have brought the offender to light.
+
+[Gregory](#c-b094125c081b53b9) reads "he shall die without reconsideration" morally: a fault must be sought with long deliberation, but once found, no one may be left to live in it. Historically the oath shows that "the ancient fathers, in order to please God, did not spare even their sons from death," as Moses had the Levites slay the idolaters, against today's lukewarmness. Yet not all faults call for sharp punishment, and prelates often grow more heated than is just. That no one contradicted Saul teaches that superiors' threats are to be borne humbly, while their excess is curbed by the counsel of the devout, as the people later delivered Jonathan.
+'''

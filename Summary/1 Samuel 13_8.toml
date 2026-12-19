@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "dd6c1b641f5a236e"
+covering_hash = "dd6c1b641f5a236e"
+input_count = 4
+text = '''
+[Gregory](#c-f055cd1cbad9b354) marks this as the point where Saul, hitherto read in a good sense, begins to fall: "He fell through disobedience, therefore, because he did not wait the full seven days," joining the first angel and the first man, whose falls the elect must observe and avoid. [Pseudo-Ignatius](#c-d1fbfbcd175a036a) draws a lesson of order from the same failure: Saul "was dishonored because he did not wait for Samuel the high priest," so one must reverence one's superiors.
+
+Bede reads the seven days two ways. In one passage [Bede](#c-a0caaefd2ad7457c) makes seven faith (three, for the Trinity) and works (four: prudence, fortitude, temperance and justice); whoever completes them receives the Lord into his heart, but the impatient who despair before the end lose the ranks of their virtues, as Saul's people slipped away when he gave up on the seventh day. In another, [Bede](#c-734c6567e0374533) makes the wait figure the scholars of the law and their hearers awaiting Christ "throughout the entire time that the Sabbath was observed in the law"; as he delayed until the fullness of time, many hearers deserted.
+'''

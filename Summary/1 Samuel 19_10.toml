@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "ed5d25c4f3de307d"
+covering_hash = "ed5d25c4f3de307d"
+input_count = 6
+text = '''
+Ephrem, Gregory of Nyssa and Bede make Saul's missed spear a figure of the passion, differing on what in Christ escaped it; Chrysostom draws a moral. Telling the story, [Gregory](#c-6da2ff51358f27a0) notes that Saul hurled the spear "against his benefactor," and that David avoided it "by means of the divine alliance."
+
+**The spear and the wall.** [Ephrem](#c-d4d6a95a25904a89) sets the two scenes side by side: the spear did not strike David, but "the wall was witness to its blow"; the crucifiers struck the Son of David with a lance, and "although his power was not injured, his body was a witness to their blow." [Gregory](#c-bec3b03ca1f1b249) works the figure out: a spear is "wood which has been equipped with iron," the cross and the nails; the wall is "the earthly building, by which we understand the body." [Bede](#c-3d13b1888320e3e3) gives two options: the spear on the wall is "the nails of the cross, or the very soldier's lance which opened His side."
+
+**What escaped.** For Gregory, David's escape shows that "the deity does not experience the cross and the nails"; for Ephrem, it is Christ's power that was not injured. [Bede](#c-fad2e56767d87218) speaks instead of the soul: the Jews sought to kill entirely the one "who is God both soul and flesh," but "the wound of death touched the body alone; he fled the body, and his soul was saved from the sword."
+
+**Warring with the charmer.** [Chrysostom](#c-fa8b7e127f473cd9) warns that if, "while we listen to the charm, war with the charmer by our actions, as he did of old," the remedy turns to judgment and "the madness become the more furious."
+'''

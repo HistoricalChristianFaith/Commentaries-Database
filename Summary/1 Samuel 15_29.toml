@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "b5df54c5fc29441e"
+covering_hash = "158bbf6f6f536d72"
+input_count = 8
+text = '''
+[Tertullian](#c-539c7c879d95d21e), [Augustine](#c-03d685b21b748501) and [Bede](#c-9032a301c8bda52c) read Samuel's words mainly as the key to the earlier "I repent that I have made Saul king": they show that God's repentance is not like a man's. Beside that, [Gregory](#c-930339d701a3ae41) and Bede ask who the "Strength" (in their Latin, the "triumphant one" or "triumpher") is, and [Augustine](#c-4ea81787df3f12c8) asks what the irrevocable sentence divides.
+
+**"Not a man, that he should repent"**: [Tertullian](#c-539c7c879d95d21e), against Marcion, says divine repentance "is never regarded as the result of improvidence or of fickleness"; it is "a simple change of a prior purpose", as the Greek word for repentance, meaning change of mind, shows, and in God that change follows changing circumstances. [Augustine](#c-68c3ac20ea047dd1) reads "He shall not repent" as "He will not change": God changes his works through his immutable counsel and "is said to repent on account of this very change, not of His counsel, but of His work." Writing to Simplician, [Augustine](#c-03d685b21b748501) notes that this verse comes shortly after God's "I repent", which shows that word is not meant in the human sense. For [Bede](#c-9032a301c8bda52c) it is "a form of speech adapted to humans", not change in God's nature.
+
+**The triumpher**: [Gregory](#c-930339d701a3ae41) takes him to be the Creator, whose sentence, carried out by preachers who strike sinners, "cannot be revoked"; he does not spare those who will not cease from their sins. [Bede](#c-9032a301c8bda52c) makes him the one who gave Saul victory over Amalek and will not spare him for keeping the anathema, and warns readers who spare their vices. Both also give a reading of David, the better neighbour: Gregory offers it as his own second sense (David, not a "man" subject to carnal passions, will not have to repent as Saul now does), while Bede reports that "some believe" it, taking David as one who would spare neither Saul's house nor the enemies.
+
+**The division of Israel**: [Augustine](#c-eac57a16ae9f168d) reads the division announced to Saul as Israel "pertaining to the bond woman, and Israel pertaining to the free", not the split under Rehoboam, which would have concerned David's house. The words "He will not be changed, neither will He repent" make that division eternal, [Augustine](#c-4ea81787df3f12c8) adds: Israelites who turn to Christ do so by God's foreknowledge. Elsewhere [Augustine](#c-e32a06b6c08a7866) calls the division "foretold by Samuel the prophet to king Saul as immutable."
+'''

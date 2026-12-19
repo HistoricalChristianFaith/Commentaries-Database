@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "2fe5c795a7d675f2"
+covering_hash = "2fe5c795a7d675f2"
+input_count = 4
+text = '''
+Jonathan's plea is read three ways. [Ambrose](#c-891bfe8714d290ae) takes his question about innocent blood as showing that being king did not make the killing lawful: "although he was a king, yet he would have sinned if he slew the innocent." [Philoxenus](#c-c8ab596c2c2a0e88) cites Jonathan's words as a witness to David's simplicity: he put himself in Saul's hands and slew the Philistines "by the simplicity of David the king."
+
+Bede reads the verse of Christ. David putting his life in his hand is the Lord laying down his life so that through death he might destroy the devil and free those subject to bondage, and "thou sawest it, and didst rejoice" becomes the many who "witnessed the glory of his resurrection, and his ascension into heaven, and rejoiced" ([Bede](#c-c64b43e33d46e861), citing Hebrews 2). Sinning against innocent blood is "trying to extinguish his faith, striving to remove his love from the Church," the faith and love owed to the one "who alone among mortals could live without fault" ([Bede](#c-4910640d7a4d8db1)).
+'''

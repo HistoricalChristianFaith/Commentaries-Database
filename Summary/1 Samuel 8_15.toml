@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "77df352bb7576bf0"
+covering_hash = "f8748d9523b95dc7"
+input_count = 6
+text = '''
+Samuel's warning that the king will tithe seed and vineyards for his officers is read here as a deterrent ([Chrysostom](#c-11bf4bfd4b57d92e)), as a pattern for supporting the clergy, and allegorically, by [Gregory](#c-5a0048d391ec2f14) in both a bad and a good sense.
+
+**A warning meant to deter.** [Chrysostom](#c-11bf4bfd4b57d92e) sees "the wisdom of the prophet, or rather the loving kindness of God": the burdens of kingship were listed "with minuteness" to turn the people from their design, and when they would not be hindered, God spared them and trained their king to gentleness.
+
+**The law of the king and the bishop.** The [Didascalia](#c-ac68bdd290d7d448) quotes the whole law of the king and argues that as the king took from so numerous a people the services he needed, the bishop takes from the people presbyters, deacons and subdeacons for his ministry, and is to be sustained by them, who offer tribute "as to kings". The [Apostolic Constitutions](#c-f7318082b43ec01d) make the same comparison to urge first-fruits and tithes for bishop and clergy, adding that the bishop should receive more than the king, since "the priestly office is beyond the kingly" as the soul is beyond the body.
+
+**The tithe as loss.** In one reading [Gregory](#c-5a0048d391ec2f14) takes the king as a wicked pastor: "Under a reprobate pastor, even the goods of the elect are not whole." What is lost goes to the king's eunuchs and servants, hypocritical hearers who show themselves to have cast off worldly pleasure, and whose "poison" is not easily recognized. [Bede](#c-0cd2ed8faf2c7d7d) makes the taker the "ancient corrupter", who strips people of works almost brought to perfection and of the hope of heavenly reward, "signified by the number ten", to feed the wicked spirits that serve him.
+
+**The tithe as gathering.** In another reading [Gregory](#c-a7015383a155abdf) takes the tithe in a good sense: since ten is perfect, preachers "tithe the virtues" by gathering the best gifts of individual saints (Moses' meekness, Abraham's faith, Joseph's chastity) as examples for lesser ones to imitate. These go to the eunuchs, who have crushed lust in themselves, and to the servants, those still serving in the active life.
+'''

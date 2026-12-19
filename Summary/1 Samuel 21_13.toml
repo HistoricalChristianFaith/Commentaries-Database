@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "6481beab3bd40019"
+covering_hash = "003454428617bbc5"
+input_count = 8
+text = '''
+The commentaries take David's feigned madness before Achish in three ways: as a sign that is not a lie ([Augustine](#c-dac5d46b6a28a64f)), as an example for others ([Philoxenus](#c-2c998c57af47583e)), and, in most detail, as a mystery: of Christ for [Augustine](#c-8a1bf6b11b31ff7c) and [Bede](#c-31e4b0365b089df7), of the Scriptures for [Cassiodorus](#c-bed1de02a88ad8de).
+
+**The story and its morality**: [Basil](#c-af91df4a969fc84c) retells the episode: David, caught among enemies who were plotting revenge, changed his countenance and drooled upon his beard. [Cassiodorus](#c-bed1de02a88ad8de) explains the motive: David wanted to be thought possessed and let go "as an object of pity." [Augustine](#c-dac5d46b6a28a64f), arguing against lying, counts "David's pretense of insanity" among the figurative actions that are not lies but "prophetic expressions and actions," veiled so as to exercise the pious inquirer. [Philoxenus](#c-2c998c57af47583e) argues from the lesser to the greater: if David played the fool to save his life in this world, the monk should all the more hold to his simplicity under scoffing for the sake of life everlasting.
+
+**The changed countenance**: [Augustine](#c-8a1bf6b11b31ff7c), reading from Psalm 34's title, says Christ changed the Aaronic sacrifice into that of his Body and Blood and passed from the Jews to the Gentiles. "David drummed, to signify that Christ should be crucified," opening the doors of hearts closed to him. Being "carried in His Own Hands" points to the Supper. [Bede](#c-a7ce3c62f81c8533) takes the changed mouth as Christ speaking in parables to the proud. He rejects relating it to "But I say to you," because that change was shown to disciples, not enemies.
+
+**Spittle on the beard**: [Augustine](#c-10e74f02dcdd4295) reads it through 1 Corinthians: "as by the spittle, weakness; so by the beard, strength is signified." Christ covered his divine strength with the weakness of the flesh, which commends humility to us. [Bede](#c-31e4b0365b089df7) gives the same pairing and applies it to the cross, where the Lord hid his divinity "with the show of human frailty." He also explains the Gittites' hands as the works of the Jews and the gate's doors as the beginnings of grace. [Cassiodorus](#c-bed1de02a88ad8de) reads the spittle another way: it stands for the Scriptures, and its running down the beard means they "had great strength."
+'''

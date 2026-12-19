@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "9e42c24e2dadbaea"
+covering_hash = "fd289170f4d71520"
+input_count = 2
+text = '''
+[Gregory](#c-cc509cfe3032b17d) and [Bede](#c-405fb0e603831726) both make the men hidden in Mount Ephraim a group within the Church who join the fight only once the Philistines are fleeing, but they identify them differently.
+
+For [Gregory](#c-cc509cfe3032b17d) they are men "devoted to the more remote life" who turn to winning souls. Since a true victory is to rout those who resist, not to chase those who flee, their joining after the flight shows how they work: they speak only to devout listeners, "not so much intent on converting the wicked as on raising up the converted to the heights of a more perfect life," and even this costs them great labor of words and example. He reads the "about ten thousand" with Saul as those who on earth already take on the form of the heavenly fellowship of angels and saints.
+
+[Bede](#c-405fb0e603831726) makes it a matter of discretion: whoever can should fight for the Church by teaching and argument, but "he who is not effective in teaching should hide himself in the height of a fruitful mind" (Ephraim meaning fruitful). Such people cannot expose heretics themselves but follow and detest errors once others have exposed them. He adds that the Church is always saved by divine aid, not by its own effort.
+'''

@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "fd3f80765b6a17a0"
+covering_hash = "fd3f80765b6a17a0"
+input_count = 6
+text = '''
+Doeg's report to Saul is mostly read as a figure of betrayal. Readings differ over whom Doeg stands for: Judas and false brothers, the antichrist, or an evil angel. Each glosses the name as some kind of motion: "movement" for [Augustine](#c-e1d0ba7a46456029), "agitated" for [Bede](#c-c9c115d33eff0b34), "earthquakes" (with Edomite) for [Cassiodorus](#c-661e2e813ee43525). [Cassian](#c-768191d87ae4e521) uses the verse as a moral case.
+
+**Doeg and Judas.** [Augustine](#c-e1d0ba7a46456029) says "this Doeg, who had betrayed David's whereabouts, was like Judas," the enemy of both David the king and Ahimelech the priest. Taking Doeg as "movement" and Edomite as "earthly," he makes him the earthly people, destined to be moved, set against the heavenly kingdom of the kingly and priestly body. [Bede](#c-2fb861bc175e4e39), through the title of Psalm 51, sees the betrayal fulfilled in Judas and other false brothers in the apostles' time and in the Antichrist at the end, setting Doeg's report beside Judas telling the Jews that Jesus "is accustomed to frequenting the garden of the Mount of Olives with his disciples." Elsewhere [Bede](#c-c9c115d33eff0b34) reads Doeg as "agitated" and Edomite as "bloodthirsty," and makes him the false brother inside who betrays the meetings of Christ's followers in persecution, since "the false brothers, who are within, burden the Church more than open enemies who attack it from outside."
+
+**The antichrist.** [Cassiodorus](#c-661e2e813ee43525) says the combined names mean "earthquakes," "according to the authority of the fathers," and concludes that "Doeg the Edomite was the foe of David, just as antichrist will be the enemy of Christ."
+
+**An enemy of the soul.** [Gregory of Nyssa](#c-a51e4b4c45bf43b5) makes the herdsman of the sterile mules "the wicked angel who draws the human soul to evil through the various passions of sin." When he sees the soul in the house of the true priest and cannot strike it openly, he secretly informs the ruler of wickedness.
+
+**A true report.** [Cassian](#c-768191d87ae4e521) asks whether Doeg said "anything but the truth." Yet for that true report he was rooted out of the land of the living, while Rahab was planted there for her lie: what counts is not so much the act as the disposition of the doer.
+'''

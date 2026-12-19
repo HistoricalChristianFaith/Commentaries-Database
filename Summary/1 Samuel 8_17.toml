@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "b53abb8168b851a2"
+covering_hash = "a969c6e2eed63343"
+input_count = 8
+text = '''
+The closing words of the law of the king are read as a picture of tyranny ([Aquinas](#c-535aba4a827993a9)), as a warning meant to deter, as a pattern for the clergy, and allegorically, by [Gregory](#c-844c93c277099f64) in a bad and a good sense.
+
+**"Ye shall be his servants."** [Aquinas](#c-535aba4a827993a9) takes the phrase as showing that the passage describes tyranny, "since a tyrant rules his subjects as though they were his slaves". [Chrysostom](#c-11bf4bfd4b57d92e) sees the whole list as God's kindness: the prophet went through the service of the kingdom "with minuteness" to turn the people from their design, and when they would not be hindered, God spared them and trained their king to gentleness.
+
+**The bishop as king.** The [Didascalia](#c-ac68bdd290d7d448) quotes the law through this verse and argues that as the king took from the people the services he needed, the bishop takes presbyters, deacons and subdeacons from the people and is to be sustained by them. The [Apostolic Constitutions](#c-f7318082b43ec01d) draw the same lesson for first-fruits and tithes to bishop and clergy, holding that the bishop deserves more than the king, since "the priestly office is beyond the kingly".
+
+**The tithe of the flocks.** In one reading [Gregory](#c-844c93c277099f64) makes the flocks the spiritual virtues of the elect: a carnal pastor "takes tithes of the flock" when his example destroys some of them, leaving the perfect number ten incomplete. Paying tithes year by year, his subjects become his servants, sliding into the servitude of sin, for "By whom a person is overcome, of him he is made a servant." [Bede](#c-69ee16fc0741e9a7) also speaks of flocks of virtues "lacking the perfection of ten", but the taker is the enemy, and those who were wearied of living free under the Lord will "bewail yourselves made servants under the adversary".
+
+**In a good sense.** In another reading [Gregory](#c-f75eb20b11f6c7bb) makes the flocks "crowds of innocent thoughts", which must be tithed because thoughts that seem good often are not, so that through preachers we learn to be perfect in examining thought as well as in works. And [Gregory](#c-78f2241ec296dad6) takes "you shall be his servants" as subjection to good prelates: "We are therefore servants of our kings, when we are so subjected to the authority of our prelates that we presume to do nothing apart from their authority", citing Christ's words on binding and loosing and on unprofitable servants.
+'''

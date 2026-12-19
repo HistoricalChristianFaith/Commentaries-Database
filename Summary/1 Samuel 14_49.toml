@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "b585b641d8590520"
+covering_hash = "b585b641d8590520"
+input_count = 3
+text = '''
+[Jerome](#c-bb082d98207c3aa7) only glosses one name, Michal: "all water, or from all."
+
+[Gregory](#c-00abb14424e9160a) makes Saul's three sons the Church's teachers, three "because they defend the faith of the holy Trinity by preaching it," or for three virtues (mortification of the body, watchfulness of mind, simplicity of intention; or strength of action, charity, grace of preaching). Their names fit them: Jonathan "gift of the dove," Ishvi "plain" or "my desire," Malchishua "my king is salvation." The daughters are the active life (Merab, "from the multitude") and the contemplative (Michal, "from all," since no one reaches contemplation except from good works), or the reverse. In a digression, David receiving Michal but never the promised Merab shows that one who rules souls is not allowed to withdraw into contemplative rest. The two lives agree in loving eternal things but differ, "because one does more, the other sees more."
+
+[Bede](#c-81f2c547d84818ed) also takes the sons as "great leaders of the Catholic faith, which proclaims one God in three persons," with similar meanings for their names. The daughters are weaker members of the faithful, or the elder is the Synagogue, gathered "from the multitude" of Israel alone, and the younger the Church, called to faith "from all" nations.
+'''

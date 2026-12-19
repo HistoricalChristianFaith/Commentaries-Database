@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "f047f64c29c70e64"
+covering_hash = "f3232141cb932c64"
+input_count = 3
+text = '''
+[Gregory](#c-43a0c7289e25a404) offers two readings of the torn mantle. In the first, a teacher's garments are the subjects who cling to him. Saul seizing the edge is a proud, rejected man seeking office through a great man's intimates; its tearing is such a suggestion refused, as Christ rebuked Peter (Matt. 16:23). Only a part tears: a good man suggesting evil is repelled in that but "retained out of love." In the second, the garment is the teacher's conduct. The edge is the little of his holiness that is seen and praised, and it tears because "the just are not held by their own praises," like the youth John fleeing naked (Mark 14): "Samuel's cloak is therefore torn, because chosen teachers despise their own praises."
+
+[Bede](#c-c0c52a52ed14b79d) reads it of the Jews. As prophecy left them they grasped not "the full garment of prophetic reading" but only the fringe of the letter, which they tore from the spiritual sense, so the kingdom was torn from them and given to the Gentiles. Samuel turning away signifies that those who disdain the good they know come to be ignorant of it.
+
+[John Damascene](#c-b9f9ce03467e8700) turns it against an emperor meddling in the Church: "Saul tore Samuel's cloak, and what was the consequence? God tore the kingdom away from him and gave it to David the meek."
+'''

@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "47e5fd05683b1d5d"
+covering_hash = "d648751cfeb4eae6"
+input_count = 5
+text = '''
+Saul's oath against his son draws two kinds of comment: [Chrysostom](#c-4bd9cc15d06df05d) and [Gregory](#c-8ed99fee39b983d3) treat it as a warning against rash oaths, while [Jerome](#c-ec6ed375c6dcb88f), [Maximus of Turin](#c-234e26889d2f5cf8) and [Gregory](#c-c424ab9da02957c9) again, in the Morals, take it as proof of how gravely the broken fast weighed.
+
+**A rash oath.** [Chrysostom](#c-4bd9cc15d06df05d) counts it as Saul's third oath, "one with a very narrow limit as to time": by saying "this day" Saul left no room for delay to correct the sentence, because "the devil was hurrying, hurrying him on". Set against the people's contrary oath, it was like a cord pulled two ways that must break; it threatened rebellion, child-murder or parricide, and in the end Saul himself broke his second and third oaths. [Gregory](#c-8ed99fee39b983d3), in his Commentary on 1 Kings, notes that Saul swore and did not keep it, and draws two lessons: be cautious not to swear, and discerning enough to abandon an oath to do evil, since "it is more just that the oath be abandoned than that the crimes which are sworn be carried out." Herod, who kept his wicked oath, is his counter-example; yet such oaths are to be dreaded, because breaking them only chooses "the lesser evil".
+
+**The weight of the fast.** Others take the sentence as a measure of Jonathan's fault. [Jerome](#c-ec6ed375c6dcb88f) cites it to show how binding a proclaimed fast was: "his father's hand was raised against him." Where Chrysostom and Gregory fault the oath, [Maximus of Turin](#c-234e26889d2f5cf8) praises Saul: "See how religious was the behavior of Saul the king, who desired to pacify the offended Lord even by the slaying of his kin!" If the unwitting Jonathan was handed over to death, he asks, what does one deserve who knowingly breaks the fast proclaimed by Christ? In the Morals, [Gregory](#c-c424ab9da02957c9) gives Jonathan as an instance of gluttony that anticipates the appointed time: he "deserved in truth the sentence of death from the mouth of his father".
+'''

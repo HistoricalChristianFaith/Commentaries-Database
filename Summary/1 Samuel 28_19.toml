@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "eaad65749ec29820"
+covering_hash = "eaad65749ec29820"
+input_count = 7
+text = '''
+The commentaries divide over who foretold Saul's defeat and death, [Origen](#c-ab4f22f4ad042d37) holding that only Samuel could and [Hippolytus](#c-c8133321c98e895a) that a demon could guess it, and over what "with me" could mean.
+
+**Could a demon foretell it?**: [Origen](#c-ab4f22f4ad042d37) asks whether a demon can prophesy that the Lord will hand Israel over, or "know this — concerning a king anointed together with a prophet — that tomorrow Saul was about to depart from life", and [Origen](#c-b95a0e6d08ce8e19) will not grant a demon such power; the speaker was Samuel. [Hippolytus](#c-c8133321c98e895a) answers that the demon inferred the outcome from God's wrath, shown in Saul's deeds and in his consulting the sorceress, like an unskilled physician who sees a patient past cure, "though in error as to the day of his death". [Ambrosiaster](#c-962460e1478e8312) likewise thinks it no great thing for the devil to foresee a death close at hand, since signs appear in the dying.
+
+**Samuel prophesying after death**: [Augustine](#c-90a7bc9658ff3c20) takes it that "Samuel the prophet, although dead, predicted future events to King Saul"; he notes that some think a spirit feigned his likeness, but cites Ecclesiasticus's praise of Samuel for prophesying after death, and Moses appearing to the living in Matthew. Elsewhere [Augustine](#c-a79ca6418baf716d) grants that Samuel's ghost "foretold the truth", yet that does not make the rites that raised it less detestable.
+
+**"Thou and thy sons be with me"**: For [Ambrosiaster](#c-962460e1478e8312) these words betray Satan: a man of God at rest with Abraham could not tell a sinner worthy of Gehenna "Tomorrow you will be with me", though the words hold if Samuel's name is set aside, since Saul "was going to be with the Devil." [Bede](#c-2eb4cb8baceaf2c8) reads them, whoever spoke them, as "without a body, that is, in another life", since wicked Saul and good Jonathan could not share one place; or else the devil mixed falsehood with truth to persuade sinners that they may live blessedly after death with those who lived well.
+'''

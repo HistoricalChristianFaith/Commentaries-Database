@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "6fad6c5766bbb3e9"
+covering_hash = "6fad6c5766bbb3e9"
+input_count = 3
+text = '''
+[Theodoret](#c-2666ff04eab51e8c) cites Saul's question to show that "seer" means "nothing bodily": the Spirit, given to purer souls, makes them see hidden things, and so they are called seers.
+
+[Gregory](#c-bab3d237508147c0) and Bede both read the meeting figuratively. For Gregory the gate is humility, since divine knowledge is hidden from the proud and revealed to the humble; the chosen hearer and the humble preacher meet there. Saul sees Samuel without knowing him because "great men... are recognized with difficulty by the least," and asking for the seer's house is asking about the saints' inner life: "their home is their way of life," shown only to the devout, as the disciple asked Christ, "Master, where do you dwell?"
+
+[Bede](#c-734c29db90f4fa67) makes Saul Christ and Samuel John the Baptist. The gate is the boundary between the law and grace, where the Lord came to John. The house is the conscience, "in which thoughts always dwell"; Christ asks about it not in words but by giving his gifts, and John answers that he lives in humility: "He must increase, but I must decrease."
+'''

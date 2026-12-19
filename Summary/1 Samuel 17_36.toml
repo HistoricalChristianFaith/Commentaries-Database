@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "446e60c4250a4419"
+covering_hash = "acee7a50d6eda20e"
+input_count = 3
+text = '''
+The three commentaries read David's boast over the lion and the bear in different ways. [Chrysostom](#c-a99b21d1383a9a98) takes it at the level of the story: David told these things "not wishing to boast, but finding himself under necessity," to put courage into Saul, so that the king would look past "the meanness of what appeared" to the faith within and the help from above, "through which the young man was stronger than grown men, the unarmed than the armed, and the shepherd than the soldiers."
+
+[Caesarius](#c-189a0d74c50fc434) reads the beasts as figures. David killed both without weapons, and both typified the devil, whom Christ strangled "when he descended into hell to free all the saints from their jaws." Since the bear's strength is in his paw and the lion's in his mouth, "the same devil is prefigured in those two beasts."
+
+[Bede](#c-b397b190c157f5c3) applies the verse's second half, the Philistine becoming "as one of them": "this inventor and source of all evil will be as one of his henchmen, that is, he will be caught in his own snares." This is the one who once provoked angels and then men to curse the Creator, and who still curses the faithful through "Gentiles, Jews, and heretics."
+'''
