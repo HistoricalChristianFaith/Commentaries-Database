@@ -1324,6 +1324,18 @@ def cmd_publish(a):
         tomllib.loads(p.read_text(encoding='utf-8'))
         changed.append(str(p.relative_to(ROOT)))
         done_units.add(u)
+    # A current summary whose verses gained or lost only blocks it doesn't count (e.g. a block
+    # refiled away) keeps its text; refresh its covering_hash so `stale` stops flagging it.
+    for u, info in plan['units'].items():
+        p = summary_path(a.book, u)
+        if info['state'] == 'current' and p.is_file():
+            t = p.read_text(encoding='utf-8')
+            new = re.sub(r'^covering_hash = "[0-9a-f]*"$', f'covering_hash = "{info["covering_hash"]}"', t,
+                         count=1, flags=re.M)
+            if new != t:
+                p.write_text(new, encoding='utf-8')
+                tomllib.loads(new)
+                changed.append(str(p.relative_to(ROOT)))
     # Delete Summary files no longer wanted: verses no longer eligible, or now covered by a unit
     # that is current or was just published (a range replacing single-verse files, or vice versa).
     unit_of = {v: u for u, x in plan['units'].items() for v in x['verses']}
