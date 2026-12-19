@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "0c02f4e4f09cd6be"
+covering_hash = "0c02f4e4f09cd6be"
+input_count = 10
+text = '''
+The comments ask why the apostles chose by lot, whether a lot can carry God's choice, and what Matthias's enrolment meant; [Bede](#c-8323ac81fcf58792) adds a caution about imitating it.
+
+**Why a lot**: [Chrysostom](#c-38ec0260edd12e24) gives the reason in passing, "(for the spirit was not yet sent)", and elsewhere [Chrysostom](#c-67229a3d2d41ec81) adds that "they did not yet consider themselves to be worthy to be informed by some sign." [Oecumenius](#c-94386e5640808859) puts it similarly: "Since they are not yet perfected, they learn who is worthy by lot and not by miracle." [Theophylact](#c-38b6a401653d25b6) gives both reasons. [Procopius](#c-77e53c408383c2e0) says the lot was used "to avoid contention and to assure greater certitude and clarity." [Bede](#c-8323ac81fcf58792) reads it typologically: Matthias was chosen by lot so as not to depart from the old law, where the high priest was sought by lot, a figure kept until the true Priest came; so Matthias, ordained before Pentecost, was chosen by lot, but the seven deacons afterward were not.
+
+**God's choice in the lot**: [Chrysostom](#c-67229a3d2d41ec81) argues from Jonah's shipmates that if a lot availed without prayer or men of worth, "much more did it here"; [Oecumenius](#c-94386e5640808859) and [Theophylact](#c-38b6a401653d25b6) make the same argument from Jonah. For [Procopius](#c-77e53c408383c2e0) "the lot does not happen by chance but by the power of God", and [Theophylact](#c-38b6a401653d25b6) says the election is called a lot to show God's choosing, as with the Levites. [Pseudo-Dionysius](#c-7fd8c73ad228f865), against others' view, takes the "lot" to be "a certain supremely Divine gift" designating the one divinely elected, since a hierarch must not act of his own motion. [Bede](#c-8323ac81fcf58792) cautions that this is no general rule, citing Jerome that "the privileges of individuals... can by no means make a common law"; anyone who must consult God by lot should gather the brethren and pray, as the apostles did.
+
+**"Numbered with the eleven"**: For [Chrysostom](#c-67229a3d2d41ec81) Matthias "fill up the company, complete the order", and the other candidate was not annoyed, or the writers would have said so. [Tertullian](#c-e7200a93fbd909b4) says Matthias was chosen "on the authority of a prophecy, which occurs in a psalm of David", and [Cassiodorus](#c-3a371a56757df9e0) simply records him as the twelfth apostle. [Clement](#c-26267dc09d8956cb) draws a lesson: the apostles were not chosen for a special nature, since Judas too was chosen, and Matthias, "on showing himself worthy of becoming an apostle, is substituted for Judas"; so those who now live perfectly by the Gospel "may be enrolled in the chosen body of the apostles."
+'''

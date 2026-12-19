@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "c5d92f8063dd3855"
+covering_hash = "c5d92f8063dd3855"
+input_count = 12
+text = '''
+[Augustine](#c-b048a0f9a2148d67) says Peter rightly "referred not to David but to Christ" the words about flesh not seeing corruption. [Origen](#c-5c7216bd3fe02f42) draws the contrast: David, having served God's will in his generation, "saw corruption", but the one God raised did not, nor was his soul abandoned to Hades. [Cassiodorus](#c-7cff356886b24c6b) says David prophesied that Christ's flesh "would never be subject to corruption".
+
+**"Of the resurrection of Christ"** [Chrysostom](#c-85bfacc57fdc3d2b) remarks of the flesh not seeing corruption: "This seems to be less than resurrection, but it is the same thing." With the resurrection, he adds, Peter declares the kingdom too, and shows the prophet was "under constraint", since the prophecy concerned Christ. [Oecumenius](#c-07e08a67ae305dc2) likewise says the phrase "nonetheless indicates the work of the resurrection." In another passage [Chrysostom](#c-058bad1ef9cd14c2) finds that this resurrection "was not like that of other men", for "though death laid hold on Him, yet it did not its own work then". Looking back over the speech so far, Chrysostom adds that Peter has spoken of their sin "covertly and darkly" and said nothing of punishment, but has stated openly that they slew him.
+
+**"His soul was not left in hell"** [Origen](#c-765a189cb535a836) says Christ went down to Hades "because of the dispensation", since "all places needed the sojourn of Christ Jesus", even the region under the earth, "that he might fill all things." [Bede](#c-ece381a324dffc89) says Christ descended according to the soul "to aid those who needed it", but was not left there, "for He quickly returned to claim His resurrected body." In a textual note [Bede](#c-43a7d04cae58c540) prefers the Greek reading "his soul" and cites Fulgentius for the added "Nor did his flesh see corruption", so that the verse, like the psalm, covers both.
+
+**Soul and body** [Gregory of Nyssa](#c-eaeba2b390a7e4b4) reads Peter's exposition as showing the unchanging Godhead "severing the soul for a season from the body, yet without being Itself separated from either", then joining them again as "a beginning and an example" of resurrection for all human nature. [Theodoret](#c-9a0428298c17b6d8) concludes that Christ "had not flesh only but also a soul." In his dialogue [Theodoret](#c-5ab2682e63c44abf) has Eranistes object that a soul which never died cannot rise; Orthodoxos answers that a body rises only when rejoined to its soul, that the Lord's body "remained unimpaired, and on the third day recovered its own soul", and so it was "not the Godhead which underwent death, but the body by severance from the soul".
+'''

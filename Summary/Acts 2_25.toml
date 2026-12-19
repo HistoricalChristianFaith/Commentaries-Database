@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "d6e63414ef18e3f1"
+covering_hash = "b4efd8302b16798a"
+input_count = 10
+text = '''
+These commentaries read the psalm Peter cites as spoken in Christ's own person. [Chrysostom](#c-6ebafdb55cbde895) says "concerning him" is put "that you may not refer that saying to the Prophet"; [Oecumenius](#c-c3e168234970a7ff) has David speaking "not concerning himself, but concerning him, that is, Christ," and [Theophylact](#c-87b5bae3b8d7f0f0) makes the same point. [Origen](#c-765a189cb535a836) takes Acts as showing that the psalm's words "were spoken from the person of the Savior"; in a second homily [Origen](#c-5c7216bd3fe02f42) adds that Peter spoke with the eleven, so all twelve apostles (Matthias in Judas's place) testify "by the one Spirit and with one voice", more than the two or three witnesses the Law requires.
+
+**Why Peter brings in David.** [Chrysostom](#c-8b9bf514b6be4a6c) calls David "an authority which sets aside all human reasoning", and notes that Peter starts the quotation "with the matters of lowlier import". [Oecumenius](#c-c3e168234970a7ff) likewise sees him starting "from the humbler sayings", and [Theophylact](#c-87b5bae3b8d7f0f0) says "he begins from the side of humility". [Cassiodorus](#c-84c0e4f2d45f6115), outlining the speech, simply notes that the resurrection "is also supported by an example from Psalm 15."
+
+**"The Lord always before my face."** [Cassiodorus](#c-53e002d4cd2e21c7) finds here "the unique remedy by which to avoid sins": whoever keeps the Lord in view with the mind's eye does not turn to sin. [Bede](#c-663cf3be73e2466f), in his Retractions, follows him closely: what the Mediator did gives "us who are pure men advice on how to avoid sins." In his Commentary [Bede](#c-726f4f8972ad6a96) has Christ say that, coming among transient things, "I did not take my eye off Him who always remains", and that he owes his sinlessness to his divinity, not his humanity.
+
+**"On my right hand."** For [Cassiodorus](#c-53e002d4cd2e21c7) and [Bede](#c-663cf3be73e2466f), if the Lord does not hold the right hand the devil seizes it, as Psalm 109 says of Judas. [Theophylact](#c-87b5bae3b8d7f0f0) asks why the Father is called Jesus' Lord ("because Jesus took on the form of a servant"), and reads the Father at the Son's right hand here, and the Son at the Father's elsewhere, as signs of their equality.
+'''

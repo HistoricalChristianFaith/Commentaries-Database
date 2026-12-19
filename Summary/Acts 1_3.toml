@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "99087974ba09fa64"
+covering_hash = "dca46088ca716f00"
+input_count = 30
+text = '''
+These commentaries read the verse chiefly as Christ's proof of his real risen body, given, says [Augustine](#c-cf3715b67e39f5f2), "to strengthen their faith". They ask why the appearances lasted forty days, came and went, and reached only the apostles, and what forty signifies.
+
+**"Shewed himself alive"** [Chrysostom](#c-0de3938d7c1baca9), followed by [Theophylact](#c-dfa81a7cbc421800), notes that Luke returns to the Resurrection lest anyone think Christ was "taken up by others"; [Oecumenius](#c-b52c0c87c994f539) likewise stresses that this was by his own power, not another's. The proofs are touch and chiefly eating: "What proof [of his real humanity] could the Risen One give so surely as the fact of eating?" asks [Arator](#c-11374e2696a467a4). [Augustine](#c-d7d7b1d2888cf8b4) adds that he ate "no longer from any need, but entirely by His power", so too Theophylact. [Jerome](#c-442f4bd6b427eed8) uses this against one who called what ate a phantom: "no one proves what is true by means of what is false." For [Leo](#c-71a72616ce8932ef) the forty days showed his two natures "inseparable". [Aquinas](#c-67ea1daf0329c8ce) explains "proofs" as τεκμήριον, evident signs rather than arguments.
+
+**"Forty days"** Chrysostom, Theophylact and [Oecumenius](#c-4f5819276e77d4e6) read "during forty days" as intermittent appearances showing him more exalted than before; [Aquinas](#c-4bfd3fc60e198b4f) says constant presence would suggest he "rose unto the same life as before". The length served faith: a quick withdrawal would make the miracle "considered a mockery" ([Augustine](#c-a66f5d75c3b1f8fd)); the interval before the Ascension established the resurrection ([Bonaventure](#c-eafb958e6d47a33f)); for [Leo](#c-4f65aca4bb849570) the apostles' slowness served us: "Others doubted, that we might not doubt." Only the apostles saw him, since to the many he would have seemed a phantom; their miracles prove it to later ages (Chrysostom, excerpted in [Oecumenius](#c-14d49494649341fa)'s catena; Theophylact). [Origen](#c-8d6b4322e1cbd2cc), answering Celsus, finds "great and wonderful mysteries" in this.
+
+**The number forty** [Augustine](#c-5756e0edfe31a3ff) takes forty (four times ten: seasons, quarters of the world) as this laborious earthly life, the days signifying that, though hidden, he would be with them "to the end of the world"; so also [Bede](#c-95a8c23747c1646b). Elsewhere Augustine sets the risen Christ's eating against the fast before death ([Augustine](#c-3518547cb43bb18a)), or makes the days show faith in the Incarnation needed throughout this life ([Augustine](#c-e507849d413082b4)), or the need in this life to celebrate the memory of the Lord's Body in the Church till he come ([Augustine](#c-3e241a0f3cabde13)). [Aquinas](#c-498c9d56d6664ac6), citing the gloss, pairs forty days with forty hours dead.
+
+**"Speaking of the kingdom of God"** For [Chrysostom](#c-4d9527a2e9fd9af9) these discourses about the future restored troubled disciples; [Bonaventure](#c-10e02f1a6dde635b) makes their content that Christ had to suffer before entering his glory.
+'''

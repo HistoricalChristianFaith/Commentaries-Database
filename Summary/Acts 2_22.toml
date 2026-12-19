@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "37a08effe3bbad6f"
+covering_hash = "17c50513e9a57f3c"
+input_count = 9
+text = '''
+These commentaries read Peter's opening words both as a careful way into a hostile audience and as testimony to Christ's humanity, which [Tertullian](#c-a3db9e9d0dd4d1f6), [Athanasius](#c-4ec659cdf94bf863) and [Theophylact](#c-ab0804b5850d09bb) defend against heretical readings.
+
+**"Hear these words."** [Chrysostom](#c-dbf6c6a8a1f17c55), followed by [Oecumenius](#c-0bb4e645f7595c08) and [Theophylact](#c-ab0804b5850d09bb), says "Men of Israel" is not flattery but a softening after hard rebuke, recalling their ancestors before the offensive name of Jesus is spoken. Peter asks them only to hear: in Oecumenius's words, "he did not say "Be persuaded," but "listen.""
+
+**Beginning from lowly things.** Chrysostom notes how Peter "forbears to speak of the high matters, and begins with the very low": "of Nazareth" names a despised place, and the signs are ones "which God wrought by Him," not yet ones Jesus himself wrought. They were done openly, with the hearers as witnesses, "not in a corner" ([Theophylact](#c-ab0804b5850d09bb)); in another passage [Chrysostom](#c-2e1515341a057c4f) sums it up: "Setting out from facts notorious to those whom he was addressing, he then comes to things hidden." [Bede](#c-fe3ab22c595de4e4) sees the same teacher's order: Peter "does not first call Him the Son of God by his own authority, but a man approved," whose singular resurrection on the third day would then testify to his divinity. [Athanasius](#c-4ec659cdf94bf863) explains why: the Jews expected the Christ as a mere man, so the apostles began with "the human characteristics of the Saviour" to lead them on to faith in his Godhead.
+
+**"A man approved of God."** For [Tertullian](#c-a3db9e9d0dd4d1f6) the phrase proves "that Christ had human flesh derived from man, and not spiritual." [Athanasius](#c-4ec659cdf94bf863) denies that it makes the apostles Arians, and in another discourse ([Athanasius](#c-f76e1cdc931a87f7)) reads "manifested" here as explaining the "made" at the end of the sermon: by the signs Jesus "was manifested to be not merely man, but God in a body." [Theophylact](#c-ab0804b5850d09bb) refers such names of humanity to the flesh, notes that the Samosatian heresy arose from misreading them, and links the "powers and wonders and signs" with Paul's "declared to be the Son of God with power."
+
+**The key.** [Tertullian](#c-0fe2edbc092b351a), in another work, takes this sermon as the key Peter "essayed": Peter was "the first to unbar, in Christ's baptism, the entrance to the heavenly kingdom."
+'''

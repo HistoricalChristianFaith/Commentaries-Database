@@ -196,6 +196,10 @@ Add a line to `work/RUNS.md` (gitignored) with the chapter, the commits, the tok
 cost, and anything learned. Change this file only for rules the user approved.
 
 ## Gotchas
+- `git commit --pathspec-from-file` (or `git commit <paths>`) commits the WORKING copy of each
+  listed path: a staged removal (`git rm --cached`) of a file that still exists on disk is undone
+  if the file is in the list. Commit index-only changes with a plain `git commit`, after reading
+  `git diff --cached --stat`.
 - Never re-serialize TOML: `vs.py apply` cuts and appends text. Never hand-edit a Summary file.
 - `snapshot` warns about filenames that aren't KJV verses: report them, don't guess.
 - A chapter with a very large verse (John 1:1 has 230 blocks, 640k chars) works the same way:

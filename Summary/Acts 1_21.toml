@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "df5f3ee35ad92d5b"
+covering_hash = "fa757c459cfccca0"
+input_count = 5
+text = '''
+These commentaries ask why Peter frames the choice of Judas's successor this way. [Chrysostom](#c-4408e2342a6600af), followed by [Oecumenius](#c-00327a5fb84cd737) and [Theophylact](#c-32a5601c459401fa), observes that he sets the test as length of company rather than merit: "To have said, the worthy must present themselves, would have been to insult the others; but now he refers the matter to length of time." Theophylact sums it up: "the matter was decided by time."
+
+Peter also makes the choice the whole body's business. [Chrysostom](#c-1f2d582fbd270a69) says this keeps it from becoming "an object of strife," makes the elected "objects of reverence," and keeps Peter "clear of all invidiousness"; [Oecumenius](#c-00327a5fb84cd737) and [Theophylact](#c-32a5601c459401fa) give the same reasons. [Chrysostom](#c-4408e2342a6600af) adds that Peter did not elect alone lest he "seem to bestow it of favor," and because he "was not yet endowed with the spirit."
+
+On "companied with us," [Chrysostom](#c-cf7300d0de417ff3) stresses Peter's care for eyewitnesses, even though the Spirit would shortly come: "He shows that they had dwelt with Christ, not simply been present as disciples."
+'''

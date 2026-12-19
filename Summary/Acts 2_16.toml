@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "6d55a2e50bf3d501"
+covering_hash = "685805f29237ac20"
+input_count = 7
+text = '''
+[Chrysostom](#c-9a5924d28c6db5a5) and those who follow him ask why Peter answers the mockers with Joel rather than with Christ; [Jerome](#c-a2c4b5883e78ae98) asks what it means that Joel's prophecy is declared fulfilled.
+
+**Joel, not yet Christ**: [Chrysostom](#c-038bd2fd1f8db81b) notes "the freedom which fills his speech": Peter "added nothing," but simply said, "This is that which was spoken by the prophet." [Chrysostom](#c-9a5924d28c6db5a5) also sees "considerate forbearance" here: "Nowhere as yet the name of Christ, nor His promise: but the promise is that of the Father." To speak at once of Christ promising the gift after His crucifixion would have proved His divinity if believed, but if not believed "would have caused them to be stoned." [Oecumenius](#c-c89d08498679ffef) follows this: naming Christ "would have overturned everything and exposed it to scorn," so Peter first introduces the Father and "removes the envy." [Theophylact](#c-bd9c72a41a98a739) also follows Chrysostom, and draws a rule: "when any doubtful question arises, do not resort to reasoning," for "Reasoning is destroyed; Scripture is not destroyed." [Cassiodorus](#c-84c0e4f2d45f6115) gives the citation's purpose more simply: to show that the disciples' knowledge was to be ascribed not to intoxication "but truly to divine mercy."
+
+**"This is that"**: [Jerome](#c-a2c4b5883e78ae98), answering a Montanist, asks, since Peter "has expressly said that the prophecy and promise of the Lord were then and there fulfilled," "how can we claim another fulfilment for ourselves?" he does not reject prophecy, only prophets whose utterances do not "accord with the Scriptures old and new." In his commentary on Joel, [Jerome](#c-3f017654343337f5) asks how the whole book, threat, call to repentance and promise, can cohere with Peter's claim. He reports two explanations: one, that what was promised for the last time "has now been fulfilled in part," as first fruits; the other, that the apostles confirmed what was useful to their hearers "by testimonies of another time," not deceiving them "as the impious Porphyry slanders." Jews and Christians, he says, both expect the promise to be fulfilled in Christ, "differing only in this, that they contend it is future, we prove it already done."
+'''

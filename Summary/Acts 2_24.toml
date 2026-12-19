@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "f791fd23f5451640"
+covering_hash = "490ab20415f90657"
+input_count = 19
+text = '''
+These commentaries, from the [Odes of Solomon](#c-b78b4dbb0f468c09) to [Aquinas](#c-31713697cdb7adba), ask who raised Christ, what "the pains of death" were and whose were loosed, and why death could not hold him.
+
+**"Whom God hath raised up."** [Chrysostom](#c-94d881faa4c2b55c) notes that Peter puts the resurrection in the middle, after the miracles and the slaying had been granted. [Theophylact](#c-206801c3e93f4671) says the Father is named because of the hearers' weakness, but the Father acts through his power, Christ: "He raised Himself." [Aquinas](#c-4c09491ba2940f26) likewise: raised "by the Divine power of the Father, and by His own power." [Cassiodorus](#c-84c0e4f2d45f6115) paraphrases: God raised him, "loosing the laws of hell."
+
+**"The pains of death."** [Chrysostom](#c-94d881faa4c2b55c) reads them as travail: death "in holding Him had pangs as in travail," and like a woman in labour "makes haste to cast it off" ([Chrysostom](#c-38231a61dad95c06)). [Oecumenius](#c-c3e168234970a7ff) follows; [Theophylact](#c-206801c3e93f4671) develops it into a birth from the womb of death, so that Christ is "firstborn from the dead." The [Odes of Solomon](#c-b78b4dbb0f468c09) has Death release Christ because "it was not able to endure my face," and [Ambrose](#c-9de14416e6c98ca5)'s Easter hymn sings "Hell's pains are loosed, and tears are fled." [Cosmas](#c-bb9ecd12ac382b0f) counts the phrase among Peter's names for the future state. [Hippolytus](#c-e4b2fa0467fa0f20) reports the Sethians applying "loosed the pangs" to the Word's entry into the virgin's womb.
+
+**Whose pains?** [Augustine](#c-1ec14f6bc4dc8d2b) asks how Christ loosed pains that never bound him: as hunters' snares "may be loosed to prevent their holding," or by loosing pains that held others he chose to deliver. Who these were "it is presumptuous for us to define," and the verse does not prove the view, in Evodius's question, that he emptied hell; still he is "with good ground believed to have loosed and delivered whom He would" ([Augustine](#c-133b1ef3a524dfde)). [Origen](#c-3b7ae80f94204174) says Christ descended to release the saints held by "the condition of dying." [Bede](#c-05e0cb8aca4bc8e4) reads the Greek so too, of the saints in Abraham's bosom. [Aquinas](#c-31713697cdb7adba) distinguishes pain for actual sin from the sorrow of deferred glory and, in another article ([Aquinas](#c-a928e74d64a17d61)), infers that Christ stayed in hell until the Resurrection.
+
+**"Not possible that he should be holden."** For [Athanasius](#c-9527db100829a045), because, "being God, He became man," death could not hold him; for [Cyril](#c-37ac76bf39e176cb), he is "Life by nature." [Chrysostom](#c-94d881faa4c2b55c), [Oecumenius](#c-c3e168234970a7ff) and [Theophylact](#c-206801c3e93f4671) take it to mean he rose to die no more. [Aquinas](#c-3e0fa888d5f64765) adds that he stayed in death "not as one held fast, but of His own will."
+'''

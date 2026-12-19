@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "94e0002fd7de6d9a"
+covering_hash = "94e0002fd7de6d9a"
+input_count = 14
+text = '''
+These commentaries take up Peter's tone in answering the charge ([Chrysostom](#c-1f9ee387c4d50f7c)), the sense in which the apostles were or were not drunk ([Cyril of Jerusalem](#c-863e4489b23d3701)), and above all the meaning of "the third hour," which [Tertullian](#c-eddd0942b788718b), [Basil](#c-1606202e6c7d38d4) and others connect with the hours of prayer.
+
+**"As ye suppose"**: [Chrysostom](#c-1f9ee387c4d50f7c) notes "the mildness of his defence": Peter says "as ye suppose," not "as ye mock," "taxing them with ignorance rather than with malice." He adds that Peter did not press the third-hour argument "to the letter," since the charge was only mockery: "on unessential points one must not spend many words." [Oecumenius](#c-d55e715484b2b78e) makes the same point about "as you suppose," saying Peter was "warning them toward repentance and regret," and [Oecumenius](#c-95b64a9804d596df) says elsewhere that the mockers "did not truly think that of them." [Theophylact](#c-5b5b958d6efea352) follows Chrysostom on both points, Peter "preparing for them a path to conversion."
+
+**"Not drunken"**: [Cyril of Jerusalem](#c-863e4489b23d3701) has Peter grant a different drunkenness: "They are drunken, with a sober drunkenness, deadly to sin and life-giving to the heart," from the wine of the spiritual vine. [Cassiodorus](#c-84c0e4f2d45f6115) says simply that they were "filled with the honor of the Holy Ghost."
+
+**Why the third hour**: [Chrysostom](#c-f011cc581224993c), followed by [Oecumenius](#c-95b64a9804d596df), says the fire appeared in broad day, "when all are in the market-place." For [Cyril](#c-863e4489b23d3701), Christ, "crucified at the third hour," as Mark relates, "now at the third hour sent down His grace." [Arator](#c-ae9c7a1b30bdff9e) reads the number as the Trinity, "a single Substance distinguished by three Persons," and [Bede](#c-9d6e6276e4efdde5) likewise says the Spirit, "about to proclaim the glory of the indivisible Trinity, came down fittingly at the third hour."
+
+**An hour of prayer**: [Tertullian](#c-eddd0942b788718b) argues that while we must "pray always," the third, sixth and ninth hours have "special solemnity," and [Tertullian](#c-6140f22f94a4d8cb) in another work lists the Spirit's "first infusion" among those hours. [Jerome](#c-732e086cfc0d445a), commenting on Daniel's praying three times a day, and [Cassian](#c-818d7df19b086041) give the same proof for the Church's hours. [Basil](#c-1606202e6c7d38d4) has the brotherhood gather at the third hour, "remembering the gift of the Spirit given to the apostles," to ask to become "worthy to receive sanctification." [Bede](#c-9d6e6276e4efdde5) adds that the disciples received the Spirit at an hour of prayer, since grace is not easily received "unless the mind is elevated from carnal intentions"; unlike Cyril, he places the Lord's "ascending the cross" at the sixth hour.
+'''

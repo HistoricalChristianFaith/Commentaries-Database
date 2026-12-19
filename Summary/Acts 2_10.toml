@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "0629ee0b726caf33"
+covering_hash = "4cf930cf1c6b8c91"
+input_count = 7
+text = '''
+The commentators read this stretch of the roll-call of nations as a sign of the gospel's reach and of how broad the body of witnesses was. [Tertullian](#c-19e8a3b3906bb463), arguing against the Jews, takes the peoples listed, among them "inhabiters of the region of Africa which is beyond Cyrene, Romans and sojourners", as nations that have already believed in the Christ who has come, and carries the list on to Moors, Spaniards, Gauls and Britons, "inaccessible to the Romans, but subjugated to Christ."
+
+**The order of the list.** [Chrysostom](#c-5fdee349a9ca7dbb) notes how the names "run from east to west." Elsewhere in the same homily [Chrysostom](#c-f8736dff1ec147f9) sees nations hostile to the Jews, Egyptians among them, named to show that the apostles "would conquer them all"; many Jews lived in those lands as captives, or else the Law had spread among the Gentiles there. [Bede](#c-f2699abcdf40127a) observes that these provinces "all speak Greek", yet are listed separately because each had its own manner of speech, and the Spirit made each one recognizable in the apostles' speech.
+
+**"Strangers of Rome, Jews and proselytes."** [Bede](#c-a373c14f418581d6) defines proselytes as those who, "originating from the Gentiles, preferred to choose circumcision and Judaism", as Achior did in the book of Judith, so the crowd held both Jews by birth and converts. In his Retractions [Bede](#c-84f12a6394353b63) renders the phrase "Roman wanderers", "that is, Jews who were living in Rome as foreigners." For [Chrysostom](#c-f8736dff1ec147f9), followed by [Theophylact](#c-3625c306fbd4a5b9), this mix means "the testimony comes from all quarters: from citizens, from foreigners, from proselytes."
+'''

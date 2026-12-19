@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "7be43c0e20afe2d1"
+covering_hash = "db6a4666f6f217a8"
+input_count = 11
+text = '''
+The commentaries explain why the crowd was "confounded," whether from a guilty conscience ([Chrysostom](#c-b894e177a9972dfb)) or as the reversal of Babel ([Cyril of Jerusalem](#c-e8dbc84ad4162516)), and ask how each man heard "his own language," a question [Gregory of Nazianzus](#c-76e511e8338cda5d) poses and [Bede](#c-0d25cd4cec50a122) takes up from him.
+
+**"The multitude came together"**: Since the event took place in a house, [Chrysostom](#c-e2d90c8f3a25f111) says, the people "came together from without," and [Theophylact](#c-3625c306fbd4a5b9) says the same. [Cassiodorus](#c-6e30929d88189eb7) simply has men of various peoples gathered in Jerusalem coming to wonder at them.
+
+**"Were confounded"**: [Chrysostom](#c-b894e177a9972dfb) praises the crowd's piety in being perplexed rather than judging hastily like the mockers. They were alarmed, he says, because they thought a reckoning was coming for the outrage against Christ: "Conscience also agitated their souls, the very blood being yet upon their hands." [Oecumenius](#c-712e6bb557267dc1) and [Theophylact](#c-3625c306fbd4a5b9) follow him on the troubled conscience. [Cyril of Jerusalem](#c-e8dbc84ad4162516) reads the confusion as Babel reversed: "a second confusion, in the room of that first evil one at Babylon," where minds were now "restored and united." [Gregory of Nazianzus](#c-76e511e8338cda5d) also sets it beside the Tower: the old confusion broke up an evil unity, while this one, "poured from One Spirit upon many men, ... brings them again into harmony."
+
+**"Every man heard them speak in his own language"**: [Gregory](#c-76e511e8338cda5d) raises a question of punctuation: either one sound was uttered and many heard, or the apostles spoke languages foreign to themselves. He prefers the second, because otherwise "the miracle would be rather of the hearers than of the speakers," and it was the speakers who were accused of drunkenness. [Bede](#c-da94da87911394a1) poses the same choice but leans toward a single apostolic speech understood by each hearer in his own tongue, calling a miracle of the listeners perhaps "more wonderful." Criticized for this, [Bede](#c-0d25cd4cec50a122) answers that he took both readings from Gregory of Nazianzus. He notes that Luke does not show Peter repeating his sermon in each language, and concludes that "both things could have happened." [Theophylact](#c-3625c306fbd4a5b9) adds that the apostles did not know that a given expression was Parthian but "learned this from the listeners," and this strengthened them.
+
+**All tongues**: For [Augustine](#c-bd73ecdb47f1de20), the sounding of all tongues "betokened that all tongues should believe," against the Donatists, who confine Christ to Latin and Punic. [Archelaus](#c-0faee44ec3206bc7), against Manes, who knows only Chaldean, cites the verse as proof that the Holy Spirit "knows all kinds of tongues."
+'''
