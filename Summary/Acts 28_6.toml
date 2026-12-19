@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "fd873685d62ac6b1"
+covering_hash = "fd873685d62ac6b1"
+input_count = 7
+text = '''
+Two things in the verse draw comment: the long wait before the islanders gave their verdict, which [Chrysostom](#c-3b5ca36c2c00546b) and [Theophylact](#c-9376962eef09c7c1) take as proof the miracle was genuine, and the verdict itself, that Paul was a god, which [Ammonius](#c-23c80704e3afd4ba) explains from pagan custom.
+
+**"After they had looked a great while"**: [Chrysostom](#c-3b5ca36c2c00546b) observes that "the miracle did not take place suddenly": the men judged by the length of time, "so plainly was there no deceit, no haste here." [Theophylact](#c-9376962eef09c7c1), who first notes that "They thought that Paul's body would be torn apart," follows him: because the people waited, "this occurrence was not a deception or mere trickery." [Cassiodorus](#c-b3269583d23f326b) simply records that, seeing him safe, "they believed he was a god, as venom had done him no harm." [Eusebius](#c-1ada0efcabafb583), in his commentary on Isaiah, counts Paul among those the prophet foretold and calls the episode "a miracle of great astonishment to the inhabitants."
+
+**"Said that he was a god"**: [Ammonius](#c-23c80704e3afd4ba) explains the verdict from pagan custom: the barbarians "considered him to be a god, as they used to consider anyone that performed miracles to be a god," just as they named their ancient gods either for superior strength, like Hercules, or for magical arts that amazed spectators, like Simon in Samaria. He prefaces this with the psalm's "You are gods; nevertheless, you shall die." [Oecumenius](#c-87bbc847ad2e880f) gives the same explanation, marked as Ammonius's, and [Theophylact](#c-9376962eef09c7c1) repeats it, with Heracles and Simon as the examples. [Chrysostom](#c-1451f5502d0033f4) instead passes judgment on the islanders: having expected Paul to fall down dead, they swung to calling him a god, "another excess on the part of these men," as earlier at Lystra (Acts 14:11).
+'''

@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on these verses (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "7047f03b5566e88f"
+covering_hash = "f23edc9189d14c08"
+input_count = 5
+text = '''
+[Chrysostom](#c-70bcc804e2befc93) and [Oecumenius](#c-65b374c0353eb016) read the soldiers' plan to kill the prisoners (27:42) and the centurion's restraint (27:43) as further signs of Paul's standing; [Theophylact](#c-bca809443b5393d1) draws a lesson about free will.
+
+**The soldiers' plan.** [Chrysostom](#c-70bcc804e2befc93) sees the devil behind it: "Again the devil tries to hinder the prophecy." In another comment he calls the soldiers "confessedly wicked," since they would have chosen even to slay the prisoners ([Chrysostom](#c-1d62600f4f586ab3)). [Oecumenius](#c-65b374c0353eb016) likewise ties the plan to the prophecy about Paul.
+
+**"Willing to save Paul."** Chrysostom says the centurion stopped them "that he might save Paul, so much was the centurion attached to him" ([Chrysostom](#c-70bcc804e2befc93)), and sees here another sense in which the prisoners were "given to Paul," "since for his sake the centurion suffered them not to be slain" ([Chrysostom](#c-1d62600f4f586ab3)). [Oecumenius](#c-65b374c0353eb016) draws the same conclusion: "from this it is shown that Paul had been favored." [Cassiodorus](#c-c995c3a0756a59fa) records only the outcome: "the decision was that everyone should swim out."
+
+**Free will, not fate.** [Theophylact](#c-bca809443b5393d1) uses the episode against fate. The soldiers "kill someone voluntarily, and fate cannot prevent the commission of murder"; they decided on murder of their own will, and, "having obeyed the centurion," they likewise voluntarily abandoned it. They could have disobeyed, being many and strong, but "the will and free desire do what they want and do not do what they do not want."
+'''

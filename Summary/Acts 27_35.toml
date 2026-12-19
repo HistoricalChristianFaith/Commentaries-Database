@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "b109861a33c57108"
+covering_hash = "b109861a33c57108"
+input_count = 7
+text = '''
+These comments ask why Paul gave thanks and ate in front of everyone: to persuade by deed ([Chrysostom](#c-3ad5afd6a2438f75)), to strengthen the men ([Chrysostom](#c-951b58e3fc29b0c8)), to teach piety ([Ammonius](#c-89cbf26bb57bde35)), and, for [Tertullian](#c-b6cabba71bc0f6c2), as a case of fitting prayer before others.
+
+**Eating first.** [Chrysostom](#c-3ad5afd6a2438f75) says Paul "takes some first, to persuade them not by word, but also by act, that the storm did them no harm, but rather was a benefit to their souls." [Oecumenius](#c-8f5992c71558991a) follows him: Paul "himself partakes first, persuading not by words but by deed." [Cassiodorus](#c-c995c3a0756a59fa) likewise says he ate "to encourage others by his own example." [Theophylact](#c-ef9d21cef9313748) gives a plainer reason: Paul ate "so that he would not die of hunger."
+
+**"He gave thanks to God."** In another comment [Chrysostom](#c-951b58e3fc29b0c8) says that "his giving thanks after all that had happened strengthened them," since it showed an assured mind that they would be saved. Theophylact says Paul gave thanks "for what had happened." [Ammonius](#c-89cbf26bb57bde35) reads it as teaching: since the men were broken in spirit and the time was not ripe to announce Christ to them, Paul "teaches them some piety, namely, not to break bread before giving thanks to the one God, and then to eat."
+
+**A pattern for Christians.** Ammonius adds that Paul teaches us the same, and gives a form of thanksgiving: "We give thanks to you, God, because you deigned to allow us to live until now." [Theophylact](#c-ef9d21cef9313748) likewise says "the order of the Eucharist also teaches us to say the same thing," and cites a similar prayer.
+
+**"In presence of them all."** [Tertullian](#c-b6cabba71bc0f6c2), explaining the command to pray "in every place" when praying in public is forbidden, cites the scene: what Paul did "in the ship, in presence of all," together with the apostles praying aloud in prison, is not considered contrary to the precept, because opportunity or necessity made the place suitable.
+'''
