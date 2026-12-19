@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "97e58390a5f76395"
+covering_hash = "97e58390a5f76395"
+input_count = 10
+text = '''
+The council's surprise at the boldness of "unlearned and ignorant men" is explained by [Chrysostom](#c-9d0fdf3bb450a0bc), [Jerome](#c-b1fc2f35d4e0acbc), [Philoxenus](#c-e79283bda6de2f00) and others as the work of God in the apostles, with further remarks on what "unlearned" means and on when the rulers had seen them "with Jesus."
+
+**Not their own wisdom**: [Cyril of Jerusalem](#c-7cc3a3da1295f374) says they confuted the rulers "not through their own wisdom... but through the mighty power of the Holy Ghost," and [Chrysostom](#c-9d0fdf3bb450a0bc) likewise: "it was not they that spake, but the grace of the Spirit." For [Jerome](#c-b1fc2f35d4e0acbc) the Spirit "immediately suggested what comes to others by daily study and meditation," so that they were "taught of God." [Philoxenus](#c-e79283bda6de2f00) sees a purpose in the choice: "Christ took foolish advocates to speak for Him," so that all might know it was He who spoke in them; the priests marvelled because they heard what they did not expect from such men. [Bede](#c-bac7c49d1356459e) says unlettered men were sent so that faith would not seem brought about "by human eloquence and learning, but by the power of God." [Aquinas](#c-83b07b08302733c2) cites the verse to show that the inward gift of wisdom is no miracle in itself, but became one in its outward effect, when men saw the unlettered speak "with such wisdom and constancy."
+
+**"Unlearned and ignorant"**: [Chrysostom](#c-09efe75a1940a8b0) distinguishes the two words, since one may be unlearned yet not a common man, and the reverse; [Theophylact](#c-86d2b926b03be9c5) follows him, adding that here both coincided. [Bede](#c-89453f2cd563f97a) explains that "unlettered" means not ignorant of letters but "not skilled in the art of grammar," citing the Greek and 2 Corinthians 11; in his commentary [Bede](#c-bac7c49d1356459e) glosses *idiotae* as men content with their own language and natural knowledge. [Cassiodorus](#c-7f28762070936400) has the council wonder at men "who they did not know were literate."
+
+**"They had been with Jesus"**: [Chrysostom](#c-09efe75a1940a8b0) takes this as "in His Passion," when the rulers had seen them "humble, dejected"; the greatness of the change amazed them, and their boldness showed in bearing, look and voice as well as words. [Theophylact](#c-86d2b926b03be9c5) sharpens the contrast: the one who "could not endure the gaze of a questioning servant girl" now speaks boldly in the Sanhedrin.
+'''

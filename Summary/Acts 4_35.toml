@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "c333d6c44f7649fc"
+covering_hash = "0e03c1dd5f62de8e"
+input_count = 22
+text = '''
+Commentary on this verse turns on two phrases: why the money was laid at the apostles' feet, and what distribution "as he had need" requires, which [Basil](#c-ac8921f10e3b8d5c), [Augustine](#c-8d9d0530b6767e85) and [Gregory](#c-f8bc6ee84a2b5f48) apply to religious communities.
+
+**"Laid them down at the apostles' feet"**: For [Chrysostom](#c-5d0f30d8279b175a) this was "A great mark of honor." [Chrysostom](#c-dc1c0a3ae3536ba9) says they "did not presume to give into their hands, nor did they ostentatiously present," but made the apostles "the dispensers," so that all was spent "as from common, not from private, property," which also guarded against vainglory. [Oecumenius](#c-244ad22a91c9bedc) agrees and adds that it "removed the reproach of the poverty of those supported"; [Theophylact](#c-d7f71789de8b6244) joins both points: it freed the givers from vainglory and gave the recipients "relief from poverty and freedom from shame." On Psalm 111 [Chrysostom](#c-0e2c4db060ec76f7) calls the apostles "managers of them rather than masters," and in another homily [Chrysostom](#c-551bed49075737c8) notes the givers sold the goods themselves. [Jerome](#c-ab8e0b49290d4217) sees "a symbolic act designed to shew that men must trample on covetousness," though "the Lord yearns for believers' souls more than for their riches"; [Jerome](#c-4257012971214b4e) again: "to shew that money ought to be trampled underfoot." [Tertullian](#c-380d101c3ffa0262) observes that the apostles never used this money to escape persecution.
+
+**"According as he had need"**: [Basil](#c-4240193a276ded9c) reports a bishop who argued from the verse that the giver should leave distribution to the steward of the poor, since experience is needed to tell genuine need from "mere greedy begging". In his monastic rules [Basil](#c-ac8921f10e3b8d5c) lets superiors vary food by age, health and labour, and [Basil](#c-ff5ff5b85c8a7c93) asks distributors to avoid "favouritism or partiality." [Augustine](#c-8d9d0530b6767e85) tells nuns that distribution is "not equally to all, because you are not all equally strong." [Gregory](#c-f8bc6ee84a2b5f48) concludes that clerics not in sacred orders who cannot contain may marry and receive separate stipends. [Erasmus](#c-49a8968735986356) praises the distributors' honesty: "Trustworthiness in money-managers is rare." [Augustine](#c-7fa09ffc78a7d128) supposes Mary's portion was added to what John received.
+
+**A model for later life**: [Cassian](#c-a88c6ed414f0737a) says the first monks kept these marks of the primitive Church and added more sublime ones; [Chrysostom](#c-b64cf76772057188) says "The dwellers in the monasteries live just as the faithful did then." [Eusebius](#c-6298f17e611e14ea) cites the account. [Augustine](#c-1391046073c70bfb) says the Jerusalem believers "consecrated themselves wholly to God as a new temple"; elsewhere he has them "relieved of the baggage of worldly cares" ([Augustine](#c-d97228bfaf44e48d)) and "mortifying the earthly cravings of the old man" ([Augustine](#c-2fb3deeb8d1bca94)).
+'''

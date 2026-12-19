@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "19c833e0be92e4c7"
+covering_hash = "d1191b101462a590"
+input_count = 5
+text = '''
+[Chrysostom](#c-11e23a6715ab776d) observes "how judiciously he frames his speech": at the very outset he puts the council in fear; "that he may not be suspected of taking their part, he addresses them as if he and they were of the same opinion"; and he avoids vehemence, "as speaking to men intoxicated through passion". His gloss on the verse: "Do not, he would say, go to work rashly and in a hurry." [Chrysostom](#c-2285fe6470c921d4) also notes "how mildly Gamaliel reasons", in few words, citing not ancient histories but recent instances, "which are most powerful to produce belief."
+
+[Theophylact](#c-bebe47367cbf3b7d) closely follows Chrysostom's analysis, praising "the wise adaptability of the speech": Gamaliel struck them with fear and, to avoid the suspicion that he shared the apostles' views, spoke to the Jews "as with people of the same convictions" and not harshly. [Oecumenius](#c-7b11cd720a0fb398) shares the picture of men "drunk with passion" with whom Gamaliel "does not use great violence", and paraphrases the warning: "Do not act as chance carries you."
+
+In the Clementine Recognitions [Pseudo-Clement](#c-b407e38a77627de6) gives Gamaliel different words: "Be quiet for a little, O men of Israel, for you do not perceive the trial which hangs over you."
+'''

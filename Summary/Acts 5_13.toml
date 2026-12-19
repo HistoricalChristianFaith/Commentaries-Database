@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "d1ec1aab23e34872"
+covering_hash = "a0e65a87285ae142"
+input_count = 6
+text = '''
+[Chrysostom](#c-0957f62b9e65df40) reads the verse as answering a question raised by "Solomon's porch": "that you may not wonder how the multitude allowed this, he tells us that they did not dare even to approach them." [Theophylact](#c-c64f060f2a93a4c3) gives the same explanation. [Bede](#c-a560b9e0d82c472c) explains the reluctance itself: "No one else dared to join them" because the punishment of the two who had joined fraudulently was an example to others.
+
+On the words themselves, [Chrysostom](#c-23bc54c3a9e1deac) glosses "join himself to them" as joining the apostles and "the people" as "the Jewish people"; [Oecumenius](#c-52d231d4cc5526dd) likewise takes "durst no man join" as "no one dared to approach them" and asks who magnified whom: the Jews, the apostles, whose "life and their apostolic virtue" sufficed to confer greatness.
+
+What the magnifying meant [Chrysostom](#c-61490cc466d0f0bb) draws out at length: the fisherman and the publican, once despised, were now looked on "like Angels"; "Earth was become a heaven, for manner of life, for boldness of speech, for wonders", and, careless of ridicule and threats, they succoured some with money, some with words, and some with healing of body and soul.
+'''

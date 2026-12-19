@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "6396f95a14484ce1"
+covering_hash = "e214beea42222f12"
+input_count = 9
+text = '''
+The comments treat Theudas both as a figure of history, known also from Josephus, and as the first of Gamaliel's two warning examples ([Chrysostom](#c-2285fe6470c921d4), [Oecumenius](#c-36ac4d646df8fa72)).
+
+**"Before these days".** [Chrysostom](#c-2285fe6470c921d4) takes it as "not many days before": had Gamaliel said at once "Let these men go," he would have fallen under suspicion, but after the examples his advice "acquired its own proper force." Gamaliel gives two instances, as "in the mouth of two witnesses", though he could have given three. [Theophylact](#c-9776889d3cf21d1b) follows him: recent events "are more powerful for persuasion", and two examples suffice. [Oecumenius](#c-36ac4d646df8fa72) stresses that the examples "are not old but recent, and many eyewitnesses to them exist", cited so that experience might keep the council from a like ruin.
+
+**"Scattered, and brought to nought".** [Chrysostom](#c-e5bb6a24a6f1817f) notes that Gamaliel "does not say by whom these people were destroyed", only that they were scattered, and [Theophylact](#c-9776889d3cf21d1b) repeats the point. Comparing numbers, [Chrysostom](#c-14c4f3abafd70b0b) has Gamaliel reassure the council: "There it is four hundred, there, four thousand: and here the first movers were twelve. Let not the number which added itself affright you."
+
+**Theudas in history.** [Eusebius](#c-90cbed2b78e034cd) quotes Gamaliel's words and adds "the account of Josephus concerning this man." [Bede](#c-61aebbc33c4ff5b2), "as Josephus reports", describes a magician who "claimed to be a prophet", led many to the Jordan promising to part it, and was killed by the procurator Fadus's horsemen, who brought his head to Jerusalem; [Theophylact](#c-9776889d3cf21d1b) gives the same story in Eusebius's words. [Origen](#c-7833e07873dda8ff), answering Celsus, places "a certain Theudas among the Jews before the birth of Christ, who gave himself out as some great one", whose followers were dispersed after his death.
+
+**A foil for Christ.** In his homilies against the Jews [Chrysostom](#c-0ddc1c52d69027bf) argues that Satan brought such rogues "on stage" so that Christ "might be considered one of them", as he had two thieves crucified with him; but the outcome proved Christ's power "divine and unconquerable": the others are forgotten, while "Christ is paid divine service throughout the world".
+'''
