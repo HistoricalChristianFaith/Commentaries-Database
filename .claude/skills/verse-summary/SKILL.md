@@ -200,6 +200,9 @@ cost, and anything learned. Change this file only for rules the user approved.
   listed path: a staged removal (`git rm --cached`) of a file that still exists on disk is undone
   if the file is in the list. Commit index-only changes with a plain `git commit`, after reading
   `git diff --cached --stat`.
+- The index is shared with other sessions: read `git diff --cached --stat` BEFORE staging. If it
+  already lists paths that aren't yours (another session's staged deletion), never use a plain
+  `git commit`: commit your own paths with `--pathspec-from-file` and leave theirs staged.
 - Never re-serialize TOML: `vs.py apply` cuts and appends text. Never hand-edit a Summary file.
 - `snapshot` warns about filenames that aren't KJV verses: report them, don't guess.
 - A chapter with a very large verse (John 1:1 has 230 blocks, 640k chars) works the same way:
