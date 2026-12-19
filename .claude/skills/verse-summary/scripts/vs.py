@@ -885,8 +885,8 @@ def cmd_apply(a):
             tomllib.loads(f.read_text(encoding='utf-8'))  # parse check
     paths = sorted(touched)
     prev = (d / 'apply_paths.txt').read_text().splitlines() if (d / 'apply_paths.txt').is_file() else []
-    paths = sorted(set(paths) | {x for x in prev if x and x != str(LEDGER.relative_to(ROOT))})
-    (d / 'apply_paths.txt').write_text('\n'.join(paths + [str(LEDGER.relative_to(ROOT))]) + '\n')
+    paths = sorted(set(paths) | {x for x in prev if x and not x.startswith('.claude/')})
+    (d / 'apply_paths.txt').write_text('\n'.join(paths) + '\n')
     for s in skipped:
         print('SKIPPED', s)
     print(f'applied {applied} (flags included), rejected {rejected}; {len(paths)} files touched '
@@ -1333,7 +1333,7 @@ def cmd_publish(a):
             if p.is_file():
                 p.unlink()
                 deleted.append(str(p.relative_to(ROOT)))
-    paths = changed + deleted + ([str(DECLINES.relative_to(ROOT))] if declined else [])
+    paths = changed + deleted
     (d / 'publish_paths.txt').write_text('\n'.join(paths) + ('\n' if paths else ''))
     print(f'wrote {len(changed)}, deleted {len(deleted)}, declined {len(declined)}'
           + (f' ({", ".join(declined)})' if declined else ''))
@@ -1440,7 +1440,10 @@ def cmd_tick(a):
     d = run_dir(a.book, a.chapter)
     props = load_json(d / 'manifest.json', [])
     by_id = {p['id']: p for p in props}
-    verdicts = {v['id']: v for v in json.loads(Path(a.verdicts).read_text())}
+    raw = json.loads(Path(a.verdicts).read_text())
+    if isinstance(raw, dict):  # the review workflow's output: {"result": [{dir, id, decision, ...}]}
+        raw = [r for r in raw.get('result', []) if r.get('dir') == d.name]
+    verdicts = {v['id']: v for v in raw}
     for v in verdicts.values():
         p = by_id.get(v['id'])
         if not p or p['action'] == 'flag':

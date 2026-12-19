@@ -20,9 +20,12 @@ Read this file and the project `CLAUDE.md` first. Run commands from the repo roo
 folder:
 
 - `scripts/vs.py` (tracked): every deterministic step. `vs.py -h` lists the commands.
-- `prompts/` (tracked): the four agent prompts (notes, dupes, write, verify).
-- `decisions.jsonl` (tracked): the ledger of applied and rejected proposals. A proposal in it is
-  never made again.
+- `scripts/review_workflow.js`, `scripts/summary_workflow.js` (tracked): the two Workflow
+  scripts (step 3's per-proposal review; step 5's write / verify / fix).
+- `prompts/` (tracked): the agent prompts (notes, dupes, review, confirm, write, verify).
+- `decisions.jsonl` (gitignored, local): the ledger of applied, rejected and edited proposals.
+  A proposal in it is never made again on this machine; another checkout would re-review it.
+- `declines.jsonl` (gitignored, local): the writers' declines, by unit and input hash.
 - `work/` (gitignored): per-chapter runs (`work/<Book>_<ch>/`) and the notes cache
   (`work/notes/<book>/<quote_hash>.json`).
 
@@ -57,7 +60,7 @@ folder:
   Gideon's fleece, all filed on `Judges 6_36-40`; the bronze serpent, Numbers 21:8-9) get one
   range summary of the union, `Summary/Judges 6_36-40.toml`.
 - **Declines:** a writer may answer `DECLINE: <reason>` (one reading restated, glosses only, a
-  summary nearly as long as its sources). `publish` records it in `declines.jsonl` (tracked) and
+  summary nearly as long as its sources). `publish` records it in `declines.jsonl` (local) and
   the unit isn't retried until its commentaries change.
 - **Every claim from a block filed on that verse**, linked `[Name](#c-<quote_hash>)`. No outside
   knowledge, even true. Voice matters: a father reporting or refuting a view doesn't hold it.
@@ -121,13 +124,14 @@ quoting the same verse don't match). If it finds pairs, one agent with `prompts/
 Then `vs.py review-packets "<Book>" <ch>` writes one self-contained packet per actionable
 proposal (`work/<run>/review/P###.md`: the proposal, the block, its notes, the KJV around the
 filed and target ranges, the father's other blocks in the files involved) and `items.json`.
-Run the Workflow tool (the user asked for this orchestration) over the items: per item, an agent
-with `prompts/review.md` (`PACKET`) returns agree / drop / edit (+ action, targets, reason); for
-an edit, an agent with `prompts/confirm.md` judges the edited proposal; unconfirmed → dropped.
-Collect the results as `[{id, decision: apply|reject, action?, targets?, note}]` into
-`work/<run>/verdicts.json` and run `vs.py tick "<Book>" <ch> work/<run>/verdicts.json`: it ticks
-the manifest (`[x]` / `[-]`), rewrites edited proposals (validating their targets), and keeps
-the original signature so the unedited version is never proposed again.
+Run the review workflow (the user asked for this orchestration):
+`Workflow({scriptPath: "<repo>/.claude/skills/verse-summary/scripts/review_workflow.js", args:
+[{dir: "<Book>_<ch>", ids: [...the ids in items.json]}]})`. Per item, an agent with
+`prompts/review.md` returns agree / drop / edit (+ action, targets, reason); for an edit, an agent
+with `prompts/confirm.md` judges the edited proposal; unconfirmed → dropped. Then
+`vs.py tick "<Book>" <ch> <the workflow's output file>` (it reads the output's `result` list for
+this chapter): it ticks the manifest (`[x]` / `[-]`), rewrites edited proposals (validating their
+targets), and keeps the original signature so the unedited version is never proposed again.
 
 Give the user the manifest's **full absolute path** (as `vs.py manifest` prints it, never a
 relative or shortened one) with a digest: applied / dropped / edited counts and the edits.
@@ -140,7 +144,7 @@ It logs `[x]` and `[-]` in `decisions.jsonl` and writes the touched paths to
 uncommitted changes: another session may be importing there (fresh-import's rule: never fix
 files in a folder while a run is going).
 
-Commit only those paths:
+Commit only those paths (the ledger is local, not committed):
 `git add --pathspec-from-file=<run>/apply_paths.txt && git commit --pathspec-from-file=<run>/apply_paths.txt -m "verse summary <book> <ch>: refile N blocks, delete M duplicates (...)"`.
 Read `git diff --cached --stat` first: the index is shared with other sessions.
 
@@ -151,7 +155,14 @@ verses kept by hysteresis, and Summary files `publish` will delete. It writes on
 to write (`work/<run>/packets/<unit>.md`: the verse(s), context, each input's note, and its
 passage about the verse(s), or whole text, unless the unit has over 80k chars of input).
 
-- **Write:** writer agents with `prompts/write.md`, about 5 units each (`VERSES`, `PACKETS` =
+Write and verify with the summary workflow:
+`Workflow({scriptPath: "<repo>/.claude/skills/verse-summary/scripts/summary_workflow.js", args:
+[{dir: "<Book>_<ch>", book: "<Book>", chapter: <ch>, batches: [["5_2", "5_3", ...], ...]}]})`,
+batches of about 4 units (a unit with 30+ inputs alone or in a pair). Per batch: a writer, a
+different verifier, then up to two rounds of fixer + fresh verifier. It returns each unit's
+final verdict; `vs.py mark-verified` the clean ones (never the others) and fix the rest yourself
+or leave them unpublished.
+- **Write:** writer agents with `prompts/write.md` (`VERSES`, `PACKETS` =
   `work/<run>/packets`). They run `vs.py check` until it passes. It checks that:
   - every link targets an input of the verse, and the link text names that father;
   - every paragraph has a link;
@@ -159,11 +170,10 @@ passage about the verse(s), or whole text, unless the unit has over 80k chars of
   - every quotation is verbatim in one input or the verse;
   - there is no unanimity wording;
   - the length fits.
-- **Verify:** verifier agents with `prompts/verify.md` (a different agent from the writer, about 8
-  units each, declines included, `DRAFTS` = `work/<run>/drafts`, `OUTFILE` = `work/<run>/verify_NN.jsonl`). For
-  each problem, have the writer (SendMessage) or yourself fix the draft. Re-verify any verse whose
-  fix was more than a word change. Then `vs.py mark-verified "<Book>" <ch> <C_V> ...` for the
-  clean ones.
+- **Verify:** verifier agents with `prompts/verify.md` (a different agent from the writer,
+  declines included, `DRAFTS` = `work/<run>/drafts`, `OUTFILE` = `work/<run>/verify_*.jsonl`).
+  A fixer revises the drafts for each problem and a fresh verifier re-checks them. Then
+  `vs.py mark-verified "<Book>" <ch> <unit> ...` for the clean ones.
 - **Publish:** `vs.py publish "<Book>" <ch> --model <your model id>`. It writes
   `Summary/<Book unit>.toml` for verified drafts whose draft and inputs are unchanged since
   verification, adding the footer ("Summary of N commentaries from M authors, AD x–AD y, filed

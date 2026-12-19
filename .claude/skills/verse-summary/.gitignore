@@ -1,2 +1,5 @@
 work/
 __pycache__/
+# local run state (not shared): the curation ledger and the writers' declines
+decisions.jsonl
+declines.jsonl
