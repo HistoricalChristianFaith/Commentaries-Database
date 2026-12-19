@@ -3,13 +3,15 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "9264e2e1feeb4f0d"
-covering_hash = "f93c27c575494977"
-input_count = 8
+input_hash = "5e4ad78c31f7f62d"
+covering_hash = "2bc62f35697f8717"
+input_count = 9
 text = '''
-Cornelius's account is read for its piety, its chronology, its text, and its modesty. [Chrysostom](#c-fa890094362d7229) takes the phrase as "From the fourth day," that is, "of the week; not 'four days ago,'" and infers that Cornelius "had also fixed for himself set times of a life under stricter rule"; he then reckons the days of the messengers' journey. [Oecumenius](#c-3b41482ec4de510f) and [Theophylact](#c-dced45e6e3e653f9) follow him in seeing set seasons of a stricter life and in counting the days, without his "of the week." [Jerome](#c-3e95645cb849180c) holds that Cornelius "was found worthy through alms-giving and frequent fasts" to receive the Holy Spirit before baptism.
+Cornelius's reply draws comment on his fasting and prayer, on how to reckon "four days ago," and on his calling the angel "a man"; throughout, [Chrysostom](#c-fa890094362d7229) asks the reader to "observe again, how humbly he speaks."
 
-**"At the ninth hour I prayed"**: Chrysostom exclaims, "See how great a thing prayer is!", since the angel came as Cornelius advanced in piety; [Oecumenius](#c-3b41482ec4de510f) and [Theophylact](#c-dced45e6e3e653f9) repeat the point. [Bede](#c-20899ab1729aa0b3) reports that Greek and some Latin copies read that he was fasting and "praying from the sixth hour to the ninth," the hours when the Lord "prayed with outstretched hands on the cross for the salvation of the whole world." In his Retractions [Bede](#c-3d2eb383faa8ac64) explains that Cornelius fasted until the ninth hour and prayed from the sixth to make the fast acceptable, so that "he deserved to obtain what he sought with great persistence in fasting and prayer."
+**Fasting and prayer.** [Tertullian](#c-574b470810863f03) cites Cornelius to show "his fasts had been heard," the Holy Spirit descending on him even before baptism; [Jerome](#c-3e95645cb849180c) likewise says he was "found worthy through alms-giving and frequent fasts" to receive the Spirit before baptism. [Bede](#c-20899ab1729aa0b3) notes that Greek and some Latin copies read that he was fasting and praying "from the sixth hour to the ninth," and finds it fitting that he was heard in the hours when the Lord prayed on the cross for the whole world. In his Retractions [Bede](#c-3d2eb383faa8ac64) adds that the prayer was meant to make the fast acceptable, so that he obtained what he sought "with great persistence in fasting and prayer."
 
-**"A man... in bright clothing"**: For [Chrysostom](#c-f870e0c135037340), Cornelius "does not say, an Angel, so unassuming is he"; [Theophylact](#c-dced45e6e3e653f9) agrees: "So far is he from pride." [Oecumenius](#c-dfef38914f34d33d) draws a different inference from the word: "therefore he was without form."
+**"Four days ago."** [Chrysostom](#c-fa890094362d7229) reads "from the fourth day" as "of the week; not 'four days ago,'" and infers that Cornelius kept set times of a stricter life on certain days; he reckons the days of the messengers' journey and remarks, "See how great a thing prayer is!" [Oecumenius](#c-3b41482ec4de510f) and [Theophylact](#c-dced45e6e3e653f9) follow him closely on the ordered seasons of Cornelius's life, the count of days, and the power of prayer, though neither repeats the reading "of the week."
+
+**"A man... in bright clothing."** [Chrysostom](#c-f870e0c135037340) and [Theophylact](#c-dced45e6e3e653f9) take the word "man" rather than "angel" as a sign of Cornelius's humility (Chrysostom: "so unassuming is he"; Theophylact: "So far is he from pride"). [Oecumenius](#c-dfef38914f34d33d) draws a different point from it: the figure "was without form."
 '''

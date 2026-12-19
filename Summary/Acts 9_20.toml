@@ -3,15 +3,13 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "8fda8caad5504186"
-covering_hash = "9ae13dcffd841669"
-input_count = 7
+input_hash = "61806d6743490265"
+covering_hash = "de5aecde8f8e9c94"
+input_count = 9
 text = '''
-These commentaries stress both what Saul preached and how quickly he began. [Irenaeus](#c-2730a7ca2d83dbd4) quotes the verse after recalling the voice from heaven, Ananias, and the baptism, and calls its content "the mystery which he says was made known to him by revelation": that he who suffered under Pontius Pilate is Lord of all, King, God and Judge, receiving power from the God of all because he became obedient unto death.
+Comment here falls on what Saul preached and on how soon he began: [Chrysostom](#c-f36496b6e0e5da7f) and [Bede](#c-6bf658c29a5d243b) both stress that he began at once.
 
-**"That he is the Son of God."** [Chrysostom](#c-9d9e77a5ab91f6b0) notes that Paul preached "not that He is risen—not this: no, nor that He liveth", but at once "strictly expounded the doctrine"; in another passage [Chrysostom](#c-bfd5a2b6f1426379) explains this by saying "he was accurate in the faith." [Theophylact](#c-6cb88080fa25873b) follows him: Paul does not say that Jesus is risen or alive but "immediately carefully proves" that he is the Son of God.
+**"That he is the Son of God."** [Chrysostom](#c-9d9e77a5ab91f6b0) stresses that Paul preached "not that He is risen—not this: no, nor that He liveth," but "immediately he strictly expounded the doctrine"; in another comment [Chrysostom](#c-bfd5a2b6f1426379) explains it by saying "he was accurate in the faith." [Theophylact](#c-6cb88080fa25873b) follows him: Paul "does not say that Jesus is risen, that He is alive," but "He immediately carefully proves that "He is the Son of God."" [Irenaeus](#c-2730a7ca2d83dbd4) reads the confession as the content of Paul's revelation: "This is the mystery which he says was made known to him by revelation, that He who suffered under Pontius Pilate, the same is Lord of all, and King, and God, and Judge," receiving power from the God of all because He became obedient unto the cross. A second copy of the same passage is also filed under [Irenaeus](#c-243641f05a50f3bc).
 
-**"Straightway."** For [Chrysostom](#c-f36496b6e0e5da7f) the speed is the point: "straightway he was a teacher in the synagogues. He was not ashamed of the change", though he was destroying the very things in which he once gloried; a man who had first appeared "ready for deeds of blood" made the change "a manifest sign." [Theophylact](#c-6cb88080fa25873b) likewise says he became a teacher at once, not ashamed of his change. [Cassiodorus](#c-3caf0f22283f1a32) speaks of him "growing strong in the Christian doctrine" by heavenly kindness: "he had been changed for the better."
-
-**The order of events.** [Jerome](#c-21a6003507b0a043), harmonizing Acts with Galatians, offers one sequence: baptism, food, some days with the disciples, immediate preaching in the synagogues "while all were astonished", and only then the journey into Arabia and three years at Damascus.
+**"Straightway."** [Chrysostom](#c-f36496b6e0e5da7f) sees the speed as proof of the change: "straightway he was a teacher in the synagogues. He was not ashamed of the change," tearing down what he once gloried in; that the man who had come "ready for deeds of blood" now preached was "a manifest sign," and it put his hearers in fear. [Theophylact](#c-6cb88080fa25873b) likewise says he "immediately became a teacher" because he was not ashamed of the change in him. [Bede](#c-6bf658c29a5d243b) uses this immediacy against any idea that Paul was taught by men: the verse "confirms that he immediately took up the ministry of an eminent teacher after baptism," like one whom "the word of the Lord set him on fire." [Jerome](#c-21a6003507b0a043), in one of his proposed harmonizations with Galatians, places this preaching at once after baptism and before the journey into Arabia. [Cassiodorus](#c-3caf0f22283f1a32) attributes it to grace: "looked upon by heavenly kindness, growing strong in the Christian doctrine," Saul preached, for "he had been changed for the better."
 '''

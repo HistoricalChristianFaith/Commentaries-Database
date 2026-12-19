@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "7ae6249871832bbd"
+covering_hash = "5c2936b8f494f603"
+input_count = 18
+text = '''
+Comments on this verse ask what the Spirit's command shows about the Spirit, why the fasting is mentioned, and what "ministered" and "the work" mean; [Bede](#c-b2352c7f2e7ef8cb) asks when it happened.
+
+**"The Holy Ghost said, Separate me"**: [Chrysostom](#c-a9557a96b4a05c89) asks "What being would have dared, if not of the same authority, to say this?" The Spirit says "For me", not "for the Lord": "It shows that He is of one authority and power." In his homilies on John ([Chrysostom](#c-8dc6db85beda8765)) he cites the verse: the Spirit, though said to be sent, called the ministers "authoritatively to Its own work". [Cyril of Jerusalem](#c-43d9e4c16cbf368a) concludes that "the Spirit which speaks and sends, is a living Spirit, subsisting, and operating." [Ambrose](#c-6ff69292046651b5) sets the Spirit's call beside the Father's and Christ's calling of the Church, and elsewhere beside Wisdom's sending of the apostles ([Ambrose](#c-ca67739313367c2a)); in a third passage ([Ambrose](#c-d404b90150b10f2f)) he bids the reader "see the authority of Him Who commands" and "Consider the merit of those who obey". [Pseudo-Basil](#c-ece76ca562e163a5) argues from the Father preordaining, the Son calling and the Spirit setting apart the same man: "how is there a difference of nature in the Trinity in which an identity of operation is found?"
+
+**"As they ministered to the Lord, and fasted"**: For [Ammonius](#c-b30f2316bb221a76) the Spirit speaks not to chance bystanders "but to those who serve him and observe fasting". [Chrysostom](#c-f65d70407382914f) praises fasting: "to them while fasting, the Spirit spake"; elsewhere ([Chrysostom](#c-a9557a96b4a05c89)) he suggests the Spirit spoke "Probably by prophets" and that the fasting teaches "there was need of great sobriety." [Philoxenus](#c-328cca13ce6da17d) lists it among the places where the apostles "fasted and prayed", and [Leo](#c-5d4ad476aae0ed63) draws from it how devoutly ordinations must be performed. [Chrysostom](#c-d1c8dff04b3a5d07) glosses ministering as "Preaching", as do [Oecumenius](#c-c8365e5af8bbf815) and [Theophylact](#c-3251845f9a0d6e1e).
+
+**"For the work"**: [Chrysostom](#c-d1c8dff04b3a5d07) reads it "for the Apostleship", [Oecumenius](#c-8c61a888ac709357) "a mission". Paul is ordained "By Lucius and Manaen, but more by the Spirit" ([Oecumenius](#c-8c61a888ac709357)); [Theophylact](#c-3251845f9a0d6e1e) reconciles this with Galatians 1:1, since no man called him. [Chrysostom](#c-a9557a96b4a05c89) explains the separation "that they may not keep together among themselves", as they "were able to be sufficient for many"; [Cassiodorus](#c-f81f2ac708840d0b) hears the church told "not to detain Barnabas and Saul".
+
+**When**: [Bede](#c-b2352c7f2e7ef8cb) dates Saul's apostleship to "the thirteenth year after the passion of the Lord", and in his Retractions ([Bede](#c-b3e03ac61965eca8)) uses that date, after Herod's death, to reject the apocryphal book on Mary's death, which makes Paul an apostle in the second year.
+'''

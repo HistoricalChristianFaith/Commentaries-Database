@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "1770e789217b4bfa"
+covering_hash = "e2d210f46bd5669c"
+input_count = 9
+text = '''
+The phrase "being sent forth by the Holy Ghost" draws comment on the Spirit's authority from [Cyril of Jerusalem](#c-43d9e4c16cbf368a), [Ambrose](#c-6ff69292046651b5) and [Chrysostom](#c-a9557a96b4a05c89); the route through Seleucia to Cyprus draws remarks on the apostles' haste.
+
+**"Sent forth by the Holy Ghost"**: [Cyril of Jerusalem](#c-43d9e4c16cbf368a) concludes that "the Spirit which speaks and sends, is a living Spirit, subsisting, and operating." [Ambrose](#c-6ff69292046651b5) infers that "Paul received the apostleship by the will not only of Christ, but also of the Holy Spirit"; in another passage ([Ambrose](#c-ca67739313367c2a)) he says that, so sent, Paul and Barnabas "were distinguished in nothing from the other apostles, as though they were sent in one way by God the Father, in another way by Spirit." For [Chrysostom](#c-a9557a96b4a05c89) the phrase "shows that the Spirit did all"; elsewhere ([Chrysostom](#c-d1c8dff04b3a5d07)) he takes it as the reason Paul can say he was "Not from men, nor by man": he was sent not by a man "but by the Spirit."
+
+**Seleucia and Cyprus**: [Chrysostom](#c-d96012a91a3ea862) notes that "they remain no time in Seleucia", since its people could benefit from neighboring Antioch, but "hasten on to the more pressing duties"; [Oecumenius](#c-c3fee4e432400c9c) and [Theophylact](#c-dd8ffbe834447717) repeat the point about Seleucia. Why Cyprus? [Chrysostom](#c-8a238c702e30d7d5) suggests that no plot was hatching there and the Word had already been sown, while Antioch had teachers enough and Phoenicia was near Palestine; but "you are not to make a question of the why and wherefore, when it is the Spirit that directs their movements", for they were "not only ordained by the Spirit, but sent forth by Him likewise."
+'''

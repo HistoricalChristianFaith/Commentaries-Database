@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "a478aa572fe312e4"
+covering_hash = "72a60ca98b639acc"
+input_count = 3
+text = '''
+[Ammonius](#c-55fb6ecfd2900cc4) says that "those who believe in Christ are justified and obtain absolution from their sin," and explains why the law could not do this: "the law of Moses was not unjust," but it was difficult and could justify only those who kept all of it perfectly. Since one who fell into a single crime "was made guilty of all," the law's precepts could justify no one.
+
+[Chrysostom](#c-ae7bd9bb02f91dd9) weighs Paul's wording: he does not say "From which ye would not, but, "from which ye could not be justified,"" and "every one" means whoever he may be. Because justification was otherwise impossible, the forgiveness Paul brings in is shown to be the greater. In another passage [Chrysostom](#c-128b901fb53b3767) notes that "Paul here is more vehement in his discourse: we nowhere find Peter saying this."
+'''

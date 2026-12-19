@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "4eecdb2639536265"
+covering_hash = "4eecdb2639536265"
+input_count = 5
+text = '''
+These commentaries read the verse as the opening of Paul's first sermon, at Antioch of Pisidia, as [Oecumenius](#c-aa2f3710667d5dd7) notes, and attend to who speaks, his gesture, and how he addresses his hearers.
+
+**Barnabas yields to Paul.** [Chrysostom](#c-70dd86debdb7963c) observes that Barnabas gives place to Paul, "just as we find John on all occasions giving way to Peter", although Barnabas was the more respected; both "had an eye only to the common advantage." [Theophylact](#c-efe9124a851f6ac9) follows him closely, and adds a note on Paul's prudence in choosing where to preach, citing Romans 15:20.
+
+**"Stood up, and beckoning with his hand."** For [Chrysostom](#c-70dd86debdb7963c) the standing and the gesture were "a custom of the Jews." [Cassiodorus](#c-e0e72b1c53dec13f) paraphrases: Paul, "having obtained silence with a gesture of his hand," preached Christ's doctrine from the testimonies of the prophets, teaching that Christ alone justifies by grace and warning the people not to refuse belief.
+
+**"Men of Israel, and ye that fear God."** [Chrysostom](#c-70dd86debdb7963c) sees the address as preparing the way for the discourse: Paul begins by praising his hearers, and does not say "Ye proselytes, since it was a term of disadvantage." [Oecumenius](#c-6b8a320aed43b0a8) likewise takes "you who fear God" to mean the proselytes: Paul honors the native Jews by naming them Israelites and, since he could not say that of the others, puts them on a level "with respect to religion."
+'''

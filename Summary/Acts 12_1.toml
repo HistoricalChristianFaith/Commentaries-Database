@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "30f04c9b13b2bd1e"
+covering_hash = "9c5947aadd6c1ab5"
+input_count = 7
+text = '''
+The commentators on this verse mostly ask two historical questions: when "about that time" was, and which Herod is meant. [Chrysostom](#c-378327ef1f229fed) also reflects on the new kind of persecution it begins.
+
+**"About that time"**: [Eusebius](#c-490d4ef665853e03) links it to the famine relief sent by Paul and Barnabas: "it is clear that he means the time of Claudius". [Oecumenius](#c-dcd68e8eccb41c5a) and [Theophylact](#c-6324e3129a5ef053) also place it under Claudius. [Chrysostom](#c-378327ef1f229fed) takes it as "the time immediately following", which he calls the custom of Scripture. [Bede](#c-aafb24698a27aeed) denies that it was the time of the famine, which he puts in Claudius's fourth year, since Herod died in the third; it was rather when the offerings were being carried to Jerusalem.
+
+**"Herod the king"**: [Chrysostom](#c-378327ef1f229fed) notes that this "was not he of Christ's time." [Oecumenius](#c-dcd68e8eccb41c5a), citing Josephus and Eusebius, explains that Gaius made Agrippa king of Judea and banished Herod with Herodias to Lugdunum; so "Herod is put for Agrippa", either by a scribal slip or because he had two names. [Theophylact](#c-6324e3129a5ef053) gives the same explanation, though he has Claudius appoint Agrippa. [Bede](#c-aafb24698a27aeed), also drawing on Josephus, identifies him as Herod son of Aristobulus, whom Josephus calls Agrippa, and distinguishes him from the Herod involved in John's death or the Passion, who was exiled; this Herod, struck by an angel, left the kingdom to his son Agrippa.
+
+**The persecution**: For [Chrysostom](#c-378327ef1f229fed) this is "a different sort of trial": "not now the Jews, nor the Sanhedrim, but the king. Greater the power, the warfare more severe". In his recapitulation [Chrysostom](#c-348a0201414ccdf9) says Herod, "Like a wild beast, he attacked all indiscriminately", fulfilling Christ's word about drinking his cup. [Cassiodorus](#c-2caf1310d19d4acd) speaks of Herod's "wicked presumption." [Theophylact](#c-6324e3129a5ef053) notes that Luke "calls the faithful men and the society composed of them the church."
+'''

@@ -3,11 +3,11 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "d9e4e0e709a0506d"
-covering_hash = "d9e4e0e709a0506d"
-input_count = 11
+input_hash = "5c7f53d20cf78ec4"
+covering_hash = "5c7f53d20cf78ec4"
+input_count = 12
 text = '''
-The comment centres on the eating and drinking: for [Chrysostom](#c-17b9b131c836f115) it "is a proof of the Resurrection," and others ask how a risen body could eat. Some also discuss the chosen witnesses and the "forty days" that [Augustine](#c-8f885c0184e7dc6b) reads in Peter's words.
+The comment centres on the eating and drinking: for [Chrysostom](#c-17b9b131c836f115) it "is a proof of the Resurrection," and others ask how a risen body could eat. Some also discuss the chosen witnesses and the "forty days" that [Augustine](#c-8f885c0184e7dc6b) reads in Peter's words. [Bede](#c-7b4d2f912e440ee9) counts the appearance "to his followers" among the articles of the Creed that Peter's speech briefly includes.
 
 **Proof of the resurrection.** [Chrysostom](#c-b35b1771e1d1ddf1) asks why the risen Lord worked no sign but only ate and drank, and answers that the resurrection was itself a great sign, "and of this nothing was so much a sign as the eating and drinking." [Oecumenius](#c-8391c9b4ca11b082) repeats this, marking it as Chrysostom's, and [Theophylact](#c-bd0dc15ebc70ae6f) follows the same line.
 
