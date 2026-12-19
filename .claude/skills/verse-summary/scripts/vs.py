@@ -807,6 +807,11 @@ def cut_block(path, h):
     die(f'{path.relative_to(ROOT)}: no block {h} (changed since the snapshot? re-run snapshot)')
 
 
+def file_sha(path):
+    """sha1 of a file's bytes, or 'deleted' if it doesn't exist."""
+    return hashlib.sha1(path.read_bytes()).hexdigest() if path.is_file() else 'deleted'
+
+
 def cmd_apply(a):
     d = run_dir(a.book, a.chapter)
     props = {p['id']: p for p in load_json(d / 'manifest.json', [])}
@@ -816,8 +821,13 @@ def cmd_apply(a):
         if m:
             ticks[m[2]] = m[1].lower()
     # Folders with uncommitted changes may have an import running: skip them. Changes this skill
-    # made itself (listed in any run's apply_paths.txt, not yet committed) don't count.
-    own = {l.strip() for f in WORK.glob('*/apply_paths.txt') for l in f.read_text().splitlines() if l.strip()}
+    # made itself don't count: a path is ours only while its content is still what an apply wrote
+    # (work/*/apply_hashes.json), so a committed path another session edits later counts as dirty.
+    own = set()
+    for f in WORK.glob('*/apply_hashes.json'):
+        for path, h in load_json(f, {}).items():
+            if file_sha(ROOT / path) == h:
+                own.add(path)
     dirty = set()
     for line in git('status', '--porcelain', '--untracked-files=all').splitlines():
         path = line[3:].strip().strip('"')
@@ -887,6 +897,9 @@ def cmd_apply(a):
     prev = (d / 'apply_paths.txt').read_text().splitlines() if (d / 'apply_paths.txt').is_file() else []
     paths = sorted(set(paths) | {x for x in prev if x and not x.startswith('.claude/')})
     (d / 'apply_paths.txt').write_text('\n'.join(paths) + '\n')
+    hashes = load_json(d / 'apply_hashes.json', {})
+    hashes.update({t: file_sha(ROOT / t) for t in touched})
+    write_json(d / 'apply_hashes.json', hashes)
     for s in skipped:
         print('SKIPPED', s)
     print(f'applied {applied} (flags included), rejected {rejected}; {len(paths)} files touched '
