@@ -3,13 +3,13 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "3d50559fecf54a5e"
-covering_hash = "f74db8df3273af4d"
-input_count = 8
+input_hash = "8201e5d71e29ed1b"
+covering_hash = "1758b9579535c2a7"
+input_count = 7
 text = '''
 The commentaries read this verse along three lines: why the ground is holy, who gives the command, and what taking off the sandals means ([Chrysostom](#c-7b595b8e10931825), [Oecumenius](#c-431bcbe4d3bc7080), [Gregory of Nyssa](#c-967eed2ef1df0cc3)).
 
-**Holy ground.** [Chrysostom](#c-7b595b8e10931825) points out that there is "not a word of Temple, and the place is holy through the appearance and operation of Christ", which is "far more wonderful" than the Holy of Holies, where God is nowhere said to have appeared in this manner. Theophylact follows him in two nearly identical passages ([Theophylact](#c-ecc504ae5491497e), [Theophylact](#c-f82f4cba80f85a38)): "The place is holy because of the appearance of Christ." [Bede](#c-57e795e02ea1c4f1) gives a moral sense: the holy ground is the Church, and "while standing in the Church... we should renounce dead works."
+**Holy ground.** [Chrysostom](#c-7b595b8e10931825) points out that there is "not a word of Temple, and the place is holy through the appearance and operation of Christ", which is "far more wonderful" than the Holy of Holies, where God is nowhere said to have appeared in this manner. [Theophylact](#c-f82f4cba80f85a38) follows him: "The place is holy because of the appearance of Christ." [Bede](#c-57e795e02ea1c4f1) gives a moral sense: the holy ground is the Church, and "while standing in the Church... we should renounce dead works."
 
 **Then said the Lord.** [Oecumenius](#c-431bcbe4d3bc7080) recalls from Exodus that when Moses turned aside to see why the bush did not burn, the Lord forbade him to come near and ordered him to remove his sandal: "he whom the angel spoke of earlier now shows him to be Lord and God", for he is "the angel of the great counsel... and Son of God." [Augustine](#c-4c9da280aa48efda) likewise notes that Stephen "speaks both of angel and of Lord."
 

@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "df084b0a20c593b0"
-covering_hash = "8bc42e3ac0b91905"
+covering_hash = "7c38d8671bd3245e"
 input_count = 9
 text = '''
 Peter says both that God delivered Jesus up and that his hearers killed him. [Chrysostom](#c-0b750e38bdd32b3e), followed closely by [Oecumenius](#c-2fcbadbd3d7cf3fe) and [Theophylact](#c-ccb0c1f8d6916a60), shows him holding the two together: the first phrase eases their guilt, the second keeps it.

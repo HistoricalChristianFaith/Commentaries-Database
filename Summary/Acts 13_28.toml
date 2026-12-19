@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "bb5e4cac8c08060d"
-covering_hash = "a9f88355efffc726"
+covering_hash = "5dc3372004599e8c"
 input_count = 4
 text = '''
 Chrysostom, Oecumenius and Theophylact each explain why Paul names Pilate. Chrysostom gives two reasons: the tribunal proves the fact of the Passion, and it impeaches the crucifiers further, "seeing they delivered Him up to an alien" ([Chrysostom](#c-185f3e9ad636f168)). Oecumenius gives only the second, that they are "accused more heavily as having handed him over to a foreigner" ([Oecumenius](#c-9dc9d999492e1220)); Theophylact gives both, the suffering "made widely known" and the heavier accusation ([Theophylact](#c-cddd9bbc7b71eaad)).

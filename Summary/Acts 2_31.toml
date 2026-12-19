@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "c5d92f8063dd3855"
-covering_hash = "c5d92f8063dd3855"
+covering_hash = "2dc2dab6b956936d"
 input_count = 12
 text = '''
 [Augustine](#c-b048a0f9a2148d67) says Peter rightly "referred not to David but to Christ" the words about flesh not seeing corruption. [Origen](#c-5c7216bd3fe02f42) draws the contrast: David, having served God's will in his generation, "saw corruption", but the one God raised did not, nor was his soul abandoned to Hades. [Cassiodorus](#c-7cff356886b24c6b) says David prophesied that Christ's flesh "would never be subject to corruption".

@@ -3,9 +3,9 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "09996a8f04e39a90"
-covering_hash = "02b39dd295826c9f"
-input_count = 36
+input_hash = "175885fd93143451"
+covering_hash = "fa6b4d6734e563c0"
+input_count = 34
 text = '''
 The angels' promise is read above all as a statement about Christ's body: by these words, says [Leo](#c-8a4c78783fe16cc8), the Church was taught "that Jesus Christ will come visibly in the same Flesh wherewith He ascended."
 
@@ -21,5 +21,5 @@ The angels' promise is read above all as a statement about Christ's body: by the
 
 **His body and his return**: [John Damascene](#c-a6f79abdb9211acf) finds here "His circumscribed body," warns against looking for the Lord from earth ([John Damascene](#c-6028bd0457f9e988)), and grounds worship toward the East ([John Damascene](#c-21b31f75d32c767e)). [Theodore of Mopsuestia](#c-7cca846fd2d44a7b) says the one who comes is "the man who has been assumed from us," while the creed's "again" refers to the Godhead. [Aquinas](#c-50dfed125666cf19) holds that such bodily descents leave Christ's right to heaven unimpaired.
 
-**Other readings**: [Tertullian](#c-a129746a4f98ca3f) sees the Lord's advent hinted at in the Pentecost season, when the angels said this. [Origen](#c-45fe4b8cd5efa371) asks whether coming "upon the clouds" and "with the clouds" are the same.
+**Other readings**: [Tertullian](#c-e0272c3201a350f6) sees the Lord's advent hinted at in the Pentecost season, when the angels said this. [Origen](#c-45fe4b8cd5efa371) asks whether coming "upon the clouds" and "with the clouds" are the same.
 '''

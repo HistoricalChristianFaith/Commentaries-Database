@@ -3,9 +3,9 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "71218221a79b1666"
-covering_hash = "100961e1017e72cd"
-input_count = 9
+input_hash = "22e27403a948e4f0"
+covering_hash = "7aecd8d8c6f0073b"
+input_count = 10
 text = '''
 These comments ask why Stephen, gentle until now, turns to invective, and what his charge of resisting the Spirit implies. [Oecumenius](#c-836d612ad9369275) answers that "he saw that they were not paying attention with their minds" to what was said. [Chrysostom](#c-0a164ceace8181d7) points instead to his boldness "when at the point to die", adding that the words are "from the prophets: nothing is of himself." [Theophylact](#c-202820197a9256cb) gives all three reasons: their inattention, his nearness to death, and words that were "not his own, but the words of the prophets." [Augustine](#c-f7805c1d793e7f50) draws a moral: Stephen rebukes "as though in rage and resentment", but for God's sake, and one quick to rebuke should rebuke "him who offendeth God, and not who offendeth thee."
 
@@ -13,7 +13,7 @@ These comments ask why Stephen, gentle until now, turns to invective, and what h
 
 **"The Holy Ghost"**: [Chrysostom](#c-0a164ceace8181d7) notes that Stephen says "the Spirit" rather than "God": "so far was he from knowing any difference between Them." [Oecumenius](#c-585ada8b13cff74c) ("the Spirit is also God") and [Theophylact](#c-202820197a9256cb) ("there is no distinction between the Spirit and God") follow him.
 
-**"Uncircumcised in heart and ears"**: For [Bede](#c-8bd2597ca2c7e070), the circumcision they boasted of "against the grace of the Gospel" avails nothing to those with unclean thoughts and hearing. He also reads the verse as Stephen's interpretation of the burning bush: the fire signifies the Holy Spirit and the thorn bush the people's sins; the Lord came with the Spirit's fervor to instruct the people, but would not consume their sins.
+**"Uncircumcised in heart and ears"**: [Oecumenius](#c-f86da1c4e9899bd5) traces it to violence against Christ. For [Bede](#c-8bd2597ca2c7e070), the circumcision they boasted of "against the grace of the Gospel" avails nothing to those with unclean thoughts and hearing. He also reads the verse as Stephen's interpretation of the burning bush: the fire signifies the Holy Spirit and the thorn bush the people's sins; the Lord came with the Spirit's fervor to instruct the people, but would not consume their sins.
 
 **"As your fathers did"**: [Oecumenius](#c-d41704d9ba0092e9) sees "the evil descending from above into them," and [Theophylact](#c-202820197a9256cb) evil that "has come down to them from of old." Chrysostom and Theophylact add that Christ rebuked them the same way, since they boasted of their ancestors; Oecumenius also cites Christ's example.
 '''

@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "f791fd23f5451640"
-covering_hash = "490ab20415f90657"
+covering_hash = "8e66a894c6d55e90"
 input_count = 19
 text = '''
 These commentaries, from the [Odes of Solomon](#c-b78b4dbb0f468c09) to [Aquinas](#c-31713697cdb7adba), ask who raised Christ, what "the pains of death" were and whose were loosed, and why death could not hold him.

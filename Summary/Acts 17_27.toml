@@ -3,11 +3,11 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "32f856fbb11ad67e"
-covering_hash = "8ac551d07cdb0825"
-input_count = 12
+input_hash = "655ca64a5f4ca8cc"
+covering_hash = "bb6de27de06dc341"
+input_count = 11
 text = '''
-The Greek commentators read the verse as Paul's claim that God, though unfound, was plainly to hand. [Chrysostom](#c-dbb9789c3a12e252) says that since they had sought and not found, Paul shows God "as manifest as though He were in the midst of them palpably"; [Oecumenius](#c-507ee7e73d136803) speaks of something "to be grasped in the middle", and [Theophylact](#c-831d2200e56094a9) of an object "examined in a conspicuous place".
+The Greek commentators read the verse as Paul's claim that God, though unfound, was plainly to hand. [Chrysostom](#c-dbb9789c3a12e252) says that since they had sought and not found, Paul shows God "as manifest as though He were in the midst of them palpably"; [Oecumenius](#c-507ee7e73d136803) speaks of something "to be grasped in the middle", and [Theophylact](#c-29e8df3b30956f7c) of an object "examined in a conspicuous place".
 
 **"Not far from every one of us"** [Chrysostom](#c-cff1d6d9f30a8866) marvels that God "is near to all, to every one all the world over", which disposes of the "parcel deities"; besides life and breath God gave the means to find him, "But we did not wish to find Him, albeit close at hand." In the next part of the homily he says "He is so near, that without Him we live not", comparing God to the air that surrounds us and is in us ([Chrysostom](#c-af27938e385399bd)). [Oecumenius](#c-e0b599648c87c4d0), marking Chrysostom as his source, and [Theophylact](#c-29e8df3b30956f7c) repeat that without him one cannot live. [Ambrose](#c-43a6389943dbb5cb) says God made us akin to himself and rational "that we might seek for that Godhead Which is not far from each one of us".
 

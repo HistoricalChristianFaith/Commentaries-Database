@@ -3,13 +3,13 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "923729c5f7ff616e"
-covering_hash = "4508cd373cb1e3d8"
+input_hash = "517e66854d1673f8"
+covering_hash = "a2f6bb6aba22b68b"
 input_count = 7
 text = '''
 The commentaries weigh whether Simon's "Pray ye to the Lord for me" was any sort of repentance. [Chrysostom](#c-c26c449241d877f5) hears in it "a confession that he has done wrong": convicted, Simon became humble, fearing the crowd and dismayed that his thoughts had been exposed, though he could have pleaded ignorance; he then took himself far off to Rome, thinking the Apostle would not soon come there. [Oecumenius](#c-a24f372d39de3795), marked as drawing on Chrysostom, agrees that it is the word "of one confessing, even if it was not spoken from a right and wholehearted disposition."
 
-**Words without tears**: Elsewhere [Chrysostom](#c-3629af2178832e31) judges that Simon said it "only formally, as words of course, when he ought to have wept and mourned as a penitent." In another passage [Oecumenius](#c-cfbf2b929ba33701) likewise denies that it meant repentance: "where are the tears and the confession?" [Theophylact](#c-b92a90b36bd6e342) says Simon spoke "only for the sake of appearances", asking where the weeping, remorse and confession of sins are. [Cassiodorus](#c-58a7007f77014392) puts it briefly: Simon asked "with his lips" while "he did not have it in his heart."
+**Words without tears**: Elsewhere [Chrysostom](#c-3629af2178832e31) judges that Simon said it "only formally, as words of course, when he ought to have wept and mourned as a penitent." In another passage [Oecumenius](#c-cfbf2b929ba33701) likewise denies that it meant repentance: "where are the tears and the confession?" [Theophylact](#c-7abda1aaa1e08d7b) says Simon spoke "only for the sake of appearances", asking where the weeping, remorse and confession of sins are. [Cassiodorus](#c-58a7007f77014392) puts it briefly: Simon asked "with his lips" while "he did not have it in his heart."
 
 **What followed**: [Tertullian](#c-04fd49b24a0f9fef) calls Simon's remorse "vain", a regret that he and his money must perish together, after which "he applied his energies to the destruction of the truth, as if to console himself with revenge."
 '''

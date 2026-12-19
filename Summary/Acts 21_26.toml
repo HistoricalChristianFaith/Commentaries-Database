@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "41ba3d23e2ad78a8"
-covering_hash = "af6efd5a1189b485"
+covering_hash = "ec0f87b674a73e2e"
 input_count = 9
 text = '''
 These commentaries ask why Paul, who taught that believers were free of the law, purified himself and went into the temple. Their answers range from expediency ([Chrysostom](#c-d20ead9493c93297)) and condescending love ([Theophylact](#c-3fee58af004bc6ec)) to open dissimulation ([Jerome](#c-76f56504df22d1ea)).

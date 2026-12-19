@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "b5940ecbf4c3a8dc"
-covering_hash = "885882c4a58c5acc"
+covering_hash = "b5940ecbf4c3a8dc"
 input_count = 8
 text = '''
 Peter's refusal of Cornelius's prostration is read chiefly as a lesson in humility; [Gregory the Dialogist](#c-2eb71aa8228cd179) and [Bede](#c-2f5771695dce534b) also make it a rule for how a leader treats the upright, and [Arator](#c-f78e4f48ca6265b4) applies it to the newly baptized.

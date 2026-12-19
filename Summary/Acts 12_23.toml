@@ -3,13 +3,13 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "631318f7bd560dc7"
-covering_hash = "bacab4674ae0ce61"
-input_count = 9
+input_hash = "28fc7185e4fcde44"
+covering_hash = "a29d25989a86e318"
+input_count = 10
 text = '''
 The comment on Herod's death takes up three questions: why he was struck, why his flatterers were spared, and how the account fits Josephus, whom [Eusebius](#c-4906bf08e5ea3937) and [Bede](#c-eab7c53bc34e26b7) both cite.
 
-**Why he was struck.** [Cassiodorus](#c-71069c8a32f574c9) links the blow to Herod's "overproud words": the angel struck him "because he had not given glory to God," and he died swarming with worms. [Chrysostom](#c-385f62fcbc1539ca) stresses "how immediately justice seized him," and that this was "not because of Peter, but because of his arrogant speaking." In another passage [Chrysostom](#c-f43e8350249e716f) adds that Josephus also speaks of "a lingering disease"; most people were unaware of this, though the Apostle records it, and they blamed Herod's fate on his killing James and the soldiers, an ignorance Chrysostom counts an advantage. Herod, says [Chrysostom](#c-e900a2a297dce512), "ended His life by a shameful and miserable death," and no more is seen of him.
+**Why he was struck.** [Cassiodorus](#c-71069c8a32f574c9) links the blow to Herod's "overproud words": the angel struck him "because he had not given glory to God," and he died swarming with worms. [Chrysostom](#c-385f62fcbc1539ca) stresses "how immediately justice seized him," and that this was "not because of Peter, but because of his arrogant speaking." In another passage [Chrysostom](#c-f43e8350249e716f) adds that Josephus also speaks of "a lingering disease"; most people were unaware of this, though the Apostle records it, and they blamed Herod's fate on his killing James and the soldiers, an ignorance Chrysostom counts an advantage. [Tertullian](#c-b6bb7d13fa970d5a), without naming Herod, tells Scapula of a like end for a persecuting governor: Herminianus of Cappadocia, left alone in his palace, "boiled out in living worms." Herod, says [Chrysostom](#c-e900a2a297dce512), "ended His life by a shameful and miserable death," and no more is seen of him.
 
 **Why not the flatterers?** [Chrysostom](#c-385f62fcbc1539ca) grants that both parties deserved punishment, "For this is not the time of judgment," so God punished the one with most to answer for and left the others to learn from him. [Oecumenius](#c-2a64f8a4954a71d1) gives the same answer in a note credited to Chrysostom, and [Theophylact](#c-ebea8139abb396fb) repeats it. He also follows [Chrysostom](#c-e900a2a297dce512) in arguing from Herod's fate that "much more should Christ, had He not Himself been God (have suffered)" for his claims: in Theophylact's words, Christ would have been punished far more "if He were not God Himself."
 

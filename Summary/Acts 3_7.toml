@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "e5965073f332942a"
-covering_hash = "011db247c7326e23"
+covering_hash = "155a68969cfc8e7b"
 input_count = 8
 text = '''
 [Chrysostom](#c-0ad914a0a52a7f5c) reads the gesture in two ways: Peter follows Christ, who often "stretched forth the hand, where men were somewhat weak in faith, that the cure might not appear to be spontaneous," and the lifting up "was an image of the Resurrection." [Oecumenius](#c-4e413273f38e2240) makes both points ("the mystery of the resurrection is demonstrated"), and so does [Theophylact](#c-ecdab2e490dd36a4) in two passages ([Theophylact](#c-4ec3d8919078498c)).

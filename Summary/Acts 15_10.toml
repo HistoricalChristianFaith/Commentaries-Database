@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "855e233cb65f3a62"
-covering_hash = "abfe0c8fe06b0c37"
+covering_hash = "7cd05f0511fa2165"
 input_count = 15
 text = '''
 The inputs take up two questions: what it means to "tempt God" ([Chrysostom](#c-547a27795b781d86), [Bede](#c-6deb589f66a034b9)), and what the yoke was and why it was lifted ([Tertullian](#c-46e8889559ab0a64), [Aquinas](#c-59cb8059649a4deb)).
