@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "a8bf7895a03fc0a9"
+covering_hash = "313567c085d95406"
+input_count = 5
+text = '''
+Saul's three days without sight, food or drink are read as repentance ([Chrysostom](#c-f91087c05e6e10ca), [Oecumenius](#c-e0a315facb1238e0), [Theophylact](#c-0bd85327caed5945)), as the prayer that prepared him for the Spirit ([Philoxenus](#c-6d7b2975f528d6f9)), and as a lesson about the resurrection ([Bede](#c-4747be843d39da6c)).
+
+[Chrysostom](#c-f91087c05e6e10ca) reads the fast as penance: "he condemned himself for the past, he confessed, prayed, besought God." [Oecumenius](#c-e0a315facb1238e0) makes the same point, naming the sin: "he judged himself most harshly over the persecution of the Church" and, grieving, begged to be forgiven. [Theophylact](#c-0bd85327caed5945) asks "Why did he do this?" and answers the same way: "he greatly repented of having persecuted the Church," and prayed that it might be forgiven him.
+
+[Philoxenus of Mabbug](#c-6d7b2975f528d6f9), in a discourse on abstinence, uses the verse as an example of fasting. Before he was baptized, Paul "neither ate nor drank for three days, nor rose up from his place, because he was lying upon his face praying, and thus he received the Holy Ghost." Philoxenus adds that Paul kept up fasting and prayer for the rest of his life, as his own letters testify.
+
+[Bede](#c-4747be843d39da6c) takes the three days as a figure. Saul "had not believed that the Lord had conquered death by rising on the third day," so he is taught by his own experience: three days of darkness, then the light returns.
+'''

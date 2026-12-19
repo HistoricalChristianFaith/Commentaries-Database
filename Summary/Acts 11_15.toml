@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "0ee407f6cee7ae91"
+covering_hash = "735e2118482366b1"
+input_count = 6
+text = '''
+The Spirit's falling "as I began to speak" is, for [Chrysostom](#c-27bd04da4d357c02), the decisive point of Peter's defence, the sign that God, not Peter, did the work.
+
+[Chrysostom](#c-27bd04da4d357c02) says Peter "makes his strong point of what happened last, which even in itself was an incontrovertible argument." Why then did it not happen alone? "Of superabundance (ἐκ περιουσίας) this is wrought by God, that it might be shown that the beginning too was not from the Apostle"; had Peter set out of his own motion, his hearers "would have been very much hurt", and so he wins them by saying the Gentiles "received the Holy Ghost even as we."
+
+In his account of the defence [Chrysostom](#c-a20afea0db661b2d) has Peter add that even then he did not baptize: "God baptized them, not I" (the catena version of [Chrysostom](#c-09177dae8e89459c): "God himself baptized, not I"). [Theophylact](#c-506ab6133821a72a) has Peter say he "did not immediately perform the baptism, but again the Spirit accomplished everything." [Oecumenius](#c-50072524495bf8f3) spells out the sign: they "spoke in tongues" and "glorified God loudly, as do we." [Gregory](#c-239569f4f93cedb5) notes the reversed order: the Spirit "who had been wont to come on those baptized in Judea after baptism, came on the Gentiles before baptism."
+'''

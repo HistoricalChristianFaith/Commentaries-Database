@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "9a50f5658784a1f6"
+covering_hash = "0e36b12ebfb16412"
+input_count = 5
+text = '''
+Why does the Lord tell Ananias that Saul has seen him "in a vision"? [Chrysostom](#c-3fd8e0cb242bb16e) gives two reasons. The vision shows Ananias to Paul beforehand, "in order that Paul may believe him that shall come to him." And it was a vision "because he was blind." In this homily Chrysostom also notes that the Lord says nothing to Ananias about what He has done to Saul, "teaching us not to speak of our achievements," and that Ananias was too afraid to be struck by the wonder of it. In another passage of the same homily, [Chrysostom](#c-f77beb4ec3390c78) says the Lord did not tell Ananias to instruct Saul: if Ananias was not persuaded even when told that Saul prayed and had seen him laying on hands, he would have been much less persuaded by an order to catechize him. The vision is given "So that he shall not disbelieve thee."
+
+[Oecumenius](#c-a12ecb132a85f9e3) and [Theophylact](#c-4a1862da7993a83a) keep only the second reason: Saul saw Ananias in a vision because, being blind, he could not see "bodily" (Oecumenius) or "in reality" (Theophylact).
+
+[Bede](#c-6bf658c29a5d243b) adds a note on the text: the Greek reads "in a vision" (ἐν ὁράματι), a word he says Juvencus the priest also used in his gospel poem.
+'''

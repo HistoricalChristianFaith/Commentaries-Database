@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "51a0d8e9ee6c008f"
+covering_hash = "d03a9aef0c37ace6"
+input_count = 5
+text = '''
+The verse raises a question: why did the disciples at Joppa wait until Tabitha was dead before sending for Peter? [Chrysostom](#c-ae330841da794664) answers that they were so right-minded that "they did not think it proper to trouble (σκύλλειν) the Disciples about such matters, and to take them away from the preaching." This is why Luke notes that Lydda was near: they were asking something outside Peter's regular course. They asked him not to delay because "she was a disciple." [Oecumenius](#c-dae5d5f9e53db927), following Chrysostom, gives the same answer, "considering it unworthy to disturb the disciples for such matters and to distract them from the preaching", and so does [Theophylact](#c-d2e21cc84ceaa371): "This is precisely why Luke says that it was nearby."
+
+Chrysostom also looks at how Peter was summoned. In another passage [Chrysostom](#c-2401a0020e7beb61) observes that they send for him through others, and that Peter "did not think it a piece of disrespect, to be summoned by two men". [Theophylact](#c-d2e21cc84ceaa371) draws the same lesson from both sides: "Notice the simplicity of the others and the complete absence of arrogance in Peter."
+
+[Cassiodorus](#c-4a79b36f860cc0e2) states the purpose of the summons: "Peter was sent for so that he should come there and show the wonderful works of God."
+'''

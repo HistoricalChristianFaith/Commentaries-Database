@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "15681a61cbcb38e9"
+covering_hash = "12215639eee7b0c0"
+input_count = 3
+text = '''
+The question these commentaries ask about Ananias is why the Lord sent an obscure disciple, not someone of high standing, to the future preacher. [Chrysostom](#c-2e8af3b3971fb06c) answers that "it was not meet that he should be induced by men, but only by Christ Himself": Ananias "taught him nothing, but merely baptized him," and once baptized, Paul was to draw the Spirit's grace by his own zeal. Chrysostom shows from Ananias's objection in verse 13 that he was "no very distinguished person." He adds that if Ananias objected even to the Lord, he would have objected all the more had an angel been sent.
+
+[Oecumenius](#c-c246b3e30b069a76) follows Chrysostom closely and names Ananias as "one of the seventy." He also draws a lesson from the vision: dreams "which are of public benefit, and contribute to piety" ought to be told, though some private dreams should not be spoken of. [Theophylact](#c-00a1bbc3235e660b) gives the same answer, that "Paul was to be instructed in the truths of the faith not by a man, but by Christ Himself," and so Ananias "baptized and healed him, but did not teach him anything."
+'''

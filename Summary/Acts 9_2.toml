@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "b110c053b50e86fd"
+covering_hash = "da788515bb56470e"
+input_count = 7
+text = '''
+[Chrysostom](#c-aab1735a5f179b61) reads the request for letters as a sign of Saul's ardor and, with [Theophylact](#c-0a2a12423eea3198), of his care to act lawfully; [Oecumenius](#c-d454f6905ffa79e5) and Theophylact explain what "this way" means; [Cassiodorus](#c-6409d4f9dd7dd789) sees an irony in the bonds he planned.
+
+**Letters to Damascus.** [Chrysostom](#c-aab1735a5f179b61) asks why Damascus: it was a great royal city, and Saul feared it would be won first. He went "not to the governor, but to the priest," strictly by the Law, and wanted the prisoners brought to Jerusalem because there he could act with more authority; sparing neither men nor women ("Oh, the ruthlessness!"), he prevailed where others had not, "by reason of his ardent mind." [Theophylact](#c-0a2a12423eea3198) gives the same reasons for Damascus and the high priest, and in another passage [Theophylact](#c-4455b648da068a2f), like [Oecumenius](#c-d454f6905ffa79e5), repeats the point about greater authority in Jerusalem. In a further passage [Chrysostom](#c-ad4fbcc41ecc35d0) notes that the letters let the Damascus believers know he had not come converted.
+
+**"Any of this way."** For [Chrysostom](#c-aab1735a5f179b61) the believers were so called "probably because of their taking the direct way that leads to heaven." [Oecumenius](#c-d454f6905ffa79e5) takes the Way as faith in Christ, through which alone we enter the kingdom, but "in a truer sense" as "the civic conduct according to Christ," citing Isaiah 63:17; perhaps, too, it was a mocking name, since a worthless man was called "a man of the way." [Theophylact](#c-4455b648da068a2f) offers both options: the believers' own name for the faith by which we ascend to heaven, or Paul's term of contempt.
+
+**Bound unto Jerusalem.** [Cassiodorus](#c-6409d4f9dd7dd789) observes that the journey meant to bring Christ's preachers bound "proved without a doubt rather to be his own release from bonds." In his Psalms exposition [Cassiodorus](#c-65fbe34f69a47d1a) draws a moral: the merciful Lord often stops us from carrying out evil, as Saul was checked and "not permitted to attain great success," which could have earned him eternal punishment.
+'''
