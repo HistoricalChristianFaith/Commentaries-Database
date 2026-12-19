@@ -15,6 +15,7 @@ Commands (in run order):
     dupes-check   validate the dupes agent's verdicts (work/<run>/dupes_out.jsonl)
     manifest      write the proposals (moves, splits, deletions, flags) for the user to tick
     apply         apply the ticked proposals, record ticked and rejected ones in decisions.jsonl
+    flags         digest of the manifest's FLAGs for the user (work/<run>/flags.md)
     plan          per-verse inputs, eligibility, input_hash; packets for the writers
     check         deterministic checks of a draft summary (one or more C_V, or --all)
     mark-verified record that the verifier passed a draft (C_V ...)
@@ -55,6 +56,9 @@ KEEP_MIN_BLOCKS = 2             # an existing summary is kept (regenerated when 
 KEEP_MIN_CHARS = 1000           # verse has 2+ counted commentaries or 1k+ chars; else deleted
 DECLINES = SKILL / 'declines.jsonl'
 DUPE_MIN_CONTAINMENT = 0.30     # content-word containment for a dupe candidate pair
+NEAR_DUP_MIN_CHARS = 120        # a block whose normalized text (this long or more) is inside another
+                                # block of the same file is a duplicate (an editorial prefix, a trailing
+                                # '...', a different title spelling don't make it a different passage)
 VOICES = {'own', 'reported', 'opponent', 'mixed', 'scripture'}
 LEVELS = {'expounds', 'applies'}
 BANNED = ['all the fathers', 'the fathers agree', 'fathers are agreed', 'unanimous', 'unanimously',
@@ -624,7 +628,10 @@ def ledger():
 
 
 def signature(p):
-    return '|'.join([p['action'], p['file'], p['hash'], ','.join(sorted(p.get('targets', [])))])
+    """A keep-one delete of an exact duplicate ('copies': 'extra') is a different decision from
+    deleting every copy, so it signs differently: deciding one never suppresses the other."""
+    sig = '|'.join([p['action'], p['file'], p['hash'], ','.join(sorted(p.get('targets', [])))])
+    return sig + '|extra' if p.get('copies') == 'extra' else sig
 
 
 def placement_verses(bible, note):
@@ -644,22 +651,66 @@ def cmd_manifest(a):
     props = []
 
     def add(p):
+        """One proposal per signature: two reasons to delete one block in one file (an exact
+        duplicate, inside another block, a Catena copy of a primary) are one proposal, so ticking
+        or rejecting one can't silently decide another. A delete removes every copy of the block
+        in the file ('copies': 'all'), except an exact-duplicate delete, which keeps the best-sourced
+        copy ('extra', signed apart: see signature)."""
         p['signature'] = signature(p)
-        if p['signature'] not in decided:
+        if p['signature'] in decided:
+            return
+        if p['action'] == 'delete':
+            p.setdefault('copies', 'all')
+        same = next((x for x in props if x['signature'] == p['signature']), None)
+        if same is None:
             props.append(p)
+            return
+        if p['reason'] not in same['reason']:
+            same['reason'] += '; also: ' + p['reason']
+        for k in ('primary',):
+            if p.get(k) and not same.get(k):
+                same[k] = p[k]
 
     missing = [b for b in blocks if not load_note(a.book, b['hash'])]
     if missing:
         print(f'WARNING: {len(missing)} blocks have no notes; they get no proposals')
+    # The same passage twice in one file, one copy inside the other (an editorial prefix, a trailing
+    # '...', a different title spelling): the smaller (or, for identical text, the worse-sourced)
+    # copy is a duplicate. Never delete a better-sourced block in favour of a worse-sourced host.
+    by_file = {}
+    for b in {(x['file'], x['hash']): x for x in blocks}.values():
+        by_file.setdefault(b['file'], []).append(b)
+    inside, inside_flag = {}, {}
+    for fbs in by_file.values():
+        for b in fbs:
+            for x in fbs:
+                if x['hash'] == b['hash'] or not contained(b['quote'], x['quote']):
+                    continue
+                rb, rx = source_rank(b), source_rank(x)
+                same = contained(x['quote'], b['quote'])  # identical once normalized
+                if rx > rb or (rx == rb and (not same or x['hash'] < b['hash'])):
+                    inside[(b['file'], b['hash'])] = x
+                    break
+                if not same:  # inside a worse-sourced block: the user decides
+                    inside_flag[(b['file'], b['hash'])] = x
     seen_in_file = {}
+    pending_splits = []
     for b in blocks:
         key = (b['file'], b['hash'])
         if key in seen_in_file:
             add({'action': 'delete', 'file': b['file'], 'hash': b['hash'], 'targets': [],
                  'father': b['father'], 'title': b['source_title'],
-                 'reason': 'exact duplicate of another block in the same file'})
+                 'reason': 'exact duplicate of another block in the same file', 'copies': 'extra'})
             continue
         seen_in_file[key] = b
+        if key in inside:  # decided after the loop, once the host's own proposals are known
+            continue
+        if key in inside_flag:
+            x = inside_flag[key]
+            add({'action': 'flag', 'file': b['file'], 'hash': b['hash'], 'targets': [],
+                 'father': b['father'], 'title': b['source_title'],
+                 'reason': f'its text is inside {x["hash"]} in the same file, which is less well sourced '
+                           f'({x["source_title"] or "no title"}): keep both, or merge by hand'})
         n = load_note(a.book, b['hash'])
         if not n:
             continue
@@ -673,25 +724,9 @@ def cmd_manifest(a):
             for piece in n['split']:
                 pv = sorted({parse_vs(x) for x in piece['verses']}, key=lambda v: bible.index[v])
                 pieces.append([range_name(a.book, r) for r in placement_runs(bible, pv)])
-            # A piece already contained in another block of the same father is dropped (a trim).
-            q = b['quote']
-            starts = [0] + [q.find(pc['starts_with']) for pc in n['split'][1:]] + [len(q)]
-            dropped = []
-            for i in range(len(pieces)):
-                piece = norm(q[starts[i]:starts[i + 1]])
-                host = next((x for x in blocks if x['father'] == b['father'] and x['hash'] != b['hash']
-                             and piece and piece in norm(x['quote'])), None)
-                if host:
-                    dropped.append(f'piece {i + 1} is already in {Path(host["file"]).stem} '
-                                   f'({host["hash"]}): dropped')
-                    pieces[i] = []
-            targets = [t for ts in pieces for t in ts]
-            add({'action': 'split', 'file': b['file'], 'hash': b['hash'], 'targets': targets,
-                 'pieces': [{'starts_with': p['starts_with'] if i else '', 'targets': ts}
-                            for i, (p, ts) in enumerate(zip(n['split'], pieces))],
-                 'father': b['father'], 'title': b['source_title'],
-                 'reason': '; '.join([n.get('split_reason', 'separate stretches on different verses')]
-                                     + dropped)})
+            # Pieces already in another block of the same father are dropped (a trim), but only
+            # once every block's proposals are known: see pending_splits after the loop.
+            pending_splits.append((b, n, pieces))
             continue
         if not rel:
             add({'action': 'flag', 'file': b['file'], 'hash': b['hash'], 'targets': [],
@@ -727,26 +762,75 @@ def cmd_manifest(a):
              'reason': f'filed {Path(b["file"]).stem.split(" ")[-1]}, expounds '
                        + ', '.join(vs(v) for v in rel) + f' ({kind})'})
 
+    # Blocks that won't stay where they are: a block another proposal relies on as "already
+    # holding" some text (a split's dropped piece, a duplicate's primary, a same-file host) must
+    # not be one of these, or the text leaves with it.
+    leaving = {(x['file'], x['hash']) for x in props
+               if x['action'] == 'move' or (x['action'] == 'delete' and x.get('copies') != 'extra')}
+    leaving |= {(b['file'], b['hash']) for b, _, _ in pending_splits}
+
     for r in dupe_verdicts(a.book, a.chapter):
         s, p = hashes.get(r['secondary']), hashes.get(r['primary'])
         if not s or not p or not r['same_passage']:
             continue
         s_files = [x for x in blocks if x['hash'] == s['hash']]
-        p_verses = {v for x in blocks if x['hash'] == p['hash'] for v in x['filed']}
+        p_verses = {v for x in blocks if x['hash'] == p['hash'] and (x['file'], x['hash']) not in leaving
+                    for v in x['filed']}
         for sf in s_files:
             covered = set(sf['filed']) <= p_verses
             if r['contains_all'] and covered:
                 add({'action': 'delete', 'file': sf['file'], 'hash': s['hash'], 'targets': [],
-                     'father': s['father'], 'title': s['source_title'],
+                     'father': s['father'], 'title': s['source_title'], 'primary': p['hash'],
                      'reason': f'same passage as {p["file"]} ({p["source_title"]}), which contains '
                                'all of it and covers its verses'})
             else:
                 why = [] if r['contains_all'] else ['primary lacks: ' + r.get('missing', '?')]
                 if not covered:
-                    why.append('primary covers only ' + ','.join(sorted(p_verses)))
+                    why.append('primary covers only ' + ','.join(sorted(p_verses))
+                               + ' (once its own proposals are applied)')
                 add({'action': 'flag', 'file': sf['file'], 'hash': s['hash'], 'targets': [],
                      'father': s['father'], 'title': s['source_title'],
                      'reason': f'same passage as {p["file"]} but kept: ' + '; '.join(why)})
+
+    leaving |= {(x['file'], x['hash']) for x in props if x['action'] == 'delete' and x.get('copies') != 'extra'}
+    for b, n, pieces in pending_splits:
+        q = b['quote']
+        starts = [0] + [q.find(pc['starts_with']) for pc in n['split'][1:]] + [len(q)]
+        dropped = []
+        for i in range(len(pieces)):
+            piece = norm(q[starts[i]:starts[i + 1]])
+            want = {vs(parse_vs(x)) for x in n['split'][i]['verses']}
+            host = next((x for x in blocks if x['father'] == b['father'] and x['hash'] != b['hash']
+                         and want <= set(x['filed'])
+                         and (x['file'], x['hash']) not in inside and (x['file'], x['hash']) not in leaving
+                         and source_rank(x) >= source_rank(b)
+                         and piece and piece in norm(x['quote'])), None)
+            if host:
+                dropped.append(f'piece {i + 1} is already in {Path(host["file"]).stem} '
+                               f'({host["hash"]}): dropped')
+                pieces[i] = []
+        targets = [t for ts in pieces for t in ts]
+        add({'action': 'split', 'file': b['file'], 'hash': b['hash'], 'targets': targets,
+             'pieces': [{'starts_with': pc['starts_with'] if i else '', 'targets': ts}
+                        for i, (pc, ts) in enumerate(zip(n['split'], pieces))],
+             'father': b['father'], 'title': b['source_title'],
+             'reason': '; '.join([n.get('split_reason', 'separate stretches on different verses')]
+                                 + dropped)})
+
+    # Same-file duplicates: delete the smaller copy, unless its host is itself proposed to move,
+    # split or be deleted (then the copy may be all that stays on this verse: flag it instead).
+    for (file, h), x in inside.items():
+        b = next(y for y in blocks if y['file'] == file and y['hash'] == h)
+        if (file, x['hash']) in leaving:
+            add({'action': 'flag', 'file': file, 'hash': h, 'targets': [], 'father': b['father'],
+                 'title': b['source_title'],
+                 'reason': f'its text is inside {x["hash"]} in the same file, which is itself proposed to '
+                           'move, split or be deleted: decide this copy after that is applied'})
+        else:
+            add({'action': 'delete', 'file': file, 'hash': h, 'targets': [], 'father': b['father'],
+                 'title': b['source_title'],
+                 'reason': f'its text is inside {x["hash"]} in the same file ({x["source_title"]}), '
+                           'sourced at least as well'})
 
     order = {'move': 0, 'copy': 1, 'split': 2, 'delete': 3, 'flag': 4}
     props.sort(key=lambda p: (order[p['action']], p['file'], p['hash']))
@@ -798,26 +882,82 @@ def block_literal(fields, quote):
     return '\n'.join(out) + '\n'
 
 
-def append_block(path, block_text):
-    """Append a block; a file already holding a block with the same quote is left as it is
-    (a copy or move onto a filing that exists must not duplicate it). Returns True if appended."""
+def contained(a, b):
+    """True if quote a's text is inside quote b's (normalized: case, punctuation, quote marks and
+    whitespace ignored), and a is at least NEAR_DUP_MIN_CHARS long once normalized."""
+    na, nb = norm(a), norm(b)
+    return len(na) >= NEAR_DUP_MIN_CHARS and na in nb
+
+
+NEAR_DUPES = []  # (target file, appended hash, existing hash, how): same passage twice in one file
+
+
+def source_rank(fields):
+    """How well a block is sourced: a url beats none; a primary beats a Catena Aurea excerpt."""
+    title = fields.get('source_title') or ''
+    return (bool(fields.get('source_url')), not title.startswith('Catena Aurea'))
+
+
+def append_block(path, block_text, leaving=frozenset()):
+    """Append a block. A file already holding the same passage is not given it twice (a copy, move
+    or split piece onto a filing that exists must not duplicate it):
+    - same quote, or the new quote's text is inside a block already there that is sourced at least
+      as well (source_rank): not appended;
+    - otherwise appended, and if the new quote contains a block already there (or is inside a
+      worse-sourced one) the pair goes in NEAR_DUPES for `apply` to report: the next `manifest`
+      proposes deleting the redundant one, for its own reviewer.
+    `leaving`: (file, hash) of blocks other proposals of this apply will move, split or delete:
+    they are no host, since they won't stay. Returns True if appended."""
     path.parent.mkdir(exist_ok=True)
     if path.is_file():
         old = path.read_text(encoding='utf-8')
-        h = quote_hash(parse_block(block_text)['quote'])
-        if any(quote_hash(parse_block(t)['quote']) == h for t in split_blocks(old)[1]):
-            print(f'  already in {path.relative_to(ROOT)}: not appended again')
+        new = parse_block(block_text)
+        q = new['quote']
+        h = quote_hash(q)
+        rel = str(path.relative_to(ROOT))
+        existing = [f for f in (parse_block(t) for t in split_blocks(old)[1])
+                    if (rel, quote_hash(f['quote'])) not in leaving]
+        same = [f for f in existing if quote_hash(f['quote']) == h]
+        if same and all(source_rank(f) >= source_rank(new) for f in same):
+            print(f'  already in {rel}: not appended again')
             return False
-        path.write_text(old.rstrip('\n') + '\n\n' + block_text.rstrip('\n') + '\n', encoding='utf-8')
+        host = next((f for f in existing if quote_hash(f['quote']) != h and contained(q, f['quote'])
+                     and source_rank(f) >= source_rank(new)), None)
+        if host is not None:  # checked before any upgrade cut: nothing is cut unless the block is appended
+            print(f'  its text is already in {rel} (block {quote_hash(host["quote"])}): not appended')
+            return False
+        if same:  # the same text, less well sourced (a Catena or url-less copy): keep the better source
+            for _ in same:
+                cut_block(path, h)
+            old = path.read_text(encoding='utf-8') if path.is_file() else ''
+            existing = [f for f in existing if quote_hash(f['quote']) != h]
+            NEAR_DUPES.append((rel, h, h, 'replaced a less well sourced copy of the same text:'))
+            print(f'  {rel}: replaced a less well sourced copy of the same text')
+        host = next((f for f in existing if contained(q, f['quote'])
+                     and source_rank(f) >= source_rank(new)), None)
+        if host is not None:
+            print(f'  its text is already in {rel} (block {quote_hash(host["quote"])}): not appended')
+            return False
+        for f in existing:
+            if contained(f['quote'], q):
+                NEAR_DUPES.append((rel, h, quote_hash(f['quote']), 'contains'))
+            elif contained(q, f['quote']):
+                NEAR_DUPES.append((rel, h, quote_hash(f['quote']), 'is inside a less well sourced'))
+        path.write_text((old.rstrip('\n') + '\n\n' if old.strip() else '') + block_text.rstrip('\n') + '\n',
+                        encoding='utf-8')
     else:
         path.write_text(block_text.rstrip('\n') + '\n', encoding='utf-8')
     return True
 
 
-def cut_block(path, h):
-    """Remove the first block whose quote hashes to h; return its text. Other blocks keep their bytes."""
+def cut_block(path, h, worst=False):
+    """Remove the first block whose quote hashes to h (with worst=True: the least well sourced of
+    them, so a keep-one delete keeps the best source); return its text. Other blocks keep their bytes."""
     pre, texts = split_blocks(path.read_text(encoding='utf-8'))
-    for i, t in enumerate(texts):
+    order = list(enumerate(texts))
+    if worst:
+        order.sort(key=lambda it: source_rank(parse_block(it[1])))  # stable: first of the worst
+    for i, t in order:
         if quote_hash(parse_block(t)['quote']) == h:
             rest = texts[:i] + texts[i + 1:]
             if rest:
@@ -829,9 +969,72 @@ def cut_block(path, h):
     die(f'{path.relative_to(ROOT)}: no block {h} (changed since the snapshot? re-run snapshot)')
 
 
+def cut_all(path, h):
+    """Remove every copy of block h from a file (a move or split takes the block away entirely, an
+    exact duplicate included); return the text of the best-sourced copy, the one to carry."""
+    copies = []
+    while path.is_file() and any(quote_hash(parse_block(x)['quote']) == h
+                                 for x in split_blocks(path.read_text(encoding='utf-8'))[1]):
+        copies.append(cut_block(path, h))
+    if not copies:
+        die(f'{path.relative_to(ROOT)}: no block {h} (changed since the snapshot? re-run snapshot)')
+    return max(copies, key=lambda t: source_rank(parse_block(t)))
+
+
 def file_sha(path):
     """sha1 of a file's bytes, or 'deleted' if it doesn't exist."""
     return hashlib.sha1(path.read_bytes()).hexdigest() if path.is_file() else 'deleted'
+
+
+def stem_verses(bible, stem, book):
+    """The verses of `book` a filename stem names ('Acts 15_1-20' -> {(15,1)...(15,20)})."""
+    pr = parse_range(stem, canonical_books())
+    if not pr or pr[0] != book or pr[1] not in bible.index or pr[2] not in bible.index:
+        return set()
+    return set(bible.order[bible.index[pr[1]]: bible.index[pr[2]] + 1])
+
+
+def conflict_losers(book, chapter, props, runnable, leaving=frozenset()):
+    """Two approved proposals on one block: a delete of a duplicate (it has a primary) and a move,
+    copy or split. The delete wins only if its primary is filed on every verse the other proposal
+    would file the block on (and, for a copy, the verses it stays on): then nothing is lost by
+    deleting. Otherwise the move/copy/split wins (and the delete is superseded when it runs).
+    Only proposals that will actually run this time (approved, not yet decided, not in a dirty
+    folder) count, so a loser is never recorded for a winner that gets skipped.
+    Returns {proposal id: why it is superseded}."""
+    bible = Bible(book)
+    live = [props[pid] for pid in runnable]
+    by_block = {}
+    for p in live:
+        by_block.setdefault((p['file'], p['hash']), []).append(p)
+    verdicts = {r['secondary']: r['primary'] for r in dupe_verdicts(book, chapter)
+                if r.get('same_passage') and r.get('contains_all')}
+    filings, losers = None, {}
+    for (file, h), ps in by_block.items():
+        # A keep-one delete ('extra') always leaves a copy behind: it never beats a move.
+        dels = [p for p in ps if p['action'] == 'delete' and p.get('copies') != 'extra'
+                and (p.get('primary') or verdicts.get(h))]
+        others = [p for p in ps if p['action'] in ('move', 'copy', 'split')]
+        if not dels or not others:
+            continue
+        if filings is None:
+            filings = book_filings(book)
+        folder = file.split('/')[0]
+        for d in dels:
+            primary = d.get('primary') or verdicts[h]
+            p_verses = set().union(*[stem_verses(bible, st, book) for st in filings.get((folder, primary), [])
+                                     if (f'{folder}/{st}.toml', primary) not in leaving])
+            for o in others:
+                stems = list(o['targets']) + ([Path(file).stem] if o['action'] == 'copy' else [])
+                want = set().union(*[stem_verses(bible, st, book) for st in stems])
+                if want and want <= p_verses:
+                    losers[o['id']] = (f'{d["id"]} deletes this duplicate: its primary {primary} is filed '
+                                       f'on every verse {o["action"]} would put it on')
+                else:
+                    verb = {'move': 'moves', 'copy': 'copies', 'split': 'splits'}[o['action']]
+                    losers[d['id']] = (f'{o["id"]} {verb} this block onto verses its primary '
+                                       f'{primary} does not cover')
+    return losers
 
 
 def cmd_apply(a):
@@ -858,10 +1061,27 @@ def cmd_apply(a):
     done = {e['signature'] for e in ledger() if e['status'] in ('applied', 'rejected', 'superseded')}
     touched, applied, rejected, skipped = set(), 0, 0, []
     today = datetime.date.today().isoformat()
+    runnable = {pid for pid, t in ticks.items()
+                if t == 'x' and props[pid]['signature'] not in done
+                and (props[pid]['action'] == 'flag' or a.allow_dirty
+                     or props[pid]['file'].split('/')[0] not in dirty)}
+    moving = frozenset((props[pid]['file'], props[pid]['hash']) for pid in runnable
+                       if props[pid]['action'] in ('move', 'split'))
+    losers = conflict_losers(a.book, a.chapter, props, runnable, moving)
+    leaving = frozenset((props[pid]['file'], props[pid]['hash']) for pid in runnable
+                        if pid not in losers and (props[pid]['action'] in ('move', 'split') or (
+                            props[pid]['action'] == 'delete' and props[pid].get('copies') != 'extra')))
+    NEAR_DUPES.clear()
     with LEDGER.open('a') as led:
         for pid, tick in ticks.items():
             p = props[pid]
             if p['signature'] in done:
+                continue
+            if tick == 'x' and pid in losers:
+                print(f'SUPERSEDED {pid}: {losers[pid]}')
+                led.write(json.dumps({'date': today, 'status': 'superseded', 'signature': p['signature'],
+                                      **{k: p[k] for k in ('action', 'file', 'hash', 'targets', 'reason')},
+                                      'superseded_by': losers[pid]}, ensure_ascii=False) + '\n')
                 continue
             if tick == '-':
                 led.write(json.dumps({'date': today, 'status': 'rejected', 'signature': p['signature'],
@@ -888,17 +1108,18 @@ def cmd_apply(a):
                 continue
             if p['action'] == 'copy':
                 _, texts = split_blocks(src.read_text(encoding='utf-8'))
-                t = next(x for x in texts if quote_hash(parse_block(x)['quote']) == p['hash'])
+                t = max((x for x in texts if quote_hash(parse_block(x)['quote']) == p['hash']),
+                        key=lambda x: source_rank(parse_block(x)))  # carry the best-sourced copy
                 for tgt in p['targets']:
-                    append_block(src.parent / f'{tgt}.toml', t)
+                    append_block(src.parent / f'{tgt}.toml', t, leaving)
                     touched.add(str((src.parent / f'{tgt}.toml').relative_to(ROOT)))
             elif p['action'] == 'move':
-                t = cut_block(src, p['hash'])
+                t = cut_all(src, p['hash'])
                 for tgt in p['targets']:
-                    append_block(src.parent / f'{tgt}.toml', t)
+                    append_block(src.parent / f'{tgt}.toml', t, leaving)
                     touched.add(str((src.parent / f'{tgt}.toml').relative_to(ROOT)))
             elif p['action'] == 'split':
-                t = cut_block(src, p['hash'])
+                t = cut_all(src, p['hash'])
                 fields = parse_block(t)
                 q = fields['quote']
                 starts = [0] + [q.find(pc['starts_with']) for pc in p['pieces'][1:]]
@@ -907,10 +1128,15 @@ def cmd_apply(a):
                 bounds = starts + [len(q)]
                 for pc, x, y in zip(p['pieces'], bounds, bounds[1:]):
                     for tgt in pc['targets']:
-                        append_block(src.parent / f'{tgt}.toml', block_literal(fields, q[x:y]))
+                        append_block(src.parent / f'{tgt}.toml', block_literal(fields, q[x:y]), leaving)
                         touched.add(str((src.parent / f'{tgt}.toml').relative_to(ROOT)))
             elif p['action'] == 'delete':
-                cut_block(src, p['hash'])
+                # 'all': every copy of the block in the file goes; 'extra' (an exact duplicate): one
+                # copy always stays, even if an earlier step of this apply already removed the others.
+                keep = 1 if p.get('copies') == 'extra' else 0
+                while src.is_file() and sum(quote_hash(parse_block(x)['quote']) == p['hash'] for x in
+                                            split_blocks(src.read_text(encoding='utf-8'))[1]) > keep:
+                    cut_block(src, p['hash'], worst=True)
             if p['action'] != 'flag':
                 touched.add(p['file'])
             led.write(json.dumps({'date': today, 'status': 'applied', 'signature': p['signature'],
@@ -934,6 +1160,12 @@ def cmd_apply(a):
     write_json(d / 'apply_hashes.json', hashes)
     for s in skipped:
         print('SKIPPED', s)
+    for path, new, old, how in NEAR_DUPES:
+        if new == old:
+            print(f'SOURCE-UPGRADE {path}: block {new} {how.rstrip(":")} (same quote hash: links still hold)')
+            continue
+        print(f'NEAR-DUPLICATE {path}: the appended block {new} {how} block {old}; '
+              're-run snapshot and manifest: it proposes a delete or a flag for the redundant one')
     print(f'applied {applied} (flags included), rejected {rejected}; {len(paths)} files touched '
           f'-> {(d / "apply_paths.txt").relative_to(ROOT)}')
 
@@ -1117,6 +1349,27 @@ def cmd_plan(a):
         print(f'WARNING: {len(incomplete)} blocks lack complete notes (missing, or no spans): '
               'run snapshot and the notes agents first')
     plan, vi = build_plan(a.book, a.chapter, snap)
+    # --revise: rewrite current summaries a review found faults in (same inputs, new text). The
+    # draft in work/<run>/drafts/ is edited, verified and published like a stale one.
+    # A unit already in revision (an earlier plan --revise, inputs unchanged) stays so, and keeps its
+    # draft: re-running plan must neither drop the revision nor overwrite the fixer's edits.
+    old = load_json(d / 'plan.json', {}).get('units', {})
+    for u, info in plan['units'].items():
+        o = old.get(u, {})
+        if info['state'] == 'current' and o.get('state') == 'revise' and o.get('input_hash') == info['input_hash']:
+            info['state'] = 'revise'
+            print(f'{u}: still in revision (plan --revise earlier)')
+    for u in norm_units(a.revise or []):
+        if u not in plan['units']:
+            die(f'--revise {u}: not a unit of this chapter ({", ".join(plan["units"])})')
+        if plan['units'][u]['state'] == 'revise':
+            continue
+        if plan['units'][u]['state'] != 'current':
+            die(f'--revise {u}: state is {plan["units"][u]["state"]}, not current')
+        plan['units'][u]['state'] = 'revise'
+        dp = draft_path(a.book, a.chapter, u)  # start from the published text
+        dp.parent.mkdir(exist_ok=True)
+        dp.write_text(existing_summary(summary_path(a.book, u))['text'].strip() + '\n')
     for u, info in plan['units'].items():
         if info['state'] in ('current', 'declined'):
             continue
@@ -1163,7 +1416,7 @@ def cmd_plan(a):
         (pk / f'{u}.md').write_text('\n'.join(lines))
     write_json(d / 'plan.json', plan)
     units = plan['units']
-    todo = [u for u in units if units[u]['state'] in ('new', 'stale')]
+    todo = [u for u in units if units[u]['state'] in ('new', 'stale', 'revise')]
     kept = [v for v, x in plan['verses'].items() if x['by'] == 'kept']
     print(f'{a.book} {a.chapter}: {sum(x["eligible"] for x in plan["verses"].values())} of '
           f'{len(plan["verses"])} verses eligible, in {len(units)} summaries '
@@ -1284,7 +1537,7 @@ def norm_units(xs):
 def cmd_check(a):
     snap = snapshot_data(a.book, a.chapter)
     plan = load_plan(a.book, a.chapter)
-    targets = ([u for u, x in plan['units'].items() if x['state'] in ('new', 'stale')] if a.all
+    targets = ([u for u, x in plan['units'].items() if x['state'] in ('new', 'stale', 'revise')] if a.all
                else norm_units(a.units))
     bad = 0
     for u in targets:
@@ -1320,10 +1573,13 @@ def cmd_publish(a):
     bible = Bible(a.book)
     live, _ = build_plan(a.book, a.chapter, {**snap, 'blocks': scan(a.book, a.chapter, bible)})
     changed, deleted, declined = [], [], []
+    changed_units = set()
     done_units = {u for u, x in plan['units'].items() if x['state'] == 'current'}
     today = datetime.date.today().isoformat()
     for u, info in plan['units'].items():
-        if info['state'] not in ('new', 'stale') or u not in ver:
+        if info['state'] not in ('new', 'stale', 'revise') or u not in ver:
+            if info['state'] == 'revise':
+                print(f'{u}: in revision but not verified: not published')
             continue
         if ver[u] != draft_key(a.book, a.chapter, u, plan):
             print(f'{u}: draft changed after verification: verify again')
@@ -1362,12 +1618,13 @@ def cmd_publish(a):
         p.write_text('\n'.join(out), encoding='utf-8')
         tomllib.loads(p.read_text(encoding='utf-8'))
         changed.append(str(p.relative_to(ROOT)))
+        changed_units.add(u)
         done_units.add(u)
     # A current summary whose verses gained or lost only blocks it doesn't count (e.g. a block
     # refiled away) keeps its text; refresh its covering_hash so `stale` stops flagging it.
     for u, info in plan['units'].items():
         p = summary_path(a.book, u)
-        if info['state'] == 'current' and p.is_file():
+        if info['state'] in ('current', 'revise') and u not in changed_units and p.is_file():
             t = p.read_text(encoding='utf-8')
             new = re.sub(r'^covering_hash = "[0-9a-f]*"$', f'covering_hash = "{info["covering_hash"]}"', t,
                          count=1, flags=re.M)
@@ -1384,11 +1641,53 @@ def cmd_publish(a):
             if p.is_file():
                 p.unlink()
                 deleted.append(str(p.relative_to(ROOT)))
+    # A published (or declined) revision is done: its unit is current again, so the next plan
+    # neither lists it to write nor republishes it.
+    ended = [u for u in done_units if plan['units'].get(u, {}).get('state') == 'revise']
+    for u in ended:
+        plan['units'][u]['state'] = 'current'
+    if ended:
+        write_json(d / 'plan.json', plan)
     paths = changed + deleted
     (d / 'publish_paths.txt').write_text('\n'.join(paths) + ('\n' if paths else ''))
     print(f'wrote {len(changed)}, deleted {len(deleted)}, declined {len(declined)}'
           + (f' ({", ".join(declined)})' if declined else ''))
     print(f'paths to commit: {d / "publish_paths.txt"}')
+
+
+FLAG_INFO_RE = re.compile(r'catena|tagged|tag[: ]|marked \[|complexio|paraphrase|same thought|'
+                          r'voice not checked|no writings_path', re.I)
+FLAG_DECIDE_RE = re.compile(r'misfiled|misattribut|garbled|corrupt|spurious|dubious|not by |wrong|'
+                            r'run-together|duplicate|no verse|lacks|truncat|inside|merge by hand|decide', re.I)
+
+
+def cmd_flags(a):
+    """The manifest's FLAGs for the user: the ones that may need a decision listed in full
+    (blocks about no verse of the book, misattributions, corrupt text...), informational ones
+    (catena tags, missing url...) only counted. Writes work/<run>/flags.md."""
+    d = run_dir(a.book, a.chapter)
+    flags = [p for p in load_json(d / 'manifest.json', []) if p['action'] == 'flag']
+    live = {}
+    for p in flags:
+        f = ROOT / p['file']
+        if f.is_file() and any(quote_hash(parse_block(t)['quote']) == p['hash']
+                               for t in split_blocks(f.read_text(encoding='utf-8'))[1]):
+            live.setdefault((p['file'], p['hash']), []).append(p['reason'])
+    placement = {k: v for k, v in live.items()
+                 if any(r.startswith('expounds no verse') or 'no verse anchor' in r.lower() for r in v)}
+    other = {k: [r for r in v if FLAG_DECIDE_RE.search(r) or not FLAG_INFO_RE.search(r)]
+             for k, v in live.items() if k not in placement}
+    other = {k: v for k, v in other.items() if v}
+    info = len(live) - len(placement) - len(other)
+    lines = [f'# Flags: {a.book} {a.chapter} ({len(live)} flagged blocks still in place)', '',
+             f'## About no verse of {a.book} ({len(placement)}): refile, keep (an application), or remove', '']
+    lines += [f'- `{f}` {h}: ' + ' || '.join(v) for (f, h), v in placement.items()]
+    lines += ['', f'## Other flags that may need a decision ({len(other)})', '']
+    lines += [f'- `{f}` {h}: ' + ' || '.join(v) for (f, h), v in other.items()]
+    lines += ['', f'Informational only (catena tags, missing url, voice unchecked...): {info} blocks.']
+    (d / 'flags.md').write_text('\n'.join(lines) + '\n')
+    print(f'{a.book} {a.chapter}: {len(placement)} about no verse, {len(other)} other, {info} informational '
+          f'-> {d / "flags.md"}')
 
 
 def cmd_stale(a):
@@ -1519,6 +1818,10 @@ def cmd_tick(a):
                 v['decision'] = 'reject'
             elif (act, sorted(tg)) != (p['action'], sorted(p['targets'])):
                 p['orig_signature'] = p['signature']
+                if act != p['action']:
+                    p.pop('copies', None)  # 'extra' (keep one copy) belongs to the delete it was
+                    if act == 'delete':
+                        p['copies'] = 'all'
                 p['action'], p['targets'] = act, tg
                 p['reason'] += f' | edited in review: {v.get("note", "")}'
                 p['signature'] = signature(p)
@@ -1559,10 +1862,12 @@ def main():
     chap('apply', cmd_apply).add_argument('--allow-dirty', action='store_true')
     chap('review-packets', cmd_review_packets)
     chap('tick', cmd_tick).add_argument('verdicts')
-    chap('plan', cmd_plan)
+    chap('plan', cmd_plan).add_argument('--revise', nargs='*', metavar='C_V',
+                                        help='also rewrite these current units (a review found faults)')
     p = chap('check', cmd_check)
     p.add_argument('units', nargs='*')
     p.add_argument('--all', action='store_true')
+    chap('flags', cmd_flags)
     chap('mark-verified', cmd_mark_verified).add_argument('units', nargs='+')
     chap('publish', cmd_publish).add_argument('--model', required=True)
     p = sub.add_parser('stale')

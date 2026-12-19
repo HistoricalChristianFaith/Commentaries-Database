@@ -34,6 +34,12 @@ long.
   father's words to two ("Oecumenius and Theophylact say..." when only Theophylact's text has
   it). Check each "X and Y" and "Y says the same" against both texts.
 - When an input cites someone else for a view (Aquinas giving Augustine's three periods), say so.
+  Check which source a view is cited from: a later commentator who gives one reading "with
+  Augustine" and another "as Chrysostom says" cites two different fathers.
+- Catenas (Oecumenius's Commentary on Acts and the like) close each excerpt with a bracketed tag
+  naming its author: `[AMMONIUS]`, `[CHRYSOSTOM]`, `[SEVERUS ...]`. The tag belongs to the text before
+  it. Say so ("[Oecumenius](#c-...), in an excerpt his catena gives to Ammonius, ..."), and don't
+  present it as the catenist's own view or as "adding" to the father it quotes.
 - "Most", "several", "many", "both", "they" claim a count: use them only when the named inputs
   all say it. Disagreement only when two inputs actually conflict. Never invent a contrast; never say all
   agree (no "the fathers", "unanimous", "consensus"; the checker rejects these). Name who says

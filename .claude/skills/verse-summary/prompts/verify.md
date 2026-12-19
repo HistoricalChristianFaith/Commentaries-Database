@@ -13,7 +13,8 @@ readings worth summarizing, that is a problem of type "omission".
 Check every sentence:
 - **unsupported**: a claim not in the linked input (or no input at all), outside knowledge.
 - **overstated / flattened**: the input is hedged, or gives two readings, and the draft gives one.
-- **voice**: the draft attributes to a father a view he reports or refutes.
+- **voice**: the draft attributes to a father a view he reports or refutes, or presents a catena
+  excerpt closed by a bracketed author tag (`[AMMONIUS]`, `[CHRYSOSTOM]`...) as the catenist's own.
 - **wrong link**: the claim is in an input, but not the one linked.
 - **invented contrast / consensus**: a disagreement or agreement the inputs don't show.
 - **misquote**: words in quotation marks not as in the input, or spliced across inputs.

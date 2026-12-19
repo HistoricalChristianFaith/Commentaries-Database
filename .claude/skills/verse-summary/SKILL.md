@@ -118,10 +118,14 @@ quoting the same verse don't match). If it finds pairs, one agent with `prompts/
 - **COPY**: the block belongs where it is but also expounds other verses: copies go there too
   (CLAUDE.md welcomes the same quote under several verses).
 - **SPLIT**: the notes found separate stretches on different verses.
-- **DELETE**: a duplicate (exact in one file, a copy already filed on the right verse, or a
-  Catena/url-less excerpt fully contained in its primary).
+- **DELETE**: a duplicate (exact in one file; one block's text inside another's in the same
+  file, as an editorial prefix, a trailing "..." or a title spelling leaves it; a copy already
+  filed on the right verse; or a Catena/url-less excerpt fully contained in its primary).
 - **FLAG**: for the user's eye only (misattributions, blocks about no verse of the book,
-  partially duplicate Catena excerpts).
+  partially duplicate Catena excerpts). Flags get no reviewer, but they must reach the user:
+  `vs.py flags "<Book>" <ch>` writes `work/<run>/flags.md` (blocks about no verse of the book and
+  other flags that may need a decision in full; catena tags, missing urls and the like only
+  counted). Report it in step 6.
 
 Then `vs.py review-packets "<Book>" <ch>` writes one self-contained packet per actionable
 proposal (`work/<run>/review/P###.md`: the proposal, the block, its notes, the KJV around the
@@ -142,9 +146,27 @@ relative or shortened one) with a digest: applied / dropped / edited counts and 
 `vs.py apply "<Book>" <ch>`: applies `[x]` lines (MOVE, COPY, SPLIT, DELETE). It cuts blocks out by text, keeping the other
 blocks' bytes, appends to the target (creating it if needed), and re-parses every touched file.
 It logs `[x]` and `[-]` in `decisions.jsonl` and writes the touched paths to
-`work/<run>/apply_paths.txt`. It skips (and reports) any proposal in a father folder with
-uncommitted changes: another session may be importing there (fresh-import's rule: never fix
-files in a folder while a run is going).
+`work/<run>/apply_paths.txt`.
+- **Never the same passage twice in one file** (the user, 2026-12-19, after two moves into
+  `Gregory the Dialogist/Acts 4_19-20` and a split piece into `Irenaeus/Acts 9_20` did it): a
+  block whose text (normalized, 120+ chars) is already inside a block of the target file that is
+  sourced at least as well (a url; not a Catena Aurea excerpt) and stays there (no other proposal
+  of this apply moves, splits or deletes it) is not appended. Otherwise it is appended (no text
+  or attribution may be lost) and, if it duplicates a block there, reported as `NEAR-DUPLICATE`:
+  re-run `snapshot` and `manifest`, which proposes deleting the redundant one, for its own
+  reviewer. `manifest` never proposes deleting a block in favour of a worse-sourced one (that is
+  a FLAG), nor one whose host is itself proposed to move, split or be deleted. A move or split
+  takes every copy of the block out of its file; a delete removes every copy, except the
+  exact-duplicate delete, which keeps one, the best-sourced (it is a separate decision, signed
+  `...|extra`). Two reasons to delete the same block in one file are merged into one proposal.
+- **A move and a delete both approved on one block** (the user, 2026-12-19, after Acts 23 and 27):
+  the delete of a duplicate wins only if its primary is filed on every verse the move (or copy,
+  or split) would put the block on; then nothing is lost by deleting. Otherwise the move wins.
+  The loser is recorded `superseded` with the reason. Only proposals that run this time count:
+  a winner skipped for a dirty folder decides nothing.
+
+It skips (and reports) any proposal in a father folder with uncommitted changes: another session
+may be importing there (fresh-import's rule: never fix files in a folder while a run is going).
 
 Commit only those paths (the ledger is local, not committed):
 `git add --pathspec-from-file=<run>/apply_paths.txt && git commit --pathspec-from-file=<run>/apply_paths.txt -m "verse summary <book> <ch>: refile N blocks, delete M duplicates (...)"`.
@@ -184,10 +206,16 @@ or leave them unpublished.
   `work/<run>/publish_paths.txt`.
   Anything unresolved stays unpublished; tell the user.
 - Commit those paths the same way: `verse summary <book> <ch>: N summaries`.
+- **Revising a current summary** a later review found faults in (same inputs, new text):
+  `vs.py plan "<Book>" <ch> --revise <unit> ...` seeds the unit's draft with the published text
+  and marks it `revise`. A fixer edits only the faulty sentences (`vs.py check` until OK), a
+  different verifier checks the whole draft, then `mark-verified` and `publish` as usual.
 
 ### 6. Report
 Tell the user:
 - proposals applied, rejected and left;
+- the flags digest (`vs.py flags`): its full path, with the blocks about no verse of the book and
+  the other flags that may need a decision;
 - summaries published;
 - verses eligible but not published, and why;
 - the verifier's problem count before fixes.
