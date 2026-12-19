@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "ec3d8b5fe8eaa54d"
+covering_hash = "ec3d8b5fe8eaa54d"
+input_count = 27
+text = '''
+[Tertullian](#c-8f69136f4916bb82) states the puzzle: "He circumcised Timotheus alone, and yet did away with circumcision." The commentaries explain it as accommodation for the Jews' sake, and differ over whether it was pretence.
+
+**All things to all.** [Clement](#c-d7b50683bd6508fb) says Paul acted "because of the Jews who believed", knowing "circumcision does not justify"; [Clement](#c-e404279f363bbbcb) adds that he would not drag reluctant Hebrews from the synagogue all at once. [Origen](#c-bca2c4441844c379) sees a symbolic act meant to free "those who are enslaved to the symbol", [Macarius](#c-5f0f76f8b90d9e0a) a doctor combining a forbidden drug "at a crisis". [Tertullian](#c-a52c4d790bddcaf8) counts it among acts against his rule "to suit the circumstances", [Gregory of Nazianzus](#c-f9b2d8056e2e1edc) as part of God's gradual change: "His former conduct belonged to the temporary dispensation".
+
+**To take away circumcision.** [Chrysostom](#c-39fb3d374888649d): "he circumcised, that he might take away circumcision", since he went on to preach the decrees. The Jews "would not endure to hear the word from one uncircumcised" ([Chrysostom](#c-60424d7801ce6295)); Paul would not "smite the Jews a double blow" ([Chrysostom](#c-8ba1841930a492cc)) and meant to make Timothy a bishop ([Chrysostom](#c-0d58973d9b5c76f2)). [Chrysostom](#c-8aecb9db0d4674fe), on Galatians, says Paul told the reason to Timothy only, and [Chrysostom](#c-96b696bae512c444), in On the Priesthood, calls it a deceit that is "rather a kind of good management". [Theophylact](#c-9476f46d7d325c2e) follows, adding the uproar over Trophimus; [Cassiodorus](#c-b585b1dab3bafe87) has Paul acting "subtly to cut short any uproar".
+
+**Compulsion.** [Ambrosiaster](#c-d35f6f66fa5abc01) says the Jewish mother gave the Jews a pretext and Paul meant to ordain Timothy bishop: "not out of hypocrisy, but under compulsion", unlike Peter, who compelled Gentiles to live as Jews. On 1 Timothy: compulsion for the Jews' sake ([Ambrosiaster](#c-ae726c27190efcb4)); on Galatians: yielding "for an hour" to stop their plots ([Ambrosiaster](#c-144d4bcbf3f975af)). Two of his Questions compare Christ sending the leper to the priests ([Ambrosiaster](#c-300842e6d8d55872)); [Ambrosiaster](#c-6e23e2973618a76c) in one adds that this "contributed to the Jews’ error". [Jerome](#c-661a782918ba1244) turns the case against Paul's rebuke: forgive Peter too.
+
+**Sincere honour, and Titus.** [Augustine](#c-05b035171866dae7) says Paul did not want Gentile believers to seem to abhor circumcision, "appointed by God", as they abhorred idols, and refused Titus to deny a pretext to those requiring it; so [Bede](#c-cf17be6d2e32b477). [Augustine](#c-4975729c5d45c99b) rejects Jerome's view that the apostles acted "as dissemblers and deceivers": the old rites were buried honourably, like the dead; [Augustine](#c-26023f9c861b0800) elsewhere: "not hypocritically, but for a wise purpose". [Aquinas](#c-5096ed5c5cd84209) sets Jerome's "pious pretense" against Augustine's three periods and prefers Augustine. [Bede](#c-bb69352808ad7510) contrasts the Law's shadows, established by the Lord, with Gentile rites "found by Satan".
+'''

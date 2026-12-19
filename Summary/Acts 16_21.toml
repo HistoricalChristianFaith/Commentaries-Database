@@ -1,0 +1,11 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "266d739b1955bd39"
+covering_hash = "a69a279fe99bce48"
+input_count = 4
+text = '''
+[Chrysostom](#c-dbd3321bd765e541) observes that the girl's masters, unwilling to admit that the exorcism had defeated them, "made a charge of treason of it", as the Jews did when they said, "We have no king but Cæsar". Elsewhere in the same homily [Chrysostom](#c-8a86d926fc286a57) sets their words against the demon's: where it said they "show us the way of salvation", they say "They teach customs which are not lawful for us to receive". They heed not even the demon but look only to "their covetousness". [Theophylact](#c-2b9820d57845defb) repeats the contrast without comment. [Bede](#c-7bc23e52ba50cbc1) identifies the "custom" as "the faith of Jesus Christ, in whose name the spirit of Python had departed", and explains why it was unlawful for Romans: "the Romans had already decreed that no god should be accepted unless approved by the Senate."
+'''

@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "b18cb80b022e50e4"
+covering_hash = "00bb8e01e410f9e1"
+input_count = 10
+text = '''
+The inputs dwell on two aspects of the verse: the equality of Gentiles and apostles before God ([Chrysostom](#c-91270b826b736a67), [Ambrose](#c-cccfa0268ccea8b6)), and the faith that purifies the heart, in place of circumcision ([Bede](#c-67312366ab3aee1a)) and as faith working by love ([Augustine](#c-afe0dd366d1a75e8)).
+
+**"No difference between us and them"** [Chrysostom](#c-91270b826b736a67) hears in it Paul's teaching that neither circumcision nor uncircumcision avails, and that the two are made one: "Of all these the seeds lie in Peter's discourse." Peter says "us", the apostles, and adds "by faith" so that "no difference" may not seem an outrage: "He thoroughly cleansed them first." In another passage [Chrysostom](#c-ac180531d7bae6fd) notes that Peter said "us and them" rather than "them of the circumcision", advancing "little by little". [Ambrose](#c-cccfa0268ccea8b6) links it to Christ the Cornerstone joining both peoples: "the Holy Spirit made no distinction between the hearts of each people, but united them."
+
+**Faith instead of circumcision** For [Chrysostom](#c-a0a1336ace856a40) the Gentiles obtained the same gifts "From faith alone", a lesson to the objectors "that faith only is needed, not works nor circumcision", meant to teach Jewish believers to abandon the Law. [Cassiodorus](#c-18f759348523ba39) and [Bede](#c-67312366ab3aee1a) draw the same contrast; Bede adds that such faith purifies so that "they even deserve to receive the Holy Spirit before baptism." [Oecumenius](#c-51ca95e6bb9fdb60), in a note marked as Ammonius's, reads the cleansing as of the sins of the heart, a circumcision "in the Spirit" replacing that of the flesh, which was given to the male alone. [Theophylact](#c-fcabc67177a65475) follows: a "spiritual circumcision" that "cleanses even secret sins".
+
+**What faith purifies** [Augustine](#c-afe0dd366d1a75e8) joins the verse to the pure in heart seeing God: "The faith of God then purifies the heart, the pure heart sees God." But not the faith of devils, who believe and tremble; only faith "which worketh by love", with hope and charity as its companions. [Bonaventure](#c-e1ae1003cf02c676) calls this faith veiled, held by many without their knowing it, yet "It turns sinful souls into the most exalted."
+'''

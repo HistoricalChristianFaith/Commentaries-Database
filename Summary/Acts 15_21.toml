@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "94185818fb7a8fce"
+covering_hash = "991c747c4ce3e82e"
+input_count = 5
+text = '''
+James's remark about Moses being read every sabbath is taken in different directions: by [Chrysostom](#c-ee9885add188148a) as a concession that leaves Moses to the Jews, by [Bede](#c-29bd6a8d88b67daf) as a path by which Gentiles will grow into the Law's way of life, and by [Theophylact](#c-24de2129c3c173cd) as evidence that the Law is read in the Church.
+
+**Moses left to the Jews**: [Chrysostom](#c-09ecef03b5357417) reasons that because the hearers "had heard of the Law", James rightly draws his injunctions from it. In a fuller treatment by [Chrysostom](#c-ee9885add188148a) the remark "above all quieted" the Jewish believers: there is no need to write to Jews, since Moses discourses to them. "He seems to honor him, and to set him up as the authority for his own people, and by this very thing he leads away the Gentiles from him!" Even the Jews, he adds, need observe no more than these necessary things; they merely "have one to tell them." [Cassiodorus](#c-18f759348523ba39) paraphrases James as saying that Moses "was content with his name being uttered with reverence in the synagogue on every sabbath."
+
+**The Gentiles learning gradually**: [Bede](#c-29bd6a8d88b67daf) reads it the other way round, of the Gentile converts: not burdened with strict precepts now, as they gather more often for the reading of the law and the prophets "they will gradually adopt ways of life and the interrelated laws of mutual love to be preserved." He adds that the primitive Church, "still Judaizing", kept these gatherings on Sabbaths.
+
+**Moses read in the churches**: [Theophylact](#c-24de2129c3c173cd) notes that before the Savior came Moses was read in the synagogues alone, but afterwards "in the churches of Christ as well", as it still is; otherwise Paul could not have asked the Galatians, "do you not listen to the law?"
+'''

@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "855e233cb65f3a62"
+covering_hash = "f9fb2ff68e3a4313"
+input_count = 15
+text = '''
+The inputs take up two questions: what it means to "tempt God" ([Chrysostom](#c-547a27795b781d86), [Bede](#c-6deb589f66a034b9)), and what the yoke was and why it was lifted ([Tertullian](#c-46e8889559ab0a64), [Aquinas](#c-59cb8059649a4deb)).
+
+**"Why tempt ye God"** [Chrysostom](#c-547a27795b781d86) answers: "As if He had not power to save by faith", so that bringing in the Law "proceeds from a want of faith." Elsewhere in the homily [Chrysostom](#c-ac180531d7bae6fd) says Peter shows "not that the Law was evil, but themselves weak", and chose "tempt" over the harsher "disbelieve"; [Chrysostom](#c-b0be405bb8d7ad52) adds that he turns the stress "against the Law, not against them". [Theophylact](#c-e647b0e2c468f970) follows: "To introduce the law is a sign of unbelief." [Oecumenius](#c-0e24b292e644fa29), in a note marked as Ammonius's, also reads it as disbelief, and warns that hard precepts such as extreme fasting, celibacy or silence be imposed on no one who does not choose them. For [Bede](#c-6deb589f66a034b9) he tempts God who "attempts to serve and please him in a way other than he has commanded", or trusts to keep the commands without grace.
+
+**The yoke lifted** The [Didascalia](#c-926d8feaf2fa5602), in Peter's voice, says the Lord "released us from those bonds" and gave his light yoke; [Theophylact](#c-e647b0e2c468f970) reads Christ's "Come to Me, all you who labor" of those under the law, and [Bede](#c-6deb589f66a034b9) speaks of "the light yoke of evangelical freedom". [Eusebius](#c-bc03c97461550493) grounds the decision in Christ's command to teach his own precepts, so the apostles found "Moses' enactments were unsuitable to their needs". [Jerome](#c-d421564d18795869) takes it as proof that Peter, "even before the Apostle Paul", knew the law was not in force after the gospel.
+
+**What ceased and what remains** [Tertullian](#c-46e8889559ab0a64) says the sentence "loosed" the abandoned parts of the law and "bound" those reserved: it is the "yokes" of "works" that [Tertullian](#c-2dc4da849790bce9) sees rejected, not those of disciplines, and in On Monogamy [Tertullian](#c-1d9cf5f7373fdd61) says the law's burdens "have wholly ceased". [Ambrosiaster](#c-608670ead228db3a) holds that the food laws came later, for hardness of heart, "so that their neck might be pressed down, for their own improvement", until mercy restored freedom to eat.
+
+**Why it could not be borne** [Aquinas](#c-59cb8059649a4deb): "The yoke of the law could not be borne without the help of grace, which the law did not confer". [Aquinas](#c-6cf055849f2e0251) also explains why God gave so many ceremonial precepts anyway: "A wise lawgiver should suffer lesser transgressions, that the greater may be avoided."
+'''

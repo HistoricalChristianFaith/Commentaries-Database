@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "0f785f9ba58f2184"
+covering_hash = "183579f1f4393839"
+input_count = 4
+text = '''
+[Chrysostom](#c-e2dcf69408e7875c) opens with "See again Paul judaizing": the apostles went where prayer was expected, on the sabbath when a crowd was likely, to a place outside the city that Jews, being "more corporeal," set apart for prayer even without a synagogue. That Paul sat down and talked with the women shows "the freedom from all pride." In his recapitulation [Chrysostom](#c-b82bd0a3b8ba425a) adds practical reasons: the spot was "convenient for hearing the word, aloof from troubles and dangers," and with no work on the sabbath people were more attentive.
+
+[Oecumenius](#c-476b5525cf347fd1), whose passage is marked as Chrysostom's, repeats the point about a place set apart but offers another explanation: "perhaps there was no synagogue there because of the thin population," so the devout met secretly by the river. [Theophylact](#c-179459df2c495447) takes the same line: "because of the small number of Jews, there was no synagogue," and the most devout gathered secretly outside the city.
+'''
