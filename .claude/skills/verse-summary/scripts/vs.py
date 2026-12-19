@@ -1,0 +1,1519 @@
+#!/usr/bin/env python3
+"""verse-summary: the deterministic half of the skill (see ../SKILL.md).
+
+Every judgement (what a block expounds, whose voice it is, whether two blocks are the same
+passage, the summary itself) is made by agents and recorded in work/. This script only
+gathers, checks, applies what the user approved, and publishes.
+
+Run from the Commentaries-Database root:
+    python3 .claude/skills/verse-summary/scripts/vs.py <command> "<Book>" <chapter> [...]
+
+Commands (in run order):
+    snapshot      read every block covering the chapter; write notes chunks for blocks without notes
+    notes-check   validate agents' notes (work/<run>/notes_out/*.jsonl) and cache the good ones
+    dupes         write candidate secondary/primary pairs (Catena Aurea, url-less excerpts)
+    dupes-check   validate the dupes agent's verdicts (work/<run>/dupes_out.jsonl)
+    manifest      write the proposals (moves, splits, deletions, flags) for the user to tick
+    apply         apply the ticked proposals, record ticked and rejected ones in decisions.jsonl
+    plan          per-verse inputs, eligibility, input_hash; packets for the writers
+    check         deterministic checks of a draft summary (one or more C_V, or --all)
+    mark-verified record that the verifier passed a draft (C_V ...)
+    publish       write Summary/<Book C_V>.toml for verified drafts whose inputs are unchanged
+    stale         list Summary files whose inputs changed since they were written (book optional)
+"""
+import argparse
+import datetime
+import hashlib
+import json
+import os
+import re
+import sqlite3
+import subprocess
+import sys
+import tomllib
+import unicodedata
+import urllib.parse
+from pathlib import Path
+
+SKILL = Path(__file__).resolve().parents[1]
+ROOT = SKILL.parents[2]
+WORK = SKILL / 'work'
+NOTES_CACHE = WORK / 'notes'
+LEDGER = SKILL / 'decisions.jsonl'
+SUMMARY_FOLDER = 'Summary'
+
+NOTES_CHUNK_CHARS = 80_000      # quote text per notes agent chunk
+PACKET_FULLTEXT_CHARS = 80_000  # above this a packet carries notes, not every block's full text
+# Eligibility (approved by the user 2026-12-18). Chars are measured on each block's passage
+# about the verse (the notes' spans), not the whole block, so refiling never moves the line.
+ELIGIBLE_MIN_BLOCKS = 3         # 3+ counted commentaries (one expounding), with ...
+ELIGIBLE_MIN_BLOCK_CHARS = 1000 # ... 1k+ chars about the verse between them; or
+ELIGIBLE_MIN_CHARS = 3000       # 3k+ chars expounding the verse (one substantial commentary)
+RANGE_MIN_OVERLAP = 0.8         # consecutive eligible verses whose inputs overlap this much (Jaccard)
+                                # share one range summary (the bronze serpent, Numbers 21:8-9)
+KEEP_MIN_BLOCKS = 2             # an existing summary is kept (regenerated when stale) while the
+KEEP_MIN_CHARS = 1000           # verse has 2+ counted commentaries or 1k+ chars; else deleted
+DECLINES = SKILL / 'declines.jsonl'
+DUPE_MIN_CONTAINMENT = 0.30     # content-word containment for a dupe candidate pair
+VOICES = {'own', 'reported', 'opponent', 'mixed', 'scripture'}
+LEVELS = {'expounds', 'applies'}
+BANNED = ['all the fathers', 'the fathers agree', 'fathers are agreed', 'unanimous', 'unanimously',
+          'universally', 'every father', 'consensus', 'the fathers all', 'all agree']
+
+BLOCK_START_RE = re.compile(r'^\[\[commentary\]\]', re.M)
+RANGE_RE = re.compile(r'^(\d+)_(\d+)(?:-(\d+)(?:_(\d+))?)?$')
+LINK_RE = re.compile(r'\[([^\]]+)\]\(#c-([0-9a-f]{16})\)')
+STOP = set('''that this with from have they their them there were which what when will would
+shall should could unto upon into than then these those also been being because thus even
+said says saith only more most such some very much many your yours ours ourselves himself
+itself themselves whom whose where while after before again against about above below other
+each every same nothing anything something nor neither either does doing done hath doth
+just like through therefore wherefore though although indeed rather since among between
+whether whereas hence thou thee thine thy'''.split())
+
+
+# ---------------------------------------------------------------- basics
+
+def die(msg):
+    sys.exit(f'ERROR: {msg}')
+
+
+def quote_hash(quote):
+    """Same definition as compile_data.quote_hash and the Portuguese mirror (issue #54)."""
+    return hashlib.sha256(quote.strip().encode('utf-8')).hexdigest()[:16]
+
+
+def sha16(s):
+    return hashlib.sha256(s.encode('utf-8')).hexdigest()[:16]
+
+
+def norm(s):
+    """Lowercased words only: for verbatim checks across whitespace, quote marks and punctuation."""
+    s = unicodedata.normalize('NFKC', s).lower()
+    s = s.replace('\u2019', "'").replace('\u2018', "'").replace('\u201c', '"').replace('\u201d', '"')
+    s = re.sub(r"[^\w\s]", ' ', s)
+    return ' '.join(s.split())
+
+
+def book_key(book):
+    return book.lower().replace(' ', '')
+
+
+def canonical_books():
+    return set(json.loads((ROOT / 'book_names.json').read_text())['canonical_names'])
+
+
+def kjv_path():
+    for p in (os.environ.get('KJV_SQLITE'),
+              Path.home() / 'Desktop/Commentaries-Interface/kjv.sqlite',
+              ROOT / '.claude/skills/fresh-import/scripts/kjv.sqlite'):
+        if p and Path(p).is_file():
+            return Path(p)
+    die('no kjv.sqlite found: set KJV_SQLITE')
+
+
+def writings_db():
+    for p in (os.environ.get('WRITINGS_DB'), ROOT.parent / 'Writings-Database'):
+        if p and Path(p).is_dir():
+            return Path(p)
+    return None
+
+
+# KJV Apocrypha chapters that kjv.sqlite lacks (verse counts only). Susanna and Bel are filed
+# as Daniel 13 and 14 (CLAUDE.md); the Epistle of Jeremy is Baruch 6; the Greek Esther is 10:4-16:24.
+APOCRYPHA_VERSES = {('daniel', 13): 64, ('daniel', 14): 42, ('baruch', 6): 73, ('esther', 10): 13,
+                    ('esther', 11): 12, ('esther', 12): 6, ('esther', 13): 18, ('esther', 14): 19,
+                    ('esther', 15): 16, ('esther', 16): 24}
+
+
+class Bible:
+    """KJV verse text and order for one book."""
+
+    def __init__(self, book):
+        con = sqlite3.connect(kjv_path())
+        rows = con.execute('select txt_location, txt from bible_kjv where book=? order by txt_location',
+                           (book_key(book),)).fetchall()
+        if not rows:
+            die(f'no KJV text for {book}')
+        self.book = book
+        self.text = {(loc // 1000000, loc % 1000000): t.strip() for loc, t in rows}
+        for (bk, c), n in APOCRYPHA_VERSES.items():
+            if bk == book_key(book):
+                for v in range(1, n + 1):
+                    self.text.setdefault((c, v), '(KJV Apocrypha: text not in kjv.sqlite)')
+        self.order = sorted(self.text)
+        self.index = {v: i for i, v in enumerate(self.order)}
+
+    def span(self, a, b):
+        """Verses from a to b inclusive (tuples). A range ending past the chapter's end is
+        clipped to the KJV; an unknown start raises."""
+        if a not in self.index:
+            raise ValueError(f'{self.book} {a[0]}:{a[1]} is not a KJV verse')
+        i = self.index[a]
+        out = []
+        for v in self.order[i:]:
+            if v > b:
+                break
+            out.append(v)
+        return out
+
+    def chapter(self, c):
+        return [v for v in self.order if v[0] == c]
+
+    def around(self, verses, n=3):
+        if not verses:
+            return []
+        i, j = self.index[verses[0]], self.index[verses[-1]]
+        return self.order[max(0, i - n): j + n + 1]
+
+
+def vs(v):
+    return f'{v[0]}:{v[1]}'
+
+
+def parse_vs(s):
+    m = re.fullmatch(r'(\d+):(\d+)', s.strip())
+    if not m:
+        raise ValueError(f'bad verse "{s}" (want C:V)')
+    return int(m[1]), int(m[2])
+
+
+def parse_range(stem, books):
+    """'Galatians 5_2-4' -> ('Galatians', (5,2), (5,4)); None if not a verse filename."""
+    parts = stem.split(' ')
+    book, rng = ' '.join(parts[:-1]), parts[-1]
+    m = RANGE_RE.match(rng)
+    if book not in books or not m:
+        return None
+    c1, v1 = int(m[1]), int(m[2])
+    if m[4]:
+        c2, v2 = int(m[3]), int(m[4])
+    elif m[3]:
+        c2, v2 = c1, int(m[3])
+    else:
+        c2, v2 = c1, v1
+    return book, (c1, v1), (c2, v2)
+
+
+def range_name(book, verses):
+    a, b = verses[0], verses[-1]
+    if a == b:
+        return f'{book} {a[0]}_{a[1]}'
+    if a[0] == b[0]:
+        return f'{book} {a[0]}_{a[1]}-{b[1]}'
+    return f'{book} {a[0]}_{a[1]}-{b[0]}_{b[1]}'
+
+
+def runs(bible, verses):
+    """Split a sorted verse list into contiguous runs."""
+    out = []
+    for v in sorted(verses, key=lambda x: bible.index[x]):
+        if out and bible.index[v] == bible.index[out[-1][-1]] + 1:
+            out[-1].append(v)
+        else:
+            out.append([v])
+    return out
+
+
+def placement_runs(bible, verses, max_gap=2):
+    """Contiguous runs, bridging gaps of up to max_gap verses: a block arguing from 5:2 and 5:4
+    is one argument over 5:2-4 (CLAUDE.md: name the file for the full range it covers)."""
+    out = []
+    for r in runs(bible, verses):
+        if out and bible.index[r[0]] - bible.index[out[-1][-1]] - 1 <= max_gap:
+            gap = bible.order[bible.index[out[-1][-1]] + 1: bible.index[r[0]]]
+            out[-1] += gap + r
+        else:
+            out.append(r)
+    return out
+
+
+def split_blocks(text):
+    starts = [m.start() for m in BLOCK_START_RE.finditer(text)]
+    if not starts:
+        return text, []
+    bounds = starts + [len(text)]
+    return text[:starts[0]], [text[a:b] for a, b in zip(bounds, bounds[1:])]
+
+
+def parse_block(block_text):
+    return tomllib.loads(block_text)['commentary'][0]
+
+
+def father_meta(folder):
+    m = tomllib.loads((folder / 'metadata.toml').read_text())
+    return {'year': m.get('default_year'), 'category': m.get('father_category', ''),
+            'condemned': bool(m.get('condemned_by_council', False))}
+
+
+def writings_path(url):
+    if not url or 'file=' not in url:
+        return ''
+    f = urllib.parse.parse_qs(urllib.parse.urlparse(url).query).get('file', [''])[0]
+    f = urllib.parse.unquote(urllib.parse.unquote(f)).split('#')[0]
+    wdb = writings_db()
+    p = (wdb / f) if wdb else None
+    return str(p) if p and p.is_file() else ''
+
+
+def run_dir(book, chapter):
+    d = WORK / f'{book}_{chapter}'.replace(' ', '_')
+    d.mkdir(parents=True, exist_ok=True)
+    return d
+
+
+def load_json(p, default=None):
+    p = Path(p)
+    return json.loads(p.read_text()) if p.is_file() else default
+
+
+def write_json(p, obj):
+    Path(p).write_text(json.dumps(obj, ensure_ascii=False, indent=1))
+
+
+def read_jsonl(p):
+    out = []
+    for i, line in enumerate(Path(p).read_text().splitlines(), 1):
+        if line.strip():
+            try:
+                out.append(json.loads(line))
+            except json.JSONDecodeError as e:
+                out.append({'_error': f'{Path(p).name} line {i}: {e}'})
+    return out
+
+
+def git(*args):
+    return subprocess.run(['git', *args], cwd=ROOT, capture_output=True, text=True).stdout
+
+
+# ---------------------------------------------------------------- reading the corpus
+
+def scan(book, chapter, bible):
+    """Every block, in any non-Summary folder, filed on a range of `book` touching `chapter`."""
+    books = canonical_books()
+    chap = set(bible.chapter(chapter))
+    blocks = []
+    for folder in sorted(p for p in ROOT.iterdir() if p.is_dir() and not p.name.startswith('.')):
+        if folder.name == SUMMARY_FOLDER or not (folder / 'metadata.toml').is_file():
+            continue
+        meta = None
+        for f in sorted(folder.iterdir()):
+            if f.suffix != '.toml' or not f.name.startswith(book + ' '):
+                continue
+            pr = parse_range(f.stem, books)
+            if not pr or pr[0] != book:
+                continue
+            try:
+                filed = bible.span(pr[1], pr[2])
+            except ValueError as e:
+                print(f'WARNING {f.relative_to(ROOT)}: {e}')
+                continue
+            if not chap.intersection(filed):
+                continue
+            meta = meta or father_meta(folder)
+            _, texts = split_blocks(f.read_text(encoding='utf-8'))
+            for i, t in enumerate(texts):
+                c = parse_block(t)
+                title = c.get('source_title', '')
+                blocks.append({
+                    'hash': quote_hash(c['quote']), 'father': folder.name,
+                    'file': str(f.relative_to(ROOT)), 'index': i, 'filed': [vs(v) for v in filed],
+                    'source_url': c.get('source_url', ''), 'source_title': title,
+                    'year': c.get('time', meta['year']), 'category': meta['category'],
+                    'condemned': meta['condemned'], 'chars': len(c['quote'].strip()),
+                    'catena': title.startswith('Catena Aurea'),
+                    'urlless': not c.get('source_url', ''),
+                    'quote': c['quote'].strip(),
+                })
+    return blocks
+
+
+def note_path(book, h):
+    return NOTES_CACHE / book_key(book) / f'{h}.json'
+
+
+def load_note(book, h):
+    return load_json(note_path(book, h))
+
+
+def note_complete(n):
+    """A note listing 2+ verses must say where each verse's passage is (spans)."""
+    return bool(n) and (len(n.get('verses', {})) < 2 or all(v.get('spans') for v in n['verses'].values()))
+
+
+def span_intervals(quote, spans):
+    """[(start, end)] of each span: from the exact `from` text to the end of the exact `to` text."""
+    out = []
+    for sp in spans:
+        a = quote.find(sp.get('from', '')) if sp.get('from') else -1
+        if a < 0:
+            return None
+        b = quote.find(sp.get('to', ''), a) if sp.get('to') else -1
+        if b < 0:
+            return None
+        out.append((a, b + len(sp['to'])))
+    return out
+
+
+def union_len(intervals):
+    total, end = 0, -1
+    for a, b in sorted(intervals):
+        if b > end:
+            total += b - max(a, end)
+            end = b
+    return total
+
+
+def snapshot_data(book, chapter):
+    p = run_dir(book, chapter) / 'snapshot.json'
+    s = load_json(p)
+    if not s:
+        die('run snapshot first')
+    return s
+
+
+# ---------------------------------------------------------------- snapshot
+
+def cmd_snapshot(a):
+    bible = Bible(a.book)
+    if not bible.chapter(a.chapter):
+        die(f'{a.book} {a.chapter} is not a KJV chapter')
+    blocks = scan(a.book, a.chapter, bible)
+    d = run_dir(a.book, a.chapter)
+    head = git('rev-parse', 'HEAD').strip()
+    snap = {'book': a.book, 'chapter': a.chapter, 'commit': head,
+            'taken': datetime.datetime.now().isoformat(timespec='seconds'),
+            'verses': {vs(v): bible.text[v] for v in bible.chapter(a.chapter)}, 'blocks': blocks}
+    write_json(d / 'snapshot.json', snap)
+
+    # One notes record per distinct quote (a quote filed under several verses is read once).
+    by_hash = {}
+    for b in blocks:
+        by_hash.setdefault(b['hash'], []).append(b)
+    todo = [h for h in by_hash if not note_complete(load_note(a.book, h))]
+    chunks_dir = d / 'chunks'
+    if chunks_dir.exists():
+        for f in chunks_dir.iterdir():
+            f.unlink()
+    chunks_dir.mkdir(exist_ok=True)
+    (d / 'notes_out').mkdir(exist_ok=True)
+    todo.sort(key=lambda h: (by_hash[h][0]['father'], by_hash[h][0]['file'], by_hash[h][0]['index']))
+    chunks, cur, size = [], [], 0
+    for h in todo:
+        n = by_hash[h][0]['chars']
+        if cur and size + n > NOTES_CHUNK_CHARS:
+            chunks.append(cur)
+            cur, size = [], 0
+        cur.append(h)
+        size += n
+    if cur:
+        chunks.append(cur)
+    for k, hs in enumerate(chunks, 1):
+        out = [f'# Notes chunk {k:02d} of {len(chunks)}: {a.book} {a.chapter}',
+               f'Write one JSON line per block to: {d / "notes_out" / f"chunk_{k:02d}.jsonl"}', '']
+        for h in hs:
+            b0 = by_hash[h][0]
+            filed_all = sorted({tuple(map(int, v.split(':'))) for b in by_hash[h]
+                                for v in b['filed']}, key=lambda v: bible.index[v])
+            near = bible.around(filed_all)
+            out += [f'### BLOCK {h}',
+                    f'father: {b0["father"]} (c. {b0["year"]}; {b0["category"]}'
+                    + ('; condemned by a council' if b0['condemned'] else '') + ')',
+                    'filed in: ' + '; '.join(b['file'] for b in by_hash[h]),
+                    f'source: {b0["source_title"] or "(no title)"} | {b0["source_url"] or "(no url)"}',
+                    f'writings_path: {writings_path(b0["source_url"]) or "(none)"}',
+                    f'chars: {b0["chars"]}',
+                    'KJV, filed range and 3 verses either side:']
+            out += [f'  {vs(v)}{" *" if v in filed_all else "  "} {bible.text[v]}' for v in near]
+            out += ['quote:', '<<<', b0['quote'], '>>>', '']
+        (chunks_dir / f'chunk_{k:02d}.md').write_text('\n'.join(out))
+    total = sum(by_hash[h][0]['chars'] for h in by_hash)
+    print(f'{a.book} {a.chapter} at {head[:10]}: {len(blocks)} blocks in '
+          f'{len({b["file"] for b in blocks})} files, {len(by_hash)} distinct quotes, '
+          f'{total:,} chars')
+    print(f'notes cached: {len(by_hash) - len(todo)}; to write: {len(todo)} '
+          f'in {len(chunks)} chunk(s) under {chunks_dir.relative_to(ROOT)}')
+
+
+# ---------------------------------------------------------------- notes
+
+def validate_note(n, block, bible):
+    errs = []
+    if n.get('voice') not in VOICES:
+        errs.append(f'voice must be one of {sorted(VOICES)}')
+    verses = n.get('verses')
+    if not isinstance(verses, dict):
+        return errs + ['verses must be an object {"C:V": {...}}']
+    q = norm(block['quote'])
+    for k, v in verses.items():
+        try:
+            if parse_vs(k) not in bible.index:
+                errs.append(f'{k} is not a KJV verse of {bible.book}')
+        except ValueError as e:
+            errs.append(str(e))
+        if not isinstance(v, dict) or v.get('level') not in LEVELS:
+            errs.append(f'{k}: level must be one of {sorted(LEVELS)}')
+            continue
+        if not v.get('gist'):
+            errs.append(f'{k}: gist missing')
+        if not v.get('quote') or norm(v['quote']) not in q:
+            errs.append(f'{k}: quote is not verbatim in the block: {v.get("quote", "")[:80]!r}')
+        if len(verses) >= 2:
+            if not v.get('spans'):
+                errs.append(f'{k}: spans required (the note lists {len(verses)} verses)')
+            elif span_intervals(block['quote'], v['spans']) is None:
+                errs.append(f'{k}: a span\'s "from" or "to" is not exact text of the block (or "to" '
+                            f'comes before "from"): {json.dumps(v["spans"])[:160]}')
+    split = n.get('split')
+    if split:
+        if not isinstance(split, list) or len(split) < 2:
+            errs.append('split must be null or a list of 2+ pieces')
+        else:
+            pos = -1
+            for i, piece in enumerate(split):
+                sw = piece.get('starts_with', '')
+                at = block['quote'].find(sw) if sw else -1
+                if i == 0:
+                    at = 0
+                elif at <= pos:
+                    errs.append(f'split piece {i + 1}: starts_with not found verbatim (exact '
+                                f'characters) after the previous piece: {sw[:60]!r}')
+                pos = max(pos, at)
+                try:
+                    pv = [parse_vs(x) for x in piece.get('verses', [])]
+                    if not pv or any(x not in bible.index for x in pv):
+                        errs.append(f'split piece {i + 1}: verses missing or not KJV')
+                except ValueError as e:
+                    errs.append(f'split piece {i + 1}: {e}')
+    if not isinstance(n.get('flags', []), list):
+        errs.append('flags must be a list')
+    return errs
+
+
+def cmd_notes_check(a):
+    bible = Bible(a.book)
+    snap = snapshot_data(a.book, a.chapter)
+    by_hash = {b['hash']: b for b in snap['blocks']}
+    d = run_dir(a.book, a.chapter)
+    files = [Path(f) for f in a.files] or sorted((d / 'notes_out').glob('*.jsonl'))
+    bad = good = 0
+    for f in files:
+        for n in read_jsonl(f):
+            if '_error' in n:
+                print('BAD', n['_error'])
+                bad += 1
+                continue
+            h = n.get('key')
+            if h not in by_hash:
+                print(f'BAD {f.name}: unknown key {h!r}')
+                bad += 1
+                continue
+            errs = validate_note(n, by_hash[h], bible)
+            if errs:
+                bad += 1
+                print(f'BAD {f.name} {h}:\n  ' + '\n  '.join(errs))
+                continue
+            n['book'] = a.book
+            n['noted'] = datetime.date.today().isoformat()
+            p = note_path(a.book, h)
+            p.parent.mkdir(parents=True, exist_ok=True)
+            write_json(p, n)
+            good += 1
+    missing = sorted({b['hash'] for b in snap['blocks'] if not note_complete(load_note(a.book, b['hash']))})
+    print(f'cached {good}, rejected {bad}; blocks still without complete notes: {len(missing)}')
+    for h in missing[:40]:
+        print('  missing', h, by_hash[h]['file'])
+
+
+# ---------------------------------------------------------------- duplicates
+
+def words(text, exclude):
+    return {w for w in norm(text).split() if len(w) >= 4 and w not in STOP and w not in exclude}
+
+
+def cmd_dupes(a):
+    snap = snapshot_data(a.book, a.chapter)
+    bible = Bible(a.book)
+    scripture = set(norm(' '.join(bible.text[v] for v in bible.order
+                                  if a.chapter - 1 <= v[0] <= a.chapter + 1)).split())
+    blocks = list({b['hash']: b for b in snap['blocks']}.values())
+    secondary = [b for b in blocks if b['catena'] or b['urlless']]
+    primary = [b for b in blocks if not b['catena'] and not b['urlless']]
+    pairs = []
+    for s in secondary:
+        ws = words(s['quote'], scripture)
+        if len(ws) < 8:
+            continue
+        scored = []
+        for p in primary:
+            if p['father'] != s['father']:
+                continue
+            c = len(ws & words(p['quote'], scripture)) / len(ws)
+            if c >= DUPE_MIN_CONTAINMENT:
+                scored.append((c, p))
+        for c, p in sorted(scored, key=lambda x: -x[0])[:2]:
+            pairs.append((s, p, c))
+    d = run_dir(a.book, a.chapter)
+    out = [f'# Duplicate candidates: {a.book} {a.chapter}',
+           f'Write one JSON line per pair to: {d / "dupes_out.jsonl"}', '']
+    for k, (s, p, c) in enumerate(pairs, 1):
+        out += [f'### PAIR {k}: secondary {s["hash"]} / primary {p["hash"]} (overlap {c:.2f})',
+                f'secondary: {s["father"]} | {s["file"]} | {s["source_title"] or "(no title)"} | '
+                f'{s["source_url"] or "(no url)"}',
+                f'primary:   {p["father"]} | {p["file"]} | {p["source_title"]} | {p["source_url"]}',
+                f'primary writings_path: {writings_path(p["source_url"]) or "(none)"}',
+                'SECONDARY:', '<<<', s['quote'], '>>>', 'PRIMARY:', '<<<', p['quote'], '>>>', '']
+    (d / 'dupe_pairs.md').write_text('\n'.join(out))
+    write_json(d / 'dupe_pairs.json', [{'secondary': s['hash'], 'primary': p['hash'],
+                                        'overlap': round(c, 3)} for s, p, c in pairs])
+    print(f'{len(secondary)} secondary blocks (Catena Aurea or url-less), {len(pairs)} candidate '
+          f'pairs -> {(d / "dupe_pairs.md").relative_to(ROOT)}')
+
+
+def cmd_dupes_check(a):
+    d = run_dir(a.book, a.chapter)
+    pairs = {(p['secondary'], p['primary']) for p in load_json(d / 'dupe_pairs.json', [])}
+    f = d / 'dupes_out.jsonl'
+    if not pairs:
+        write_json(d / 'dupes.json', [])
+        print('no candidate pairs')
+        return
+    if not f.is_file():
+        die(f'{f} missing')
+    ok, errs = [], []
+    for r in read_jsonl(f):
+        key = (r.get('secondary'), r.get('primary'))
+        if key not in pairs:
+            errs.append(f'unknown pair {key}')
+        elif not isinstance(r.get('same_passage'), bool) or not isinstance(r.get('contains_all'), bool):
+            errs.append(f'{key}: same_passage and contains_all must be true/false')
+        else:
+            ok.append(r)
+    missing = pairs - {(r['secondary'], r['primary']) for r in ok}
+    for e in errs:
+        print('BAD', e)
+    for m in sorted(missing):
+        print('MISSING verdict', m)
+    write_json(d / 'dupes.json', ok)
+    print(f'{len(ok)} verdicts recorded, {len(errs)} bad, {len(missing)} missing')
+
+
+def dupe_verdicts(book, chapter):
+    return load_json(run_dir(book, chapter) / 'dupes.json', [])
+
+
+# ---------------------------------------------------------------- manifest
+
+def ledger():
+    return [json.loads(l) for l in LEDGER.read_text().splitlines() if l.strip()] if LEDGER.is_file() else []
+
+
+def signature(p):
+    return '|'.join([p['action'], p['file'], p['hash'], ','.join(sorted(p.get('targets', [])))])
+
+
+def placement_verses(bible, note):
+    """Where a block belongs: the verses it expounds; if none, the verses it applies."""
+    vv = note.get('verses', {})
+    exp = [k for k, v in vv.items() if v['level'] == 'expounds']
+    return sorted({parse_vs(k) for k in (exp or vv)}, key=lambda v: bible.index[v])
+
+
+def cmd_manifest(a):
+    bible = Bible(a.book)
+    snap = snapshot_data(a.book, a.chapter)
+    blocks = snap['blocks']
+    hashes = {b['hash']: b for b in blocks}
+    decided = {e['signature'] for e in ledger()}
+    props = []
+
+    def add(p):
+        p['signature'] = signature(p)
+        if p['signature'] not in decided:
+            props.append(p)
+
+    missing = [b for b in blocks if not load_note(a.book, b['hash'])]
+    if missing:
+        print(f'WARNING: {len(missing)} blocks have no notes; they get no proposals')
+    seen_in_file = {}
+    for b in blocks:
+        key = (b['file'], b['hash'])
+        if key in seen_in_file:
+            add({'action': 'delete', 'file': b['file'], 'hash': b['hash'], 'targets': [],
+                 'father': b['father'], 'title': b['source_title'],
+                 'reason': 'exact duplicate of another block in the same file'})
+            continue
+        seen_in_file[key] = b
+        n = load_note(a.book, b['hash'])
+        if not n:
+            continue
+        filed = [parse_vs(v) for v in b['filed']]
+        rel = placement_verses(bible, n)
+        for flag in n.get('flags', []):
+            add({'action': 'flag', 'file': b['file'], 'hash': b['hash'], 'targets': [],
+                 'father': b['father'], 'title': b['source_title'], 'reason': flag})
+        if n.get('split'):
+            pieces = []
+            for piece in n['split']:
+                pv = sorted({parse_vs(x) for x in piece['verses']}, key=lambda v: bible.index[v])
+                pieces.append([range_name(a.book, r) for r in placement_runs(bible, pv)])
+            # A piece already contained in another block of the same father is dropped (a trim).
+            q = b['quote']
+            starts = [0] + [q.find(pc['starts_with']) for pc in n['split'][1:]] + [len(q)]
+            dropped = []
+            for i in range(len(pieces)):
+                piece = norm(q[starts[i]:starts[i + 1]])
+                host = next((x for x in blocks if x['father'] == b['father'] and x['hash'] != b['hash']
+                             and piece and piece in norm(x['quote'])), None)
+                if host:
+                    dropped.append(f'piece {i + 1} is already in {Path(host["file"]).stem} '
+                                   f'({host["hash"]}): dropped')
+                    pieces[i] = []
+            targets = [t for ts in pieces for t in ts]
+            add({'action': 'split', 'file': b['file'], 'hash': b['hash'], 'targets': targets,
+                 'pieces': [{'starts_with': p['starts_with'] if i else '', 'targets': ts}
+                            for i, (p, ts) in enumerate(zip(n['split'], pieces))],
+                 'father': b['father'], 'title': b['source_title'],
+                 'reason': '; '.join([n.get('split_reason', 'separate stretches on different verses')]
+                                     + dropped)})
+            continue
+        if not rel:
+            add({'action': 'flag', 'file': b['file'], 'hash': b['hash'], 'targets': [],
+                 'father': b['father'], 'title': b['source_title'],
+                 'reason': f'expounds no verse of {a.book} (filed {Path(b["file"]).stem}); '
+                           'a cross-reference or misfiled'})
+            continue
+        rel = [v for r in placement_runs(bible, rel) for v in r]
+        if rel == filed:
+            continue
+        # Copies of the same quote already filed elsewhere count as placed.
+        other_files = {Path(x['file']).stem for x in blocks
+                       if x['hash'] == b['hash'] and x['file'] != b['file']}
+        here = Path(b['file']).stem
+        targets = [range_name(a.book, r) for r in placement_runs(bible, rel)]
+        if here in targets:
+            extra = [t for t in targets if t != here and t not in other_files]
+            if extra:
+                add({'action': 'copy', 'file': b['file'], 'hash': b['hash'], 'targets': extra,
+                     'father': b['father'], 'title': b['source_title'],
+                     'reason': 'also expounds ' + ', '.join(extra) + '; keep it here and add copies'})
+            continue
+        targets = [t for t in targets if t not in other_files]
+        if not targets:
+            add({'action': 'delete', 'file': b['file'], 'hash': b['hash'], 'targets': [],
+                 'father': b['father'], 'title': b['source_title'],
+                 'reason': 'the verses it expounds already hold this quote: '
+                           + ', '.join(sorted(other_files))})
+            continue
+        kind = ('narrower' if set(rel) < set(filed) else 'wider' if set(rel) > set(filed)
+                else 'different')
+        add({'action': 'move', 'file': b['file'], 'hash': b['hash'], 'targets': targets,
+             'father': b['father'], 'title': b['source_title'],
+             'reason': f'filed {Path(b["file"]).stem.split(" ")[-1]}, expounds '
+                       + ', '.join(vs(v) for v in rel) + f' ({kind})'})
+
+    for r in dupe_verdicts(a.book, a.chapter):
+        s, p = hashes.get(r['secondary']), hashes.get(r['primary'])
+        if not s or not p or not r['same_passage']:
+            continue
+        s_files = [x for x in blocks if x['hash'] == s['hash']]
+        p_verses = {v for x in blocks if x['hash'] == p['hash'] for v in x['filed']}
+        for sf in s_files:
+            covered = set(sf['filed']) <= p_verses
+            if r['contains_all'] and covered:
+                add({'action': 'delete', 'file': sf['file'], 'hash': s['hash'], 'targets': [],
+                     'father': s['father'], 'title': s['source_title'],
+                     'reason': f'same passage as {p["file"]} ({p["source_title"]}), which contains '
+                               'all of it and covers its verses'})
+            else:
+                why = [] if r['contains_all'] else ['primary lacks: ' + r.get('missing', '?')]
+                if not covered:
+                    why.append('primary covers only ' + ','.join(sorted(p_verses)))
+                add({'action': 'flag', 'file': sf['file'], 'hash': s['hash'], 'targets': [],
+                     'father': s['father'], 'title': s['source_title'],
+                     'reason': f'same passage as {p["file"]} but kept: ' + '; '.join(why)})
+
+    order = {'move': 0, 'copy': 1, 'split': 2, 'delete': 3, 'flag': 4}
+    props.sort(key=lambda p: (order[p['action']], p['file'], p['hash']))
+    for i, p in enumerate(props, 1):
+        p['id'] = f'P{i:03d}'
+    d = run_dir(a.book, a.chapter)
+    # Keep the user's ticks across regenerations (matched by signature, not by id).
+    old_ticks = {}
+    if (d / 'manifest.md').is_file() and (d / 'manifest.json').is_file():
+        old_sig = {p['id']: p['signature'] for p in load_json(d / 'manifest.json', [])}
+        for line in (d / 'manifest.md').read_text().splitlines():
+            m = re.match(r'- \[([xX-])\] (P\d{3}) ', line)
+            if m and m[2] in old_sig:
+                old_ticks[old_sig[m[2]]] = m[1].lower()
+    write_json(d / 'manifest.json', props)
+    lines = [f'# Proposals: {a.book} {a.chapter} (snapshot {snap["commit"][:10]})', '',
+             'Tick each line: [x] apply, [-] reject (recorded, never proposed again), '
+             '[ ] undecided (proposed again next run). Flags are informational: [x] or [-] only '
+             'records that you saw them. Then run `vs.py apply`.', '']
+    for p in props:
+        tgt = (' -> ' + ' + '.join(p['targets'])) if p['targets'] else ''
+        tick = old_ticks.get(p['signature'], ' ')
+        lines.append(f'- [{tick}] {p["id"]} {p["action"].upper()} `{p["file"]}`{tgt}')
+        lines.append(f'      {p["father"]} | {p["title"] or "(no title)"} | {p["hash"]}')
+        lines.append(f'      why: {p["reason"]}')
+        b = next(x for x in blocks if x['hash'] == p['hash'])
+        lines.append(f'      text: {b["quote"][:160].replace(chr(10), " ")}...')
+        n = load_note(a.book, p['hash'])
+        if n:
+            for k, v in n['verses'].items():
+                lines.append(f'      {k} ({v["level"]}): {v["gist"]}')
+        lines.append('')
+    (d / 'manifest.md').write_text('\n'.join(lines))
+    counts = {k: sum(p['action'] == k for p in props) for k in order}
+    print(f'{len(props)} proposals {counts}')
+    print(f'Proposals list for the user (give them this full path): {d / "manifest.md"}')
+
+
+# ---------------------------------------------------------------- apply
+
+def block_literal(fields, quote):
+    if "'''" in quote:
+        die("a split piece contains ''' : split it by hand")
+    out = ["[[commentary]]", "quote='''", quote.strip(), "'''"]
+    for k, v in fields.items():
+        if k == 'quote':
+            continue
+        out.append(f'{k}={json.dumps(v, ensure_ascii=False) if isinstance(v, str) else v}')
+    return '\n'.join(out) + '\n'
+
+
+def append_block(path, block_text):
+    path.parent.mkdir(exist_ok=True)
+    if path.is_file():
+        old = path.read_text(encoding='utf-8')
+        path.write_text(old.rstrip('\n') + '\n\n' + block_text.rstrip('\n') + '\n', encoding='utf-8')
+    else:
+        path.write_text(block_text.rstrip('\n') + '\n', encoding='utf-8')
+
+
+def cut_block(path, h):
+    """Remove the first block whose quote hashes to h; return its text. Other blocks keep their bytes."""
+    pre, texts = split_blocks(path.read_text(encoding='utf-8'))
+    for i, t in enumerate(texts):
+        if quote_hash(parse_block(t)['quote']) == h:
+            rest = texts[:i] + texts[i + 1:]
+            if rest:
+                body = pre + ''.join(rest)
+                path.write_text(body.rstrip('\n') + '\n', encoding='utf-8')
+            else:
+                path.unlink()
+            return t
+    die(f'{path.relative_to(ROOT)}: no block {h} (changed since the snapshot? re-run snapshot)')
+
+
+def cmd_apply(a):
+    d = run_dir(a.book, a.chapter)
+    props = {p['id']: p for p in load_json(d / 'manifest.json', [])}
+    ticks = {}
+    for line in (d / 'manifest.md').read_text().splitlines():
+        m = re.match(r'- \[([ xX-])\] (P\d{3}) ', line)
+        if m:
+            ticks[m[2]] = m[1].lower()
+    # Folders with uncommitted changes may have an import running: skip them. Changes this skill
+    # made itself (listed in any run's apply_paths.txt, not yet committed) don't count.
+    own = {l.strip() for f in WORK.glob('*/apply_paths.txt') for l in f.read_text().splitlines() if l.strip()}
+    dirty = set()
+    for line in git('status', '--porcelain', '--untracked-files=all').splitlines():
+        path = line[3:].strip().strip('"')
+        if path not in own:
+            dirty.add(path.split('/')[0])
+    done = {e['signature'] for e in ledger() if e['status'] in ('applied', 'rejected')}
+    touched, applied, rejected, skipped = set(), 0, 0, []
+    today = datetime.date.today().isoformat()
+    with LEDGER.open('a') as led:
+        for pid, tick in ticks.items():
+            p = props[pid]
+            if p['signature'] in done:
+                continue
+            if tick == '-':
+                led.write(json.dumps({'date': today, 'status': 'rejected', 'signature': p['signature'],
+                                      **{k: p[k] for k in ('action', 'file', 'hash', 'targets', 'reason')}},
+                                     ensure_ascii=False) + '\n')
+                rejected += 1
+                continue
+            if tick != 'x':
+                continue
+            folder = p['file'].split('/')[0]
+            if p['action'] != 'flag' and folder in dirty and not a.allow_dirty:
+                skipped.append(f'{pid}: {folder}/ has uncommitted changes (another session?)')
+                continue
+            src = ROOT / p['file']
+            if p['action'] == 'copy':
+                _, texts = split_blocks(src.read_text(encoding='utf-8'))
+                t = next(x for x in texts if quote_hash(parse_block(x)['quote']) == p['hash'])
+                for tgt in p['targets']:
+                    append_block(src.parent / f'{tgt}.toml', t)
+                    touched.add(str((src.parent / f'{tgt}.toml').relative_to(ROOT)))
+            elif p['action'] == 'move':
+                t = cut_block(src, p['hash'])
+                for tgt in p['targets']:
+                    append_block(src.parent / f'{tgt}.toml', t)
+                    touched.add(str((src.parent / f'{tgt}.toml').relative_to(ROOT)))
+            elif p['action'] == 'split':
+                t = cut_block(src, p['hash'])
+                fields = parse_block(t)
+                q = fields['quote']
+                starts = [0] + [q.find(pc['starts_with']) for pc in p['pieces'][1:]]
+                if any(s <= 0 for s in starts[1:]) or starts != sorted(starts):
+                    die(f'{pid}: split anchors no longer match')
+                bounds = starts + [len(q)]
+                for pc, x, y in zip(p['pieces'], bounds, bounds[1:]):
+                    for tgt in pc['targets']:
+                        append_block(src.parent / f'{tgt}.toml', block_literal(fields, q[x:y]))
+                        touched.add(str((src.parent / f'{tgt}.toml').relative_to(ROOT)))
+            elif p['action'] == 'delete':
+                cut_block(src, p['hash'])
+            if p['action'] != 'flag':
+                touched.add(p['file'])
+            led.write(json.dumps({'date': today, 'status': 'applied', 'signature': p['signature'],
+                                  **{k: p[k] for k in ('action', 'file', 'hash', 'targets', 'reason')}},
+                                 ensure_ascii=False) + '\n')
+            if p.get('orig_signature'):
+                led.write(json.dumps({'date': today, 'status': 'edited', 'signature': p['orig_signature'],
+                                      'file': p['file'], 'hash': p['hash'], 'now': p['signature']},
+                                     ensure_ascii=False) + '\n')
+            applied += 1
+    for t in sorted(touched):
+        f = ROOT / t
+        if f.is_file():
+            tomllib.loads(f.read_text(encoding='utf-8'))  # parse check
+    paths = sorted(touched)
+    prev = (d / 'apply_paths.txt').read_text().splitlines() if (d / 'apply_paths.txt').is_file() else []
+    paths = sorted(set(paths) | {x for x in prev if x and x != str(LEDGER.relative_to(ROOT))})
+    (d / 'apply_paths.txt').write_text('\n'.join(paths + [str(LEDGER.relative_to(ROOT))]) + '\n')
+    for s in skipped:
+        print('SKIPPED', s)
+    print(f'applied {applied} (flags included), rejected {rejected}; {len(paths)} files touched '
+          f'-> {(d / "apply_paths.txt").relative_to(ROOT)}')
+
+
+# ---------------------------------------------------------------- plan
+
+def verse_chars(b, note, v):
+    """Characters of block b about verse v: its spans for v; a single-verse note means the whole
+    block; a note without spans (older notes) falls back to an even share."""
+    e = note['verses'][v]
+    if e.get('spans'):
+        iv = span_intervals(b['quote'], e['spans'])
+        if iv:
+            return union_len(iv)
+    return b['chars'] // max(1, len(note['verses']))
+
+
+def verse_text(b, note, vv):
+    """The block's passages about verses vv (in order), or the whole block."""
+    iv = []
+    for v in vv:
+        if v not in note['verses']:
+            continue
+        e = note['verses'][v]
+        got = span_intervals(b['quote'], e.get('spans', [])) if e.get('spans') else None
+        if not got:
+            return b['quote']
+        iv += got
+    merged = []
+    for a, z in sorted(iv):
+        if merged and a <= merged[-1][1]:
+            merged[-1][1] = max(merged[-1][1], z)
+        else:
+            merged.append([a, z])
+    return '\n[...]\n'.join(b['quote'][a:z].strip() for a, z in merged)
+
+
+def verse_inputs(book, chapter, snap):
+    """{C:V: {'covering': [...], 'counted': [(block, note, level, chars)]}}.
+    Counted: filed on the verse, its note lists the verse, not Scripture only; one per quote; a
+    Catena/url-less excerpt judged the same passage as a counted primary counts once."""
+    same = {}
+    for r in dupe_verdicts(book, chapter):
+        if r['same_passage']:
+            same.setdefault(r['secondary'], set()).add(r['primary'])
+    out = {}
+    for v in snap['verses']:
+        covering = [b for b in snap['blocks'] if v in b['filed']]
+        counted, seen = [], set()
+        for b in covering:
+            n = load_note(book, b['hash'])
+            if not n or v not in n['verses'] or b['hash'] in seen or n.get('voice') == 'scripture':
+                continue
+            seen.add(b['hash'])
+            counted.append((b, n, n['verses'][v]['level'], verse_chars(b, n, v)))
+        counted = [c for c in counted if not (same.get(c[0]['hash'], set()) & seen)]
+        out[v] = {'covering': covering, 'counted': counted}
+    return out
+
+
+def unit_id(vv):
+    """['5:36', '5:37'] -> '5_36-37'; ['5:9'] -> '5_9' (also the Summary file's verse part)."""
+    c, a = vv[0].split(':')
+    return f'{c}_{a}' if len(vv) == 1 else f'{c}_{a}-{vv[-1].split(":")[1]}'
+
+
+def unit_verses(u):
+    c, rng = u.split('_')
+    a, _, z = rng.partition('-')
+    return [f'{c}:{x}' for x in range(int(a), int(z or a) + 1)]
+
+
+def summary_path(book, u):
+    return ROOT / SUMMARY_FOLDER / f'{book} {u}.toml'
+
+
+def existing_summaries(book, chapter):
+    """{unit id: path} of the Summary files on this chapter."""
+    folder = ROOT / SUMMARY_FOLDER
+    out = {}
+    for f in folder.glob(f'{book} {chapter}_*.toml') if folder.is_dir() else []:
+        u = f.stem[len(book) + 1:]
+        if re.fullmatch(rf'{chapter}_\d+(-\d+)?', u):
+            out[u] = f
+    return out
+
+
+def existing_summary(path):
+    if not path.is_file():
+        return None
+    return tomllib.loads(path.read_text(encoding='utf-8'))['summary']
+
+
+def declines():
+    if not DECLINES.is_file():
+        return {}
+    out = {}
+    for line in DECLINES.read_text().splitlines():
+        if line.strip():
+            r = json.loads(line)
+            out[(r['book'], r['unit'], r['input_hash'])] = r
+    return out
+
+
+def year_str(y):
+    try:
+        y = int(y)
+    except (TypeError, ValueError):
+        return '?'
+    return f'{-y} BC' if y < 0 else f'AD {y}'
+
+
+def word_band(n):
+    return (40, 220) if n <= 4 else (120, 400) if n <= 30 else (150, 500) if n <= 40 else (200, 800)
+
+
+def build_plan(book, chapter, snap):
+    """Per-verse stats, eligibility (with hysteresis), and units (runs of eligible verses with
+    identical counted inputs share one range summary)."""
+    vi = verse_inputs(book, chapter, snap)
+    existing = existing_summaries(book, chapter)
+    covered_by_existing = {v for u in existing for v in unit_verses(u)}
+    verses = {}
+    for v, d in vi.items():
+        cnt = d['counted']
+        n = len(cnt)
+        total = sum(c[3] for c in cnt)
+        exp = sum(c[3] for c in cnt if c[2] == 'expounds')
+        new_ok = ((n >= ELIGIBLE_MIN_BLOCKS and any(c[2] == 'expounds' for c in cnt)
+                   and total >= ELIGIBLE_MIN_BLOCK_CHARS) or exp >= ELIGIBLE_MIN_CHARS)
+        keep_ok = v in covered_by_existing and (n >= KEEP_MIN_BLOCKS or total >= KEEP_MIN_CHARS)
+        verses[v] = {'counted': n, 'covering': len(d['covering']), 'chars': total, 'expounds_chars': exp,
+                     'eligible': new_ok or keep_ok, 'by': 'threshold' if new_ok else 'kept' if keep_ok else '',
+                     'inputs': sorted(c[0]['hash'] for c in cnt),
+                     'covering_hashes': sorted({b['hash'] for b in d['covering']})}
+    def overlap(a, b):
+        a, b = set(a), set(b)
+        return len(a & b) / len(a | b) if a | b else 0
+
+    units, cur = [], []
+    for v in snap['verses']:
+        if (verses[v]['eligible'] and cur
+                and overlap(set().union(*(verses[x]['inputs'] for x in cur)), verses[v]['inputs'])
+                >= RANGE_MIN_OVERLAP):
+            cur.append(v)
+            continue
+        if cur:
+            units.append(cur)
+        cur = [v] if verses[v]['eligible'] else []
+    if cur:
+        units.append(cur)
+    dec = declines()
+    plan = {'verses': verses, 'units': {}, 'existing': {u: str(p) for u, p in existing.items()}}
+    for vv in units:
+        u = unit_id(vv)
+        inputs = sorted(set().union(*(verses[v]['inputs'] for v in vv)))
+        ih = sha16('\n'.join(inputs))
+        ch = sha16('\n'.join(sorted({h for v in vv for h in verses[v]['covering_hashes']})))
+        ex = existing_summary(existing[u]) if u in existing else None
+        state = ('declined' if (book, u, ih) in dec else 'current' if ex and ex['input_hash'] == ih
+                 else 'stale' if ex else 'new')
+        plan['units'][u] = {'verses': vv, 'inputs': inputs, 'input_hash': ih, 'covering_hash': ch,
+                            'state': state}
+    in_units = {v for x in plan['units'].values() for v in x['verses']}
+    plan['orphans'] = [u for u in existing if u not in plan['units']]
+    plan['orphans_ready'] = [u for u in plan['orphans']
+                             if all(v not in in_units for v in unit_verses(u))]
+    return plan, vi
+
+
+def cmd_plan(a):
+    bible = Bible(a.book)
+    snap = snapshot_data(a.book, a.chapter)
+    d = run_dir(a.book, a.chapter)
+    pk = d / 'packets'
+    pk.mkdir(exist_ok=True)
+    for f in pk.iterdir():
+        f.unlink()
+    incomplete = sorted({b['hash'] for b in snap['blocks'] if not note_complete(load_note(a.book, b['hash']))})
+    if incomplete:
+        print(f'WARNING: {len(incomplete)} blocks lack complete notes (missing, or no spans): '
+              'run snapshot and the notes agents first')
+    plan, vi = build_plan(a.book, a.chapter, snap)
+    for u, info in plan['units'].items():
+        if info['state'] in ('current', 'declined'):
+            continue
+        vv = info['verses']
+        counted = {c[0]['hash']: c for v in vv for c in vi[v]['counted']}
+        texts = {h: verse_text(c[0], c[1], vv) for h, c in counted.items()}
+        full = sum(len(t) for t in texts.values()) <= PACKET_FULLTEXT_CHARS
+        label = f'{a.book} {u.replace("_", ":")}'
+        lo, hi = word_band(len(counted))
+        lines = [f'# Packet: {label} (input_hash {info["input_hash"]})', '',
+                 f'Draft goes to: {d / "drafts" / (u + ".md")}', '']
+        if len(vv) > 1:
+            lines += [f'This is a RANGE summary: verses {vv[0]}-{vv[-1].split(":")[1]} have (nearly) the '
+                      'same commentaries, so they get one summary. Treat the passage as a whole and say '
+                      'which verse a reading is about when it matters.', '']
+        lines += [f'KJV {v}: {bible.text[parse_vs(v)]}' for v in vv]
+        lines += ['', 'Context:']
+        for x in bible.around([parse_vs(vv[0]), parse_vs(vv[-1])], 2):
+            lines.append(f'  {vs(x)} {bible.text[x]}')
+        lines += ['', f'{len(counted)} inputs (link each as [Name](#c-<hash>)); length {lo}-{hi} words. '
+                      'Each input gives its passage about these verses (cuts marked [...]), or the whole '
+                      'block when the whole block is about them'
+                  + ('.' if full else '; inputs too large for full text: notes for all, text for the '
+                     'expounding ones up to the budget.'), '']
+        budget = PACKET_FULLTEXT_CHARS
+        for h, (b, n, level, chars) in sorted(counted.items(), key=lambda kv: (
+                int(kv[1][0]['year']) if str(kv[1][0]['year']).lstrip('-').isdigit() else 9999)):
+            lines += [f'## {b["hash"]} {b["father"]} ({year_str(b["year"])}; {b["category"]}'
+                      + ('; condemned by a council' if b['condemned'] else '') + ')',
+                      f'work: {b["source_title"] or "(untitled)"} | filed: {b["file"]}'
+                      + (' | Catena Aurea excerpt' if b['catena'] else ''),
+                      f'voice: {n["voice"]}' + (f' ({n["voice_note"]})' if n.get('voice_note') else '')]
+            for v in vv:
+                if v in n['verses']:
+                    e = n['verses'][v]
+                    lines += [f'{v} {e["level"]}: {e["gist"]}', f'  key quote: "{e["quote"]}"']
+            t = texts[h]
+            if n['voice'] != 'own' and t != b['quote']:
+                t = b['quote']  # whose view it is may hang on what precedes the passage
+            if full or (level == 'expounds' and budget >= len(t)):
+                budget -= len(t)
+                lines += ['text:', '<<<', t, '>>>']
+            lines.append('')
+        (pk / f'{u}.md').write_text('\n'.join(lines))
+    write_json(d / 'plan.json', plan)
+    units = plan['units']
+    todo = [u for u in units if units[u]['state'] in ('new', 'stale')]
+    kept = [v for v, x in plan['verses'].items() if x['by'] == 'kept']
+    print(f'{a.book} {a.chapter}: {sum(x["eligible"] for x in plan["verses"].values())} of '
+          f'{len(plan["verses"])} verses eligible, in {len(units)} summaries '
+          f'({sum(len(x["verses"]) > 1 for x in units.values())} ranges)')
+    print(f'to write ({len(todo)}): ' + ', '.join(todo))
+    for st in ('current', 'declined'):
+        xs = [u for u in units if units[u]['state'] == st]
+        if xs:
+            print(f'{st}: ' + ', '.join(xs))
+    if kept:
+        print('below the threshold but kept (an existing summary, above the keep floor): ' + ', '.join(kept))
+    if plan['orphans']:
+        print('Summary files publish will delete (verses no longer eligible, or merged into a range): '
+              + ', '.join(plan['orphans']))
+
+
+def load_plan(book, chapter):
+    plan = load_json(run_dir(book, chapter) / 'plan.json')
+    if not plan or 'units' not in plan:
+        die('run plan first')
+    return plan
+
+
+# ---------------------------------------------------------------- check / verify / publish
+
+def father_tokens():
+    """Name tokens that identify a father in prose: full folder names, and the X of "X of Y"
+    names (Augustine, Origen, Cyril), unless X is also a Bible book (John)."""
+    toks = {}
+    books = {b.split(' ')[-1] for b in canonical_books()}
+    for folder in ROOT.iterdir():
+        if not folder.is_dir() or folder.name.startswith('.') or folder.name == SUMMARY_FOLDER:
+            continue
+        if not (folder / 'metadata.toml').is_file():
+            continue
+        if father_meta(folder)['category'] == 'Canonical Scriptures':
+            continue
+        name = folder.name
+        toks.setdefault(name, set()).add(name)
+        parts = name.split(' ')
+        if len(parts) >= 3 and parts[1] == 'of' and parts[0] not in books and len(parts[0]) > 3:
+            toks.setdefault(parts[0], set()).add(name)
+    return toks
+
+
+def draft_path(book, chapter, u):
+    return run_dir(book, chapter) / 'drafts' / f'{u}.md'
+
+
+def is_decline(text):
+    return text.lstrip().startswith('DECLINE:')
+
+
+def check_draft(book, chapter, u, plan, snap):
+    errs = []
+    f = draft_path(book, chapter, u)
+    if not f.is_file():
+        return [f'no draft {f}']
+    text = f.read_text()
+    info = plan['units'].get(u)
+    if not info:
+        return [f'{u} is not a unit of the plan (re-run plan?)']
+    if is_decline(text):
+        reason = text.strip()[len('DECLINE:'):].strip()
+        return [] if len(reason) >= 10 else ['DECLINE needs a reason']
+    inputs = {b['hash']: b for b in snap['blocks'] if b['hash'] in info['inputs']}
+    if "'''" in text:
+        errs.append("the draft contains ''' ")
+    for label, h in LINK_RE.findall(text):
+        b = inputs.get(h)
+        if not b:
+            errs.append(f'link to {h} ({label}) is not an input of {u}')
+            continue
+        name = norm(b['father'] + ' ' + b['source_title'])
+        bad = [w for w in norm(label).split() if w not in name.split() and w not in ('of', 'the', 'st')]
+        if bad:
+            errs.append(f'link text "{label}" does not name {b["father"]} ({h})')
+    plain = LINK_RE.sub(lambda m: m[1], text)
+    paras = [p for p in re.split(r'\n\s*\n', text.strip()) if p.strip()]
+    for p in paras:
+        if not LINK_RE.search(p):
+            errs.append(f'paragraph without a link: {p[:70]!r}')
+    # A name is fine if it is an input's father or appears in an input ("Aquinas, citing Augustine").
+    known = ' ' + ' '.join(norm(b['father'] + ' ' + b['source_title'] + ' ' + b['quote'])
+                           for b in inputs.values()) + ' '
+    for tok, names in father_tokens().items():
+        if re.search(r'(?<![\w-])' + re.escape(tok) + r'(?![\w-])', plain):
+            if f' {norm(tok)} ' not in known:
+                errs.append(f'names "{tok}", who is neither an input nor named in one')
+    corpus = [norm(b['quote']) for b in inputs.values()]
+    scripture = norm(' '.join(snap['verses'].values()))
+    for q in re.findall(r'["\u201c]([^"\u201d]*)["\u201d]', plain):
+        if len(q) < 12:
+            continue
+        segs = [s for s in re.split(r'\.\.\.|\u2026', q) if len(norm(s).split()) >= 2]
+        if not segs:
+            continue
+        ok = any(all(norm(s) in c for s in segs) for c in corpus) or all(norm(s) in scripture for s in segs)
+        if not ok:
+            errs.append(f'quotation not verbatim in one input (or the verse): "{q[:80]}"')
+    low = plain.lower()
+    for ban in BANNED:
+        if ban in low:
+            errs.append(f'unanimity wording "{ban}": name who says it instead')
+    nw = len(plain.split())
+    lo, hi = word_band(len(info['inputs']))
+    if not lo <= nw <= hi:
+        errs.append(f'{nw} words; want {lo}-{hi} for {len(info["inputs"])} inputs')
+    if re.search(r'\*?\d+ commentar', text):
+        errs.append('remove the counts footer: publish adds it')
+    return errs
+
+
+def norm_units(xs):
+    return [x.replace(':', '_') for x in xs]
+
+
+def cmd_check(a):
+    snap = snapshot_data(a.book, a.chapter)
+    plan = load_plan(a.book, a.chapter)
+    targets = ([u for u, x in plan['units'].items() if x['state'] in ('new', 'stale')] if a.all
+               else norm_units(a.units))
+    bad = 0
+    for u in targets:
+        errs = check_draft(a.book, a.chapter, u, plan, snap)
+        declined = not errs and is_decline(draft_path(a.book, a.chapter, u).read_text())
+        print(f'{u}: ' + ('DECLINE (ok)' if declined else 'OK' if not errs else 'FAIL\n  ' + '\n  '.join(errs)))
+        bad += bool(errs)
+    sys.exit(1 if bad else 0)
+
+
+def draft_key(book, chapter, u, plan):
+    return sha16(draft_path(book, chapter, u).read_text() + plan['units'][u]['input_hash'])
+
+
+def cmd_mark_verified(a):
+    d = run_dir(a.book, a.chapter)
+    plan = load_plan(a.book, a.chapter)
+    snap = snapshot_data(a.book, a.chapter)
+    ver = load_json(d / 'verified.json', {})
+    for u in norm_units(a.units):
+        if check_draft(a.book, a.chapter, u, plan, snap):
+            die(f'{u} fails the checks; fix it first')
+        ver[u] = draft_key(a.book, a.chapter, u, plan)
+        print(f'{u}: verified')
+    write_json(d / 'verified.json', ver)
+
+
+def cmd_publish(a):
+    d = run_dir(a.book, a.chapter)
+    plan = load_plan(a.book, a.chapter)
+    snap = snapshot_data(a.book, a.chapter)
+    ver = load_json(d / 'verified.json', {})
+    bible = Bible(a.book)
+    live, _ = build_plan(a.book, a.chapter, {**snap, 'blocks': scan(a.book, a.chapter, bible)})
+    changed, deleted, declined = [], [], []
+    done_units = {u for u, x in plan['units'].items() if x['state'] == 'current'}
+    today = datetime.date.today().isoformat()
+    for u, info in plan['units'].items():
+        if info['state'] not in ('new', 'stale') or u not in ver:
+            continue
+        if ver[u] != draft_key(a.book, a.chapter, u, plan):
+            print(f'{u}: draft changed after verification: verify again')
+            continue
+        if live['units'].get(u, {}).get('input_hash') != info['input_hash']:
+            print(f'{u}: inputs changed since plan (another commit?): re-run snapshot and plan')
+            continue
+        if check_draft(a.book, a.chapter, u, plan, snap):
+            print(f'{u}: fails checks')
+            continue
+        p = summary_path(a.book, u)
+        body = draft_path(a.book, a.chapter, u).read_text().strip()
+        if is_decline(body):
+            with DECLINES.open('a') as f:
+                f.write(json.dumps({'date': today, 'book': a.book, 'unit': u,
+                                    'input_hash': info['input_hash'],
+                                    'reason': body[len('DECLINE:'):].strip()}, ensure_ascii=False) + '\n')
+            declined.append(u)
+            if p.is_file():
+                p.unlink()
+                deleted.append(str(p.relative_to(ROOT)))
+            done_units.add(u)
+            continue
+        inputs = list({b['hash']: b for b in snap['blocks'] if b['hash'] in info['inputs']}.values())
+        years = [int(b['year']) for b in inputs if str(b['year']).lstrip('-').isdigit()]
+        authors = len({b['father'] for b in inputs})
+        span = (f', {year_str(min(years))}' + (f'–{year_str(max(years))}' if max(years) != min(years) else '')
+                if years else '')
+        where = 'these verses' if len(info['verses']) > 1 else 'this verse'
+        footer = (f'*Summary of {len(inputs)} commentar{"y" if len(inputs) == 1 else "ies"} from '
+                  f'{authors} author{"" if authors == 1 else "s"}{span}, filed on {where} in this database.*')
+        out = [f'# AI-generated summary of the commentaries filed on {where} (verse-summary skill).',
+               '# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.',
+               '[summary]',
+               f'generated = "{today}"',
+               f'model = {json.dumps(a.model)}',
+               f'input_hash = "{info["input_hash"]}"',
+               f'covering_hash = "{info["covering_hash"]}"',
+               f'input_count = {len(inputs)}',
+               "text = '''", body + '\n\n' + footer, "'''", '']
+        p.parent.mkdir(exist_ok=True)
+        p.write_text('\n'.join(out), encoding='utf-8')
+        tomllib.loads(p.read_text(encoding='utf-8'))
+        changed.append(str(p.relative_to(ROOT)))
+        done_units.add(u)
+    # Delete Summary files no longer wanted: verses no longer eligible, or now covered by a unit
+    # that is current or was just published (a range replacing single-verse files, or vice versa).
+    unit_of = {v: u for u, x in plan['units'].items() for v in x['verses']}
+    for u in plan['orphans']:
+        if all(unit_of.get(v) is None or unit_of[v] in done_units for v in unit_verses(u)):
+            p = summary_path(a.book, u)
+            if p.is_file():
+                p.unlink()
+                deleted.append(str(p.relative_to(ROOT)))
+    paths = changed + deleted + ([str(DECLINES.relative_to(ROOT))] if declined else [])
+    (d / 'publish_paths.txt').write_text('\n'.join(paths) + ('\n' if paths else ''))
+    print(f'wrote {len(changed)}, deleted {len(deleted)}, declined {len(declined)}'
+          + (f' ({", ".join(declined)})' if declined else ''))
+    print(f'paths to commit: {d / "publish_paths.txt"}')
+
+
+def cmd_stale(a):
+    """Without notes, only the covering set can be checked: a Summary whose verses gained, lost or
+    changed any block (text included, so a dead #c- link is caught) needs its chapter re-run."""
+    books = canonical_books()
+    folder = ROOT / SUMMARY_FOLDER
+    if not folder.is_dir():
+        print('no Summary folder')
+        return
+    by_chapter = {}
+    for f in sorted(folder.glob('*.toml')):
+        pr = parse_range(f.stem, books)
+        if not pr or (a.book and pr[0] != a.book):
+            continue
+        by_chapter.setdefault((pr[0], pr[1][0]), []).append(f)
+    stale = 0
+    for (book, ch), files in sorted(by_chapter.items()):
+        bible = Bible(book)
+        blocks = scan(book, ch, bible)
+        for f in files:
+            vv = unit_verses(f.stem[len(book) + 1:])
+            ch_hash = sha16('\n'.join(sorted({b['hash'] for b in blocks if set(vv) & set(b['filed'])})))
+            if existing_summary(f).get('covering_hash') != ch_hash:
+                stale += 1
+                print(f'CHANGED {f.relative_to(ROOT)}: re-run /verse-summary {book} {ch}')
+    print(f'{stale} summaries whose commentaries changed')
+
+
+# ---------------------------------------------------------------- review (agent per proposal)
+
+def cmd_review_packets(a):
+    """One self-contained packet per actionable proposal (flags excluded) for review agents."""
+    bible = Bible(a.book)
+    snap = snapshot_data(a.book, a.chapter)
+    d = run_dir(a.book, a.chapter)
+    props = load_json(d / 'manifest.json', [])
+    out_dir = d / 'review'
+    out_dir.mkdir(exist_ok=True)
+    for f in out_dir.glob('P*.md'):
+        f.unlink()
+    items = []
+    for p in props:
+        if p['action'] == 'flag':
+            continue
+        b = next(x for x in snap['blocks'] if x['hash'] == p['hash'] and x['file'] == p['file'])
+        n = load_note(a.book, p['hash']) or {}
+        books = canonical_books()
+        ranges = [Path(p['file']).stem] + p['targets']
+        verses = set()
+        for r in ranges:
+            pr = parse_range(r, books)
+            if pr:
+                try:
+                    verses.update(bible.span(pr[1], pr[2]))
+                except ValueError:
+                    pass
+        near = bible.around(sorted(verses, key=lambda v: bible.index[v]), 2) if verses else []
+        lines = [f'# Proposal {p["id"]} ({a.book} {a.chapter}): {p["action"].upper()}', '',
+                 f'block file: {p["file"]}',
+                 f'proposed: {p["action"]}' + (' -> ' + ' + '.join(p['targets']) if p['targets'] else ''),
+                 f'why (derived from an earlier notes pass): {p["reason"]}', '',
+                 'What the actions do: MOVE = cut the block from its file and file it under the target(s) '
+                 '(several targets = a copy under each); COPY = keep it where it is and add a copy under '
+                 'the target(s); DELETE = remove the block from this file.', '',
+                 f'## The block ({p["hash"]})',
+                 f'father: {b["father"]} | source: {b["source_title"] or "(no title)"} | {b["source_url"] or "(no url)"}',
+                 f'writings_path: {writings_path(b["source_url"]) or "(none)"}',
+                 f'also filed in: ' + (', '.join(x['file'] for x in snap['blocks']
+                                              if x['hash'] == p['hash'] and x['file'] != p['file']) or '(nowhere else)'),
+                 '<<<', b['quote'], '>>>', '']
+        if n:
+            lines.append('## What the notes pass said the block treats (per verse)')
+            for k, e in n.get('verses', {}).items():
+                lines.append(f'- {k} {e["level"]}: {e["gist"]}')
+            if n.get('flags'):
+                lines.append('flags: ' + '; '.join(n['flags']))
+            lines.append('')
+        lines.append('## KJV (filed range and targets, with 2 verses either side)')
+        lines += [f'  {vs(v)} {bible.text[v]}' for v in near]
+        others = [x for x in snap['blocks'] if x['father'] == b['father'] and x['hash'] != b['hash']
+                  and Path(x['file']).stem in ranges]
+        if others:
+            lines += ['', '## Other blocks by this father in the files involved (first 400 chars)']
+            for x in others:
+                lines += [f'- {x["file"]} ({x["hash"]}, {x["source_title"]}): '
+                          + x['quote'][:400].replace('\n', ' ')]
+        f = out_dir / f'{p["id"]}.md'
+        f.write_text('\n'.join(lines))
+        items.append({'book': a.book, 'chapter': a.chapter, 'id': p['id'], 'packet': str(f)})
+    write_json(out_dir / 'items.json', items)
+    print(f'{len(items)} review packets -> {out_dir}')
+
+
+def cmd_tick(a):
+    """Turn review verdicts into manifest ticks. verdicts: [{id, decision: apply|reject,
+    action?, targets?, note}]; an edited proposal gets its new action/targets."""
+    bible = Bible(a.book)
+    books = canonical_books()
+    d = run_dir(a.book, a.chapter)
+    props = load_json(d / 'manifest.json', [])
+    by_id = {p['id']: p for p in props}
+    verdicts = {v['id']: v for v in json.loads(Path(a.verdicts).read_text())}
+    for v in verdicts.values():
+        p = by_id.get(v['id'])
+        if not p or p['action'] == 'flag':
+            continue
+        if v['decision'] == 'apply' and (v.get('action') or v.get('targets') is not None):
+            act, tg = v.get('action') or p['action'], v.get('targets') if v.get('targets') is not None else p['targets']
+            bad = [t for t in tg if not parse_range(t, books) or parse_range(t, books)[0] != a.book]
+            for t in tg:
+                pr = parse_range(t, books)
+                if pr:
+                    try:
+                        bible.span(pr[1], pr[2])
+                    except ValueError:
+                        bad.append(t)
+            if act not in ('move', 'copy', 'delete') or bad or (act != 'delete' and not tg):
+                print(f'{p["id"]}: edit rejected (action {act}, bad targets {bad}): proposal dropped')
+                v['decision'] = 'reject'
+            elif (act, sorted(tg)) != (p['action'], sorted(p['targets'])):
+                p['orig_signature'] = p['signature']
+                p['action'], p['targets'] = act, tg
+                p['reason'] += f' | edited in review: {v.get("note", "")}'
+                p['signature'] = signature(p)
+        p['review'] = v.get('note', '')
+    write_json(d / 'manifest.json', props)
+    md = (d / 'manifest.md').read_text().splitlines()
+    out = []
+    for line in md:
+        m = re.match(r'- \[[ xX-]\] (P\d{3}) ', line)
+        if m and m[1] in verdicts and by_id[m[1]]['action'] != 'flag':
+            p = by_id[m[1]]
+            tick = 'x' if verdicts[m[1]]['decision'] == 'apply' else '-'
+            tgt = (' -> ' + ' + '.join(p['targets'])) if p['targets'] else ''
+            line = f'- [{tick}] {p["id"]} {p["action"].upper()} `{p["file"]}`{tgt}'
+        out.append(line)
+    (d / 'manifest.md').write_text('\n'.join(out) + '\n')
+    n_apply = sum(v['decision'] == 'apply' for v in verdicts.values())
+    print(f'ticked {n_apply} to apply, {len(verdicts) - n_apply} rejected; edits: '
+          + ', '.join(p['id'] for p in props if p.get('orig_signature')))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest='cmd', required=True)
+
+    def chap(name, fn, **kw):
+        p = sub.add_parser(name)
+        p.add_argument('book')
+        p.add_argument('chapter', type=int)
+        p.set_defaults(fn=fn)
+        return p
+
+    chap('snapshot', cmd_snapshot)
+    chap('notes-check', cmd_notes_check).add_argument('files', nargs='*')
+    chap('dupes', cmd_dupes)
+    chap('dupes-check', cmd_dupes_check)
+    chap('manifest', cmd_manifest)
+    chap('apply', cmd_apply).add_argument('--allow-dirty', action='store_true')
+    chap('review-packets', cmd_review_packets)
+    chap('tick', cmd_tick).add_argument('verdicts')
+    chap('plan', cmd_plan)
+    p = chap('check', cmd_check)
+    p.add_argument('units', nargs='*')
+    p.add_argument('--all', action='store_true')
+    chap('mark-verified', cmd_mark_verified).add_argument('units', nargs='+')
+    chap('publish', cmd_publish).add_argument('--model', required=True)
+    p = sub.add_parser('stale')
+    p.add_argument('book', nargs='?')
+    p.set_defaults(fn=cmd_stale)
+    a = ap.parse_args()
+    if a.cmd != 'stale' and a.book not in canonical_books():
+        die(f'unknown book "{a.book}" (see book_names.json)')
+    a.fn(a)
+
+
+if __name__ == '__main__':
+    main()

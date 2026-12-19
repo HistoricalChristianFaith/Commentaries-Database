@@ -1,0 +1,192 @@
+---
+name: verse-summary
+description: For one chapter (book + chapter), read every commentary filed on it, propose fixes to misfiled blocks and duplicates for the user to approve, apply the approved ones, then write, verify and publish an AI summary for every verse with enough commentary (Summary/<Book C_V>.toml).
+argument-hint: <Book> <chapter>
+disable-model-invocation: true
+---
+
+# Verse summaries
+
+Chapter: `$ARGUMENTS`
+
+For each verse of a chapter that has enough commentary, this skill writes a short AI summary of
+what the commentaries filed on it say: their readings, applications, and real disagreements,
+every claim linked to the commentary it comes from. Along the way it reads every block on the
+chapter once, and proposes fixes to blocks filed on the wrong verses and to duplicates, which
+the user approves line by line.
+
+Read this file and the project `CLAUDE.md` first. Run commands from the repo root;
+`vs.py` means `python3 .claude/skills/verse-summary/scripts/vs.py`. Everything lives in this
+folder:
+
+- `scripts/vs.py` (tracked): every deterministic step. `vs.py -h` lists the commands.
+- `prompts/` (tracked): the four agent prompts (notes, dupes, write, verify).
+- `decisions.jsonl` (tracked): the ledger of applied and rejected proposals. A proposal in it is
+  never made again.
+- `work/` (gitignored): per-chapter runs (`work/<Book>_<ch>/`) and the notes cache
+  (`work/notes/<book>/<quote_hash>.json`).
+
+## Rules (approved by the user, 2026-12-18)
+
+- **Curation never runs inside the summary loop.** All notes first, then proposals, then the
+  approved fixes in their own commit, then the summaries from the fixed state.
+- **Every proposal is decided by its own adversarial reviewer** (the user's rule, 2026-12-18:
+  the proposals were too numerous to tick by hand). One reviewer agent per actionable proposal:
+  agree, it is applied; drop, it is rejected; edit, a second independent reviewer must confirm
+  the edited action and targets, else it is dropped. Flags are informational and get no
+  reviewer. Rejections are recorded and never proposed again.
+- **Who counts: every folder in the database**, whatever its date or category (Aquinas,
+  Reformation & Modern, Canonical Scriptures, condemned figures...). The writer places later or
+  condemned voices when it matters. Only `Summary/` itself is never an input.
+- **Threshold** (revised 2026-12-18 after four agents tested it on real chapters). A commentary
+  *counts* on a verse when it is filed on it and its notes say it expounds or applies it, and it
+  is not Scripture only. Individual blocks count, even by one father (each may take the verse a
+  different way); a Catena Aurea or url-less excerpt judged the same passage as a counted primary
+  counts once. Near-verbatim copies otherwise count separately: the writer merges them, and may
+  decline. **Characters are measured on each block's passage about the verse** (the notes' spans),
+  never the whole block, so a homily over 27 verses doesn't make each verse "substantial", and
+  refiling a block never moves the line. A verse is eligible with:
+  - 3+ counted commentaries, at least one expounding it, with 1,000+ characters about the verse
+    between them; or
+  - 3,000+ characters expounding the verse (one substantial commentary is enough).
+
+  Constants at the top of `vs.py`. **Hysteresis:** a verse that already has a summary keeps it
+  (regenerated when stale) while it has 2+ counted commentaries or 1,000+ characters; below that,
+  `publish` deletes it.
+- **Ranges:** consecutive eligible verses whose counted commentaries overlap 80%+ (Jaccard;
+  Gideon's fleece, all filed on `Judges 6_36-40`; the bronze serpent, Numbers 21:8-9) get one
+  range summary of the union, `Summary/Judges 6_36-40.toml`.
+- **Declines:** a writer may answer `DECLINE: <reason>` (one reading restated, glosses only, a
+  summary nearly as long as its sources). `publish` records it in `declines.jsonl` (tracked) and
+  the unit isn't retried until its commentaries change.
+- **Every claim from a block filed on that verse**, linked `[Name](#c-<quote_hash>)`. No outside
+  knowledge, even true. Voice matters: a father reporting or refuting a view doesn't hold it.
+- **Catena Aurea / url-less duplicates:** propose deleting the secondary only when the dupes agent
+  judged it the same passage, the primary contains all of it, and the primary (with a source
+  url, not itself url-less) covers all its verses. Otherwise keep it (flag it) and count it once.
+- **Misfiled blocks, including old imports: fixed block by block.** The proposal comes from what
+  the exposition treats, never the lemma's span (memory: lemma-block-placement).
+- **Summary files are overwritten, never appended to** (`CLAUDE.md`). One `[summary]` table each,
+  compiled into the `verse_summary` table, not `commentary`. Third parties see it only if they
+  query that table.
+- **Staleness:** a Summary records `input_hash` (the quote hashes of the commentaries it
+  summarizes) and `covering_hash` (of every block filed on its verses). `vs.py stale [Book]`
+  (no notes needed) lists summaries whose covering set changed, text included, so an edited or
+  removed source, whose `#c-` link would be dead, is caught; `compile_data.py` also warns about
+  dead links. Re-running the chapter regenerates only units whose counted inputs changed. A typo
+  fix in a source therefore regenerates its summaries (the link must follow the new hash).
+
+## The process
+
+### 0. Snapshot
+`vs.py snapshot "<Book>" <ch>`: reads every block (any folder but `Summary/`) whose filed range
+touches the chapter, including ranges crossing in from the next or previous chapter, and records
+HEAD. Blocks without cached notes go into `work/<run>/chunks/chunk_NN.md` (about 80k chars each).
+Note the size it prints: a chapter of 400k chars means about 5 agents.
+
+### 1. Notes
+One agent per chunk, in parallel (Agent tool, general-purpose), each given
+`prompts/notes.md` with `CHUNK`, `OUTFILE` (`work/<run>/notes_out/chunk_NN.jsonl`), `BOOK`,
+`CHAPTER`. They run `notes-check` themselves; run it again yourself after they finish
+(`vs.py notes-check "<Book>" <ch>`): it caches every valid note by quote hash, so a block moved
+later, or a quote filed under several verses, is never read twice. Re-launch an agent for any
+block still missing.
+
+The notes say, per block: which verses of the book the exposition treats (`expounds` /
+`applies`, a gist, a verbatim quote and, when there are 2+ verses, the spans of the text about
+each), whose voice it is, whether it should be split, and flags (misattribution, no verse
+anchor...). A cached note listing 2+ verses without spans counts as missing: `snapshot` sends it
+back to the agents.
+
+### 2. Duplicates
+`vs.py dupes "<Book>" <ch>`: pairs each Catena Aurea or url-less block with same-father blocks
+that have a url, by content-word overlap with the chapter's KJV words removed (so two works
+quoting the same verse don't match). If it finds pairs, one agent with `prompts/dupes.md`
+(`PAIRS` = `work/<run>/dupe_pairs.md`, `OUTFILE` = `work/<run>/dupes_out.jsonl`); then
+`vs.py dupes-check "<Book>" <ch>` (run it even with no pairs: it records the empty result).
+
+### 3. Proposals: one adversarial reviewer each
+`vs.py manifest "<Book>" <ch>` writes `work/<run>/manifest.md`:
+- **MOVE**: the verses the block expounds (or, if none, applies) differ from its filename. Gaps
+  of up to 2 verses are bridged: a block arguing from 5:2 and 5:4 is one argument on `5_2-4`
+  (CLAUDE.md). A larger gap gives copies under each run.
+- **COPY**: the block belongs where it is but also expounds other verses: copies go there too
+  (CLAUDE.md welcomes the same quote under several verses).
+- **SPLIT**: the notes found separate stretches on different verses.
+- **DELETE**: a duplicate (exact in one file, a copy already filed on the right verse, or a
+  Catena/url-less excerpt fully contained in its primary).
+- **FLAG**: for the user's eye only (misattributions, blocks about no verse of the book,
+  partially duplicate Catena excerpts).
+
+Then `vs.py review-packets "<Book>" <ch>` writes one self-contained packet per actionable
+proposal (`work/<run>/review/P###.md`: the proposal, the block, its notes, the KJV around the
+filed and target ranges, the father's other blocks in the files involved) and `items.json`.
+Run the Workflow tool (the user asked for this orchestration) over the items: per item, an agent
+with `prompts/review.md` (`PACKET`) returns agree / drop / edit (+ action, targets, reason); for
+an edit, an agent with `prompts/confirm.md` judges the edited proposal; unconfirmed → dropped.
+Collect the results as `[{id, decision: apply|reject, action?, targets?, note}]` into
+`work/<run>/verdicts.json` and run `vs.py tick "<Book>" <ch> work/<run>/verdicts.json`: it ticks
+the manifest (`[x]` / `[-]`), rewrites edited proposals (validating their targets), and keeps
+the original signature so the unedited version is never proposed again.
+
+Give the user the manifest's **full absolute path** (as `vs.py manifest` prints it, never a
+relative or shortened one) with a digest: applied / dropped / edited counts and the edits.
+
+### 4. Apply and commit the fixes
+`vs.py apply "<Book>" <ch>`: applies `[x]` lines (MOVE, COPY, SPLIT, DELETE). It cuts blocks out by text, keeping the other
+blocks' bytes, appends to the target (creating it if needed), and re-parses every touched file.
+It logs `[x]` and `[-]` in `decisions.jsonl` and writes the touched paths to
+`work/<run>/apply_paths.txt`. It skips (and reports) any proposal in a father folder with
+uncommitted changes: another session may be importing there (fresh-import's rule: never fix
+files in a folder while a run is going).
+
+Commit only those paths:
+`git add --pathspec-from-file=<run>/apply_paths.txt && git commit --pathspec-from-file=<run>/apply_paths.txt -m "verse summary <book> <ch>: refile N blocks, delete M duplicates (...)"`.
+Read `git diff --cached --stat` first: the index is shared with other sessions.
+
+### 5. Summaries
+`vs.py snapshot` again (the notes are cached, so this is free), then `vs.py plan "<Book>" <ch>`.
+It lists the units (verses, or ranges with identical inputs) to write, those current or declined,
+verses kept by hysteresis, and Summary files `publish` will delete. It writes one packet per unit
+to write (`work/<run>/packets/<unit>.md`: the verse(s), context, each input's note, and its
+passage about the verse(s), or whole text, unless the unit has over 80k chars of input).
+
+- **Write:** writer agents with `prompts/write.md`, about 5 units each (`VERSES`, `PACKETS` =
+  `work/<run>/packets`). They run `vs.py check` until it passes. It checks that:
+  - every link targets an input of the verse, and the link text names that father;
+  - every paragraph has a link;
+  - no father outside the inputs is named;
+  - every quotation is verbatim in one input or the verse;
+  - there is no unanimity wording;
+  - the length fits.
+- **Verify:** verifier agents with `prompts/verify.md` (a different agent from the writer, about 8
+  units each, declines included, `DRAFTS` = `work/<run>/drafts`, `OUTFILE` = `work/<run>/verify_NN.jsonl`). For
+  each problem, have the writer (SendMessage) or yourself fix the draft. Re-verify any verse whose
+  fix was more than a word change. Then `vs.py mark-verified "<Book>" <ch> <C_V> ...` for the
+  clean ones.
+- **Publish:** `vs.py publish "<Book>" <ch> --model <your model id>`. It writes
+  `Summary/<Book unit>.toml` for verified drafts whose draft and inputs are unchanged since
+  verification, adding the footer ("Summary of N commentaries from M authors, AD x–AD y, filed
+  on this verse in this database."). It records verified declines, deletes Summary files no
+  longer wanted (orphans, or files replaced by a range), and lists every path in
+  `work/<run>/publish_paths.txt`.
+  Anything unresolved stays unpublished; tell the user.
+- Commit those paths the same way: `verse summary <book> <ch>: N summaries`.
+
+### 6. Report
+Tell the user:
+- proposals applied, rejected and left;
+- summaries published;
+- verses eligible but not published, and why;
+- the verifier's problem count before fixes.
+
+Add a line to `work/RUNS.md` (gitignored) with the chapter, the commits, the token and time
+cost, and anything learned. Change this file only for rules the user approved.
+
+## Gotchas
+- Never re-serialize TOML: `vs.py apply` cuts and appends text. Never hand-edit a Summary file.
+- `snapshot` warns about filenames that aren't KJV verses: report them, don't guess.
+- A chapter with a very large verse (John 1:1 has 230 blocks, 640k chars) works the same way:
+  the notes are per block, and the packet falls back to notes when inputs exceed 80k chars.
+- The notes cache is keyed by quote hash and book. When a block's text changes, it is a new
+  block and gets new notes.

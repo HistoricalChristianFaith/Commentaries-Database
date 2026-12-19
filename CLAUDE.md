@@ -21,3 +21,5 @@ Always use KJV verse numberings - deuterocanonical books are valid (they are in 
 For the list of accepted book names and their exact spellings, refer to book_names.json in the project root. Use only names from that list in filenames.
 
 Susanna and Bel and the Dragon have no names of their own in book_names.json, but they are NOT skipped: file them as Daniel 13 and Daniel 14 (KJV Apocrypha verse numbers, e.g. Susanna 22 → "Daniel 13_22").
+
+The `Summary/` folder is the exception to all of the above: it is not a church father and has no metadata.toml. Each `Summary/<Book C_V>.toml` holds exactly one `[summary]` table (an AI-generated summary of the commentaries filed on that verse, written by the `verse-summary` skill), which compile_data.py puts in its own `verse_summary` table, never in `commentary`. Never append to a Summary file, never put a `[[commentary]]` in it, and never edit one by hand or in an import: the skill regenerates it (overwriting) when its inputs change.

@@ -9,6 +9,12 @@ import uuid
 from typing import NamedTuple, Dict
 import re
 import argparse
+import hashlib
+
+
+# AI-generated verse summaries (see .claude/skills/verse-summary): not a father. Compiled into
+# their own sqlite table, verse_summary, never into commentary or father_meta.
+SUMMARY_FOLDER = 'Summary'
 
 
 class VerseRange(NamedTuple):
@@ -54,8 +60,58 @@ def encode_chapter_verse(chapter: int, verse: int) -> int:
     return (chapter * 1000000) + verse
 
 
+def quote_hash(quote: str) -> str:
+    """A block's stable id: the first 16 hex digits of the SHA-256 of its quote (parsed,
+    trimmed, UTF-8). The same definition as the Portuguese mirror's quote_hash (issue #54)."""
+    return hashlib.sha256(quote.strip().encode('utf-8')).hexdigest()[:16]
+
+
+def parse_location(file: Path, canonical_books):
+    """'<Book> C_V[-V | -C_V].toml' -> (book key, location_start, location_end)."""
+    fn_pieces = file.stem.split(" ")
+    book_name = " ".join(fn_pieces[:-1])
+    if book_name not in canonical_books:
+        raise ValueError(
+            f'Unrecognized book name "{book_name}" in {file.relative_to(Path.cwd())}. '
+            f'See book_names.json for the list of valid book names.'
+        )
+    verse_range = string_to_verse_range(fn_pieces[-1])
+    return (book_name.lower().replace(" ", ""),
+            encode_chapter_verse(verse_range.start_chapter, verse_range.start_verse),
+            encode_chapter_verse(verse_range.end_chapter, verse_range.end_verse))
+
+
+SUMMARY_KEYS = ('text', 'generated', 'model', 'input_hash', 'input_count')
+
+
+def process_summaries(file_list, canonical_books):
+    """Summary/<Book C_V>.toml: exactly one [summary] table (see the verse-summary skill)."""
+    rows = []
+    for file in file_list:
+        if file.parent.name != SUMMARY_FOLDER or file.parent.parent != Path.cwd():
+            continue
+        try:
+            book, location_start, location_end = parse_location(file, canonical_books)
+            toml_obj = rtoml.load(file.read_text(encoding='utf-8'))
+            s = toml_obj.get('summary')
+            if not isinstance(s, dict) or set(toml_obj) != {'summary'}:
+                raise ValueError('a Summary file holds exactly one [summary] table and nothing else')
+            missing = [k for k in SUMMARY_KEYS if k not in s]
+            if missing:
+                raise ValueError(f'[summary] is missing {", ".join(missing)}')
+            rows.append([book, location_start, location_end, file.name, s['text'].strip(),
+                         str(s['generated']), s['model'], s['input_hash'], int(s['input_count'])])
+        except BaseException as error:
+            print("******Error in", file)
+            print("Error Reads: ", error)
+            raise
+    return rows
+
+
 def process_toml():
-    file_list = [path for path in Path.cwd().glob('**/*') if path.is_file() and path.suffix == '.toml']
+    all_toml = [path for path in Path.cwd().glob('**/*') if path.is_file() and path.suffix == '.toml']
+    summary_dir = Path.cwd() / SUMMARY_FOLDER
+    file_list = [path for path in all_toml if path.parent != summary_dir]
 
     book_names_path = Path(__file__).parent / 'book_names.json'
     with book_names_path.open('r', encoding='utf-8') as f:
@@ -114,20 +170,7 @@ def process_toml():
             current_file_count += 1
 
             father_name = file.parent.name
-            file_name = file.stem
-            fn_pieces = file_name.split(" ")
-            book_name = " ".join(fn_pieces[:-1])
-
-            if book_name not in canonical_books:
-                raise ValueError(
-                    f'Unrecognized book name "{book_name}" in {file.relative_to(Path.cwd())}. '
-                    f'See book_names.json for the list of valid book names.'
-                )
-
-            verse_range = string_to_verse_range(fn_pieces[-1])
-
-            location_start = encode_chapter_verse(verse_range.start_chapter, verse_range.start_verse)
-            location_end = encode_chapter_verse(verse_range.end_chapter, verse_range.end_verse)
+            book_key, location_start, location_end = parse_location(file, canonical_books)
 
             toml_str = file.read_text(encoding='utf-8')
             toml_obj = rtoml.load(toml_str)
@@ -146,12 +189,13 @@ def process_toml():
                     file.name,
                     append_to_author_name,
                     time,
-                    book_name.lower().replace(" ", ""),
+                    book_key,
                     location_start,
                     location_end,
                     c['quote'],
                     source_url,
-                    source_title
+                    source_title,
+                    quote_hash(c['quote']),
                 ])
         except BaseException as error:
             print("******Error in", file)
@@ -168,9 +212,19 @@ def process_toml():
             1 if father_meta_data[fn].get('condemned_by_council', False) else 0,
         ] for fn in father_meta_data
     ]
+    summary_data = process_summaries(all_toml, canonical_books)
+    print(f"*Summaries processed: {len(summary_data)}")
+    # A summary links its sources as #c-<quote_hash>; a link to no commentary means the summary is
+    # stale (its source was edited, moved or removed): re-run the verse-summary skill on it.
+    known_hashes = {row[11] for row in data_values}
+    for row in summary_data:
+        for h in sorted(set(re.findall(r'\(#c-([0-9a-f]{16})\)', row[4])) - known_hashes):
+            print(f'WARNING {SUMMARY_FOLDER}/{row[3]}: links #c-{h}, which no commentary has (stale summary)')
+
     return {
         "father_meta_data": formatted_father_meta_data,
-        "commentary_data": data_values
+        "commentary_data": data_values,
+        "summary_data": summary_data,
     }
 
 
@@ -204,7 +258,8 @@ def to_sqlite(toml_data: Dict, out_path: Path):
             "location_end" INTEGER,
             "txt" TEXT,
             "source_url" VARCHAR,
-            "source_title" VARCHAR
+            "source_title" VARCHAR,
+            "quote_hash" VARCHAR
         )
         ;''')
         cursor.execute('''CREATE UNIQUE INDEX idx_commentary_id ON commentary (id);''')
@@ -212,22 +267,45 @@ def to_sqlite(toml_data: Dict, out_path: Path):
         cursor.execute('''CREATE INDEX idx_commentary_location_start ON commentary (location_start);''')
         cursor.execute('''CREATE INDEX idx_commentary_location_end ON commentary (location_end);''')
         cursor.execute('''CREATE INDEX idx_commentary_book_loc ON commentary (book, location_start, location_end);''')
+        cursor.execute('''CREATE INDEX idx_commentary_quote_hash ON commentary (quote_hash);''')
+        # AI-generated summaries of the commentaries on a verse: markdown text whose links
+        # (#c-<quote_hash>) point at the commentary rows it summarizes. Not patristic text.
+        cursor.execute('''CREATE TABLE IF NOT EXISTS "verse_summary" (
+            "book" VARCHAR,
+            "location_start" INTEGER,
+            "location_end" INTEGER,
+            "file_name" VARCHAR,
+            "txt" TEXT,
+            "generated" VARCHAR,
+            "model" VARCHAR,
+            "input_hash" VARCHAR,
+            "input_count" INTEGER,
+            "ai_generated" INTEGER DEFAULT 1
+        )
+        ;''')
+        cursor.execute('''CREATE INDEX idx_verse_summary_book_loc ON verse_summary (book, location_start, location_end);''')
 
         sqlite_insert_query = """INSERT INTO father_meta
                             (name, default_year, wiki_url, father_category, condemned_by_council)
                             VALUES (?, ?, ?, ?, ?);"""
         cursor.executemany(sqlite_insert_query, toml_data['father_meta_data'])
         sqlite_insert_query = """INSERT INTO commentary
-                            (id, father_name, file_name, append_to_author_name, ts, book, location_start, location_end, txt, source_url, source_title) 
-                            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);"""
+                            (id, father_name, file_name, append_to_author_name, ts, book, location_start, location_end, txt, source_url, source_title, quote_hash) 
+                            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);"""
         cursor.executemany(sqlite_insert_query, toml_data['commentary_data'])
-        sqlite_connection.commit()
         print("Total", cursor.rowcount, "Records inserted successfully")
+        sqlite_insert_query = """INSERT INTO verse_summary
+                            (book, location_start, location_end, file_name, txt, generated, model, input_hash, input_count)
+                            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?);"""
+        cursor.executemany(sqlite_insert_query, toml_data['summary_data'])
+        print("Total", len(toml_data['summary_data']), "summaries inserted successfully")
         sqlite_connection.commit()
         cursor.close()
 
     except sqlite3.Error as error:
+        # Re-raise: a half-built database must fail the release workflow, not be published.
         print("Error:", error)
+        raise
     finally:
         if sqlite_connection:
             sqlite_connection.close()
@@ -248,6 +326,7 @@ def to_json(toml_data: Dict, out_path: Path):
             "txt": d[8],
             "source_url": d[9],
             "source_title": d[10],
+            "quote_hash": d[11],
         })
     with out_path.open('w') as f:
         json.dump(final_data, f)
@@ -257,7 +336,7 @@ def to_csv(toml_data: Dict, out_path: Path):
     data = toml_data['commentary_data']
     writer = csv.writer(out_path.open('w', encoding='utf-8'))
     writer.writerow(["id", "father_name", "file_name", "append_to_author_name", "ts", "book", "location_start", "location_end", "txt", "source_url",
-                     "source_title"])
+                     "source_title", "quote_hash"])
     for row in data:
         writer.writerow(row)
 

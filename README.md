@@ -45,6 +45,10 @@ There are also a number of other applications that have started making use of th
 
 (Got a project of your own using this database? Open a pull request to add it here!)
 
+## Verse summaries (AI-generated)
+
+Besides the `commentary` and `father_meta` tables, the sqlite has a `verse_summary` table: AI-generated summaries of what the commentaries filed on a verse say (markdown, with links of the form `#c-<quote_hash>` pointing at the commentary rows they summarize), with the model, the date and an `input_hash`. They come from the `Summary/` folder, which is not a church father, and they are not in the JSON or CSV exports. Every `commentary` row also has a `quote_hash`: the first 16 hex digits of the SHA-256 of its quote (trimmed, UTF-8), stable across compiles, unlike `id`.
+
 ## FILE NAME FORMATS:
 
 ```
