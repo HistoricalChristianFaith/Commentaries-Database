@@ -119,8 +119,9 @@ def writings_db():
     return None
 
 
-# KJV Apocrypha chapters that kjv.sqlite lacks (verse counts only). Susanna and Bel are filed
-# as Daniel 13 and 14 (CLAUDE.md); the Epistle of Jeremy is Baruch 6; the Greek Esther is 10:4-16:24.
+# KJV Apocrypha chapters that kjv.sqlite lacks under these book names (verse counts only). Susanna
+# and Bel are filed as Daniel 13 and 14 (CLAUDE.md); the Epistle of Jeremy is Baruch 6. The Greek
+# Esther (10:4-16:24) is now in kjv.sqlite under `esther`; its entries stay as a fallback for older copies.
 APOCRYPHA_VERSES = {('daniel', 13): 64, ('daniel', 14): 42, ('baruch', 6): 73, ('esther', 10): 13,
                     ('esther', 11): 12, ('esther', 12): 6, ('esther', 13): 18, ('esther', 14): 19,
                     ('esther', 15): 16, ('esther', 16): 24}
