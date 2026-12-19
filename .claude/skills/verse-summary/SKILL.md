@@ -20,8 +20,9 @@ Read this file and the project `CLAUDE.md` first. Run commands from the repo roo
 folder:
 
 - `scripts/vs.py` (tracked): every deterministic step. `vs.py -h` lists the commands.
-- `scripts/review_workflow.js`, `scripts/summary_workflow.js` (tracked): the two Workflow
-  scripts (step 3's per-proposal review; step 5's write / verify / fix).
+- `scripts/notes_workflow.js`, `scripts/review_workflow.js`, `scripts/summary_workflow.js`
+  (tracked): the Workflow scripts for step 1 (notes), step 3 (per-proposal review) and step 5
+  (write / verify / fix).
 - `prompts/` (tracked): the agent prompts (notes, dupes, review, confirm, write, verify).
 - `decisions.jsonl` (gitignored, local): the ledger of applied, rejected and edited proposals.
   A proposal in it is never made again on this machine; another checkout would re-review it.
@@ -88,9 +89,10 @@ HEAD. Blocks without cached notes go into `work/<run>/chunks/chunk_NN.md` (about
 Note the size it prints: a chapter of 400k chars means about 5 agents.
 
 ### 1. Notes
-One agent per chunk, in parallel (Agent tool, general-purpose), each given
-`prompts/notes.md` with `CHUNK`, `OUTFILE` (`work/<run>/notes_out/chunk_NN.jsonl`), `BOOK`,
-`CHAPTER`. They run `notes-check` themselves; run it again yourself after they finish
+One agent per chunk, in parallel, each given `prompts/notes.md` with `CHUNK`, `OUTFILE`
+(`work/<run>/notes_out/chunk_NN.jsonl`), `BOOK`, `CHAPTER`: run
+`Workflow({scriptPath: "<repo>/.claude/skills/verse-summary/scripts/notes_workflow.js", args:
+[{dir: "<Book>_<ch>", book: "<Book>", chapter: <ch>, chunks: <number of chunks>}]})`. They run `notes-check` themselves; run it again yourself after they finish
 (`vs.py notes-check "<Book>" <ch>`): it caches every valid note by quote hash, so a block moved
 later, or a quote filed under several verses, is never read twice. Re-launch an agent for any
 block still missing.
