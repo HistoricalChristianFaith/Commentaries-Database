@@ -9,5 +9,7 @@ notes, other blocks in the files involved) and the filing rules in
 
 Confirm only if the edited action and targets are right: the filename names exactly the verses
 the exposition addresses, one argument keeps its full range, the lemma doesn't widen it, a delete
-leaves nothing unfiled. If you would file it differently, or are unsure, do not confirm: the
+leaves nothing unfiled, and no delete or move takes a block off a verse it comments on or
+applies (a copy under another, non-overlapping verse never justifies that; a move to a
+non-overlapping target should then be a COPY). If you would file it differently, or are unsure, do not confirm: the
 proposal is then dropped and the block stays where it is.

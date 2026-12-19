@@ -15,10 +15,27 @@ The filing rules (the project's CLAUDE.md and the owner's rulings):
 - The lemma (the verse text quoted at the head of a section) never widens the range: file by
   what the exposition after it addresses.
 - The same quote filed under several verse files is fine and wanted when it really comments on
-  each (that is what COPY does). A passing mention or proof-text use is not commentary on a verse.
-- DELETE only a true duplicate: the same text already filed on the right verse(s), or an excerpt
-  wholly contained in another block of the same work. Never delete text that would leave its
-  content unfiled.
+  or applies each (that is what COPY does): Matthew X and Mark Y, Acts 16:3 and Acts 21:26. A
+  father using a verse to make a point is properly filed there, even without quoting it; only a
+  passing mention (a name, a phrase that happens to recur) is not commentary on the verse.
+- What is NOT wanted is one father's same passage filed twice where the filings overlap: twice
+  in one file, or under `Matthew 5_1-3` and `Matthew 5_2` both. A copy under a different,
+  non-overlapping verse is NEVER by itself a reason to delete; it only tells you whether a delete
+  would remove the passage from the database altogether (CLAUDE.md, "What is NOT wanted").
+- So DELETE only if (a) the same father has the same passage (OCR, punctuation, editorial
+  brackets or another translation aside) in the same file, or in a file whose range contains all
+  this block's verses, and the copy that stays holds all of it; (b) the block doesn't comment on,
+  expound or apply its filed verse at all (e.g. it got there only through a modern editor's
+  footnote); or (c) it is only verse text. A "the verses it expounds already hold this quote"
+  delete removes the filed verse's copy: agree if a file holding the copy covers every verse of
+  the filed range (rule (a): an overlapping duplicate, e.g. `7_33` inside `7_30-34`); otherwise
+  only if the block says nothing about the filed verse(s). If it applies them, drop (both filings are
+  right). A block that looks like bare
+  quotation may be an application cut short: read the source before agreeing to delete it.
+- A MOVE takes the block off its filed verse. If the block also comments on or applies the
+  filed verse and the target does not overlap the filed range, the right action is COPY (edit),
+  not MOVE. When they overlap (`7_33` -> `7_30-34`, or the reverse), MOVE stands: a copy would
+  be the overlapping duplicate this rule forbids.
 - When in doubt, leave the database as it is (drop the proposal): a wrong move does more harm
   than a missed one.
 

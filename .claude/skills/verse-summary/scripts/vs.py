@@ -753,7 +753,9 @@ def cmd_manifest(a):
             add({'action': 'delete', 'file': b['file'], 'hash': b['hash'], 'targets': [],
                  'father': b['father'], 'title': b['source_title'],
                  'reason': 'the verses it expounds already hold this quote: '
-                           + ', '.join(sorted(other_files))})
+                           + ', '.join(sorted(other_files))
+                           + f'; delete if one of these files covers {here}, else only if it says nothing '
+                           f'about {here} (a copy under another verse is no reason by itself: CLAUDE.md)'})
             continue
         kind = ('narrower' if set(rel) < set(filed) else 'wider' if set(rel) > set(filed)
                 else 'different')
