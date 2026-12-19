@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "94185818fb7a8fce"
-covering_hash = "991c747c4ce3e82e"
+covering_hash = "94185818fb7a8fce"
 input_count = 5
 text = '''
 James's remark about Moses being read every sabbath is taken in different directions: by [Chrysostom](#c-ee9885add188148a) as a concession that leaves Moses to the Jews, by [Bede](#c-29bd6a8d88b67daf) as a path by which Gentiles will grow into the Law's way of life, and by [Theophylact](#c-24de2129c3c173cd) as evidence that the Law is read in the Church.

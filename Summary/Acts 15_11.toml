@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "2bdade5a11797493"
-covering_hash = "c2d35db39cbd7750"
+covering_hash = "3f4eabee6793eac4"
 input_count = 10
 text = '''
 Peter's closing sentence at the council is read in two ways: as a statement that grace now saves without the law ([Oecumenius](#c-7af9e0f7824d5725), [Theophylact](#c-5aef9e5810896e41)), and, through the words "even as they", as proof that the righteous of the old covenant were saved by the same grace of Christ ([Augustine](#c-cf23d33dd2d900cf), [Bede](#c-4e3c02fcadd1abbd), [Cassian](#c-8f7953bb176afa26)).

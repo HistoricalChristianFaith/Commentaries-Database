@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "b18cb80b022e50e4"
-covering_hash = "00bb8e01e410f9e1"
+covering_hash = "e401e7b9efa4ff5b"
 input_count = 10
 text = '''
 The inputs dwell on two aspects of the verse: the equality of Gentiles and apostles before God ([Chrysostom](#c-91270b826b736a67), [Ambrose](#c-cccfa0268ccea8b6)), and the faith that purifies the heart, in place of circumcision ([Bede](#c-67312366ab3aee1a)) and as faith working by love ([Augustine](#c-afe0dd366d1a75e8)).

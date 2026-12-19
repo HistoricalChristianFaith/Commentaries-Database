@@ -3,13 +3,13 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "47249745841eb46b"
-covering_hash = "b79f04fb8f5f36ab"
-input_count = 8
+input_hash = "4d607ad472621487"
+covering_hash = "8579ce70429579a7"
+input_count = 7
 text = '''
-[Irenaeus](#c-81600bc6b5521252) says Peter would not have given them baptism "so readily, had he not heard them prophesying when the Holy Ghost rested upon them"; his question persuaded his companions too, for without the Spirit "there might have been some one who would have raised objections to their baptism" ([Irenaeus](#c-cd565e78e0095885)). For [Augustine](#c-b1b657672e8468c3) the Spirit's coming was "as it were a loud voice came to Peter".
+Peter's question is read both as his case for admitting the Gentiles and as proof that water is still needed once the Spirit has come. [Irenaeus](#c-cd565e78e0095885) says Peter would not have baptized "so readily" had he not heard them prophesying; the Spirit's coming persuaded his companions and forestalled anyone who "would have raised objections to their baptism."
 
-**Peter's plea.** In his homily on Acts [Chrysostom](#c-29db56f0256558a6) hears "one triumphantly pressing his advantage" against any who would forbid: the most essential part, the baptism with which the apostles were baptized, is already complete. In the same homily [Chrysostom](#c-d8b230f87a94374b) says Peter had planned this from the first (10:28): "They were no longer Gentiles, the Truth being come", and "It is nothing wonderful, he says, if before the act of baptism they received the Spirit: in our own case this same happened"; it happens so that the Jews must account them equal with themselves.
+**"Can any man forbid"**: For [Augustine](#c-b1b657672e8468c3) this attestation was "as it were a loud voice" to Peter. [Chrysostom](#c-29db56f0256558a6) hears "the language, we may almost say, of one triumphantly pressing his advantage" against any who would forbid, since "the most essential part of the business," the same baptism, was complete. Elsewhere in the same homily [Chrysostom](#c-d8b230f87a94374b) says Peter had planned this from the first (10:28); they "were no longer Gentiles," and receiving the Spirit before baptism had happened to the apostles too, so the Jews must "account them equal with themselves."
 
-**Why water after the Spirit?** In a homily on John, [Chrysostom](#c-9f43c54bbd247510) draws from the verse that "the need of water is absolute and indispensable", since Peter acted "as though the water were necessary and not superfluous". [Oecumenius](#c-480520835133f8d5), in a passage his text marks as Severian of Gabala's, says Peter did not ask why water was needed, knowing that in water "divine signs are accomplished, namely burial and mortification, resurrection and life": as easily as we go down and emerge, God buries the old man and shows the new. [Theophylact](#c-31a39ba76824239e) gives nearly the same explanation, says it happens "three times" (where Oecumenius has "on the third day") for the power of Father, Son and Spirit, and adds Paul: "We were buried with Him through baptism into death" (Romans 6:4).
+**"Water"**: [Chrysostom](#c-9f43c54bbd247510), in a homily on John, uses the verse to show "That the need of water is absolute and indispensable": though the Spirit came first, Peter did not stop there. [Oecumenius](#c-480520835133f8d5), in an excerpt his catena gives to Severian of Gabala, says Peter did not ask why water was needed, for "in the water divine signs are accomplished, namely burial and mortification, resurrection and life"; this is done "on the third day" to show the power of Father, Son and Spirit, or, as some say, Christ's third-day resurrection. [Theophylact](#c-31a39ba76824239e) gives the same account of burial and resurrection, has the immersion happen "three times" for the Father, Son and Spirit, and backs it from Romans 6: "We were buried with Him through baptism into death."
 '''

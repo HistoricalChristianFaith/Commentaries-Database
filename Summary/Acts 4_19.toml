@@ -3,13 +3,13 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "f21e73be84a800d3"
-covering_hash = "517ae145d6c19cc2"
-input_count = 5
+input_hash = "0bcc5c84b16bf258"
+covering_hash = "57eaa84e77fbbc35"
+input_count = 4
 text = '''
 The apostles' reply is read as the rule that God is to be obeyed before men. [Cassiodorus](#c-d14774b6b81b8063) paraphrases it: "they ought to obey the Lord's commandments rather than men's threats." [Cyril of Alexandria](#c-5eadfee71126edcc), commenting on Amos, sets it beside Amos, who disregarded Amaziah and would not keep silent: the saints' one purpose is "to serve the words of God without shrinking, and to consider human things as nothing," even when wars and afflictions follow.
 
 [Chrysostom](#c-f15ec477a4f53114) notes the tone: once the terror had abated, "the Apostles speak more mildly: so far were they from mere bravery." He also identifies the God they must obey: "they mean Christ, for he it was that commanded them."
 
-[Gregory the Dialogist](#c-f06596cac19bf0be) reads the answer as the work of the Spirit in Peter, who "before was afraid at mere words" and feared "the voice of a servant girl," but "after the coming of the Holy Spirit, though beaten, tramples down the powers of rulers." [Gregory](#c-319aa6514082497d) sets beside the reply the apostles' later rejoicing after their beating (5:41), "because they were counted worthy to suffer insults for the name of Jesus."
+[Gregory the Dialogist](#c-319aa6514082497d) reads the answer as the work of the Spirit in Peter. Quoting it together with the apostles' going away rejoicing "because they were counted worthy to suffer insults for the name of Jesus," he contrasts the Peter who "previously feared when questioned by the voice of a servant girl" with the one who "after the coming of the Holy Spirit, though beaten, tramples down the powers of rulers."
 '''

@@ -3,9 +3,9 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "e03513812896663f"
-covering_hash = "6077d7730a452338"
-input_count = 8
+input_hash = "678fb443433d2ee2"
+covering_hash = "dd6ebc01d491d935"
+input_count = 7
 text = '''
 For Chrysostom Stephen's angelic face is God's doing: it awes the council before his speech ([Chrysostom](#c-bf8b03a43431a563)) and pleads against false accusation ([Chrysostom](#c-8a765521b9bf17e1)). For [Tertullian](#c-06d4a7badb9009e4) it shows a man changed without ceasing to be himself.
 
@@ -15,5 +15,5 @@ For Chrysostom Stephen's angelic face is God's doing: it awes the council before
 
 **Glory within.** Preaching on 2 Corinthians, [Chrysostom](#c-e4f22ed2638625ce) takes the face as glory "beaming even through the body", yet "this was nothing to the glory flashing within": what Moses had on his countenance, these carry on their souls, and far more.
 
-**The same man changed.** [Tertullian](#c-06d4a7badb9009e4), arguing for the resurrection of the flesh, cites Stephen as one who "had already put on the appearance of an angel" while it was still "his human knees which bent beneath the stoning", just as Moses was Moses still when unseen. A second block of [Tertullian](#c-7d84c6419d7bdc4b) gives the same sentence.
+**The same man changed.** [Tertullian](#c-06d4a7badb9009e4), arguing for the resurrection of the flesh, cites Stephen as one who "had already put on the appearance of an angel" while it was still "his human knees which bent beneath the stoning", just as Moses was Moses still when unseen.
 '''

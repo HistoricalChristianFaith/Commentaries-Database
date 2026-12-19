@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "b42610b3dc66bd25"
-covering_hash = "ecefe8dd45a215be"
+covering_hash = "113d74b0ac199fe9"
 input_count = 8
 text = '''
 What is the fallen "tabernacle of David", and what rebuilding does Amos mean? For [Jerome](#c-e3cacaf279f0b74b) the question is settled by the council itself: since Peter and James, "pillars of the Church", have expounded the prophecy, "what is expounded by such great men, that must be followed."
