@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "cc56d175bacbf7fc"
+covering_hash = "a118e1bbed65f833"
+input_count = 14
+text = '''
+Stephen's opening words draw comment on three things: the tone of his address, the title "the God of glory", which [Chrysostom](#c-c20924d1e018c412) and others read against the temple, and when Abraham was called.
+
+**"Men, brethren, and fathers"**: [Oecumenius](#c-f85427826720b5ff) reads the address as showing Stephen's gentleness and "the proper relation of kinship"; in another passage [Oecumenius](#c-4fb19ef7cd4c8376) calls the preface "truly wise and full of benevolence" and sets it against the hearers' "indiscriminate hatred". [Chrysostom](#c-c20924d1e018c412) also notes "a tone of gentleness", and [Bede](#c-d72d9cfc68f79183) says Stephen began gently "so that he would be listened to for a long time".
+
+**"The God of glory"**: For [Chrysostom](#c-c20924d1e018c412), Stephen shows from the outset "that the temple is nothing": "Both the temple was not, and sacrifice was not, and yet a vision of God was vouchsafed to Abraham". God is called the God of glory because He made the dishonored glorious and needs no glory from the temple, "for Himself is the Fountain thereof". [Theophylact](#c-0101330edd5ce73e) follows him closely: God "has no need to receive glory from you through your temple". [Oecumenius](#c-b8197f2cce856f41) likewise has Stephen "attributing glory to God, not to place", and in another passage [Oecumenius](#c-6cecf4a8afefe48d) adds "not to the nation". [Bede](#c-d72d9cfc68f79183) reads the title as an answer to the charge of blasphemy: Stephen preaches the God of the fathers as "the God of majesty and glory" and shows himself a proclaimer of the law. [Irenaeus](#c-d9b5739c923319a6) cites the speech as announcing "the same God, who was with Joseph and with the patriarchs, and who spake with Moses." [Augustine](#c-4c9da280aa48efda) adds a caution: the God of glory did not appear to mortal eyes "in that which He is in Himself", which is why Stephen goes on to say an angel appeared to Moses.
+
+**"In Mesopotamia, before he dwelt in Charran"**: [Augustine](#c-36067e4a22ba5ee3) concludes that God spoke before Abraham dwelt in Haran, so "he had already departed from the Chaldeans"; [Bede](#c-6814bdebcb43d57d) dates God's word before Haran, though Genesis seems otherwise. Reconciling Stephen with Genesis, which has him leave Haran at seventy-five, [Augustine](#c-fd55a2e8662c6e9c) holds that "the whole took place in the same year". [Chrysostom](#c-1db9ae36154127c1) asks, "Does divine Scripture contradict itself?" and answers that God appeared to the son, and Terah, though an unbeliever, joined him "out of affection for his son". In another homily [Chrysostom](#c-d16a4b795ce76e4d) says Abraham, raised by unbelieving parents without a teacher, refused his father's error and so "quickly obtained the visitation from above while he was still in Chaldea".
+'''

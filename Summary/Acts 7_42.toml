@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "0b87239246a39cf6"
+covering_hash = "94f61d7f43055691"
+input_count = 8
+text = '''
+Three questions run through these comments: what "gave them up" means, what "the host of heaven" is, and why Stephen cites the prophet on sacrifice. [Chrysostom](#c-b8a56512c5637ec8) sees here the very origin of the "customs" and sacrifices: "they were themselves the first that made sacrifices to their idols!"
+
+**"God turned, and gave them up."** [Chrysostom](#c-04d576306850d0b4) glosses it briefly: "gave them up" means "He suffered." [Theophylact](#c-b5e7e7db6a5c3012) develops this with Romans 1:28: after reproaching them through the prophets, God permitted the obstinate to do what they wanted, "because He does not wish to be served out of necessity, so as not to constrain the one who possesses free will." "Turned" marks the difference between God's will, which is the law, and "what is permitted by condescension."
+
+**"The host of heaven."** Here the readings differ. [Jerome](#c-2c6324a5dec59c05) says it means not only the sun, moon and stars "but also includes all the angelic multitude," the Sabaoth; those who seemed to sacrifice to God offered rather to angels, the "religion of angels" of the Apostle. [Bede](#c-6b178b849913886d) allows that the phrase sometimes means the angels, but here "it seems more consistent that he called the host of heaven the stars," since the prophet goes on to speak of the star of their god. [Theophylact](#c-b5e7e7db6a5c3012) also rejects the angelic reading: Stephen means the stars, the calf standing for the morning star. [Cyril of Alexandria](#c-abb6fbbe81e557be) simply notes that Stephen testifies they turned to this worship besides the calf. On "the book of the prophets," [Bede](#c-6b178b849913886d) explains the singular: the Hebrews count the twelve prophets as one book.
+
+**"Have ye offered to me...?"** [Chrysostom](#c-b8a56512c5637ec8) says the text is cited to show "there is no need of sacrifices," with the stress on "to Me": they cannot claim they went on to idols from sacrificing to God, and this in the wilderness where God had most protected them. [Oecumenius](#c-9e713972e14bb060) follows him closely ("you first slaughtered them for those idols"), as does [Theophylact](#c-b5e7e7db6a5c3012), who adds that Stephen's word about the temple and rites was therefore nothing new, since Moses for forty years "neither offered sacrifices nor built a temple." [Bede](#c-a7e1fbc130e72eec) grants that they did offer to the Lord, but from fear of punishment, not will: "the Lord regards not what is offered, but the will of the one offering." [Jerome](#c-2c6324a5dec59c05) likewise calls it pitiable superstition "to believe that God delights in the blood of goats and bulls."
+'''

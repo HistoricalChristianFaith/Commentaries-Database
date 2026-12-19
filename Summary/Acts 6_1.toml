@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "0ffede23d8351859"
+covering_hash = "310f1bf19d11730c"
+input_count = 7
+text = '''
+[Chrysostom](#c-5571c635da4455f7) reads the verse as "another trial": after the scourgings and threats from outside, trouble now arises within the church, and he asks the reader to notice not only that it was set right but "that it was a great evil that it existed" ([Chrysostom](#c-d94e2b96ca678cb4)). [Oecumenius](#c-2f9d773a85d8753d), whose note is marked as drawn from Chrysostom, likewise calls the murmuring "a kind of temptation, not from outside, but from within," showing the apostles tested on all sides.
+
+**"In those days" and the "Grecians"**: [Chrysostom](#c-5571c635da4455f7) says the phrase does not mean the immediately following days, since Scripture customarily speaks of what comes next as following at once; [Oecumenius](#c-2f9d773a85d8753d) and [Theophylact](#c-e64edcd3ed0f7aca) say the same, Theophylact placing the murmuring "several days after" the angel freed the apostles from prison. All three take the Hellenists to be those who spoke Greek, Oecumenius stressing that the name marks language, "not the religion."
+
+**Why the widows were neglected**: [Chrysostom](#c-d94e2b96ca678cb4) traces it to the size of the church, "for it is impossible to have strict order in a multitude": "This did not arise from malice, but perhaps from the carelessness of the multitude." [Oecumenius](#c-2f9d773a85d8753d) blames "the laziness of the many," and [Theophylact](#c-e64edcd3ed0f7aca) "the carelessness of the people," adding that their sorrow ceased once care for them was proposed. On the partiality itself, [Chrysostom](#c-56b1d5dcff734486) says the Hebrews "were treated as the persons of greater consequence," while [Bede](#c-92e87b9fc384371d) gives a specific motive: the Hebrews preferred their own widows "as supposedly more learned." [Cassiodorus](#c-c55db10789bfd92e) paraphrases the complaint more sharply, that the Greek widows "were treated with despicable contempt."
+
+**"Ministration"**: [Chrysostom](#c-d94e2b96ca678cb4) notes that Luke calls the daily aid a "ministration" and not directly alms, "extolling by this at once the doers, and those to whom it was done"; [Oecumenius](#c-2f9d773a85d8753d) repeats the point and explains the word by the Greek term for public service, and [Theophylact](#c-e64edcd3ed0f7aca) says simply that the work of almsgiving is called a ministry.
+'''

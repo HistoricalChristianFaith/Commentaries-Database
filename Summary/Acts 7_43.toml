@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "3471d74af3cfdb79"
+covering_hash = "3d3671f4b9c0fdd7"
+input_count = 11
+text = '''
+[Chrysostom](#c-b8a56512c5637ec8) reads the verse tersely: Moloch and Remphan are "The cause of sacrifices!", and the threatened exile is "Even the captivity, an impeachment of their wickedness!" The rest of the commentary explains the names and Stephen's "beyond Babylon."
+
+**"The tabernacle of Moloch."** [Cyril of Alexandria](#c-abb6fbbe81e557be) says that besides the calf they made a tent and set up Moloch, "an idol of the Moabites," with a stone like the morning star on its brow; the name means "their king," as Aquila and Theodotion render it. [Oecumenius](#c-8b3bd43448bd091a), in a passage marked as Cyril's, and [Theophylact](#c-b2ae14cb59fca606) repeat this. [Bede](#c-8e91daab200e1b06) instead calls Moloch "the idol of the Ammonites," also meaning "your king," and adds that while they seemed to bring sacrifices to the Lord's tabernacle, "in your whole intention of heart, you embraced the shrine of Moloch." [Jerome](#c-2ec5969fd005a8ea) lists how the translators rendered the Hebrew: Melchom in Aquila and the Seventy, "of your king" in Symmachus and Theodotion.
+
+**"The star of your god Remphan."** For [Cyril](#c-abb6fbbe81e557be) the name means "darkness or blindness": they worshipped the morning star, and that worship, not the star itself, became "a cause of darkness"; [Oecumenius](#c-8b3bd43448bd091a) and [Theophylact](#c-b2ae14cb59fca606) say the same. [Jerome](#c-2ec5969fd005a8ea) notes Theodotion's rendering, "obscurity." [Bede](#c-7ee6b8169ed71042) takes the name otherwise, as "your creation or your rest": they took their own creation for God, and the star signifies Lucifer, worshipped by the Saracens "in honor of Venus." On "figures which ye made," [Bede](#c-574764ed485c10c4) says they adopted them "conjointly."
+
+**"Beyond Babylon."** Amos has "beyond Damascus." [Jerome](#c-2ec5969fd005a8ea) defends Stephen: "he set down the sense rather than the word," since they were led beyond Damascus into Babylon, and apostles quoting the Old Testament "consider not the words but the sense." [Bede](#c-3d3aa9a5b68a3f20) follows him, adding that they would go "not only into Babylon but also beyond Babylon." [Cyril](#c-abb6fbbe81e557be) says Stephen followed the Hebrew version, Babylon lying next to the Syrian realm of Damascus, and that the exile answers their emulating "the madness of the Moabites and of neighboring Damascus." [Oecumenius](#c-1e3c77f6c69b3ffa) gives both explanations, as does [Theophylact](#c-b2ae14cb59fca606); elsewhere [Oecumenius](#c-d0a27d56924e15b8), citing Cyril, ties the exile to the Moabites' madness.
+'''

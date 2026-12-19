@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "910215813bd6d0a9"
+covering_hash = "f9f4a761636521c5"
+input_count = 6
+text = '''
+[Augustine](#c-eb412358a961752e), [Oecumenius](#c-bf8666afad0419c1) and [Theophylact](#c-ff8c335e51dce236) ask which Philip this was, and the last two ask what his not being an apostle means for the Samaritans' baptism.
+
+**Apostle or deacon?** [Augustine](#c-eb412358a961752e) leaves it open: Philip "is understood to have been either one of the apostles or one of the deacons", since a Philip is named among the seven deacons. [Oecumenius](#c-bf8666afad0419c1) is firm that he is not the apostle but one of the seven, chosen with Stephen to serve the widows. He argues from 8:1 that the apostles were the ones not scattered, and that an apostle would have had the authority to give the Spirit, so Peter and John would not have needed to come down: "This one therefore baptizes only as a disciple; the apostles perfect the grace". [Theophylact](#c-ff8c335e51dce236) follows the same argument. He then reports others who say Philip did not give the Spirit because he was only a deacon, and baptized because Samaria had no presbyters, as deacons may when there is need. [Cassiodorus](#c-04b6d9631bf86b75) and [Hugh of Saint-Cher](#c-c006bd646abf3391) also call him a deacon.
+
+**The gospel reaches Samaria**: For [Bede](#c-f7c1195584d7d70c), Philip was one of the "disseminated ones" who first preached Christ in Samaria. That the work "began through the deacon" fulfils Christ's word to the apostles that they would be his witnesses "in Jerusalem, and in all Judea and Samaria". [Cassiodorus](#c-04b6d9631bf86b75) adds that Philip preached the word earnestly.
+'''

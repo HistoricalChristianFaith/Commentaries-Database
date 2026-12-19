@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "4c63e29c344850dc"
+covering_hash = "d2337de87a3f3609"
+input_count = 7
+text = '''
+The parenthesis raises the question why people baptized "in the name of the Lord Jesus" still lacked the Spirit. [Augustine](#c-e27c388347ec2636) states the puzzle plainly: baptized by Philip, "one of the seven deacons that were first chosen", they "did not receive the Holy Ghost, though they had been baptized."
+
+**Why Philip did not give the Spirit.** [Chrysostom](#c-933dce57bf9ea1d5) weighs two answers, "Either because Philip kept this honor for the Apostles; or, because he had not this gift", and prefers the second because Philip was one of the Seven, who "had received power to work miracles, but not also to impart the Spirit to others: this was the prerogative of the Apostles." [Oecumenius](#c-b07290eca6d61f0e) follows him closely, and adds that Philip also held back "out of respect to the apostles", and because the converts "were not in a prime condition fit to receive the Spirit."
+
+**Which Spirit was lacking.** Since they had been baptized and had seen great signs, [Chrysostom](#c-c5bf9c1eb65ef6cc) distinguishes: "They had received the Spirit, namely, of remission of sins: but the Spirit of miracles they had not received." [Oecumenius](#c-08e54a090dd78dc7) repeats the distinction. In another work [Augustine](#c-eb412358a961752e) explains "as yet": none of them had received the Spirit "in like manner as He at that time descended", with speaking in tongues "for a manifest token that the nations would believe."
+
+**"Only they were baptized."** [Aquinas](#c-f033da0b32f3167a) draws the consequence for the sacraments: since Philip "gave the baptism of Christ", his converts "were not baptized again, but received the imposition of hands by the apostles, just as those who are baptized by priests are confirmed by bishops."
+'''

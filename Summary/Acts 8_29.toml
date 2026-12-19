@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "ce1d7c885e9064bf"
+covering_hash = "cf109ee33612d390"
+input_count = 5
+text = '''
+These commentaries ask how the Spirit spoke to Philip and what that shows. [Cyril of Jerusalem](#c-598dfcd84f2e9334) uses the verse to prove that the Holy Spirit is "a Living Spirit... Himself speaking and discoursing": "Seest thou the Spirit talking to one who hears Him?" He sets it beside the Spirit calling Barnabas and Saul and forewarning Paul, as the Spirit "living, separating, calling, and with authority sending forth." In another lecture [Cyril](#c-235f0df0ad625f4d) says Philip "heard distinctly the Spirit Himself" give the command.
+
+[Chrysostom](#c-e9248b43b6ec4324) contrasts this with the angel of 8:26: "Not now the Angel but the Spirit urges him," since the angel is a vision "in grosser form" for those "more of the body," the Spirit for "the more spiritual." He supposes the Spirit spoke by suggestion, and explains that no angel appeared to the eunuch because he would likely have been "rather terrified" than persuaded. [Bede](#c-254d23ec3ff6ec3d) likewise takes the speech as inward: "The Spirit spoke in Philip's heart," prompting "with a hidden force" what ought to be done.
+
+[Augustine](#c-a50233f56d77d6be) draws a lesson about teaching: the eunuch was not sent to an angel nor "inwardly illuminated by the grace of God without the interposition of man," but "at the suggestion of God, Philip, who did understand the prophet, came to him" and opened the Scriptures "with a human tongue."
+'''
