@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "305491bfaed54821"
+covering_hash = "b5404f098b990465"
+input_count = 4
+text = '''
+Two readings meet here: a lesson from Paul's words and an allegory of his gestures. [Chrysostom](#c-096805c08bc09f0b) notes that Paul did not say "He shall come to life again, for I will raise him up," but comforts them in an "unassuming way" with "his life is in him." [Theophylact](#c-28fcdea05450d1a6), following him, adds: "Note his humility and his desire to comfort." [Cassiodorus](#c-1cc4935dbeb0b9b2) paraphrases that Paul, "embracing him with religious affection, gave him back safe and sound to the people present."
+
+[Bede](#c-78bfb579d42329b5) reads the descending, lying upon and embracing as Paul's own "My little children, for whom I labor in birth again until Christ is formed in you," since "more laborious is the resurrection of those who sin through negligence than those who sin through infirmity." He sets Eutychus beside Tabitha, whom Peter raised: she sickened and died, he fell in the middle of the night; Peter went up to her, Paul down to him; she sat up at once, while he rose only in the morning, "with the breath of the sun of righteousness."
+'''

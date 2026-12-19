@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "6f8d99febc83e989"
+covering_hash = "60682065f25715ca"
+input_count = 13
+text = '''
+The commentators ask what kind of act this baptism was and why it was needed. [Origen](#c-e295bda5abbd9ba2) says plainly that they "are baptized over again by the Apostle," because regeneration and the renewal of the Spirit come with Jesus' baptism. [Jerome](#c-fedec5b3abf881a2) gives the reason as "lest any should suppose that water unsanctified thereby could suffice for the salvation of either Jew or Gentile," and in another letter [Jerome](#c-1fa5476caef36679) says "this was the occasion when they truly baptized." [Ambrose](#c-80fe080f7730eaa1) words it differently: "baptism was not repeated in their case, but administered differently, for there is but one baptism." [Augustine](#c-ed2f940c3040c9a3) likewise says Christ's baptism was "further bestowed" on them, "not that the first baptism should be repeated."
+
+**"In the name of the Lord Jesus."** [Ambrose](#c-80fe080f7730eaa1) explains why the Spirit need not be named: in the name of Jesus "the mystery is complete through the oneness of the Name, and the Spirit is not separated from the baptism of Christ." [Cassiodorus](#c-2f013a5007ca4cb2) has Paul baptizing them "while invoking the Trinity," and [Ammonius](#c-adce58c144523605) contrasts John's baptism with that of the faithful, given in the name of Father, Son and Holy Spirit, which "gives the gift of the remission of sins" and "re-clothes him with Christ."
+
+**Against the Donatists.** [Augustine](#c-44a2ca42210cb829) argues that Paul baptized after John because John's was not Christ's baptism, not because of the worth of the minister. So "the baptism of Christ cannot be repeated though it be given by an usurious minister," [Augustine](#c-694b5ca6aff4a553) writes, while "what they had not received from the friend of the Bridegroom, this it was right that they should receive from the Bridegroom Himself." Again, [Augustine](#c-feecaf6747ef2412): "the baptism of Christ was given to those who were baptized by John, because they had it not." [Optatus](#c-542137ba1e1e080e) makes the same distinction: Paul "commanded the Baptism of the Saviour," for they had received "something different," whereas the Donatists ask "From whom have you received it?" [Aquinas](#c-55a49b966599d5f5) says they were baptized "also because they had not received the baptism of Christ."
+
+**A later question.** [Bede](#c-fa704129a440cf9d) thinks the chapter settles whether those baptized in right faith by an unbaptized person need baptism: if sharing in Christ's body and blood alone sufficed, "as some assert," John's disciples would not have needed baptism by Christ's disciples.
+'''

@@ -3,11 +3,15 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "0f785f9ba58f2184"
-covering_hash = "183579f1f4393839"
-input_count = 4
+input_hash = "516cec6d34d86e32"
+covering_hash = "4f58bf3bae777874"
+input_count = 5
 text = '''
-[Chrysostom](#c-e2dcf69408e7875c) opens with "See again Paul judaizing": the apostles went where prayer was expected, on the sabbath when a crowd was likely, to a place outside the city that Jews, being "more corporeal," set apart for prayer even without a synagogue. That Paul sat down and talked with the women shows "the freedom from all pride." In his recapitulation [Chrysostom](#c-b82bd0a3b8ba425a) adds practical reasons: the spot was "convenient for hearing the word, aloof from troubles and dangers," and with no work on the sabbath people were more attentive.
+The commentaries on this verse explain why Paul's party sought prayer by a river outside Philippi, and what it shows that Luke writes "we." [Irenaeus](#c-be4e8478fc4db207) cites the first address at Philippi, "sitting down," he says, "we spake unto the women who had assembled," as part of his case that Luke was present with Paul.
 
-[Oecumenius](#c-476b5525cf347fd1), whose passage is marked as Chrysostom's, repeats the point about a place set apart but offers another explanation: "perhaps there was no synagogue there because of the thin population," so the devout met secretly by the river. [Theophylact](#c-179459df2c495447) takes the same line: "because of the small number of Jews, there was no synagogue," and the most devout gathered secretly outside the city.
+**Out of the city, by a river side.** [Chrysostom](#c-e2dcf69408e7875c) opens with "See again Paul judaizing": the place and the time made it likely "that prayer would be," for Jews prayed outside synagogues too, setting apart a certain place "because as Jews they were more corporeal." [Oecumenius](#c-476b5525cf347fd1), in an excerpt marked as Chrysostom's, gives that reason and then prefers another: "perhaps there was no synagogue there because of the thin population," and the pious met secretly by the river. [Theophylact](#c-179459df2c495447) puts the small number of Jews first ("there was no synagogue") and the secret gathering of the devout, then adds that as "a more carnal people" the Jews designated a place of prayer where they had no synagogue. In his recapitulation [Chrysostom](#c-b82bd0a3b8ba425a) gives a practical reason instead: "The place was convenient for hearing the word, aloof from troubles and dangers."
+
+**On the sabbath.** For [Chrysostom](#c-e2dcf69408e7875c) the sabbath was chosen because then "it was likely that a multitude would come together"; [Theophylact](#c-179459df2c495447) likewise notes that the people usually gathered on Sabbaths. In the recapitulation [Chrysostom](#c-b82bd0a3b8ba425a) adds: "As there was no work going on, they were more attentive to what was spoken."
+
+**Speaking to the women.** [Chrysostom](#c-e2dcf69408e7875c) sees humility in the apostles sitting down to talk with the women: "Mark again the freedom from all pride."
 '''

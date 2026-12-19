@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "ae9123b325b506d8"
+covering_hash = "66d169273d37ea71"
+input_count = 9
+text = '''
+The disciples' answer, "Unto John's baptism," leads the commentators to ask what that baptism was and why it fell short. For [Tertullian](#c-3b10a1ff2e0211e2) it "was no celestial thing which furnished no celestial (endowments)," and in the other rendering of the passage [Tertullian](#c-bc9ff6582073396f) says "it offered nothing heavenly." [Origen](#c-e295bda5abbd9ba2) calls it "inferior to the baptism of Jesus which was given through His disciples," since "Regeneration did not take place with John." [Ambrose](#c-80fe080f7730eaa1) points out that John baptized "in the Name of the coming Jesus," so these men "had not received baptism in the Name of Christ."
+
+**Why it is called John's.** [Augustine](#c-44a2ca42210cb829) stresses the name: "it is expressly called the baptism of John," as Scripture and the Lord Himself call it, whereas the baptism Peter or Paul gave was not theirs but Christ's. In another work [Augustine](#c-ed2f940c3040c9a3) calls it "a baptism allowed by Christ to John, so as to be called especially John's baptism," a grace meant to last "only long enough to prepare for the Lord the way." [Optatus](#c-542137ba1e1e080e) adds a point of timing: those baptized with it before were not guilty, but these Ephesians "erred in the Sacrament, because the Baptism of the Lord had now been introduced and the Baptism of the servant had been abrogated."
+
+**Use against the Donatists.** [Optatus](#c-542137ba1e1e080e) and [Augustine](#c-44a2ca42210cb829) both turn the verse against the Donatists: what mattered was which baptism these men had, not who gave it. Augustine reasons that Paul administered Christ's baptism "because they had received the baptism of John only, and not of Christ," not because Paul was a better minister than John.
+
+**How did Ephesians have John's baptism?** [Theophylact](#c-3df377cbf8b25546) guesses: "Perhaps they were traveling to Jerusalem at that time and returned from there without even receiving information about Christ." [Cassiodorus](#c-2f013a5007ca4cb2) simply records that they "had been consecrated in John's baptism."
+'''

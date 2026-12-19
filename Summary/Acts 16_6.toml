@@ -3,11 +3,17 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "9e5cd9fa7a6cc740"
-covering_hash = "9e5cd9fa7a6cc740"
-input_count = 5
+input_hash = "dc0ff2eb1b85dcc5"
+covering_hash = "dc0ff2eb1b85dcc5"
+input_count = 6
 text = '''
-The commentaries ask why the Holy Ghost forbade preaching in Asia. [Chrysostom](#c-3a62db930a124899) first notes Paul's haste: he does not tarry with the churches he visited but presses "into the interior". Luke gives no reason for the prohibition: "Wherefore they were forbidden, he does not say", which Chrysostom takes as "teaching us to obey and not ask questions, and showing that they did many things as men." [Cassiodorus](#c-b585b1dab3bafe87) simply says the Spirit "barred them from some places and told them to go elsewhere."
+The commentaries on this verse ask why the Holy Spirit kept Paul's party from preaching in Asia. [Cassiodorus](#c-b585b1dab3bafe87) simply notes that "the Holy Ghost barred them from some places and told them to go elsewhere."
 
-Others do supply a reason. [Oecumenius](#c-39e030c5dd86e4df) says the Spirit forbade it "foreknowing that the heresy of those who fight against the spirits will prevail." [Theophylact](#c-78a6974989bdaa7e) combines the two lines: he repeats Chrysostom's lesson of obedience "and not to demand an account", then gives Oecumenius's reason, that the Spirit "foresaw that the inhabitants there would be seized by the heresy of the spirit-fighters." [Bede](#c-74af0d932fd82ead) sees a mercy in it: "the Lord is terrible in counsel above the sons of men", and God, "who knows the hearts", kept the teacher from Asia "through the grace of a benefit", lest a wicked heart be judged more severely for despising the preaching, giving "what is holy" to dogs.
+**Why Luke gives no reason.** [Chrysostom](#c-3a62db930a124899) observes that Paul does not tarry with the churches he has visited but hastens into the interior. Luke says that they were forbidden but not why, "teaching us to obey and not ask questions," and showing that the apostles "did many things as men." [Theophylact](#c-78a6974989bdaa7e) follows him closely: Luke is "teaching us thereby to obey and not to demand an account."
+
+**What the Spirit foresaw.** Others do give a reason. [Oecumenius](#c-39e030c5dd86e4df) says the Spirit forbade them, "foreknowing that the heresy of those who fight against the spirits will prevail" there, and [Theophylact](#c-78a6974989bdaa7e) adds the same explanation after Chrysostom's point: the Spirit "foresaw that the inhabitants there would be seized by the heresy of the spirit-fighters."
+
+**A merciful refusal.** [Bede](#c-74af0d932fd82ead) sets the prohibition among other inscrutable choices (the would-be follower refused, Saul drawn in, Cornelius rewarded), for "the Lord is terrible in counsel above the sons of men." God, "who knows the hearts, removes the Teacher from Asia through the grace of a benefit," lest a wicked heart be judged more severely for despising the preaching, "if what is holy is given to dogs."
+
+**Waiting for the right moment.** In a later homily, on Paul's two years of disputing in the school of Tyrannus, when "all that were in Asia heard the word of the Lord, both Jews and Greeks," [Chrysostom](#c-a27f9e6905fef55e) suggests the Lord had kept him from Asia earlier, "waiting, as it seems to me, for this same conjuncture."
 '''

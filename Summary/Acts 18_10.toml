@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "69ea63f06d6be500"
+covering_hash = "69ea63f06d6be500"
+input_count = 5
+text = '''
+[Didymus](#c-307443a38657e28f) and [Chrysostom](#c-c4ca623b354d73bd) read the verse as the reasons the Lord gives Paul for speaking boldly in Corinth; Chrysostom and [Macarius Magnes](#c-0dda6afcf9d15570) also ask how the promise of safety squares with what Paul later suffered.
+
+**"I am with thee... no man shall set on thee."** [Didymus](#c-307443a38657e28f) has God rouse a teacher who naturally feared attack in a still pagan city by promising that "nobody lays a hand on you." [Cassiodorus](#c-723425d42c1c0165) renders it "I permit no man to overcome thee." [Chrysostom](#c-a5f04c75b8cb9202) explains why God spares Paul here: "He did not always permit them to suffer evil, that they might not become too weak." Elsewhere [Chrysostom](#c-c4ca623b354d73bd) raises the obvious objection, that the Jews did set upon Paul, and answers that "they prevailed nothing, but brought him to the proconsul." [Macarius Magnes](#c-0dda6afcf9d15570) widens the question to the apostles' deaths: Peter and Paul "were many times protected by their Lord from the plots of the Jews" while they worked, but once their faith had taken root God granted them martyrdom as a seal, lest enemies ascribe their works to magic. So God sometimes rescues his saints from death, as with Daniel and the three children, and sometimes lets them witness by it.
+
+**"I have much people in this city."** For [Didymus](#c-307443a38657e28f) this is the reason Paul should speak and not be silent: many there "God knew would receive the proclamation of the gospel." [Chrysostom](#c-c4ca623b354d73bd) calls it the reason that "of all others most prevailed with him," put last for that reason, and [Chrysostom](#c-a5f04c75b8cb9202) adds that the number persuaded Paul, "but Christ's claiming them for His own (moved him) more."
+'''

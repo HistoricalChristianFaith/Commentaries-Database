@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "200c4c119f74ee0d"
+covering_hash = "705700fb541373c3"
+input_count = 14
+text = '''
+Paul's description of John's baptism is read as a definition of what it lacked and of what it pointed to. [Chrysostom](#c-26e25f6376af0ca1) sees in it "an important doctrine, that the baptism of John is incomplete," since Paul calls it a baptism of repentance, not of forgiveness.
+
+**"The baptism of repentance."** [Oecumenius](#c-e7f1b6767c776c05), in an excerpt marked as Ammonius, makes the same point: "he did not say that it was forgiveness, but that it was of repentance." [Ammonius](#c-adce58c144523605) calls it "an exhortation to repentance only," which "did not provide a purification from sins." [Bede](#c-6da9a99d644e9497) says it "could teach only repentance," a sign of devotion like circumcision, yet "figuratively showing also the baptism of Christ." [Tertullian](#c-bc9ff6582073396f) holds it divine by God's command but not in power: repentance "is a question of a person's will," and a heavenly baptism "would have given both the Holy Spirit and remission from sins." Elsewhere [Tertullian](#c-4e18f99f83bc8421) calls it "a candidate for the remission and sanctification shortly about to follow in Christ." [Origen](#c-e295bda5abbd9ba2) adds that "Regeneration did not take place with John."
+
+**Remission in John's baptism?** [Augustine](#c-694b5ca6aff4a553) believes its recipients "received the expectation of the remission of their sins, the actual remission taking place in the baptism of the Lord," but will not contend against anyone who holds that sins were remitted in it and a fuller sanctification given by Christ's. [Optatus](#c-542137ba1e1e080e) says these men "had believed in repentance and the forgiveness of sins."
+
+**Incomplete, not nothing.** [Chrysostom](#c-b0c7d438a769eacc) infers from "believe on him which should come after" that they did not even believe in Christ, and notes: "he did not say, The baptism of John is nothing, but, It is incomplete." [Theophylact](#c-3df377cbf8b25546) repeats both points.
+
+**"On him which should come after him."** For [Chrysostom](#c-71b8304cacd8e270), John prophesies "From the baptism itself": the one to come baptizes with the Holy Ghost. [Ambrose](#c-80fe080f7730eaa1) says John, "though he did not baptize in the Spirit, nevertheless preached Christ and the Spirit." [Ammonius](#c-adce58c144523605) contrasts John's words about the Lamb of God with the Trinitarian formula of Christian baptism. [Aquinas](#c-55a49b966599d5f5), citing Augustine, argues that "the very fact that John baptized in the name of one who was to come, shows that he did not give the baptism of Christ."
+'''

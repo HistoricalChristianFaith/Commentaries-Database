@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "93f60c9bd43ee6d8"
+covering_hash = "f616b82349fdf796"
+input_count = 6
+text = '''
+Who beat Sosthenes, and why, divides these commentaries. [Chrysostom](#c-1b47f56eb2302ac8), whose text reads "all the Jews", has the Jews beating the ruler of their own synagogue. [Bede](#c-c7061e2ba1b54657) notes that the Greek is better read "all the Greeks": after the Jews were disgracefully driven from the tribunal, "the Gentiles also afflicted their leader with greater humiliation by beating him."
+
+**Why Sosthenes?** [Chrysostom](#c-89656ba848df677f) identifies him with Crispus, the converted ruler of the synagogue: "This (same) I take to be called Sosthenes—(evidently) a believer, insomuch that he is beaten, and is always present with Paul." [Oecumenius](#c-f382da29b70c0cf3), in an excerpt marked as from Ammonius, offers three explanations, treating him as a second ruler: Sosthenes too was attached to Paul, as Crispus was; or the Jews, maddened at failing in their purpose, struck him instead of Paul; or they struck him because they were eager to kill Paul "and Sosthenes prevented them." [Theophylact](#c-2035c665d94697fb) gives the same three reasons.
+
+**"Gallio cared for none of those things"** For [Chrysostom](#c-ee9c91d818b73203) the Jews were emboldened by their belief that the governor would not stoop to notice; though the whole was meant as an insult to Gallio, he cared nothing for it, and this was "a splendid victory" and a shame to them. Sosthenes, though he too had authority, did not strike back: "He was beaten, and said nothing," so that the judge could learn which party was more reasonable. In another passage [Chrysostom](#c-1b47f56eb2302ac8) says Gallio did not take the beating "as an insult to himself. So petulant were the Jews." [Theophylact](#c-2035c665d94697fb) reads Gallio's silence differently: the crowd acted "lawlessly in the very sight of the ruler," and "The proconsul did not stop them, but allowed them to beat one another"; had the victim been of another nation, he would have brought them to their senses.
+'''

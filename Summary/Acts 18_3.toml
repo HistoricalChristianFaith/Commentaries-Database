@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "8b6286beaab64bfa"
+covering_hash = "c8e6224cb162c0dc"
+input_count = 7
+text = '''
+Comment on this verse ranges from Paul's lodging and labour, which [Chrysostom](#c-dd087e0c0ce45fab) treats as a lesson against idleness, to figurative readings of his trade by [Origen](#c-a90e60168ac538d9) and [Bede](#c-ace74f1ee124d391).
+
+**"He abode with them"** — [Chrysostom](#c-49f665f95c8198dc) sees the shared craft as Paul's "justification" for living in their house, providentially arranged because at Corinth above all he had to take nothing, so that those who glory might be found even as he (2 Corinthians 11:12). In the same homily [Chrysostom](#c-dd087e0c0ce45fab) says Paul was not ashamed to lodge with tentmakers: their house suited him better than a king's palace, as the palaestra suits an athlete better than delicate carpets, and an iron sword, not a golden one, suits a warrior. [Theophylact](#c-5728f4b993baa763) repeats the images of the arena and the sword.
+
+**"And wrought"** — For [Chrysostom](#c-dd087e0c0ce45fab), Paul worked "though he preached", which shames those who live idle with no preaching to occupy them. In the Catena [Chrysostom](#c-5430694e8cee1078) goes further: no craftsman should be ashamed, but rather the idle rich; the minds of workers are "purer, more vigorous", and those who live by their hands should be counted blessed, since Paul, honoured by angels and feared by demons, "stayed with a tentmaker and sewed skins". [Cassian](#c-ff099294ac8ed190) cites the verse as proof that Paul practised the manual labour he enjoined in Ephesians 4:28.
+
+**"Tentmakers"** — [Bede](#c-ace74f1ee124d391) explains that as exiles and strangers they made tents for the road, deriving σκῆναι from the word for shade; mystically, as Peter draws us from the world's waves with the nets of faith, Paul's "tents of protection" defend us from "the rain of sins, the heat of temptations, and the winds of treacheries". [Origen](#c-a90e60168ac538d9) also pairs the fishermen with Paul, holding that the trade was no accident: as fishermen became fishers of men, Paul "was transferred from making earthly tents to constructing heavenly tents", teaching the way of salvation and building churches from Jerusalem to Illyricum after the likeness of the tents God showed Moses.
+'''

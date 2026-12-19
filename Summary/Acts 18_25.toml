@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "171bb2c139364644"
+covering_hash = "5cdc8f77d8c30219"
+input_count = 8
+text = '''
+[Chrysostom](#c-3751ae2c4fe7412b), [Ammonius](#c-adce58c144523605), [Oecumenius](#c-630b80f5013c89b9) and [Theophylact](#c-324eea27ba492081) each ask how Apollos, "knowing only the baptism of John," could be "fervent in the spirit." Chrysostom presses the question: if those who came after him needed Christ's baptism, "much more would he need it." The answers differ.
+
+**Baptized with the apostles, or like Cornelius.** [Chrysostom](#c-3751ae2c4fe7412b) suggests that Apollos was "one of the hundred and twenty who were baptized with the Apostles," or else that what happened to Cornelius happened to him. He adds that Aquila and Priscilla's fuller teaching probably meant he needed baptism too, and "it is likely that he did in fact receive baptism," though he also notes that the text records none. Elsewhere [Chrysostom](#c-ee139478e6802b60) asks why Apollos was not baptized and puts it down to the man's boldness: "by his zeal he attracted the Holy Ghost, in the same manner as Cornelius and his company," and the catena excerpt of [Chrysostom](#c-e0adf5ac3d4349f0) says the same. [Oecumenius](#c-630b80f5013c89b9) gives Chrysostom's two options, citing him, and judges it "plausible then that he was baptized."
+
+**Burning with the Spirit is not having the Spirit.** [Ammonius](#c-adce58c144523605) denies that Apollos possessed the Spirit at all: he neither spoke in tongues nor prophesied, and "it is one thing to burn with the Spirit and another to possess the Holy Spirit." The Spirit can set a person on fire from outside, as the sun and fire warm the body without dwelling in it. [Theophylact](#c-324eea27ba492081) offers Chrysostom's two options and then the same distinction as Ammonius. He also explains that John's baptism called to repentance but did not remit sins, as baptism in the name of the Trinity does.
+
+**Fervent through knowledge of the Scriptures.** In another passage [Ammonius](#c-7a5d321ae2aa7094) says that Apollos was "boiling with the Spirit" because, "being enlightened by the grace of God," he knew from the Scriptures that Jesus is the Christ, and that knowledge would not let him keep quiet. [Didymus](#c-ea2954bf2b176671) likewise roots his teaching in the Old Testament's witness to Jesus: Apollos probably knew that Jesus had lived among men and given commands, "but it is unlikely that he knew why he had come among us."
+'''

@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "e20d60a4b3a86765"
+covering_hash = "b25b3f811851a7cf"
+input_count = 9
+text = '''
+[Chrysostom](#c-9a47712be4304642) and [Theophylact](#c-c3a059a3b04aebc1) explain why Paul spoke until midnight; [Augustine](#c-3c2fda13b6028f76) uses the scene to settle a question about fasting on the Lord's day, and [Bede](#c-f5306b02f17fe88e) reads it allegorically.
+
+**"The first day of the week"** [Bede](#c-f15476d0cbe45521) identifies it as "the Lord's Day which is the first from the Sabbath," and takes breaking bread as gathering "to celebrate the mysteries." [Augustine](#c-3c2fda13b6028f76) also equates the first day with the Lord's day, and has Paul break bread "as is done in the sacrament of the body of Christ." [Chrysostom](#c-9a47712be4304642) places the meeting on the Lord's day in the season of Pentecost; [Theophylact](#c-c3a059a3b04aebc1), following him, calls it "the feast of Pentecost and a Sunday."
+
+**"Until midnight"** For [Chrysostom](#c-7b6dfd2f2c562210) Paul spoke through the night because he was about to depart and would see them no more. [Chrysostom](#c-3eaa293d891eb18b) also notes that they came together chiefly "to break bread," but once the discourse began Paul prolonged it, even at table, "teaching us to consider all other things as subordinate to this." He spoke "the rather" at night "because of stillness" ([Chrysostom](#c-9a47712be4304642)); [Theophylact](#c-c3a059a3b04aebc1) likewise says night was "a time of leisure." In a homily on Genesis [Chrysostom](#c-dc62eb79ad7a7603) cites the scene to show that spiritual teaching suits any hour: "Did the hour spoil, tell me, or cut short the discourse of teaching?" [Cassiodorus](#c-1cc4935dbeb0b9b2) says Paul taught "very earnestly and pleasantly."
+
+**Fasting on the Lord's day** [Augustine](#c-3c2fda13b6028f76) denies that the passage shows the apostles fasted on the Lord's day. Whether they met at the start of the night belonging to the Lord's day or before sunset on it, Luke states the reason for the long discourse, Paul's departure, so the scene rather proves such fasting "was not customary." Since the Manichaeans now prescribe it, he thinks Paul's example should not be repeated, lest the offence outweigh the good.
+
+**Allegory** [Bede](#c-f5306b02f17fe88e) takes night as "the obscurity of the Scriptures" and the Lord's Day as remembrance of the Lord's or our resurrection: a teacher who touches the secrets of Scripture should light them at once with plain exposition for weak hearers.
+'''

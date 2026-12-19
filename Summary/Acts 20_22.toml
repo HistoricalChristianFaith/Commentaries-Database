@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "d079be5e9a3830d2"
+covering_hash = "aa6b35ee4c4c3f40"
+input_count = 6
+text = '''
+The commentaries turn on two questions: what "bound in the spirit" means, and how much Paul actually knew of what lay ahead in Jerusalem. [Didymus](#c-b7dff85d8c16b38d) has him go fully aware of it, while [Ammonius](#c-6730465c288fb07a) and [Theophylact](#c-4215c21217d19b70) say the Spirit hid the outcome from him.
+
+**"Bound in the spirit."** [Didymus](#c-b7dff85d8c16b38d) reads it as union: "The one who has been united to the Holy Spirit has been bound in him so that he does not separate from the Spirit in any way." Such a person is a captive of Christ, and by the gospel's chains and his own he begets those he teaches. [Chrysostom](#c-436a9132038f6722) denies that the phrase means "any bond or necessity," since Paul departs willingly and "for great objects." He says Paul speaks this way to prepare the elders "to be always ready to meet dangers, whether seen or unseen, and in all things to obey the Spirit." [Oecumenius](#c-76df7ce1964fbdd3) and [Theophylact](#c-4215c21217d19b70) both treat "bound" as a separate word, so that Paul goes as a prisoner, but they split over the rest of the sentence. For Oecumenius, Paul goes "having foreknowledge through the Spirit of the things that will be." For Theophylact, he goes "not having learned beforehand from the Spirit what will happen to me."
+
+**"Not knowing."** Here the inputs really disagree. Didymus has Paul go "in full knowledge of what would befall him there," ready for chains, as in "Daily I die." [Chrysostom](#c-3f6fce5ab0ea854c) says Paul knows trials are coming but not "of what kind," "which was more grievous." [Ammonius](#c-6730465c288fb07a) draws a general rule from the verse: prophets know "only what the Holy Spirit reveals to them." Paul foretells much, but God hid from him what would follow the chains, so that he would not grow puffed up and negligent but, "dreading the weakness of the flesh," would pray to be delivered. Theophylact repeats this nearly word for word, putting the danger as pride.
+'''
