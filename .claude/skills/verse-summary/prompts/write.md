@@ -56,7 +56,7 @@ long.
   Augustine" is fine when Aquinas's text names Augustine).
 - Quote sparingly, in double quotes, EXACTLY as in the input text (use "..." for a cut inside
   one quotation, only within one input). The checker verifies verbatim.
-- No heading, no counts footer (publish adds "Summary of N commentaries from M authors...").
+- No heading and no counts or "summary of N commentaries" line: the text is the summary only.
 
 For each unit run `python3 .claude/skills/verse-summary/scripts/vs.py check "{BOOK}" {CHAPTER} <unit>`
 from the repo root and fix until OK. Reply with the verses drafted and any input you could not

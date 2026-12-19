@@ -1228,7 +1228,7 @@ def check_draft(book, chapter, u, plan, snap):
     if not lo <= nw <= hi:
         errs.append(f'{nw} words; want {lo}-{hi} for {len(info["inputs"])} inputs')
     if re.search(r'\*?\d+ commentar', text):
-        errs.append('remove the counts footer: publish adds it')
+        errs.append('remove the counts line ("N commentaries..."): the summary has no footer')
     return errs
 
 
@@ -1303,13 +1303,7 @@ def cmd_publish(a):
             done_units.add(u)
             continue
         inputs = list({b['hash']: b for b in snap['blocks'] if b['hash'] in info['inputs']}.values())
-        years = [int(b['year']) for b in inputs if str(b['year']).lstrip('-').isdigit()]
-        authors = len({b['father'] for b in inputs})
-        span = (f', {year_str(min(years))}' + (f'–{year_str(max(years))}' if max(years) != min(years) else '')
-                if years else '')
         where = 'these verses' if len(info['verses']) > 1 else 'this verse'
-        footer = (f'*Summary of {len(inputs)} commentar{"y" if len(inputs) == 1 else "ies"} from '
-                  f'{authors} author{"" if authors == 1 else "s"}{span}, filed on {where} in this database.*')
         out = [f'# AI-generated summary of the commentaries filed on {where} (verse-summary skill).',
                '# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.',
                '[summary]',
@@ -1318,7 +1312,7 @@ def cmd_publish(a):
                f'input_hash = "{info["input_hash"]}"',
                f'covering_hash = "{info["covering_hash"]}"',
                f'input_count = {len(inputs)}',
-               "text = '''", body + '\n\n' + footer, "'''", '']
+               "text = '''", body, "'''", '']
         p.parent.mkdir(exist_ok=True)
         p.write_text('\n'.join(out), encoding='utf-8')
         tomllib.loads(p.read_text(encoding='utf-8'))

@@ -176,8 +176,8 @@ or leave them unpublished.
   `vs.py mark-verified "<Book>" <ch> <unit> ...` for the clean ones.
 - **Publish:** `vs.py publish "<Book>" <ch> --model <your model id>`. It writes
   `Summary/<Book unit>.toml` for verified drafts whose draft and inputs are unchanged since
-  verification, adding the footer ("Summary of N commentaries from M authors, AD x–AD y, filed
-  on this verse in this database."). It records verified declines, deletes Summary files no
+  verification (the text is the summary only: no counts footer, per the user 2026-12-19; the
+  count is in `input_count`). It records verified declines, deletes Summary files no
   longer wanted (orphans, or files replaced by a range), and lists every path in
   `work/<run>/publish_paths.txt`.
   Anything unresolved stays unpublished; tell the user.
