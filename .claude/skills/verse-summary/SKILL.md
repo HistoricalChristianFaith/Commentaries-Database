@@ -42,6 +42,12 @@ folder:
 - **Who counts: every folder in the database**, whatever its date or category (Aquinas,
   Reformation & Modern, Canonical Scriptures, condemned figures...). The writer places later or
   condemned voices when it matters. Only `Summary/` itself is never an input.
+- **Modern authors are never curated** (the user, 2026-12-19): no block in `GK Chesterton/` or
+  `CS Lewis/` is moved, copied, split, deleted or flagged, and no proposal or flag about one goes
+  to a reviewer or into the report. `PROTECTED_FOLDERS` in `vs.py` lists them: `manifest`,
+  `dupes`, `flags` and `review-packets` skip them, and `apply` refuses them, even from a manifest
+  written before the rule. Their blocks still get notes and still count as summary inputs, since
+  reading them changes nothing.
 - **Threshold** (revised 2026-12-18 after four agents tested it on real chapters). A commentary
   *counts* on a verse when it is filed on it and its notes say it expounds or applies it, and it
   is not Scripture only. Individual blocks count, even by one father (each may take the verse a

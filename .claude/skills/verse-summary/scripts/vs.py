@@ -42,6 +42,14 @@ WORK = SKILL / 'work'
 NOTES_CACHE = WORK / 'notes'
 LEDGER = SKILL / 'decisions.jsonl'
 SUMMARY_FOLDER = 'Summary'
+# Modern authors' folders are never curated (the user, 2026-12-19): no move, copy, split, delete
+# or flag is proposed for their blocks, dupes pairs none of them, and apply refuses to touch them.
+# Their blocks still get notes and still count as summary inputs (reading isn't touching).
+PROTECTED_FOLDERS = frozenset({'GK Chesterton', 'CS Lewis'})
+
+
+def protected(path):
+    return str(path).split('/')[0] in PROTECTED_FOLDERS
 
 NOTES_CHUNK_CHARS = 80_000      # quote text per notes agent chunk
 PACKET_FULLTEXT_CHARS = 80_000  # above this a packet carries notes, not every block's full text
@@ -555,7 +563,8 @@ def cmd_dupes(a):
     bible = Bible(a.book)
     scripture = set(norm(' '.join(bible.text[v] for v in bible.order
                                   if a.chapter - 1 <= v[0] <= a.chapter + 1)).split())
-    blocks = list({b['hash']: b for b in snap['blocks']}.values())
+    # modern authors' blocks are never curated, so never paired
+    blocks = list({b['hash']: b for b in snap['blocks'] if not protected(b['file'])}.values())
     secondary = [b for b in blocks if b['catena'] or b['urlless']]
     primary = [b for b in blocks if not b['catena'] and not b['urlless']]
     pairs = []
@@ -656,6 +665,8 @@ def cmd_manifest(a):
         or rejecting one can't silently decide another. A delete removes every copy of the block
         in the file ('copies': 'all'), except an exact-duplicate delete, which keeps the best-sourced
         copy ('extra', signed apart: see signature)."""
+        if protected(p['file']):  # modern authors: never curated, not even flagged
+            return
         p['signature'] = signature(p)
         if p['signature'] in decided:
             return
@@ -696,6 +707,8 @@ def cmd_manifest(a):
     seen_in_file = {}
     pending_splits = []
     for b in blocks:
+        if protected(b['file']):  # modern authors: never curated (no split pending either)
+            continue
         key = (b['file'], b['hash'])
         if key in seen_in_file:
             add({'action': 'delete', 'file': b['file'], 'hash': b['hash'], 'targets': [],
@@ -1065,6 +1078,7 @@ def cmd_apply(a):
     today = datetime.date.today().isoformat()
     runnable = {pid for pid, t in ticks.items()
                 if t == 'x' and props[pid]['signature'] not in done
+                and not protected(props[pid]['file'])
                 and (props[pid]['action'] == 'flag' or a.allow_dirty
                      or props[pid]['file'].split('/')[0] not in dirty)}
     moving = frozenset((props[pid]['file'], props[pid]['hash']) for pid in runnable
@@ -1092,6 +1106,9 @@ def cmd_apply(a):
                 rejected += 1
                 continue
             if tick != 'x':
+                continue
+            if protected(p['file']):  # a manifest written before the rule: never applied
+                skipped.append(f'{pid}: {p["file"].split("/")[0]}/ is a modern author, never curated')
                 continue
             folder = p['file'].split('/')[0]
             if p['action'] != 'flag' and folder in dirty and not a.allow_dirty:
@@ -1668,7 +1685,8 @@ def cmd_flags(a):
     (blocks about no verse of the book, misattributions, corrupt text...), informational ones
     (catena tags, missing url...) only counted. Writes work/<run>/flags.md."""
     d = run_dir(a.book, a.chapter)
-    flags = [p for p in load_json(d / 'manifest.json', []) if p['action'] == 'flag']
+    flags = [p for p in load_json(d / 'manifest.json', []) if p['action'] == 'flag'
+             and not protected(p['file'])]  # an older manifest may still list modern authors
     live = {}
     for p in flags:
         f = ROOT / p['file']
@@ -1726,7 +1744,8 @@ def cmd_review_packets(a):
     bible = Bible(a.book)
     snap = snapshot_data(a.book, a.chapter)
     d = run_dir(a.book, a.chapter)
-    props = load_json(d / 'manifest.json', [])
+    props = [p for p in load_json(d / 'manifest.json', [])
+             if not protected(p['file'])]  # an older manifest may still list modern authors
     filings = book_filings(a.book)
     out_dir = d / 'review'
     out_dir.mkdir(exist_ok=True)
