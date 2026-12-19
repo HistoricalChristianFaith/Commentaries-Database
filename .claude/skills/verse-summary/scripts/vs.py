@@ -328,6 +328,20 @@ def scan(book, chapter, bible):
     return blocks
 
 
+def book_filings(book):
+    """{(folder, quote hash): [file stems]}: every filing of every block on `book`, in every folder
+    but Summary/. The chapter snapshot alone misses copies filed in other chapters."""
+    out = {}
+    for folder in ROOT.iterdir():
+        if not folder.is_dir() or folder.name == SUMMARY_FOLDER or not (folder / 'metadata.toml').is_file():
+            continue
+        for f in folder.glob(f'{book} *.toml'):
+            _, texts = split_blocks(f.read_text(encoding='utf-8'))
+            for t in texts:
+                out.setdefault((folder.name, quote_hash(parse_block(t)['quote'])), []).append(f.stem)
+    return out
+
+
 def note_path(book, h):
     return NOTES_CACHE / book_key(book) / f'{h}.json'
 
@@ -625,6 +639,7 @@ def cmd_manifest(a):
     blocks = snap['blocks']
     hashes = {b['hash']: b for b in blocks}
     decided = {e['signature'] for e in ledger()}
+    filings = book_filings(a.book)
     props = []
 
     def add(p):
@@ -686,10 +701,9 @@ def cmd_manifest(a):
         rel = [v for r in placement_runs(bible, rel) for v in r]
         if rel == filed:
             continue
-        # Copies of the same quote already filed elsewhere count as placed.
-        other_files = {Path(x['file']).stem for x in blocks
-                       if x['hash'] == b['hash'] and x['file'] != b['file']}
+        # Copies of the same quote already filed elsewhere by this folder, in any chapter, count as placed.
         here = Path(b['file']).stem
+        other_files = set(filings.get((b['father'], b['hash']), [])) - {here}
         targets = [range_name(a.book, r) for r in placement_runs(bible, rel)]
         if here in targets:
             extra = [t for t in targets if t != here and t not in other_files]
@@ -784,12 +798,19 @@ def block_literal(fields, quote):
 
 
 def append_block(path, block_text):
+    """Append a block; a file already holding a block with the same quote is left as it is
+    (a copy or move onto a filing that exists must not duplicate it). Returns True if appended."""
     path.parent.mkdir(exist_ok=True)
     if path.is_file():
         old = path.read_text(encoding='utf-8')
+        h = quote_hash(parse_block(block_text)['quote'])
+        if any(quote_hash(parse_block(t)['quote']) == h for t in split_blocks(old)[1]):
+            print(f'  already in {path.relative_to(ROOT)}: not appended again')
+            return False
         path.write_text(old.rstrip('\n') + '\n\n' + block_text.rstrip('\n') + '\n', encoding='utf-8')
     else:
         path.write_text(block_text.rstrip('\n') + '\n', encoding='utf-8')
+    return True
 
 
 def cut_block(path, h):
@@ -1394,6 +1415,7 @@ def cmd_review_packets(a):
     snap = snapshot_data(a.book, a.chapter)
     d = run_dir(a.book, a.chapter)
     props = load_json(d / 'manifest.json', [])
+    filings = book_filings(a.book)
     out_dir = d / 'review'
     out_dir.mkdir(exist_ok=True)
     for f in out_dir.glob('P*.md'):
@@ -1425,8 +1447,8 @@ def cmd_review_packets(a):
                  f'## The block ({p["hash"]})',
                  f'father: {b["father"]} | source: {b["source_title"] or "(no title)"} | {b["source_url"] or "(no url)"}',
                  f'writings_path: {writings_path(b["source_url"]) or "(none)"}',
-                 f'also filed in: ' + (', '.join(x['file'] for x in snap['blocks']
-                                              if x['hash'] == p['hash'] and x['file'] != p['file']) or '(nowhere else)'),
+                 f'also filed in: ' + (', '.join(f'{b["father"]}/{st}.toml' for st in sorted(set(
+                     filings.get((b['father'], p['hash']), [])) - {Path(p['file']).stem})) or '(nowhere else)'),
                  '<<<', b['quote'], '>>>', '']
         if n:
             lines.append('## What the notes pass said the block treats (per verse)')
