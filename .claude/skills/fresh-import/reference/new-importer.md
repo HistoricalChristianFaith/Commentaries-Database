@@ -87,7 +87,7 @@ entries' comments and `load_work`) before copying it.
 | Layout | Importer to copy (keys) |
 |---|---|
 | One file per psalm, long psalms cut into pieces | `process_augustine_psalms_commentary.py` |
-| Several psalms in ONE file, `<h2>On Psalm 35 (36)</h2>`, numbered paragraphs | `process_ambrose_psalms_commentary.py` (`AmbTwelvePs`; `own_chapter`) |
+| Several psalms in ONE file, `<h2>On Psalm 35 (36)</h2>`, numbered paragraphs | `process_ambrose_psalms_commentary.py` (`AmbTwelvePs`; `own_chapter`); no paragraph numbers, one key per psalm sharing the url (titled per psalm, `block_is_mine`), each section carrying `book_name` and `own_chapters` (a joined psalm's KJV numbers), pieces never cut after an all-italic lemma paragraph: `process_john_chrysostom_psalms_commentary.py` (`ChrysPs004` … `ChrysPs150`) |
 | ONE psalm in sermons (`<h2>Sermon N: Letter</h2>`, each a fixed run of verses) | `process_ambrose_ps118_commentary.py` (`AmbPs118`; guesses per sermon) |
 | Homilies on the psalms, one file per homily, no lemmas | `process_jerome_psalms_commentary.py`, `process_basil_psalms_commentary.py` (Douay verse offsets in the notes) |
 | One file per homily, the `<h1>` naming the LXX psalm, scribe's rubrics, "N. " sections | `process_origen_alexandria_psalms_commentary.py` (`OrPsHom01` … `OrPsHom29`; an LXX→KJV table checked against each `<h1>`) |
