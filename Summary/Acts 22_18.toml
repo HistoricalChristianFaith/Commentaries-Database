@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "c0d322cbd849eddb"
+covering_hash = "c3988c1dc4b120a2"
+input_count = 4
+text = '''
+All four inputs are by Chrysostom, and they take the Lord's warning in several directions. In one homily he stresses that the vision had no witness but its result: "He said, "They will not receive thy testimony:" they did not receive it." Reason expected the opposite, since Paul had been their champion against the Christians, so the outcome leaves the Jews without excuse and shows Christ to be God, foreknowing what no one expected; the promise that Paul would bear Christ's name before Israel (Acts 9:15) did not mean he would persuade them ([Chrysostom](#c-0c06a6961bf37352)). The same homily adds that Paul fled "not from fear of their dangers" but because his testimony would be refused ([Chrysostom](#c-ac10afba65c312c0)).
+
+Elsewhere [Chrysostom](#c-9fe032058c4306e5) uses the verse to explain why God did not send Paul, learned in the law, to the Jews: his learning made them "more vehement in their enmity against him," as the defection of a distinguished partisan vexes a cause most. And in a later homily [Chrysostom](#c-6a00da6b83b7e57d) asks why providence still brought Paul back to Jerusalem: so that their wickedness might be shown, Christ's prophecy fulfilled, Paul's readiness to suffer known, and the brethren in Judea consoled.
+'''

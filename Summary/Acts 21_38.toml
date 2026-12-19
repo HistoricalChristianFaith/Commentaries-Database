@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "08bfbd47dcd28759"
+covering_hash = "ded47b9a4b70c6cf"
+input_count = 9
+text = '''
+The tribune's question leads these commentaries to identify the Egyptian, compare Acts with Josephus, explain the "murderers", and find the devil's design in the episode ([Chrysostom](#c-439c238a8c78637f)).
+
+**Acts and Josephus**: [Eusebius](#c-523b716f2d0dd534) holds that "it is worth while comparing the account of the Egyptian given here with that contained in the Acts of the Apostles", and places both in the time of Felix. [Bede](#c-8cc9ab909d603677) tells the story: an Egyptian "by magical art claimed prophecy for himself" and gathered about thirty thousand Jews. He led them through the desert to the Mount of Olives to take Jerusalem, but Felix routed him and he fled with a few. Elsewhere [Bede](#c-c29888f9f61e2a01) says "There is no controversy to be held between the tribune who spoke these things and Josephus": the Egyptian may have come first with a few and later gathered many.
+
+**"Murderers"**: [Bede](#c-c29888f9f61e2a01) describes the Sicarii of Felix's time, who carried short swords and struck in crowds in broad daylight. Catena excerpts gathered by Oecumenius give two other accounts. One, marked as Josephus's, derives the name from small curved daggers and adds that "Others said they were some sect among the Jews" ([Oecumenius](#c-ce027c19a549a86d)). Another, marked as Origen's, says of the Essenes that "others called them Sicarii, that is, zealots" ([Oecumenius](#c-a7f8c582a5089de6)).
+
+**The devil's design**: [Chrysostom](#c-781af0acb79a7f40) calls the Egyptian "a revolutionary and seditious person", a charge Paul clears himself of. For [Chrysostom](#c-439c238a8c78637f) he was "a cheat and impostor": the devil hoped to "cast a cloud over (the Gospel) through him, and implicate both Christ and His Apostles". Instead the truth shone brighter, as Paul says in 1 Corinthians 11:19, and as Gamaliel's mention of Theudas shows. Chrysostom's comment that the devil "wished to make Paul a sharer in the crimes that belonged to him" also appears in [Oecumenius](#c-5c4c0719c352ebeb)'s catena. [Theophylact](#c-3ff33009cffc2b15) follows it closely: the devil hoped to present "both Christ and the apostles as participants in those crimes".
+'''

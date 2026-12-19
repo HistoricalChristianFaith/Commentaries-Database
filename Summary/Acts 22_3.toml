@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "147ede4f1b4e4965"
+covering_hash = "a7512179fa2e2d0f"
+input_count = 6
+text = '''
+Paul's opening credentials are read, phrase by phrase, as a calculated preparation for his defence. [Chrysostom](#c-4d88ba956755166e), followed closely by [Theophylact](#c-a2723e73626b3c8f), says "I am a Jew" was what the crowd most liked to hear; "born in Tarsus" but "brought up in this city" shows a man who left a great and distant homeland for the Law's sake; "the law of the fathers", not simply "the law". Chrysostom says this shows he was such from the beginning, adds that a man so bound to the law would not change lightly, so his turn to the Gospel came "not by human intent... but by a Divine power", and that this praise in fact told against them, since he, knowing the law, forsook it.
+
+**"At the feet of Gamaliel"**: [Chrysostom](#c-4d88ba956755166e), in his homily and again in the Catena ([Chrysostom](#c-aa5f6e716dd57391)), and [Theophylact](#c-a2723e73626b3c8f) all note that Paul says not merely "under" or "in the school of" Gamaliel but "at his feet", showing his diligence, eagerness to listen and reverence for his teacher.
+
+**"Zealous toward God, as ye all are"**: [Chrysostom](#c-4d88ba956755166e) and [Theophylact](#c-935cfe38bf273dca) both see Paul sharing with his hearers the praise he had given himself; Chrysostom says he thereby credits them with acting from zeal for God, winning their minds "in a way that did no harm". [Bede](#c-aec52a3f34e8ab82) notes the Greek reads "a zealot of God" and ties it to Romans: a zeal for God "but not according to knowledge".
+
+**Jew and Roman**: [Macarius Magnes](#c-a0424454d82fb98d), answering the charge that Paul lied in calling himself both, argues he could be both, as a Galatian living in Asia is called Asian: "When he calls himself a Jew, he honours his countrymen; when he calls himself a Roman, he proclaims his nobility."
+'''

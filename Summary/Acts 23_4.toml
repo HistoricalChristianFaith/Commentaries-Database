@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "781999bf7220efde"
+covering_hash = "2475ca777150ee1a"
+input_count = 7
+text = '''
+The bystanders' rebuke matters to the commentators mostly for the answer it provokes, which they read differently: [Cyprian](#c-5973631215ca7f7e) sees reverence for the priestly name, [Chrysostom](#c-66af857c8ede511d) gentleness, and [Augustine](#c-d8adb23ac8d8f02b), in a letter, sarcasm.
+
+**Honoring even an empty priesthood.** [Cyprian](#c-5973631215ca7f7e) uses the exchange against those who revile bishops: the priests of Jerusalem had become "sacrilegious, and impious, and bloody" after the Lord's crucifixion, yet Paul, asked "Revilest thou God's priest?", still respected "the name itself, however empty, and the shadow, as it were, of the priest." In another letter [Cyprian](#c-f7e7bcb362204f99) adds that Paul "spoke nothing reproachfully against the priest, when he might have lifted up himself boldly against those who had crucified the Lord," and in a third [Cyprian](#c-6126c248a8fa8d3b) presents his reply as obedience to the precepts that honor God's priests.
+
+**Gentleness and humility.** [Chrysostom](#c-66af857c8ede511d) notes that Ananias himself was silenced: "only those about him could not bear Paul's boldness." Paul answers these men "with what gentleness," and "even confesses him to be still ruler." [Augustine](#c-c0d626639c7f4498) likewise says that Paul "wonderfully preserved" humility here, and that answering "so quickly and so mildly" showed he had not spoken in anger.
+
+**Sarcasm.** In a letter [Augustine](#c-d8adb23ac8d8f02b) reads the reply otherwise: rebuked by "them that stood near," Paul "took pains sarcastically to indicate what his words meant," so that the discerning would understand that the hypocrisy of the Jewish priesthood was to be thrown down by Christ's coming.
+
+[Cassiodorus](#c-ef023c9d06451a62) simply paraphrases: "they accused him of wishing to revile the high priest."
+'''

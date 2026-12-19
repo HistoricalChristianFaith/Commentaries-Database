@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "619268eca9ba5939"
+covering_hash = "619268eca9ba5939"
+input_count = 5
+text = '''
+Paul's question to the centurion raises two issues: whether his claim to be a Roman was true, which [Chrysostom](#c-d676f61141edd299), [Oecumenius](#c-2b7ff77587edd721) and [Theophylact](#c-a6ecaea7effc8b72) each defend, and why he made it at that moment.
+
+**Did Paul lie?** [Chrysostom](#c-d676f61141edd299) answers flatly: "Paul lied not, God forbid: for he was a Roman," adding that a false claim would have risked discovery and a worse punishment. [Oecumenius](#c-2b7ff77587edd721) builds a longer case. Paul had just told the same hearers he was of Tarsus, and would not have dared to add a false claim when about to be beaten, since being exposed would have made "the punishment even more severe." The tribune would not have stopped the whipping or written to Felix that Paul was a Roman, and the Jews would have opened their slander with the lie. [Theophylact](#c-a6ecaea7effc8b72) also says Paul did not lie, explaining that his father, "for the sake of status, had purchased this title with money."
+
+**"Is it lawful?"** [Chrysostom](#c-d676f61141edd299) notes that Paul does not speak peremptorily but asks, and finds two complaints in the question: "The charges brought are two, both its being without examination, and his being a Roman." [Theophylact](#c-a6ecaea7effc8b72) likewise names two offenses, punishment without trial and punishment of a Roman citizen. [Cassiodorus](#c-6b000acc8ce63f46) simply restates the question.
+
+**Why he invoked it.** For [Chrysostom](#c-d676f61141edd299), a scourged Paul would have been contemptible and might even have been killed; instead "he puts them into greater fear," an example of how God permits good results "to be brought about quite in a human way." [Theophylact](#c-a6ecaea7effc8b72) repeats that Paul spoke so as not to be treated with contempt, and that the title won his release. [Theodoret](#c-88df288e4cf94401), in a letter, notes that Paul called himself at one time a Pharisee and at another a Roman, "not because he was afraid of death but because it was fair to do so in a fight."
+'''
