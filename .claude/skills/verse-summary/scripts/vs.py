@@ -11,6 +11,7 @@ Run from the Commentaries-Database root:
 Commands (in run order):
     snapshot      read every block covering the chapter; write notes chunks for blocks without notes
     notes-check   validate agents' notes (work/<run>/notes_out/*.jsonl) and cache the good ones
+    notes-amend   merge verse entries into cached notes (work/<run>/amend_out.jsonl; see plan's UNCOUNTED)
     dupes         write candidate secondary/primary pairs (Catena Aurea, url-less excerpts)
     dupes-check   validate the dupes agent's verdicts (work/<run>/dupes_out.jsonl)
     manifest      write the proposals (moves, splits, deletions, flags) for the user to tick
@@ -24,6 +25,8 @@ Commands (in run order):
 """
 import argparse
 import datetime
+import difflib
+import functools
 import hashlib
 import json
 import os
@@ -65,6 +68,7 @@ KEEP_MIN_BLOCKS = 2             # an existing summary is kept (regenerated when 
 KEEP_MIN_CHARS = 1000           # verse has 2+ counted commentaries or 1k+ chars; else deleted
 DECLINES = SKILL / 'declines.jsonl'
 DUPE_MIN_CONTAINMENT = 0.30     # content-word containment for a dupe candidate pair
+OVERLAP_MIN_WORDS = 60          # one father's blocks in overlapping filings sharing a run this long: flag
 NEAR_DUP_MIN_CHARS = 120        # a block whose normalized text (this long or more) is inside another
                                 # block of the same file is a duplicate (an editorial prefix, a trailing
                                 # '...', a different title spelling don't make it a different passage)
@@ -100,6 +104,7 @@ def sha16(s):
     return hashlib.sha256(s.encode('utf-8')).hexdigest()[:16]
 
 
+@functools.lru_cache(maxsize=200_000)
 def norm(s):
     """Lowercased words only: for verbatim checks across whitespace, quote marks and punctuation."""
     s = unicodedata.normalize('NFKC', s).lower()
@@ -686,25 +691,65 @@ def cmd_manifest(a):
     missing = [b for b in blocks if not load_note(a.book, b['hash'])]
     if missing:
         print(f'WARNING: {len(missing)} blocks have no notes; they get no proposals')
-    # The same passage twice in one file, one copy inside the other (an editorial prefix, a trailing
-    # '...', a different title spelling): the smaller (or, for identical text, the worse-sourced)
-    # copy is a duplicate. Never delete a better-sourced block in favour of a worse-sourced host.
-    by_file = {}
+    # The same passage twice by one father, one copy inside the other (an editorial prefix, a
+    # trailing '...', a different title spelling), in one file or in a file whose range contains this
+    # one's (CLAUDE.md rule (a); the user, 2026-12-19, after widened ranges in 1 Samuel left six such
+    # pairs that a same-file check missed): the smaller (or, for identical text, the worse-sourced,
+    # or the narrower-filed) copy is a duplicate. The same block filed again under a containing range
+    # is one too. Never delete a better-sourced block in favour of a worse-sourced host.
+    # Overlapping filings where neither range contains the other can't lose a copy without leaving
+    # verses: flagged for the user, as are long passages two such blocks share.
+    by_father = {}
     for b in {(x['file'], x['hash']): x for x in blocks}.values():
-        by_file.setdefault(b['file'], []).append(b)
-    inside, inside_flag = {}, {}
-    for fbs in by_file.values():
+        by_father.setdefault(b['father'], []).append(b)
+    inside, inside_flag, overlap_flag = {}, {}, {}
+    for fbs in by_father.values():
         for b in fbs:
+            bf = set(b['filed'])
             for x in fbs:
-                if x['hash'] == b['hash'] or not contained(b['quote'], x['quote']):
+                if (x['file'], x['hash']) == (b['file'], b['hash']):
+                    continue
+                xf = set(x['filed'])
+                if not bf & xf:
+                    continue
+                if x['hash'] == b['hash']:  # one block filed twice by this father
+                    if bf < xf:
+                        if source_rank(x) >= source_rank(b):
+                            inside[(b['file'], b['hash'])] = x
+                            break
+                        inside_flag[(b['file'], b['hash'])] = x  # the wider copy is worse sourced
+                    elif not (xf < bf):
+                        overlap_flag.setdefault((b['file'], b['hash']), (x, 'is also filed in'))
+                    continue
+                if not contained(b['quote'], x['quote']):
+                    continue
+                if not bf <= xf:  # the host's filing doesn't cover this one's verses
+                    if xf <= bf and contained(x['quote'], b['quote']):
+                        continue  # the same text, x the narrower filing: x's own check decides it
+                    overlap_flag.setdefault((b['file'], b['hash']), (x, 'has its text inside'))
                     continue
                 rb, rx = source_rank(b), source_rank(x)
                 same = contained(x['quote'], b['quote'])  # identical once normalized
-                if rx > rb or (rx == rb and (not same or x['hash'] < b['hash'])):
+                if rx > rb or (rx == rb and (not same or bf < xf or (bf == xf and x['hash'] < b['hash']))):
                     inside[(b['file'], b['hash'])] = x
                     break
-                if not same:  # inside a worse-sourced block: the user decides
-                    inside_flag[(b['file'], b['hash'])] = x
+                if not same or bf < xf:  # inside a worse-sourced block (or the same text, filed
+                    inside_flag[(b['file'], b['hash'])] = x  # wider but worse sourced): the user decides
+    for (bfile, bh), (x, how) in list(overlap_flag.items()):
+        if (bfile, bh) in inside or (bfile, bh) in inside_flag:
+            del overlap_flag[(bfile, bh)]
+    shared_flag = {}
+    for fbs in by_father.values():
+        for i, b in enumerate(fbs):
+            for x in fbs[i + 1:]:
+                if (x['hash'] == b['hash'] or not set(b['filed']) & set(x['filed'])
+                        or (b['file'], b['hash']) in inside or (x['file'], x['hash']) in inside
+                        or (b['file'], b['hash']) in overlap_flag or (x['file'], x['hash']) in overlap_flag
+                        or contained(b['quote'], x['quote']) or contained(x['quote'], b['quote'])):
+                    continue
+                n = shared_run(b['quote'], x['quote'])
+                if n:
+                    shared_flag[(b['file'], b['hash'])] = (x, n)
     seen_in_file = {}
     pending_splits = []
     for b in blocks:
@@ -723,8 +768,28 @@ def cmd_manifest(a):
             x = inside_flag[key]
             add({'action': 'flag', 'file': b['file'], 'hash': b['hash'], 'targets': [],
                  'father': b['father'], 'title': b['source_title'],
-                 'reason': f'its text is inside {x["hash"]} in the same file, which is less well sourced '
-                           f'({x["source_title"] or "no title"}): keep both, or merge by hand'})
+                 'reason': (f'it is filed again in {where(x, b)}' if x['hash'] == b['hash']
+                            else f'its text is inside {x["hash"]} in {where(x, b)}')
+                           + f', which is less well sourced ({x["source_title"] or "no title"}): keep both, '
+                           'or merge by hand'})
+        if key in overlap_flag:
+            x, how = overlap_flag[key]
+            rng = ('that filing is narrower than this one' if set(x['filed']) < set(b['filed'])
+                   else 'neither range contains the other')
+            add({'action': 'flag', 'file': b['file'], 'hash': b['hash'], 'targets': [],
+                 'father': b['father'], 'title': b['source_title'],
+                 'reason': f'duplicate in an overlapping filing: {how} {x["hash"]} in {x["file"]}, '
+                           f'and {rng}: unless a move or delete proposed for it shows a filed verse it doesn\'t '
+                           'treat, trim or split one by hand, keeping every verse covered (CLAUDE.md: never one '
+                           'passage in overlapping filings)'})
+        if key in shared_flag:
+            x, n = shared_flag[key]
+            add({'action': 'flag', 'file': b['file'], 'hash': b['hash'], 'targets': [],
+                 'father': b['father'], 'title': b['source_title'],
+                 'reason': f'partial duplicate: shares a {n}-word passage with {x["hash"]} in '
+                           + ('the same file' if x['file'] == b['file'] else f'{x["file"]} (an overlapping filing)')
+                           + ': if it is the same commentary (not one Scripture quotation both cite), trim '
+                           'one by hand, keeping each verse covered'})
         n = load_note(a.book, b['hash'])
         if not n:
             continue
@@ -763,6 +828,8 @@ def cmd_manifest(a):
                      'reason': 'also expounds ' + ', '.join(extra) + '; keep it here and add copies'})
             continue
         targets = [t for t in targets if t not in other_files]
+        if not targets and key in inside_flag:
+            continue  # flagged above: a worse-sourced copy elsewhere is no reason to delete this one
         if not targets:
             add({'action': 'delete', 'file': b['file'], 'hash': b['hash'], 'targets': [],
                  'father': b['father'], 'title': b['source_title'],
@@ -837,16 +904,21 @@ def cmd_manifest(a):
     # split or be deleted (then the copy may be all that stays on this verse: flag it instead).
     for (file, h), x in inside.items():
         b = next(y for y in blocks if y['file'] == file and y['hash'] == h)
-        if (file, x['hash']) in leaving:
+        what = 'it is filed again in' if x['hash'] == h else f'its text is inside {x["hash"]} in'
+        if (x['file'], x['hash']) in leaving:
             add({'action': 'flag', 'file': file, 'hash': h, 'targets': [], 'father': b['father'],
                  'title': b['source_title'],
-                 'reason': f'its text is inside {x["hash"]} in the same file, which is itself proposed to '
+                 'reason': f'{what} {where(x, b)}, which is itself proposed to '
                            'move, split or be deleted: decide this copy after that is applied'})
         else:
+            bn, xn = load_note(a.book, h) or {}, load_note(a.book, x['hash']) or {}
+            lost = sorted(set(bn.get('verses', {})) & set(b['filed']) - set(xn.get('verses', {})),
+                          key=lambda v: parse_vs(v))
             add({'action': 'delete', 'file': file, 'hash': h, 'targets': [], 'father': b['father'],
                  'title': b['source_title'],
-                 'reason': f'its text is inside {x["hash"]} in the same file ({x["source_title"]}), '
-                           'sourced at least as well'})
+                 'reason': f'{what} {where(x, b)} ({x["source_title"]}), sourced at least as well'
+                           + (f'; the host\'s notes don\'t list {", ".join(lost)}: amend them (plan '
+                              'reports nothing here), or no summary counts the passage there' if lost else '')})
 
     order = {'move': 0, 'copy': 1, 'split': 2, 'delete': 3, 'flag': 4}
     props.sort(key=lambda p: (order[p['action']], p['file'], p['hash']))
@@ -903,6 +975,72 @@ def contained(a, b):
     whitespace ignored), and a is at least NEAR_DUP_MIN_CHARS long once normalized."""
     na, nb = norm(a), norm(b)
     return len(na) >= NEAR_DUP_MIN_CHARS and na in nb
+
+
+def where(x, b):
+    """Where host x sits, from block b's side: its own file, or a file whose range contains b's."""
+    return 'the same file' if x['file'] == b['file'] else f'{x["file"]}, whose range contains this one'
+
+
+def shared_run(a, b, min_words=OVERLAP_MIN_WORDS):
+    """Length in words of the longest passage quotes a and b share (normalized), if min_words or
+    more; else 0. A cheap 8-word-shingle test first, so unrelated pairs cost nothing."""
+    wa, wb = norm(a).split(), norm(b).split()
+    if min(len(wa), len(wb)) < min_words:
+        return 0
+    sh = {tuple(wa[i:i + 8]) for i in range(len(wa) - 7)}
+    if not any(tuple(wb[i:i + 8]) in sh for i in range(len(wb) - 7)):
+        return 0
+    m = difflib.SequenceMatcher(None, wa, wb, autojunk=False).find_longest_match(0, len(wa), 0, len(wb))
+    return m.size if m.size >= min_words else 0
+
+
+def overlap_duplicates(book, bible, paths):
+    """After an apply: one father's same passage in two filings whose ranges overlap, at least one
+    of them a touched path (a widened range can make two old blocks overlap). [(path, hash, other
+    path, other hash, how)]. The next snapshot + manifest proposes the delete (or a flag)."""
+    books = canonical_books()
+    out, seen = [], set()
+
+    def filed(f):
+        pr = parse_range(f.stem, books)
+        if not pr or pr[0] != book:
+            return None
+        try:
+            return set(bible.span(pr[1], pr[2]))
+        except ValueError:
+            return None
+
+    def quotes(f):
+        return [parse_block(t)['quote'] for t in split_blocks(f.read_text(encoding='utf-8'))[1]]
+
+    for t in paths:
+        f = ROOT / t
+        if not f.is_file() or protected(t):
+            continue
+        mine = filed(f)
+        if not mine:
+            continue
+        mq = quotes(f)
+        for g in sorted(f.parent.glob(f'{book} *.toml')):
+            other = filed(g)
+            if not other or not mine & other:
+                continue
+            gq = quotes(g)
+            for q in mq:
+                for r in gq:
+                    hq, hr = quote_hash(q), quote_hash(r)
+                    if g == f and hq == hr:
+                        continue  # one block (an exact duplicate in one file is manifest's job)
+                    key = frozenset([(t, hq), (str(g.relative_to(ROOT)), hr)])
+                    if key in seen:
+                        continue
+                    how = ('the same block' if hq == hr else 'inside' if contained(q, r)
+                           else 'contains' if contained(r, q) else None)
+                    if how:
+                        seen.add(key)
+                        out.append((t, hq, str(g.relative_to(ROOT)), hr, how))
+    return out
 
 
 NEAR_DUPES = []  # (target file, appended hash, existing hash, how): same passage twice in one file
@@ -1186,6 +1324,9 @@ def cmd_apply(a):
             continue
         print(f'NEAR-DUPLICATE {path}: the appended block {new} {how} block {old}; '
               're-run snapshot and manifest: it proposes a delete or a flag for the redundant one')
+    for path, h, other, oh, how in overlap_duplicates(a.book, Bible(a.book), sorted(touched)):
+        print(f'OVERLAP-DUPLICATE {path} block {h}: {how} {other} block {oh} (one father, overlapping '
+              'filings); re-run snapshot and manifest: it proposes a delete or a flag')
     print(f'applied {applied} (flags included), rejected {rejected}; {len(paths)} files touched '
           f'-> {(d / "apply_paths.txt").relative_to(ROOT)}')
 
@@ -1369,6 +1510,7 @@ def cmd_plan(a):
         print(f'WARNING: {len(incomplete)} blocks lack complete notes (missing, or no spans): '
               'run snapshot and the notes agents first')
     plan, vi = build_plan(a.book, a.chapter, snap)
+    report_uncounted(a.book, a.chapter, snap, d)
     # --revise: rewrite current summaries a review found faults in (same inputs, new text). The
     # draft in work/<run>/drafts/ is edited, verified and published like a stale one.
     # A unit already in revision (an earlier plan --revise, inputs unchanged) stays so, and keeps its
@@ -1451,6 +1593,163 @@ def cmd_plan(a):
     if plan['orphans']:
         print('Summary files publish will delete (verses no longer eligible, or merged into a range): '
               + ', '.join(plan['orphans']))
+
+
+def uncounted(book, snap):
+    """Blocks filed on a range whose verses their note names none of (not Scripture-only): no
+    summary counts them where they are filed. They got there by a rejected move, an applied copy or
+    split piece whose target the notes don't list, or an old import nobody re-filed (the user,
+    2026-12-19, after 1 Samuel 10:22 and 26:9 summaries silently left out a block filed on them)."""
+    out, seen = [], set()
+    for b in snap['blocks']:
+        n = load_note(book, b['hash'])
+        if not n or n.get('voice') == 'scripture' or (b['file'], b['hash']) in seen:
+            continue
+        seen.add((b['file'], b['hash']))
+        if not set(n.get('verses', {})) & set(b['filed']):
+            out.append((b, n))
+    return out
+
+
+def report_uncounted(book, chapter, snap, d):
+    """Print the uncounted filings and write them, with each block's text, its note's verses and
+    its ledger history, to work/<run>/uncounted.md for an agent to amend the notes (notes-amend):
+    either the block treats its filed verse (add the verse), or it doesn't (the manifest proposes a
+    move, and the reviewer's verdict stands)."""
+    rows = uncounted(book, snap)
+    f = d / 'uncounted.md'
+    if not rows:
+        if f.is_file():
+            f.unlink()
+        return
+    hist = {}  # by hash: entries about this filing, or that put the block here (a copy, move, split)
+    splits = []  # a split piece has its own hash: its history is the split that put it here
+    for e in ledger():
+        if e.get('hash'):
+            hist.setdefault(e['hash'], []).append(e)
+        if e.get('action') == 'split' and e.get('status') == 'applied':
+            splits.append(e)
+    lines = [f'# Uncounted filings: {book} {chapter}', '',
+             'Each block below is filed on verses its note names none of, so no summary counts it '
+             'there. For each, decide from the text whether it expounds or applies its filed verse(s); '
+             f'if so, write an amendment line to {d / "amend_out.jsonl"}: {{"key", "verse", "level", '
+             '"gist", "quote", "spans"} (spans for every verse once the note lists 2+; level "none" '
+             'removes a verse the block no longer treats), then run '
+             f'`vs.py notes-amend "{book}" {chapter}`.', '']
+    print(f'UNCOUNTED: {len(rows)} blocks are filed on verses their notes name none of; no summary '
+          f'counts them there: {f}')
+    for b, n in rows:
+        print(f'  {b["file"]} {b["hash"]} (note: {", ".join(n["verses"]) or "no verse"})')
+        lines += [f'## {b["hash"]} {b["file"]}', f'filed: {", ".join(b["filed"])}',
+                  f'note verses: ' + ('; '.join(f'{k} {v["level"]}: {v["gist"]}' for k, v in n['verses'].items())
+                                      or 'none') + (f' | flags: {n["flags"]}' if n.get('flags') else '')]
+        stem = Path(b['file']).stem
+        here = [e for e in hist.get(b['hash'], []) if e.get('file') == b['file']
+                or (Path(e.get('file', '')).parent == Path(b['file']).parent and stem in (e.get('targets') or []))]
+        here += [e for e in splits if Path(e['file']).parent == Path(b['file']).parent
+                 and stem in (e.get('targets') or []) and e not in here]
+        for e in here:
+            lines.append(f'ledger: {e.get("status")} {e.get("action")} -> {e.get("targets")}: '
+                         f'{e.get("reason", "")[:300]}')
+        lines += ['<<<', b['quote'], '>>>', '']
+    f.write_text('\n'.join(lines))
+
+
+def cmd_notes_amend(a):
+    """Merge verse entries into cached notes (work/<run>/amend_out.jsonl, or the files given): one
+    line per {key, verse, level, gist, quote, spans}, for a verse the block is filed on; level "none"
+    removes the verse from the note (it no longer treats it: a refiled block). A verse already in the
+    note only gains the line's spans, unless the line says "replace": true. The merged note must
+    validate as a whole (a note
+    listing 2+ verses needs spans on each: an amendment may restate an existing verse to give it
+    spans). Records each amendment in the note's 'amended' list."""
+    bible = Bible(a.book)
+    snap = snapshot_data(a.book, a.chapter)
+    by_hash = {b['hash']: b for b in snap['blocks']}
+    d = run_dir(a.book, a.chapter)
+    files = [Path(f) for f in a.files] or [d / 'amend_out.jsonl']
+    rows = [r for f in files if f.is_file() for r in read_jsonl(f)]
+    if not rows:
+        die(f'no amendments in {", ".join(map(str, files))}')
+    filed = {}
+    for b in snap['blocks']:
+        filed.setdefault(b['hash'], set()).update(b['filed'])
+    groups = {}
+    bad = 0
+    for r in rows:
+        if not isinstance(r, dict) or '_error' in r or not isinstance(r.get('key'), str) or r['key'] not in by_hash:
+            if not isinstance(r, dict):
+                print(f'BAD line is not an object: {json.dumps(r)[:120]}')
+                bad += 1
+                continue
+            print('BAD', r.get('_error') or f'unknown key: {json.dumps(r)[:120]}')
+            bad += 1
+            continue
+        try:
+            r['verse'] = vs(parse_vs(str(r.get('verse', ''))))
+        except ValueError as e:
+            print(f'BAD {r["key"]}: {e}')
+            bad += 1
+            continue
+        known = set((load_note(a.book, r['key']) or {}).get('verses', {}))
+        if r.get('level') == 'none' and r['verse'] not in known:
+            print(f'skip {r["key"]} {r["verse"]}: removal of a verse the note doesn\'t list')
+            continue
+        typed = (all(isinstance(r.get(k, ''), str) for k in ('level', 'gist', 'quote'))
+                 and (r.get('spans') is None or (isinstance(r['spans'], list)
+                                                 and all(isinstance(x, dict) for x in r['spans']))))
+        if not typed:
+            print(f'BAD {r["key"]} {r["verse"]}: level, gist and quote must be strings, spans a list of objects')
+            bad += 1
+            continue
+        if r['verse'] not in filed[r['key']] and r['verse'] not in known:
+            print(f'BAD {r["key"]} {r["verse"]}: not a verse the block is filed on (amendments add filed '
+                  'verses; a verse elsewhere is a refiling, for the manifest)')
+            bad += 1
+            continue
+        groups.setdefault(r['key'], []).append(r)
+    today = datetime.date.today().isoformat()
+    good = 0
+    for h, rs in groups.items():
+        n = load_note(a.book, h)
+        if not n:
+            print(f'BAD {h}: no cached note to amend (run the notes agents first)')
+            bad += 1
+            continue
+        n = json.loads(json.dumps(n))
+        before = set(n['verses'])
+        for r in rs:
+            if r.get('level') == 'none':
+                n['verses'].pop(r['verse'], None)
+                continue
+            if r['verse'] in n['verses'] and not r.get('replace'):
+                # an existing entry only gains spans, unless the line says "replace": true
+                if r.get('spans'):
+                    n['verses'][r['verse']]['spans'] = r['spans']
+                continue
+            e = {k: r[k] for k in ('level', 'gist', 'quote') if k in r}
+            if r.get('spans'):
+                e['spans'] = r['spans']
+            n['verses'][r['verse']] = e
+        errs = validate_note(n, by_hash[h], bible)
+        if errs:
+            print(f'BAD {h}:\n  ' + '\n  '.join(errs))
+            bad += 1
+            continue
+        hist_rows = [{'verse': r['verse'], 'date': today, **({'removed': True} if r.get('level') == 'none' else {})}
+                     for r in rs if r.get('level') != 'none' or r['verse'] in before]
+        n.setdefault('amended', []).extend(x for x in hist_rows if x not in n.get('amended', []))
+        write_json(note_path(a.book, h), n)
+        good += 1
+        print(f'amended {h}: ' + ', '.join(r['verse'] for r in rs))
+    if not a.files and not bad:  # processed: keep a record, so a later run doesn't apply it again
+        done = d / 'amend_done.jsonl'
+        with done.open('a') as out:
+            text = files[0].read_text()
+            out.write(text if text.endswith('\n') else text + '\n')
+        files[0].unlink()
+    print(f'amended {good} notes, rejected {bad}; re-run plan'
+          + ('' if a.files or bad else f' (lines moved to {d / "amend_done.jsonl"})'))
 
 
 def load_plan(book, chapter):
@@ -1889,6 +2188,7 @@ def main():
     p = chap('check', cmd_check)
     p.add_argument('units', nargs='*')
     p.add_argument('--all', action='store_true')
+    chap('notes-amend', cmd_notes_amend).add_argument('files', nargs='*')
     chap('flags', cmd_flags)
     chap('mark-verified', cmd_mark_verified).add_argument('units', nargs='+')
     chap('publish', cmd_publish).add_argument('--model', required=True)

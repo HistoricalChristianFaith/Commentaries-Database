@@ -125,9 +125,17 @@ quoting the same verse don't match). If it finds pairs, one agent with `prompts/
 - **COPY**: the block belongs where it is but also expounds other verses: copies go there too
   (CLAUDE.md welcomes the same quote under several verses).
 - **SPLIT**: the notes found separate stretches on different verses.
-- **DELETE**: a duplicate (exact in one file; one block's text inside another's in the same
-  file, as an editorial prefix, a trailing "..." or a title spelling leaves it; a copy already
-  filed on the right verse; or a Catena/url-less excerpt fully contained in its primary).
+- **DELETE**: a duplicate (exact in one file; one block's text inside another's of the same
+  father, in the same file or in a file whose range contains this one's, as an editorial prefix,
+  a trailing "..." or a title spelling leaves it; the same block filed again under a containing
+  range; a copy already filed on the right verse; or a Catena/url-less excerpt fully contained in
+  its primary). One father's overlapping filings where neither range contains the other, or that
+  share a long passage (60+ words) without one containing the other, are FLAGs ("duplicate in an
+  overlapping filing", "partial duplicate"): trimming them by hand must keep every verse covered
+  (the user, 2026-12-19, after six such pairs survived the 1 Samuel run). A delete whose reason
+  says "the host's notes don't list ..." needs a `notes-amend` line adding that verse to the host
+  (plan's UNCOUNTED can't see it, since the host still counts elsewhere): write it when you apply
+  the delete.
 - **FLAG**: for the user's eye only (misattributions, blocks about no verse of the book,
   partially duplicate Catena excerpts). Flags get no reviewer, but they must reach the user:
   `vs.py flags "<Book>" <ch>` writes `work/<run>/flags.md` (blocks about no verse of the book and
@@ -172,6 +180,10 @@ It logs `[x]` and `[-]` in `decisions.jsonl` and writes the touched paths to
   The loser is recorded `superseded` with the reason. Only proposals that run this time count:
   a winner skipped for a dirty folder decides nothing.
 
+After applying it reports `OVERLAP-DUPLICATE` for any touched file whose block is now the same as,
+inside, or contains a same-father block in an overlapping filing (a widened range can make two old blocks
+overlap): re-run `snapshot` and `manifest` and review what they propose, before the summaries.
+
 It skips (and reports) any proposal in a father folder with uncommitted changes: another session
 may be importing there (fresh-import's rule: never fix files in a folder while a run is going).
 
@@ -181,6 +193,18 @@ Read `git diff --cached --stat` first: the index is shared with other sessions.
 
 ### 5. Summaries
 `vs.py snapshot` again (the notes are cached, so this is free), then `vs.py plan "<Book>" <ch>`.
+It first reports `UNCOUNTED` blocks: filed on verses their note names none of (a rejected move,
+a copy or split piece onto a verse the notes don't list, an old import), so no summary counts them
+where they are filed. They are written with their text and ledger history to
+`work/<run>/uncounted.md`: one agent (prompts/notes.md standard) judges each and writes
+`work/<run>/amend_out.jsonl` lines `{key, verse, level, gist, quote, spans}` for the filed verses
+the block does treat (a verse already in the note only gains spans, unless the line says
+`"replace": true`; `"level": "none"` removes a verse a refiled block no longer treats), a
+different agent checks them, and `vs.py notes-amend "<Book>" <ch>` merges the checked lines into
+the cached notes (refusing verses the block isn't filed on) and moves them to `amend_done.jsonl`;
+then `plan` again (the user, 2026-12-19, after the 10:22
+and 26:9 summaries left out blocks filed on them). A block that treats none of its filed verses
+is left to the manifest's move proposal and its reviewer.
 It lists the units (verses, or ranges with identical inputs) to write, those current or declined,
 verses kept by hysteresis, and Summary files `publish` will delete. It writes one packet per unit
 to write (`work/<run>/packets/<unit>.md`: the verse(s), context, each input's note, and its
