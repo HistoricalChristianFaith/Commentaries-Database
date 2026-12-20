@@ -3,15 +3,13 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "ddffb1409b8f9d0d"
-covering_hash = "8849bb513e3abb98"
-input_count = 6
+input_hash = "00a384d2fba2b9bc"
+covering_hash = "a8155e10a4f06df1"
+input_count = 5
 text = '''
-The demand for raw flesh before the fat was burnt is read as gluttony, as persecution and as false teaching. [Philoxenus](#c-7a39274230919920) lays it to the lust of the belly, which "demanded tribute from the priests." Read morally, [Gregory the Dialogist](#c-56116c4149019b54) counts the refusal of cooked meat as one of three kinds of gluttony: "refusing what was cooked, he demanded raw flesh, he disdained to eat that flesh prepared in the common manner."
+The demand for raw flesh before the fat was burned is read morally as gluttony ([Philoxenus of Mabbug](#c-7a39274230919920), [Gregory the Dialogist](#c-4af79f630888efa2)) and allegorically as the Synagogue's assault on the faith of new believers ([Gregory](#c-1585dc7773ae0940)) or the Pharisees putting their own service before God's worship ([Bede](#c-d427b212a05e5a69)).
 
-**"Before they burnt the fat."** For [Gregory](#c-77de28f009cdf4ce) the fat is "the internal richness" of devotion by which the elect are joined to their Creator in perfect charity, and cooking the flesh is believing through the Spirit that Christ's humanity was assumed into divinity. So the servant's haste means that "the officers of the Synagogue thought to overthrow the new confessors of Christ before perfect charity could unite them to almighty God."
+**Gluttony.** [Philoxenus of Mabbug](#c-7a39274230919920) lays the priests' taking "without right" to the lust of the belly. [Gregory the Dialogist](#c-4af79f630888efa2) counts the demand for raw meat among three kinds of gluttony: "refusing what was cooked, he demanded raw flesh, he disdained to eat that flesh prepared in the common manner."
 
-**"He will not have sodden flesh of thee, but raw."** In another passage [Gregory](#c-1585dc7773ae0940) applies the raw meat to Christ's bare humanity: "the priest's boy came and demanded raw meat, when the Jewish people, serving the letter of the law, urged the faithful to deny the divinity of the Redeemer." The repeated demand shows the people's importunity. But those it tested as weak it "found perfect": they would not deny the Redeemer and tried to draw their persecutors to life.
-
-[Bede](#c-d427b212a05e5a69) reads the verse against the Pharisees, who before teaching that "the rich offering of love" be offered first on the altar of the heart, "would put their own service before divine worship." By their deeds, not their words, they told their hearers to indulge carnal desire. He closes: "We wish we did not know that very similar things are being done today by teachers and priests of the Church."
+**Raw meat and fat.** In the allegory of [Gregory](#c-1585dc7773ae0940), raw flesh is the confession of Christ as a mere man rather than "Lord and man": "the priest's boy came and demanded raw meat, when the Jewish people, serving the letter of the law, urged the faithful to deny the divinity of the Redeemer." Yet those tested as weak proved perfect, refusing and even drawing their persecutors to life. The fat, [Gregory](#c-77de28f009cdf4ce) says, is the inner richness of devotion that joins the elect to God in perfect charity, and to cook the flesh is to believe "that the humanity of the Lord Jesus was assumed into divinity"; the servant seized the flesh first because "the officers of the Synagogue thought to overthrow the new confessors of Christ before perfect charity could unite them to almighty God." [Bede](#c-d427b212a05e5a69) reads the same order differently: the Pharisees, before teaching that the offering of love be burned on the altar of the heart, "would put their own service before divine worship," by their deeds bidding hearers indulge carnal lust; and he adds, "We wish we did not know that very similar things are being done today by teachers and priests of the Church."
 '''

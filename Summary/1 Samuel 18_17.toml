@@ -3,11 +3,9 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "37d781d2430cae81"
+input_hash = "1bf9c9766691eb5b"
 covering_hash = "1bf9c9766691eb5b"
-input_count = 2
+input_count = 3
 text = '''
-[Gregory](#c-00abb14424e9160a) takes Merab the elder for the contemplative life and Michal the younger for the work of ruling the flock. Some who take up the care of souls think they can stay free for themselves, "and yet they never find the rest they seek in their office of leadership": "Merab is promised to David and never given; Michal alone is given." Jacob had Leah and afterwards Rachel, but David was a king, and a ruler of souls may not leave his flock for "the leisure of a remote life."
-
-[Bede](#c-61e3faed4b64c676) notes that Saul, who stood for Christ earlier in the book, here stands for the envious Jews. The elder daughter is the part of the people "greater in number and power," promised to Christ when scribes, priests and Pharisees came to hear him and "call him a good teacher." Saul's offer becomes the Pharisees' flattering question about tribute to Caesar, asked before Herod's ministers so that, if he forbade the tribute, they "might seem exempt from his death."
+Saul's offer of Merab, promised to David but never given, is read figuratively. [Gregory](#c-00abb14424e9160a) takes the elder daughter as the contemplative life and the younger, Michal, as the active: those who take up the care of souls may love inward rest, but they are needed outside to rule the flock, so "Merab is promised to David and never given; Michal alone is given." Unlike Jacob, who received Leah and then Rachel, David as king never reaches the elder's chamber. [Bede](#c-61e3faed4b64c676) notes that here, unlike earlier, Saul stands for the envious Jews; the elder daughter is the larger, powerful part of the people whose leaders flocked to hear Christ, and Saul's offer with its hidden aim is the Pharisees' trap about tribute to Caesar. [Aphrahat](#c-460872dc2febde95) simply sets David's marriage to the king's two daughters beside Christ's to "the congregation of the People and the congregation of the Gentiles."
 '''

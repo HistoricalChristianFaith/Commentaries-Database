@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-19"
+model = "claude-opus-5-5"
+input_hash = "3a3cc9672023e584"
+covering_hash = "3a3cc9672023e584"
+input_count = 3
+text = '''
+[Gregory](#c-ce18fbfc1c238bce), in his commentary, reads each item of the messenger's report allegorically. Israel's flight means the Jews, holding the Law carnally, "cannot resist the spiritual doctors of Holy Church in disputation"; the great slaughter is those who rejected the word of faith perishing "by eternal death"; the two sons' death means "both orders of the old priesthood" have failed; and the ark taken means "the knowledge of the divine sacraments was taken away from the Jews and faithfully apprehended by the Gentiles." [Bede](#c-cbc73bc9d2675a3c) reads the ark's capture in the same direction: as the apostles' preaching spread, "the grace of God was taken away from the Jews."
+
+In the Pastoral Rule, [Gregory](#c-05d7a8b0aa246458) draws a moral instead: because Eli, "overcome by false affection," would not punish his sons, he "smote himself along with his sons before the strict judge with a cruel doom," a warning that keeping equality among the perverse rather than discipline can be the graver fault.
+'''

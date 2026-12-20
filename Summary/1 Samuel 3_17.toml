@@ -3,11 +3,13 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "92986aebbb42b599"
-covering_hash = "92986aebbb42b599"
-input_count = 4
+input_hash = "625888d8228da2c2"
+covering_hash = "625888d8228da2c2"
+input_count = 3
 text = '''
-[Philoxenus](#c-9379cd311f2eb173) reads Eli's plea as old age sending youth to learn God's will: perceiving himself "unworthy to speak with the Lord", Eli begged the child to hide nothing, and "between Divinity and knowledge simplicity became an interpreter", for the Lord speaks with the simple. A shorter excerpt from [Philoxenus](#c-10b379cef785cc98) gives the same passage.
+Eli's urgent plea to be told the vision is read three ways. [Philoxenus](#c-62a0124a6ea1a673) sees "cunning" needing simplicity to learn God's will: Eli, perceiving himself unworthy to speak with the Lord, begged the child, so that "between Divinity and knowledge simplicity became an interpreter," for the Lord speaks with the simple, who credit the word to him and not to themselves.
 
-[Gregory](#c-9f11d31736055689), in his moral reading, notes that Samuel needed such urgent entreaty to speak, which shows how strictly he kept silence: he "kept silent reverently, but when commanded to speak, was afraid to keep silent". In his allegorical reading, [Gregory](#c-1a1c16a6d13b170b) asks how Eli could learn his own rejection through entreaty rather than threat. Eli's beseeching moves the preachers to mercy for their common nature, and his imprecation is their fear that God "would be angry with them if they did not come to his aid with the word", seeing the Jewish priesthood in such misery.
+[Gregory](#c-9f11d31736055689) reads it from Samuel's side: that he had to be pressed so hard shows "a great strictness of silence," the pattern of a subject who keeps silent reverently but, commanded to speak, "was afraid to keep silent."
+
+In his other commentary [Gregory](#c-1a1c16a6d13b170b) asks how Eli could learn his own rejection by entreaty, and reads it spiritually: the blind priest's beseeching moves the preachers to mercy for their common nature, and his imprecation is their fear that God "would be angry with them if they did not come to his aid with the word."
 '''

@@ -3,15 +3,15 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "72096cead96380f1"
-covering_hash = "72096cead96380f1"
-input_count = 6
+input_hash = "692b0d143dd45c05"
+covering_hash = "692b0d143dd45c05"
+input_count = 5
 text = '''
 Samuel's challenge to the people, as he hands rule over to a king, is read as a portrait of a blameless ruler, set beside Paul by [Irenaeus](#c-c30fcea5cbfa3b95) and held up by [Gregory](#c-300c3df87325925a) as a pattern for "all chosen teachers." The readings turn on why a holy man may say such things about himself, what his list of wrongs not done teaches, and, for Bede, what the ox and ass signify.
 
-**Why he praises himself.** [Irenaeus](#c-c30fcea5cbfa3b95) sees a man who "bore rule over Israel without any pride, in the end cleared himself", and compares Paul, who from a good conscience told the Corinthians that he had injured no one. [Chrysostom](#c-e6d807c5333f5157) grants that Samuel "put together a high panegyric upon himself", yet no one blames him, because he was not showing himself off: about to set up a king, "he wishes under the form of a defence [of himself] to instruct him to be meek and gentle." No one was accusing him; he spoke to make the king better.
+**Why he praises himself.** [Irenaeus](#c-c30fcea5cbfa3b95) sees a man who "bore rule over Israel without any pride, in the end cleared himself," and compares Paul, who from a good conscience told the Corinthians that he had injured no one. [Chrysostom](#c-e6d807c5333f5157) grants that Samuel "put together a high panegyric upon himself," yet no one blames him, because he was not showing himself off: about to set up a king, "he wishes under the form of a defence [of himself] to instruct him to be meek and gentle." No one was accusing him; he spoke to make the king better.
 
-**Evils not done.** [Gregory](#c-7463d7f41688a538) notes that "the holy man did not speak of the good things he had done, but rather set forth the evil things he had not done": by naming the evils he avoided he kept his good name as an example to the elect, and by staying silent about his virtues he kept their eternal reward ([Gregory](#c-9f90e17311fa6a4f) gives the same passage). Elsewhere [Gregory](#c-300c3df87325925a) sets Samuel against wicked pastors who plunder, oppress and take bribes, rebuked by Zephaniah, Micah and Isaiah: "he who so peacefully leaves the summit of office shows what kind of man he was while he remained at that same height." Each question answers a vice, and his refusal of gifts shows that he sought heavenly, not earthly, things from his office.
+**Evils not done.** [Gregory](#c-025afd567da5a2d1) notes that "the holy man did not speak of the good things he had done, but rather set forth the evil things he had not done": by naming the evils he avoided he kept his good name as an example to the elect, and by staying silent about his virtues he kept their eternal reward. In another passage [Gregory](#c-300c3df87325925a) sets Samuel against wicked pastors who plunder, oppress and take bribes, rebuked by Zephaniah, Micah and Isaiah: "he who so peacefully leaves the summit of office shows what kind of man he was while he remained at that same height." Each question answers a vice, and his refusal of gifts shows that he sought heavenly, not earthly, things from his office.
 
-**Ox and ass.** [Bede](#c-a7074bd8312ef586) reads the animals figuratively. The ass, which carries loads, signifies brotherly love; the ox, which also ploughs, signifies those who bear the weak and break up sluggish hearts to receive the word. "Thus Samuel took neither an ox nor a donkey from anyone", because the old Scripture took from no one either the skill of teaching or the modesty of living piously with the brethren.
+**Ox and ass.** [Bede](#c-a7074bd8312ef586) reads the animals figuratively. The ass, which carries loads, signifies brotherly love; the ox, which also ploughs, signifies those who bear the weak and break up sluggish hearts to receive the word. "Thus Samuel took neither an ox nor a donkey from anyone," because the old Scripture took from no one either the skill of teaching or the modesty of living piously with the brethren.
 '''

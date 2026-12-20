@@ -3,15 +3,17 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "470d0ec6fa63aabf"
+input_hash = "57456323e06662bb"
 covering_hash = "57456323e06662bb"
-input_count = 7
+input_count = 8
 text = '''
-[Gregory](#c-dac2e3f5d5dc7091) reads almost every phrase of the anointing as a lesson for church rulers. [Bede](#c-f3e481f6dbc02999) reads it as a figure of Christ, and other writers use it to speak of David's inspiration and of God's promises.
+David's anointing is read as a type of Christ ([Aphrahat](#c-460872dc2febde95), [Bede](#c-f3e481f6dbc02999)), as a pattern for the Church's rulers ([Gregory](#c-dac2e3f5d5dc7091)), and as a lesson in trusting God's promises ([Macarius](#c-bd7dda9096f58640)). [Jerome](#c-20d63355a3ea092b) glosses the name David: "strong of hand, or desirable."
 
-**The horn of oil, "in the midst of his brethren."** [Gregory](#c-dac2e3f5d5dc7091) sees in the full horn the two qualities a pastor needs: the horn is the sharpness of rebuke and the oil hidden inside is mercy, "so that discipline may always be maintained with mercy." Anointed "in the midst of his brothers," David is an example seen from every side, yet one among equals, "exalted in rank, humble in self-estimation." Gregory contrasts Saul, anointed alone, who would swell with pride. For [Bede](#c-f3e481f6dbc02999) the anointing points to Christ, whom God anointed (Psalm 44). Christ had the fullness of the Spirit from his conception, and John saw the Spirit come down on him.
+**David and Christ**: [Aphrahat](#c-460872dc2febde95) sets the two side by side: "David was anointed by Samuel to be king instead of Saul who had sinned", as Jesus was anointed by John as High Priest in place of the priests of the Law, and both were persecuted after their anointing. [Bede](#c-f3e481f6dbc02999) sees Christ, whom "God has anointed" (Psalm 44), who had the fullness of the Spirit from his conception and on whom John saw the Spirit descend. In Samuel's return to Ramah [Bede](#c-8f732296da603000) reads the prophets falling silent once the Lord had come, as John said, "He must increase, but I must decrease."
 
-**"From that day forward."** Gregory takes the Spirit "directed" on David after the anointing to mean the outward sacrament followed by inward grace. "For the remainder" marks the elect who persevere to the end, which suits David as "strong of hand," the meaning of the name that [Jerome](#c-20d63355a3ea092b) also gives, along with "desirable." In another passage [Gregory](#c-25ba1f8c5920facf) makes the day faith in the Redeemer, when the Spirit's grace "is taken from the Synagogue and given to the elect of holy Church." [Cassiodorus](#c-ed21abaa4482a056) cites the line to show that David was inspired directly, not through visions or dreams, so the psalms are prophecy through the Holy Spirit.
+**"The horn of oil... in the midst of his brethren"**: [Gregory](#c-dac2e3f5d5dc7091) makes the full horn the pastor's rebuke and the oil his mercy, hidden within: "the horn and the oil are shown together, so that discipline may always be maintained with mercy." Anointed in the midst, the ruler is an example seen from every side, yet one among equals, unlike Saul, anointed alone.
 
-**The anointing tested, and Samuel's return.** [Macarius](#c-bd7dda9096f58640) points out that right after his anointing David fled from Saul, hungry and in exile. Only after long trial was "the anointing at the hands of the prophet ... shewn to be sure and true," which shows that God's word holds even when it takes long patience. [Bede](#c-8f732296da603000) reads Samuel going home to Ramah as the prophets falling silent once the Lord came: the law and the prophets lasted until John, who must decrease.
+**"The Spirit of the LORD came upon David"**: [Gregory](#c-dac2e3f5d5dc7091) sees outward sacrament and inward grace, and in "from that day forward" the elect who persevere to the end. Elsewhere [Gregory](#c-25ba1f8c5920facf) makes the day faith in the Redeemer, when the Spirit is "taken from the Synagogue and given to the elect of holy Church." [Cassiodorus](#c-ed21abaa4482a056) cites the verse to show that David was inspired directly, so that the psalms are "expressions of prophecy through the holy Spirit."
+
+**After the anointing**: [Macarius](#c-bd7dda9096f58640) notes that the anointed king at once fled, hungered and lived among the heathen; only after long trial "the anointing at the hands of the prophet was shewn to be sure and true."
 '''

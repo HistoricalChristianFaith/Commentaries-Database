@@ -3,9 +3,13 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "17f1a4e9a4c749b1"
-covering_hash = "ca0b7c04616b1e69"
+input_hash = "3b77e02b97ea5496"
+covering_hash = "3129dac45507ef77"
 input_count = 4
 text = '''
-[Philoxenus](#c-9379cd311f2eb173) sees God passing over "the old age which was trained in wisdom and exercised in the affairs of the world", and cunning manhood, to speak with simplicity in the child; Samuel ran to Eli because he had no experience yet of divine revelations. For [Gregory](#c-28e73aa26d424450), "the Lord calls one who is sleeping" because he rouses those resting from earthly pursuits to heavenly knowledge. The voice was bodily, formed through an angel, as befitted a beginner, and God hid himself so that the boy, going to his master each time, would show the pattern of the highest obedience, which Gregory presses on subjects who murmur at commands. In his allegory ([Gregory](#c-2993bf62a84e93ff)) the call coming once Eli's blindness is confirmed means that, "with the Jewish priesthood condemned," God took up a new order of preachers, teachers dwelling in inward things. [Bede](#c-c46a56f698425892) reads the call as the Father calling the Son to know the secrets of his judgment, and the Son answering that he is present, noting that Scripture speaks of God in a human manner.
+The call of the sleeping boy is read as God passing over the old priesthood for something new. [Philoxenus](#c-62a0124a6ea1a673) says that while Eli slept with his sons in the temple, the Lord "forsook the old age which was trained in wisdom and exercised in the affairs of the world" and came to simplicity, choosing to speak with a child. [Gregory](#c-2993bf62a84e93ff) sees in it the Jewish priesthood condemned and "a new order of preachers unto a greater grace," the one called being a teacher who dwells "not in outward things but in inward things."
+
+In another passage [Gregory](#c-28e73aa26d424450) reads the sleep itself: "the Lord calls one who is sleeping, because He stirs up those who are resting from earthly pursuits to an increase of heavenly knowledge." He holds that God spoke through an angel with a bodily voice, fitting for a beginner, and hid himself so that the boy, running to his master and sent back again without complaint, would become "the pattern of the highest obedience."
+
+[Bede](#c-c46a56f698425892) takes the call as a figure of the Father calling the Son "to know the secrets of his judgment," and the Son answering that he is present, noting that Scripture speaks of God in a human manner.
 '''

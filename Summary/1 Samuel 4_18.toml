@@ -3,13 +3,17 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "05eba12a1ae36a8e"
+input_hash = "2c59233b70a92375"
 covering_hash = "2c59233b70a92375"
-input_count = 4
+input_count = 5
 text = '''
-[Caesarius](#c-ade4620885a6374e) takes Eli's death as a warning to preachers: because Eli only gently admonished his sinning sons, "he fell backwards from his stool and died of a broken neck," and his name was blotted out of the book of life.
+[Caesarius](#c-ade4620885a6374e), and [Gregory](#c-05d7a8b0aa246458) in the Pastoral Rule, read Eli's death as the punishment of a father too gentle with his sons; [Gregory](#c-cf42671e05e8e532) in his commentary and [Bede](#c-cbc73bc9d2675a3c) read it as the fall of the synagogue and the old priesthood.
 
-[Gregory](#c-cf42671e05e8e532) reads Eli as the Jewish lawyers: he survives the news of flight, slaughter and his sons' death but falls at the ark's capture because once the Church knows Scripture's mysteries "deeply and spiritually," he can no longer boast of his carnal learning, and he dies because he hears and does not believe. He falls by the door by stumbling on the Redeemer, who said "I am the door," or on the letter of Scripture read only carnally; the broken neck is lost temporal power, and forty, ten times four, "pertains to sinners."
+**Too gentle a father.** [Caesarius](#c-ade4620885a6374e) shudders at Eli's example: because he only gently admonished his sinning sons, "he fell backwards from his stool and died of a broken neck," and his name was blotted out of the book of life, so a preacher must rebuke sin plainly. In the Pastoral Rule [Gregory](#c-05d7a8b0aa246458) likewise says that Eli, "overcome by false affection," would not punish his delinquent sons and so "smote himself along with his sons before the strict judge with a cruel doom."
 
-[Bede](#c-cbc73bc9d2675a3c) also places the fall beside Christ the door: the priesthood of legal judgments, turned back to sins it had abandoned, perished at the door "near which he sat by the mystery of figures, but by the merit of perfidy did not enter in." Morally, [Bede](#c-81dc70505687c38f) applies the fall to those who, like Judas, turn remembrance of sin to worse crime: they seemed to live well for a while ("for this is to judge Israel for forty years") but die miserably when trial comes.
+**Why he falls at the ark.** In his commentary [Gregory](#c-cf42671e05e8e532) reads Eli as the Jewish lawyers: he survives the news of flight, slaughter and his sons' death but falls at the ark's capture, because once the Church knows Scripture's mysteries "deeply and spiritually," he can no longer boast of his carnal learning; he dies because he hears the truth and does not believe.
+
+**By the side of the gate.** Gregory has Eli fall by the door because he stumbled on the Redeemer, who said "I am the door," or on the letter of Scripture read only carnally; the broken neck is lost temporal power, and forty, made of ten and four, "pertains to sinners." [Bede](#c-cbc73bc9d2675a3c) also places the fall beside Christ the door: the priesthood of legal judgments "fell backward," turning back to sins it had abandoned, and perished at the door "near which he sat by the mystery of figures, but by the merit of perfidy did not enter in."
+
+**Old and heavy.** [Bede](#c-81dc70505687c38f) makes the aged Eli the once-glorious priesthood that showed Israel the Decalogue's judgments through priests, scribes and Pharisees. Morally, he applies the fall to those who, like Judas, turn remembrance of sin to worse crime: they seemed to live well for a while ("for this is to judge Israel for forty years") but die miserably when trial comes.
 '''

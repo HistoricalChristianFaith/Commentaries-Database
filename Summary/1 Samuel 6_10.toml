@@ -3,11 +3,15 @@
 [summary]
 generated = "2026-12-19"
 model = "claude-opus-5-5"
-input_hash = "c4834ca84c8d2260"
+input_hash = "f0644e9de2967847"
 covering_hash = "f0644e9de2967847"
-input_count = 3
+input_count = 5
 text = '''
-Gregory, in two works, reads the milch cows with their calves shut up at home as believers who feel natural affection but are not turned aside by it. In a homily [Gregory](#c-1f0ea6e637c0d374) says that "Many who are inwardly set on the way toward God are externally bound by their unspiritual feelings," yet keep the road because they carry the ark in their hearts. In the Morals on Job [Gregory](#c-1e9107ad244ee351) makes them holy people who love their kin but temper that love by discretion: the cows "moan and go their way," and never bend their necks behind.
+[Justin](#c-9d535c795757fb34) and [Chrysostom](#c-8c4e65549bbcd944) take the Philistines' preparations literally, as a test that God answered; Gregory and [Bede](#c-c048add9c047e3ff) read the cows and the obedience figuratively.
 
-[Bede](#c-c048add9c047e3ff) fixes on "the men did so": the Philistines acted on the advice of their priests and diviners, and so the Church's faithful stewards act on the instructions of earlier priests and prophets. He defends reading even the deeds of those "openly hostile to God" as types, pointing to what Christ's persecutors did at His passion.
+**The test of the cart.** [Justin](#c-9d535c795757fb34) tells how the Philistines "resolved to place it on a cart to which they yoked cows that had recently calved," in order to learn "by trial" whether God's power had plagued them on account of the ark. [Chrysostom](#c-8c4e65549bbcd944) stresses that the people of the cities "obeyed and did as they were commanded" by their own prophets, and that God, condescending, made that prediction come true, so that "His very enemies themselves bore witness to the power of God."
+
+**Calves shut up at home.** Gregory, in two works, makes the milch cows believers who feel natural affection but are not turned aside by it. In a homily [Gregory](#c-1f0ea6e637c0d374) says that "Many who are inwardly set on the way toward God are externally bound by their unspiritual feelings," yet keep the road because they carry the ark in their hearts. In the Morals on Job [Gregory](#c-1e9107ad244ee351) makes them holy people who love their kin but temper that love by discretion: with their calves shut up, the cows "moan and go their way," and never bend their necks behind.
+
+**Acting on the diviners' word.** [Bede](#c-c048add9c047e3ff) notes that the Philistines acted "according to the advice of their priests and diviners," and so the Church's faithful stewards act on the instructions of earlier priests and prophets. He defends reading even the deeds of those "openly hostile to God" as types, pointing to what Christ's persecutors did at His passion.
 '''
