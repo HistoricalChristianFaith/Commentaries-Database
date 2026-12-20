@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-20"
+model = "claude-opus-5-5"
+input_hash = "c3f1ae1543dbf2e2"
+covering_hash = "3f5e56f18cd56a32"
+input_count = 32
+text = '''
+After blaming sin for the death the commandment brought, Paul praises the law, and [Origen](#c-c76e057c9fa4b1ba) and others use the verse chiefly to defend it: against those who reject the Old Testament, and against the idea that it caused that death. Others parse "holy", "just" and "good" one by one.
+
+**One God, just and good.** [Clement](#c-c97cb010d49b728a) says Paul uses "both names to denote the same power". [Tertullian](#c-39589b636c2dceb3) asks against Marcion who can say "there are two gods, one just and the other good" when one God's commandment is both; [Origen](#c-1c5ff825d6aabbe2) says Paul "had not learned the language of those who separate justice from goodness"; [Pelagius](#c-fe15fdf303c0d2c6), whom a council condemned, names the Marcionites. [Theophylact](#c-99192f4090dbafd5) adds Manichaeans and Simonians, and [Augustine](#c-cce7244f43711c69) presses the verse on Faustus, who made the law's author "one of the princes of darkness". [Augustine](#c-c350432902bbabe0) bids his hearers answer "the revilers of the Law" on the Apostle's authority, and [Ambrosiaster](#c-d0493b2646ae5b2e) says Paul's praise leaves no "hostile suspicion" against it.
+
+**Good, though it kills.** [Origen](#c-c76e057c9fa4b1ba) says it "enjoins good things"; [Methodius](#c-fed0b22798dd4c7d), that it was given "not for injury, but for safety". [Ambrose](#c-b3bb20851e6fa71a) compares an antidote, good even when not good for the intemperate. [Augustine](#c-73831a24393208e5) calls the law good "because it is prohibition of sin", though the wicked misuse it; [Augustine](#c-9b48ae85e065beda) says "the letter is not evil because it killeth"; and [Augustine](#c-4c0cfcc6c07f201b) turns this against the Pelagians, for whom the killing letter gives life; [Augustine](#c-7d24895bdddcb0c1) puts its good "in the demonstration of the letter, not in the assistance of the spirit", and [Augustine](#c-3e34029adfc0d577) says it "avails for the knowledge of sin". [Jerome](#c-da6cfe14f522832d) speaks of the "Law of Understanding".
+
+**Which law.** [Chrysostom](#c-57e5571096ee2b8f) rejects those who take it as the natural law or the Paradise command: it is the Mosaic Law, whose virtue Jewish wickedness does not destroy. [Ambrosiaster](#c-18b35b3fe0c0d646), in his Questions, says the reverse: the law praised is the natural law, not that of sabbath and circumcision. [Theodoret](#c-01e83292c9c61c29) takes "law" as Mosaic and "commandment" as Adam's, defending God's easy command by a physician's order. [Gennadius](#c-a29070183de0e240) makes the two words synonyms; [Theophylact](#c-99192f4090dbafd5) general and particular. [Tertullian](#c-36924f942a27c7d9) hears the moral law: "Thou shalt not commit adultery," of course.
+
+**Holy, just, good.** [Theodore](#c-c91d3b7a49d3fde6), [Theodoret](#c-01e83292c9c61c29) and [Gennadius](#c-a29070183de0e240) each assign a sense: holy as teaching or separating from evil, just as punishing transgressors, good as leading to good or life. [Aquinas](#c-cfe2ce1fc91599e3) maps the three onto ceremonial, judicial and moral precepts, as does [Aquinas](#c-b593c728ba0e0afd) in the Summa. [Bonaventure](#c-1663da2fed203d85) derives three laws, of nature, Scripture and grace; [Bonaventure](#c-56b6fc0e5a1cc7a8) elsewhere says the commandments "contain nothing unjust". [Cyril](#c-4435a0c5e79c96ff) calls the law "a tutor unto piety", and [Cyril](#c-8b71c7fda211dfcd) says it testified that its keepers were holy. For [Macarius Magnes](#c-8e2ac8b130ca6690) it "was holy because the Holy One fulfilled it".
+
+**Applications.** [Clement](#c-1e2b4153c5030127) calls the law holy as producing fear; [Clement](#c-c4271998543e9151) argues, "If the law is holy, marriage is holy."
+'''

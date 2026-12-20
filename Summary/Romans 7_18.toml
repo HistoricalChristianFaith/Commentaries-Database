@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-20"
+model = "claude-opus-5-5"
+input_hash = "0847ad2c1042e342"
+covering_hash = "db2f39dbe3f882db"
+input_count = 39
+text = '''
+Commentators from [Clement of Alexandria](#c-23e97b5f330a1dd9) to [Aquinas](#c-8ce31fc491ec7678) guard "in my flesh dwelleth no good thing" against a reading that makes the flesh, or its Creator, evil. The second half asks why willing the good does not yield doing it.
+
+**"That is, in my flesh"**: [Clement](#c-c1adac5790885dcf) tells heretics opposed to the Creator to "read what precedes and follows", where Paul blames indwelling sin. [Chrysostom](#c-1bfdff06542f9f6f) says the flesh is beneath the soul "as a harp beneath a harper, and as a ship under the pilot", marking the soul's superiority, not a fault in the body. [Theophylact](#c-0de59b05f20c599d) follows him with the harp and harpist. [Ambrosiaster](#c-39f077451ce163b7): "Paul does not say, as some imagine, that the flesh itself is evil", only that sin dwells there, the corruption left by Adam's offence. [Augustine](#c-6be7eacda07fa998) traces the evil to the offence man fell into by his own will, not to created nature; the flesh, [Augustine](#c-bfe4e02d9f608f8d) adds, will remain when the evil is gone. [Jerome](#c-1e072f15bb6678aa), accused of Manichaeism, denies that any nature is essentially evil. [Aquinas](#c-8ce31fc491ec7678) says the good meant is "the good of grace", dwelling in the mind but not the flesh.
+
+**What dwells there instead**: For [Methodius](#c-251654e11453d499), sin, lodged since the transgression, from which "the imaginations of pleasure" sprout like young shoots. For [Theodoret](#c-32f926fce3376e02), the passions, brought in by mortality and strengthened by the mind's indolence. For [Jerome](#c-da6cfe14f522832d), the desire implanted for offspring, sinful beyond its limits. [Origen](#c-6fb9046f20b949db) says "Christ does not yet dwell in him", [Pseudo-Clement](#c-9e22709bb273fbe0), that the Spirit of God is not in the flesh. [Cassian](#c-ea54f2dfed823848) makes the missing good the unbroken peace of meditation on God.
+
+**"To will is present with me"**: [Origen](#c-d25ce18fb0ae94df) sees a man beginning conversion, whose habits of anger and lust overrule his resolve. [Pelagius](#c-88cfaaa408414aea) and [Ambrosiaster](#c-39f077451ce163b7) also blame habit. [Chrysostom](#c-1bfdff06542f9f6f) and [Theophylact](#c-0de59b05f20c599d) read "I find not" as sin's crafty assault, not ignorance. [Augustine](#c-3110a8041345fd4a) notes that Paul denies not doing good but perfecting it: "To lust not at all is the perfecting of good" (so too [Augustine](#c-ad6eaf9b8b0a1e69)). Against Pelagius, [Augustine](#c-eeb152f3ec43ff79) argues the capacity has been lost, like a blind man's sight.
+
+**Grace**: [Irenaeus](#c-2de166a4344afec7) concludes that the good of our salvation is "not from us, but from God". [Theodoret](#c-32f926fce3376e02) says the law gave the will, but action needs "further help". [Cassian](#c-4ad5bd21c810812a) lets nature begin a good will that only the Lord brings to performance; [Prosper](#c-3a3e2177ec2e758b) finds the power only when a good will is given. [Aquinas](#c-8ce31fc491ec7678) cites Philippians 2:13 against the Pelagians. [Tertullian](#c-9a8948eb1dbd8b52) refers it to "the law of the letter". [Augustine](#c-add7dae50e18affe) tells the struggler to hold fast his good will and cry for grace.
+
+**Applications**: [Jerome](#c-cf0043959c115770) has Paul, under sensual passion, speak as "the spokesman of the human race". In the 20th century [Lewis](#c-00ed3101cebcb0a7) writes that "to know these things is not necessarily to do them", so the will needs healing; trying, [Lewis](#c-ebdb962cfed9fb46) says, ends in telling God, "You must do this. I can't." [Chesterton](#c-f265eca091d98cad) describes a young man whose passions seemed stronger than the rest of him; [Tolkien](#c-5015f0d205338337) finds "men's hearts are not often as bad as their acts".
+'''

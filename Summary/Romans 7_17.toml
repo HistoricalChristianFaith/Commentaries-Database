@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-20"
+model = "claude-opus-5-5"
+input_hash = "623e71eda9eb2f32"
+covering_hash = "afa0812b646d7fa2"
+input_count = 17
+text = '''
+The verse draws comment on two points: in what sense the agent is "no more I", and what the indwelling "sin" is. [Gennadius](#c-6a7d9bec66280f0a) hears in it the Lord's "The spirit is willing but the flesh is weak."
+
+**"No more I."** [Origen](#c-e1a47e2aee66b80b) sets the carnal Paul, who ascribes his evil works to indwelling sin, beside the spiritual Paul who ascribes his labours to grace: "yet not I, but the grace of God with me." [Augustine](#c-3600676a894db310) reads "now then" as "now at length, under the grace" that frees the will from consenting to lust, and elsewhere [Augustine](#c-a6c364561f948040) says this very phrase made him give up reading the passage of a man under law. [Aquinas](#c-f06af509944a2277) finds it easy to apply to a man in grace, whose evil desire is not reason's work, but only in a forced way to a sinner, citing Augustine and a Gloss that one who consents cannot say "I am not doing this." [Bernard](#c-5b88660f8a28829e) puts it as "According to the mind, I; according to the flesh, not I", the carnal desire being not himself, yet his. In the Confessions [Augustine](#c-715b0e3d862b12d7) answers those who infer two kinds of minds from a divided will: it was "the punishment of mine own", as a son of Adam.
+
+**"Sin that dwelleth in me."** [Methodius](#c-251654e11453d499) says sin was born of man's disobedience and dwelt in him, and God invented death to destroy it. [Ambrosiaster](#c-8fa8335c7e05fa60) calls the impelling power sin, "although it is known to be the Devil with his angels". [Theodoret](#c-208d3154d418b61e) pictures the mind as a charioteer over desire and impetuosity, sin being "the enslavement of the mind, and the usurpation of the passions" when the reins are dropped. [Jerome](#c-da6cfe14f522832d) names the vices of the body and the desire for pleasure; [Augustine](#c-3bda74479955d753) the carnal part the mind must rule. [Pelagius](#c-a2ca2c8a1f317d77), whom a council condemned, says sin lived in him "as a guest", "as an accidental quality, not as a natural one", and [Aquinas](#c-f06af509944a2277) says it dwells not as a reality but as a lasting privation.
+
+**Not a charge against the flesh.** [Chrysostom](#c-1bfdff06542f9f6f), answering those who deny the flesh is God's creation, notes Paul blames sin, not the flesh, and [Theophylact](#c-cae780e4e922c6db) means by sin "the tyranny of sin that drags me along". [Clement](#c-23e97b5f330a1dd9) uses this phrase against heretics opposed to the Creator, as the key to "in my flesh dwells no good thing".
+'''

@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-20"
+model = "claude-opus-5-5"
+input_hash = "92b3bc6519811493"
+covering_hash = "92b3bc6519811493"
+input_count = 11
+text = '''
+The commentaries ask two things of Moses' formula: whether anyone could do "those things," and what kind of life the doer receives. [Chrysostom](#c-96075db46e43ad7f) sets out the first: "there is no other way of becoming righteous in the Law save by fulfilling the whole of it," and since no one could, that righteousness failed.
+
+**Doing all of it.** [Theodoret](#c-2f68f7262a705f41) says obedience in everything earns life, but "any one transgression entails punishment." [Gennadius](#c-843ead2b8444f683) says even Moses could not have been justified without fulfilling all the commandments, and [Theophylact](#c-b9c754939b515639) concludes that "justification by the law is impossible." [Origen](#c-2442055b42bae2f0) adds that without Christ, the end of the law, not even the law's righteousness can be fulfilled, and [Pelagius](#c-de03e70d22f3a505) that "no one keeps the law perfectly without Christ." [Augustine](#c-f80b0124a1820d23) sees a purpose in the demand: each discovers his weakness and attains the law by faith, for "the work in which he who does it shall live, is not done except by one who is justified."
+
+**What life?** Several read the life as limited. [Origen](#c-2442055b42bae2f0) notes that Moses "did not say that he shall live forever," only that the doer shall "live in it," while the righteousness of faith gives eternal life. [Ambrosiaster](#c-d800db36a8c41814) says the law kept its observers from guilt "for a time"; [Diodorus](#c-5354b539aba719b3) names the promised good as "a land flowing with milk and honey"; [Jerome](#c-bc2ed6083d8bb21c) says the doer reaps "what he deserves in this world," not life in heaven. [Aquinas](#c-56a2277aa72d72d0) gives two senses: the observer escaped death as a transgressor, or was regulated in this life with temporal goods.
+
+**The objection from the Gospel.** [Pelagius](#c-de03e70d22f3a505), whom a council condemned, rejects the view of "some" that the Jews earned only this present life: since the Lord said "If you would enter life, keep the commandments," "one who kept the law at that time had everlasting life." [Aquinas](#c-56a2277aa72d72d0) meets the same text, and a Gloss that agrees with it, by saying Christ spoke of the law's spiritual sense, which refers to faith, while Paul speaks of the sense in which the law "makes no mention of eternal life."
+'''
