@@ -42,10 +42,11 @@ WORK = SKILL / 'work'
 NOTES_CACHE = WORK / 'notes'
 LEDGER = SKILL / 'decisions.jsonl'
 SUMMARY_FOLDER = 'Summary'
-# Modern authors' folders are never curated (the user, 2026-12-19): no move, copy, split, delete
-# or flag is proposed for their blocks, dupes pairs none of them, and apply refuses to touch them.
-# Their blocks still get notes and still count as summary inputs (reading isn't touching).
-PROTECTED_FOLDERS = frozenset({'GK Chesterton', 'CS Lewis'})
+# Modern authors' folders are never curated (the user, 2026-12-19: they chose these authors' verses
+# on purpose): no move, copy, split, delete or flag is proposed for their blocks, dupes pairs none
+# of them, and apply refuses to touch them. Their blocks still get notes and still count as summary
+# inputs (reading isn't touching).
+PROTECTED_FOLDERS = frozenset({'GK Chesterton', 'CS Lewis', 'JRR Tolkien'})
 
 
 def protected(path):
