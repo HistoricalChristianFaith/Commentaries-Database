@@ -2,14 +2,14 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 input_hash = "160414beb07aa813"
 covering_hash = "43e19d88d2c56eff"
 input_count = 18
 text = '''
 These commentators read the verse as putting the bodily sign below an inward reality; for [Pelagius](#c-2d282320e44d9e4a), whom a council condemned, what was done externally "was but an image of what was meant to happen internally". They draw different lessons from it.
 
-**What "outwardly" covers** [Chrysostom](#c-da51dedd25b7ea5a) says Paul "sets aside all things bodily", circumcision, sabbaths, sacrifices and purifications, but aims chiefly at circumcision, since even the sabbath gave way to it. In another excerpt [Chrysostom](#c-e4c8399d6d024bf7) takes the verse as an attack on the Jews "as doing all things for show". [Theophylact](#c-9429ca0521e2e9af) also speaks of vainglory, but says Paul "rebukes not circumcision (which he apparently respects), but the one who insults or transgresses it". For [Aquinas](#c-38eafd70a59747c9) a real Jew is not one by carnal birth, and circumcision is a sign: "it is not a true sign, unless the reality signified corresponds to it", so a covenant-breaker's circumcision counts as uncircumcision.
+**What "outwardly" covers** [Chrysostom](#c-da51dedd25b7ea5a) says Paul "sets aside all things bodily", circumcision, sabbaths, sacrifices and purifications, but aims chiefly at circumcision, since even the sabbath gave way to it. In another excerpt [Chrysostom](#c-e4c8399d6d024bf7) takes the verse as an attack on the Jews "as doing all things for show". [Theophylact](#c-9429ca0521e2e9af) likewise finds here that "the Jews did everything out of vainglory", whereas the true Jew "does nothing in a merely sensory manner". For [Aquinas](#c-38eafd70a59747c9) a real Jew is not one by carnal birth, and circumcision is a sign: "it is not a true sign, unless the reality signified corresponds to it", so a covenant-breaker's circumcision counts as uncircumcision.
 
 **A sign for its time** [Ambrose](#c-9a5e68be9eacf377) says outward circumcision fittingly came first so that after the Lord's Advent it might seem "justly excluded". [Cyril](#c-039c744f16822476) calls fleshly circumcision "obsolete", and says Israel according to the flesh has "only the perceptible one and the one in letter" ([Cyril](#c-c6e9eb15e8916987)). [Ambrosiaster](#c-b95cfe8669e3f4df) denies it praise before God, since Abraham was justified by believing before he was circumcised. [Theodoret](#c-181b4e5f09d9aff9) has Paul falling back on the prophets' call to circumcise the heart.
 
