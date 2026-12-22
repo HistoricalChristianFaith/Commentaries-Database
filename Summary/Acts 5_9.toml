@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "7b28e1806c19f9da"
-covering_hash = "8d2c2bf1fce0d94e"
+covering_hash = "1d369fc39cb68e95"
 input_count = 9
 text = '''
 Peter's words to Sapphira are read both as testimony to the Holy Spirit, as by [Basil](#c-598f924e40a021be) and [Ambrose](#c-68f8d59136d25964), and as the second stage of the judgment, as by [Chrysostom](#c-574fc29ac67114db).

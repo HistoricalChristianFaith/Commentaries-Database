@@ -1,11 +1,11 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "39635e38cd71eaa9"
-covering_hash = "34b9ada8fa6afd74"
-input_count = 18
+generated = "2026-12-22"
+model = "claude-opus-5-6"
+input_hash = "1ffe8fd6ccabe04b"
+covering_hash = "a11e6d37603096cd"
+input_count = 19
 text = '''
 Commentators explain why no one lacked, ask what moved these believers to sell, and hold up the selling as a pattern; for [Jerome](#c-ab8e0b49290d4217) laying the prices at the apostles' feet was "a symbolic act designed to shew that men must trample on covetousness."
 
@@ -15,5 +15,5 @@ Commentators explain why no one lacked, ask what moved these believers to sell, 
 
 **The money**: [Chrysostom](#c-551bed49075737c8) notes that the believers sold the property themselves. On Psalm 111 [Chrysostom](#c-0e2c4db060ec76f7) calls the apostles the wealthiest of men, receiving everything "as if from springs," yet above their abundance. [Arator](#c-7af90f37a024c896) tells the seller he loses nothing: "you will possess everlastingly what you cause the Lord to owe." [Tertullian](#c-380d101c3ffa0262) notes that the apostles had this money yet never bought their way out of persecution.
 
-**A pattern for later**: [Chrysostom](#c-b64cf76772057188) says the sellers "made them rich that were in need," and reckons that if the Christians of his own city pooled everything all the poor would be fed, since living in common costs less, as the monasteries show. [Eusebius](#c-6298f17e611e14ea) cites the account, and [Cassian](#c-a88c6ed414f0737a) counts it among the marks of the primitive Church the first monks kept. [Basil](#c-4240193a276ded9c) reports a bishop who proved from it that no one should distribute his own property but leave it to the manager of the poor. [Augustine](#c-7fa09ffc78a7d128) infers that Mary's portion was added to what John received.
+**A pattern for later**: [Chrysostom](#c-b64cf76772057188) says the sellers "made them rich that were in need," and reckons that if the Christians of his own city pooled everything all the poor would be fed, since living in common costs less, as the monasteries show. [Eusebius](#c-6298f17e611e14ea) cites the account, and [Cassian](#c-a88c6ed414f0737a) counts it among the marks of the primitive Church the first monks kept. [Basil](#c-4240193a276ded9c), in a letter written in Heraclidas's name, proves from it that no one should distribute his own property but leave it to the manager of the poor. [Pope Urban](#c-f7f393f9ecfa2d34) says the clergy and the rest of the faithful came to hand over to the churches the lands they used to sell, seeing that the revenues would maintain the faithful better, "not only in present but also in future times," than the sale money. [Augustine](#c-7fa09ffc78a7d128) infers that Mary's portion was added to what John received.
 '''

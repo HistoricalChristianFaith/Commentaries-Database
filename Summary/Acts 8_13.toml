@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "cb1f2590e24027da"
-covering_hash = "2f99cc838129988a"
+generated = "2026-12-22"
+model = "claude-opus-5-6"
+input_hash = "139e112a5ed3e096"
+covering_hash = "67fabfcf5ad89f03"
 input_count = 16
 text = '''
 Two questions arise here: was Simon's faith real, and what did baptism give one who received it unworthily? On the first, [Augustine](#c-eb412358a961752e) says only that "in what manner he believed, the events that followed afterwards proved."
 
-**Feigned or self-seeking faith** [Irenaeus](#c-0b62baa12d0f3af0) says Simon "feigned faith, supposing that the apostles themselves performed their cures by the art of magic." [Eusebius](#c-34861ea2a99a3115): amazed at Philip's deeds, "he feigned and counterfeited faith in Christ, even going so far as to receive baptism," as his followers still slip into the Church "like a pestilential and leprous disease." For [Theophylact](#c-cf8c3ed8617df195), "He believed not for the sake of faith, but so that he too might work miracles," supposing the apostles used an art like his. [Chrysostom](#c-f4025c38ad20f89c) says he continued with Philip "not for faith's sake, but in order that he might become such (as he)," playing the hypocrite like the magicians who said "This is the finger of God." [Bede](#c-f89b494516faa96b) allows he may have truly believed, "or, as it is more credible, he pretended to believe until he received baptism," to learn how miracles were done. [Cassiodorus](#c-58a7007f77014392) has him quickly seek baptism on seeing the miracles; [Tertullian](#c-0357ca6bad75e955) calls him "just turned believer" yet still thinking of his "juggling sect"; and in [Pseudo-Clement](#c-f1d5b4de44c7052d), Peter says Simon "once believed in our Jesus" before becoming "a choice vessel for the wicked one."
+**Feigned or self-seeking faith** [Irenaeus](#c-79ceb388368242bf) says Simon "feigned faith, supposing that the apostles themselves performed their cures by the art of magic." [Eusebius](#c-34861ea2a99a3115): amazed at Philip's deeds, "he feigned and counterfeited faith in Christ, even going so far as to receive baptism," as his followers still slip into the Church "like a pestilential and leprous disease." For [Theophylact](#c-cf8c3ed8617df195), "He believed not for the sake of faith, but so that he too might work miracles," supposing the apostles used an art like his. [Chrysostom](#c-f4025c38ad20f89c) says he continued with Philip "not for faith's sake, but in order that he might become such (as he)," playing the hypocrite like the magicians who said "This is the finger of God." [Bede](#c-f89b494516faa96b) allows he may have truly believed, "or, as it is more credible, he pretended to believe until he received baptism," to learn how miracles were done. [Cassiodorus](#c-58a7007f77014392) has him quickly seek baptism on seeing the miracles; [Tertullian](#c-0357ca6bad75e955) calls him "just turned believer" yet still thinking of his "juggling sect"; and in [Pseudo-Clement](#c-f1d5b4de44c7052d), Peter says Simon "once believed in our Jesus" before becoming "a choice vessel for the wicked one."
 
-**Washed but not enlightened** [Cyril of Jerusalem](#c-bd424b1025e40bd5) warns candidates that Simon "was baptized, but was not enlightened"; "his body went down and came up, but his soul was not buried with Christ, nor raised with Him." [Arator](#c-fc98c3d7547475a1) has him "washed indeed in the fount but not clean in his heart"; [Oecumenius](#c-08e54a090dd78dc7) notes he did not receive the Holy Spirit.
+**Washed but not enlightened** [Cyril of Jerusalem](#c-bd424b1025e40bd5) warns candidates that Simon "was baptized, but was not enlightened"; "his body went down and came up, but his soul was not buried with Christ, nor raised with Him." [Arator](#c-fc98c3d7547475a1) has him "washed indeed in the fount but not clean in his heart".
 
 **The sacrament** [Augustine](#c-7f001bdde95c6888), against the Donatists, argues that the unbaptized Cornelius was better than Simon, yet received "in no wise a better sacrament," since the recipient's deserving does not change baptism's holiness. "The Church had herself given birth to Simon Magus" by baptism, but without charity he was born in vain ([Augustine](#c-ad55632eae44cb46)); and since a deceitful recipient is not rebaptized on repenting, baptism given in schism is true but avails for remission only on reconciliation to the Church ([Augustine](#c-27e5467c512a6b2d)).
 
-**Why Philip baptized him** [Chrysostom](#c-ab12931a431c34e1) answers: "Just as Christ chose Judas," and [Oecumenius](#c-08e54a090dd78dc7) gives the same answer, adding that Simon was not struck down like Ananias because one exemplary punishment, like the wood-gatherer's, sufficed.
+**Why Philip baptized him** [Chrysostom](#c-ab12931a431c34e1) answers: "Just as Christ chose Judas." The excerpt under his name in [Oecumenius](#c-08e54a090dd78dc7)'s catena has the same answer, and adds that Simon was not struck down like Ananias because one exemplary punishment, like the wood-gatherer's, sufficed.
 '''

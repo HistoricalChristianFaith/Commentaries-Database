@@ -1,11 +1,11 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "6604703b02508bfd"
-covering_hash = "d5e59e67c333644f"
-input_count = 33
+generated = "2026-12-22"
+model = "claude-opus-5-6"
+input_hash = "ce72350d44fd5338"
+covering_hash = "66f6e29f409b2e75"
+input_count = 34
 text = '''
 The first community's concord and shared goods become a pattern for charity, prayer and monastic life, and for Hilary and Augustine an argument about unity in God. [Fabian](#c-84da1e501d66c174), in a decretal under his name, bars all but friendly accusations among believers.
 
@@ -15,7 +15,7 @@ The first community's concord and shared goods become a pattern for charity, pra
 
 **Concord in practice.** [Cyprian](#c-fb71bc9d36859430) blames the brethren's discordant prayers for unanswered petitions: "if two of one mind can do so much, what might be effected if the unanimity prevailed among all?" [Basil](#c-ceeb03c76bb44d72) urges a return to this "evangelical and simple conversation". [Chrysostom](#c-b06ba9937057be97) shames communicants who do not know one another: the first believers were thousands "and yet they had all one soul".
 
-**"They had all things common."** [Chrysostom](#c-fbdf12e460584df4) thinks "the love begat the poverty, and then the poverty drew tight the cords of love", and [Chrysostom](#c-918f80bd2040acb0) insists it came from their own purpose, not merely the miracles, as Ananias and Sapphira show; for [Chrysostom](#c-28be7187a02296d1) whoever calls nothing his own uses all as his. [Cyprian](#c-a918fe37ad7ae0a7) sees sharing as imitating "the equity of God the Father", whose sun and rain are common; [Leo](#c-2707b68c095df3f8) makes them an example of high-souled humility, who grew rich in eternal goods "through the most devoted poverty"; [Cassian](#c-88c5d04e2a6df605) says claiming nothing "cuts off the first cause of quarrel". [Augustine](#c-7fa09ffc78a7d128) infers that John took Mary not "unto his own lands, for he had none". [Cassiodorus](#c-d14774b6b81b8063) and [Augustine](#c-2fb3deeb8d1bca94) retell it.
+**"They had all things common."** [Chrysostom](#c-fbdf12e460584df4) thinks "the love begat the poverty, and then the poverty drew tight the cords of love", and [Chrysostom](#c-918f80bd2040acb0) insists it came from their own purpose, not merely the miracles, as Ananias and Sapphira show; for [Chrysostom](#c-28be7187a02296d1) whoever calls nothing his own uses all as his. [Cyprian](#c-a918fe37ad7ae0a7) sees sharing as imitating "the equity of God the Father", whose sun and rain are common; [Leo](#c-2707b68c095df3f8) makes them an example of high-souled humility, who grew rich in eternal goods "through the most devoted poverty"; [Cassian](#c-88c5d04e2a6df605) says claiming nothing "cuts off the first cause of quarrel". [Augustine](#c-7fa09ffc78a7d128) infers that John took Mary not "unto his own lands, for he had none". [Cassiodorus](#c-d14774b6b81b8063) and [Augustine](#c-2fb3deeb8d1bca94) retell it. [Pope Urban](#c-f7f393f9ecfa2d34) says that living with all things in common has continued "among good Christians" to his own day, "and most of all" among the clergy.
 
 **The monastic pattern.** [Basil](#c-516c81bf5625daa8) forbids "mine" and "thine" in the brotherhood; [Augustine](#c-8d9d0530b6767e85) writes the verse into a rule for nuns, and [Augustine](#c-5a888f0ee5b0065a) derives "monk" from one mind in many bodies. [Cassian](#c-a88c6ed414f0737a) says the first monks kept these marks and added more; [Gregory](#c-f8bc6ee84a2b5f48) tells a bishop to live in common with his clergy. [Bede](#c-b17fb639cf019e73) derives "coenobite" from koina, a life that imitates the future world, first typified at Jerusalem, reversing Babel; [Bonaventure](#c-57bfda6cc03020a1) likens the early Church to Adam in paradise, a perfection "observed today in the religious life".
 '''

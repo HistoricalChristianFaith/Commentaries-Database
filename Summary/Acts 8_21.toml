@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "817b99ad5f7be064"
-covering_hash = "d6a55e2118224b96"
+covering_hash = "82cf43bc35ee7803"
 input_count = 13
 text = '''
 Peter's sentence is taken as Simon's exclusion from the faith despite his baptism, a point [Augustine](#c-ad55632eae44cb46) presses repeatedly, and as Peter exposing what lay hidden in Simon's heart ([Chrysostom](#c-ad623e2129fba355), [Oecumenius](#c-0ee3f63030fae485)).

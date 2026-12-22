@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "8225571d6b00290c"
-covering_hash = "0a1e9a6992655b1f"
+covering_hash = "3ce36ec5f8551584"
 input_count = 10
 text = '''
 The commentaries take up both halves of the verse: how the apostles bore "witness of the resurrection" with great power ([Chrysostom](#c-6f15dabc19121b3c), [Bede](#c-678f70b506d003f2)), and why "great grace was upon them all" ([Oecumenius](#c-f820e1a698fdb0a2)).

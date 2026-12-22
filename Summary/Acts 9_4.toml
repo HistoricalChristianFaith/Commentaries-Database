@@ -1,11 +1,11 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "fc85d2a01814d434"
-covering_hash = "0bc7f2a99a74fed2"
-input_count = 25
+generated = "2026-12-22"
+model = "claude-opus-5-6"
+input_hash = "fd9c88bb92c26fb8"
+covering_hash = "db91fe1a39daa220"
+input_count = 26
 text = '''
 For [Augustine](#c-c2d21a4014ae18cc), [Bede](#c-3752a038bbc15f65), [Basil](#c-7bb37c153fe4b279) and [Athanasius](#c-bb7173d83b52ed70) the key is the word "me": Christ in heaven calls himself persecuted in his Church. [Ephrem](#c-c0201ebbbf7a069e) dwells instead on the humble tone of the voice, and [Chrysostom](#c-1cde12ced387f339) on what it does not say.
 
@@ -14,6 +14,8 @@ For [Augustine](#c-c2d21a4014ae18cc), [Bede](#c-3752a038bbc15f65), [Basil](#c-7b
 **Above and below.** In three sermons ([Augustine](#c-d69c1dd4395a3892), [Augustine](#c-d3f7a5d8b4b2d267), [Augustine](#c-1b8a826b72761ab9)) Augustine splits the cry: "Saul, Saul" comes from heaven, "Therefore He is above"; "Why persecutest thou Me?" shows him below, in his people. Hence: "Fear Christ above; recognise Him below," in the poor.
 
 **The voice.** [Chrysostom](#c-1cde12ced387f339), followed by [Theophylact](#c-c34c037d4ded24b6), observes that Christ does not command belief but expostulates. [Ephrem](#c-c0201ebbbf7a069e) hears "weak words not able to avenge themselves," with no woe pronounced, so that the Church's leaders might speak humbly; such words acted as bridles ([Ephrem](#c-96e80d2ce626f34c)). He explains the question as "Saul, why art thou not persecuted in Me?" ([Ephrem](#c-3d09d4b66e85207f)), says the persecution could be revealed only to the ear, since Christ suffered in others while in heaven ([Ephrem](#c-b3453780ad01efff)), and pairs the meek voice with the overpowering light ([Ephrem](#c-1763b564034dbb4f)).
+
+**Luke's testimony.** [Irenaeus](#c-0e67149d92c8c1ac) turns the verse against "those who do not recognise Paul as an apostle": if they receive the Gospel words known "through Luke alone," they "must necessarily admit also" his testimony that the Lord spoke to Paul from heaven.
 
 **"He fell to the earth."** For [Chrysostom](#c-1cde12ced387f339) the excess of light threw him down, blinded him and "extinguished his passion by fear, so that he should hear what was spoken." [Augustine](#c-44834afb7090fe19) says Saul fell on his face, but the arrow made him fall "in heart"; one word "killed the persecutor, quickened the preacher" ([Augustine](#c-3657fa33f38faee4)), so that "He rises up the preacher, who was struck to the earth" ([Augustine](#c-0b979d05a49b1109)). [Gregory](#c-5a38cfdf5b24f46b) contrasts Saul, who "on account of pride heard a voice of rebuke," with a penitent of his own day who heard consolation.
 '''

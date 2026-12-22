@@ -4,7 +4,7 @@
 generated = "2026-12-19"
 model = "claude-opus-5-5"
 input_hash = "00452d73c3f2a2a2"
-covering_hash = "5fed08e10d88be4d"
+covering_hash = "30c5a4b8156089ec"
 input_count = 5
 text = '''
 Why did Peter and John have to come and pray for people Philip had already baptized? [Chrysostom](#c-dd4d4a01a9fbb457) sees in the prayer a sign that "it needed great power to give the Holy Ghost": "it is not all one, to obtain remission of sins, and to receive such a power." In another passage [Chrysostom](#c-c5bf9c1eb65ef6cc) meets the objection that great signs had already been done in Samaria: "They had received the Spirit, namely, of remission of sins: but the Spirit of miracles they had not received."

@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "6c5e4933c5008d4b"
-covering_hash = "f19aed8f79f0beb0"
-input_count = 8
+generated = "2026-12-22"
+model = "claude-opus-5-6"
+input_hash = "c541789f091a2c23"
+covering_hash = "18d5232164b21f73"
+input_count = 9
 text = '''
 Commentators on this verse weigh Saul's question, the name the Lord gives himself ([Bede](#c-33cd1c12ca1d54ed), [Theophylact](#c-4a635320b3df8b41)), and the proverb of the goad ([Augustine](#c-0b979d05a49b1109), [Ambrose](#c-23f8fb9ac785159c)).
 
 **"Who art thou, Lord?"** [Ambrose](#c-54b03cb4dcf9c00c), in his commentary on the Psalms, takes the question as a sign that Saul "did not know Christ": "He would not have asked who he was if he had known him." So the Lord answers as to one who does not know, and Saul, like a sick man, first asks about the physician before asking for the remedy. In his Exposition of Psalm 118 [Ambrose](#c-290e8979b544b168) reads the words the other way: blinded, Paul now saw the Christ he had not seen before, "whom he even confessed as Lord." [Chrysostom](#c-1a76d7b1f4448200) also hears a confession in "Lord," Paul "in the first place confessing himself His servant."
 
-**"I am Jesus whom thou persecutest"** For [Chrysostom](#c-1a76d7b1f4448200) the words mean "think not thy warring is with men"; [Theophylact](#c-4a635320b3df8b41), following him, glosses them "do not think that you are warring against men, but against Me, your Lord." Theophylact also asks why Christ did not appear to Saul at the beginning: to show that he truly rose, since only great power of resurrection could bring its furious disbeliever to faith; and not immediately after the resurrection, so that the enmity would be plainly revealed and Paul's change "would appear more Divine." [Bede](#c-33cd1c12ca1d54ed) notes that he does not say "I am God" or the Son of God but "I am Jesus," as if to say: "Accept the weakness of my humility and lay down the scales of your pride." [Gregory](#c-0e624d8b4f40b9ac) observes that Saul heard first not what he was to do but "what he had done wrong": the Lord from heaven "reproved the deeds of His persecutor."
+**"I am Jesus whom thou persecutest"** For [Chrysostom](#c-1a76d7b1f4448200) the words mean "think not thy warring is with men"; [Theophylact](#c-4a635320b3df8b41), following him, glosses them "do not think that you are warring against men, but against Me, your Lord." Theophylact also asks why Christ did not appear to Saul at the beginning: to show that he truly rose, since only great power of resurrection could bring its furious disbeliever to faith; and not immediately after the resurrection, so that the enmity would be plainly revealed and Paul's change "would appear more Divine." [Bede](#c-33cd1c12ca1d54ed) notes that he does not say "I am God" or the Son of God but "I am Jesus," as if to say: "Accept the weakness of my humility and lay down the scales of your pride." [Gregory](#c-0e624d8b4f40b9ac) observes that Saul heard first not what he was to do but "what he had done wrong": the Lord from heaven "reproved the deeds of His persecutor." [Irenaeus](#c-0e67149d92c8c1ac) cites the Lord's words to Saul against "those who do not recognise Paul as an apostle": if they accept what is known of the Gospel "through Luke alone," they must also accept Luke's testimony that the Lord spoke these words to Paul from heaven.
 
 **"It is hard for thee to kick against the pricks"** [Augustine](#c-0b979d05a49b1109) presses the proverb on Saul: "Kick as thou wilt, thou only distressest thyself"; let him lay aside his fury and seek good help. [Ambrose](#c-23f8fb9ac785159c), in a letter, calls it a salutary goad, the one "which from a persecutor made him an Apostle," and urges preachers to prick evil consciences in the same way.
 '''
