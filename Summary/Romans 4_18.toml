@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "1beded5d03deceac"
+covering_hash = "ebe9a1401625bfc6"
+input_count = 13
+text = '''
+Comment centres on the paradox "against hope believed in hope", which is resolved by telling two hopes apart. [Chrysostom](#c-3c8d91b693425796) puts it as "against man's hope, in hope which is of God", and adds that faith blends the two contraries. [Theophylact](#c-90db5f8aeda4fea0) follows him: "beyond human hope he believed with divine hope". For [Theodoret](#c-a456156337513a1c), "against hope means hope from nature; in hope, confidence in the divine promise". [Aquinas](#c-a4d79ae7b4b83f68) opposes the hope of nature to the hope of grace, and in his [commentary](#c-d9bef330584ed879) the hope "of natural and human causes" to the hope "of the divine promise".
+
+**Why there was no hope.** [Pelagius](#c-3b974f10a1401079) points to a man of a hundred whose wife was barren and as feeble as he; [Ambrosiaster](#c-41cff004eaf6300f) notes that old men producing countless offspring lies outside the order of nature. Ambrosiaster calls faith "precious": since it is God who promises, more is to be thought of him than human weakness can comprehend. [Theodoret](#c-a456156337513a1c) adds that Abraham had no earlier instance to encourage him. [Chrysostom](#c-0881acf9df0ea5d6) makes the same point: later believers looked to Abraham, "but he to no one, save to God only". [Origen](#c-111e3e47a73ad189) reads the phrase as a story told in Genesis: Abraham first despaired, naming his servant Eliezer heir, then received hope when shown the stars.
+
+**Which nations.** [Chrysostom](#c-3c8d91b693425796) and [Theophylact](#c-90db5f8aeda4fea0) deny that Ishmael's descendants are meant, since they came from Abraham by nature, not faith. Chrysostom points instead to the promise through Isaac, born of the barren wife; Theophylact to those like Abraham in faith.
+
+**"So shall thy seed be."** [Origen](#c-07a15609f4af9840) says the nations were to be like the stars "not only in multitude but also in brightness". [Aquinas](#c-d9bef330584ed879) takes stars and sand as an uncountable multitude, the stars perhaps standing for the just and the sand for sinners.
+
+**Hope for every believer.** [Origen](#c-111e3e47a73ad189) notes that Paul always joins hope to faith. All Abraham's sons believe against hope in hope about the resurrection and the kingdom: against human nature, but in hope through God's power. [Chesterton](#c-f8152fd9e7d01ffd), writing in the twentieth century, speaks of "the paradox of hope or faith": the more hopeless the situation, the more hopeful the man must be. Hope becomes a strength only when everything is hopeless, as [Chesterton](#c-883ddc1685bdd536) puts it, and "Exactly at the instant when hope ceases to be reasonable it begins to be useful" ([Chesterton](#c-5936af53e85ac64d)).
+'''

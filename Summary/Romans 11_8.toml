@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "271e22db77286a2e"
+covering_hash = "271e22db77286a2e"
+input_count = 14
+text = '''
+The commentaries wrestle with how God can be said to give blindness, and with what Paul is quoting. [Origen](#c-86dae3cf7314b86e) cannot find the text anywhere and thinks Paul gives the sense of Isaiah 6:9-10 in his own words; [Apollinaris](#c-4f78836447eb7011), whom a council condemned, says Paul took it "directly from the Hebrew," and compares the Septuagint's "spirit of stupor" with Aquila's "virulence" and Symmachus's "pride." [Aquinas](#c-752340fcf675acf5) finds two Isaiah passages behind it (29:10 and 6:10), and [Theophylact](#c-b0cdce0ee59cec67) says Paul cites the prophet so as not to seem to speak on his own.
+
+**"God hath given."** [Chrysostom](#c-727ebaeab3383a27), followed by [Theophylact](#c-b0cdce0ee59cec67), reads it as "a permission only," not agency. [Theodoret](#c-a7bd807a69f1ae76) takes "gave" as "gave up": God could not punish an unbelief he had caused, and "themselves have closed their eyes." [John Damascene](#c-50807f3f52090370) gives the same reading, "because goodness knows no compulsion." [Augustine](#c-07bbbef4512aecbe) says their will deserved it and God blinds "by letting alone and withdrawing His aid"; [Aquinas](#c-752340fcf675acf5) likewise speaks of "withdrawing grace." [Origen](#c-86dae3cf7314b86e) suggests it may be the "wage of unbelief," [Augustine](#c-c0e4d5ce6f82991a) a recompense and judgment, and [Pelagius](#c-2af3aa58a259c529) says God gives the stupor "which they desired," warning Christians who doubt the resurrection. [Origen](#c-1f8f157750c2b939) also tentatively reads it as a kind of remedy: for those who use the soul's eyes against the truth, blindness lessens their sins, "for it is much better not to know than to know evilly."
+
+**The spirit of slumber.** [Chrysostom](#c-727ebaeab3383a27) and [Theodoret](#c-a7bd807a69f1ae76) take slumber as a soul fixed in evil past change; for [Gennadius](#c-4c67a028b708d9a3) it kept them from "the hard choice of repentance and conversion." [Aquinas](#c-752340fcf675acf5), reading "compunction," makes it the evil compunction of envy. [Apollinaris](#c-4f78836447eb7011) says the prophets become "a sealed book" to them.
+
+**Eyes, ears, and "unto this day."** For [Chrysostom](#c-727ebaeab3383a27) they had eyes for Christ's miracles and ears for his teaching and did not use them. [Ambrosiaster](#c-7390adc6c92d5fa3) distinguishes those blinded forever for hating truth they understood from those blinded for a time by zeal for the fathers' tradition, who may return through envy of the Gentiles. "Unto this day" means "unto the consummation of the age" for [Origen](#c-4fce939fef28fec4); [Aquinas](#c-752340fcf675acf5) adds that they will see and hear at the end of the world.
+'''
