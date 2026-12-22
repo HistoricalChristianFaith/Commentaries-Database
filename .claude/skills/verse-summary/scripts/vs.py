@@ -1548,7 +1548,7 @@ def year_str(y):
 
 
 def word_band(n):
-    return (40, 220) if n <= 4 else (120, 400) if n <= 30 else (150, 500) if n <= 40 else (200, 800)
+    return (40, 240) if n <= 4 else (120, 440) if n <= 30 else (150, 550) if n <= 40 else (200, 880)
 
 
 def build_plan(book, chapter, snap):
@@ -2145,6 +2145,10 @@ def cmd_publish(a):
             if p.is_file():
                 p.unlink()
                 deleted.append(str(p.relative_to(ROOT)))
+            done_units.add(u)
+            continue
+        if info['state'] == 'revise' and p.is_file() and existing_summary(p)['text'].strip() == body:
+            print(f'{u}: re-checked, text unchanged: file kept as it is')  # its date and model are the text's
             done_units.add(u)
             continue
         inputs = list({b['hash']: b for b in snap['blocks'] if b['hash'] in info['inputs']}.values())

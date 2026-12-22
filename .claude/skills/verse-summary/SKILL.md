@@ -233,7 +233,7 @@ Write and verify with the summary workflow:
 `Workflow({scriptPath: "<repo>/.claude/skills/verse-summary/scripts/summary_workflow.js", args:
 [{dir: "<Book>_<ch>", book: "<Book>", chapter: <ch>, batches: [["5_2", "5_3", ...], ...]}]})`,
 batches of about 4 units (a unit with 30+ inputs alone or in a pair). Per batch: a writer, a
-different verifier, then up to two rounds of fixer + fresh verifier. It returns each unit's
+different verifier, then up to two rounds of fixer + fresh verifier for the units not yet ok. It returns each unit's
 final verdict; `vs.py mark-verified` the clean ones (never the others) and fix the rest yourself
 or leave them unpublished.
 - **Write:** writer agents with `prompts/write.md` (`VERSES`, `PACKETS` =
@@ -268,6 +268,9 @@ or leave them unpublished.
   `vs.py plan "<Book>" <ch> --revise <unit> ...` seeds the unit's draft with the published text
   and marks it `revise`. A fixer edits only the faulty sentences (`vs.py check` until OK), a
   different verifier checks the whole draft, then `mark-verified` and `publish` as usual.
+- **Re-checking published summaries** (no known fault): `plan --revise` them, then the workflow with
+  `verifyOnly: true, run: "<new tag>"` on each args entry: no writer, and only the units a verifier faults are
+  edited. `publish` leaves the file alone when the text came through unchanged.
 
 ### 6. Report
 Tell the user:

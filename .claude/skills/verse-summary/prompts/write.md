@@ -56,8 +56,8 @@ long.
 - Markdown. A lead paragraph; then, if there is enough material, short paragraphs that begin
   with a bold label drawn from what the inputs actually discuss (a phrase of the verse, a live
   question): not a fixed grid. Under 5 inputs: prose only.
-- Length: the packet gives the band (40-220 words for up to 4 inputs; 120-400 for 5-30; 150-500
-  for 31-40; 200-800 above). Shorter is better when the material is thin. Above 40 inputs,
+- Length: the packet gives the band (40-240 words for up to 4 inputs; 120-440 for 5-30; 150-550
+  for 31-40; 200-880 above). Shorter is better when the material is thin. Above 40 inputs,
   organise by the phrases of the verse ("In the beginning" / "was the Word" / ...), with bold
   labels, and give each major reading its due rather than listing everyone.
 - Link every father's view to its block: `[Chrysostom](#c-<hash>)`. The link text is the
