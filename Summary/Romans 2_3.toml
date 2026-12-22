@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "a934341f6b9ba179"
+covering_hash = "2c06cc6912cdd74e"
+input_count = 9
+text = '''
+Paul's question, whether one who condemns others for what he does himself will escape God's judgment, receives a firm no, argued from the judge's own verdict, from God's justice, and from the life to come. [Cyprian](#c-62adeacf5bc3f3f4) quotes the verse with 2:1 in his Testimonies.
+
+**Self-condemned, then condemned by God**: [Chrysostom](#c-0349e36e77992374) reasons that the man has not been acquitted even by himself: "But hast thou condemned thyself, and is God to approve of thee and praise thee?" He places the verse where Paul, having shown the Gentiles' sin, shows they are also punished, and calls the Jew, who had the Law as well, still more inexcusable. [Theophylact](#c-8a87b48a4bfa8fa3) follows him: "How will you escape the judgment of God, when you have not escaped your own judgment?" In another homily [Chrysostom](#c-d6df02e26abdf1c4) adds that one who punishes adultery cannot plead ignorance, and that "from the very sentence ... which thou pronouncest upon another, from this sentence God will then judge thee."
+
+**No escape later**: [Ambrosiaster](#c-345a67405e8d0243) addresses one given authority to judge sins he commits, whom no one now judges: escaping in this world, "you will not escape it in the future," for God, as a good craftsman, cares for his works and will reward or condemn. [Ambrose](#c-da64bbbd0cf3ece0) warns such people not to flatter themselves for seeming unpunished, since their conscience passes a heavier sentence within. [Theodoret](#c-3bdb1015573d7d60) answers their imagined escape from the divine tribunal: "Not so." [Aquinas](#c-71550c4b13ba4364) calls the supposition false, citing Psalm 139:7.
+
+**Church judges**: [Origen](#c-d3e7440aa4cb256a) applies it not to princes but to bishops, presbyters and deacons who judge those within. Each should first judge his own conscience, which would cut off ambition for office; judgment begins at the house of God. Nor should anyone wish to escape it: "not to come to the judgment of God is to come neither to correction, nor to health, nor to remedy."
+'''

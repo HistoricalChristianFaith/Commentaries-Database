@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "0bf5890f923cb049"
+covering_hash = "0bf5890f923cb049"
+input_count = 9
+text = '''
+Two questions run through these inputs, from [Origen](#c-6f72160f8cd9a5cf) to [Aquinas](#c-62ee46b7dfa02261): what "at this time" marks, and how God can be both "just" and "the justifier" of the believer.
+
+**"At this time."** In one passage [Origen](#c-e5b7d357f0c0d14c) says God waited for the last time so as to reconcile "so great a number of the human race"; in another [Origen](#c-6f72160f8cd9a5cf) contrasts the ages: "in the time of the present age the justice of God lies in forbearance, but in the age to come it lies in retribution", since one already punished could not justly be judged again. [Ambrosiaster](#c-b6ec63a84e3853a5) takes it as our time, when God gave what he had promised; [Theophylact](#c-a72105a005918f66), as the time "when sin had reached its utmost limit"; [Aquinas](#c-62ee46b7dfa02261), as the time of grace, when God grants "full remission of sins".
+
+**"Just, and the justifier."** [Chrysostom](#c-933c203a30066e88), followed by Theophylact, explains "declaring" his righteousness by analogy with riches: God is not only righteous himself but makes "them that are filled with the putrefying sores of sin suddenly righteous". Both conclude that no one should be ashamed of what God himself glories in (Theophylact presses this on the Jew). [Origen](#c-e5b7d357f0c0d14c) reasons that "being just he could not justify the unjust", so God gave a propitiator. [Ambrosiaster](#c-b6ec63a84e3853a5) says God is just because he kept his promise to justify believers; [Aquinas](#c-62ee46b7dfa02261) adds that it belongs to God's justice to destroy sins by leading men back to justice. [Theodoret](#c-22ae099389642eee) draws the lesson that God orders his dispensations "with justice equally as with mercy".
+
+**"Him which believeth."** [Origen](#c-6f72160f8cd9a5cf) ties this to Abraham, believing and "justified through the faith of Jesus Christ together with faithful Abraham"; Ambrosiaster cites Habakkuk's "the righteous man lives by faith". [Pelagius](#c-d72dd0782f3fcdb0) calls the believer "the only one who has been found righteous", justified "not by works but by faith", and Chrysostom calls this way easy and open to all. [Clement of Alexandria](#c-77155a8101414310) uses the verse differently, as Paul's witness that God is just, in his argument that the Lord is Son of the just Creator.
+'''

@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "478daa0e31ca500d"
+covering_hash = "478daa0e31ca500d"
+input_count = 10
+text = '''
+The commentaries ask what justifying "the ungodly" means ([Augustine](#c-ed76d6ca8e69ba4a)), what faith is counted ([Origen](#c-097b162363399f9f)), and why it is counted rather than paid ([Chrysostom](#c-92503edd003a3141)).
+
+**"Faith alone"**: [Ambrosiaster](#c-441c31a278fa2b29) takes the ungodly to be the Gentile who believes in Christ and has his faith reckoned "without works of the law", as Abraham did; so the law is not needed, "since the ungodly is justified before God by faith alone." [Pelagius](#c-98d7e4d8cad17427), whom a council condemned, also says God justifies the converted ungodly "by faith alone", but stresses that Paul means "one who has just come to believe", not one who remains in sin. [Aquinas](#c-b3cbab1d770f6cb1) first reads "him that worketh not" as one with no time for outward works, "as in the case of one who dies immediately after baptism", whose faith alone is reputed to justice.
+
+**What kind of faith**: [Origen](#c-097b162363399f9f) limits the reckoning to the one "who believes entirely and perfectly", a faith that makes the ungodly no longer ungodly, like the thief who confessed rather than the one who blasphemed. In another passage [Origen](#c-9451b0e377d2230e) calls faith in the justifier "the beginning of justification", a watered root: "The root of righteousness does not spring from works; rather, the fruit of works grows from the root of righteousness."
+
+**Making the ungodly righteous**: For [Augustine](#c-ed76d6ca8e69ba4a), "justifies the ungodly" means "he makes the godly out of the ungodly", so that he remains righteous, "not that he should think it permitted him to sin." In his Tractates on John [Augustine](#c-753ccf6e68bccc41) calls believing itself "the work of Christ", which "He worketh in us, not certainly without us"; and in On the Merits and Forgiveness of Sins [Augustine](#c-0274e6b3d2a11ec7) uses the verse to show that "no one is righteous and a justifier but Christ alone."
+
+**Reward or righteousness**: [Chrysostom](#c-92503edd003a3141) marvels at trusting that God can suddenly make the impious just, and says the believer is not lowered by receiving grace: "to the former a reward is given, to the latter righteousness." [Theophylact](#c-283d706398531613), following him, adds that God accepts faith "not in order to give him wages, but in order to justify him", so the believer still brings something: faith. Aquinas's "literal" reading: faith is reputed "not that he merits justice through faith, but because the believing itself is the first act of the justice God works in him"; and "reputed", said when what is lacking is reckoned gratis "as if he had accomplished the whole", fits only justice from faith.
+'''

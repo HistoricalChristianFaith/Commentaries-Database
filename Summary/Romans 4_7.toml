@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "81721d4d8fae0422"
+covering_hash = "81721d4d8fae0422"
+input_count = 9
+text = '''
+The commentaries ask why Paul cites a psalm about forgiveness here ([Chrysostom](#c-531512447d37ca1b)), and whether "forgiven" and "covered" name different things ([Ambrosiaster](#c-1ed0b8b30d1070a2), [Origen](#c-f98e0bc58f475ded), [Aquinas](#c-e2f71c133cfb7a8c)).
+
+**Why this psalm**: [Chrysostom](#c-531512447d37ca1b) admits the testimony seems "beside his purpose", since it does not mention faith reckoned as righteousness, but holds Paul chose it deliberately: "For if he be blessed that by grace received forgiveness, much more is he that is made just, and that exhibits faith." [Theophylact](#c-26fd5fb2793c4069) follows him, calling blessedness "higher than righteousness itself". For [Theodoret](#c-f7bdbab9567dfb42) the point is contrast: the law punished sinners, while the prophet blesses the forgiven, speaking of "the blessedness of our own condition". [Aquinas](#c-e2f71c133cfb7a8c) draws the conclusion that those forgiven "did not previously have good works".
+
+**One thing or several**: [Ambrosiaster](#c-1ed0b8b30d1070a2) insists "To forgive, to cover, and not to charge are one and the same in principle and meaning", granted without labor or penance, "except only that they believe", though he reports others who find three degrees of sin here (not acknowledging the Creator, grave sins, lesser sins), all blotted out in baptism. [Origen](#c-f98e0bc58f475ded), prompted by the psalm's title "Of the understanding of David", tentatively suggests ("consider whether perhaps") that the phrases mark stages in one soul: iniquities are remitted when it abandons evils, and its sins are covered when fresh good deeds outnumber the old evils. He distinguishes iniquity, against the law, from sin, against what nature teaches and conscience reproves. Aquinas assigns "whose iniquities are forgiven" to original sin, the loss of original justice, whose guilt passes with grace while concupiscence remains, mitigated; "covered" to actual mortal sins, which God does not look upon to punish. In another distinction [Aquinas](#c-ead9beecf209a7fc) has forgiveness remit the offense against God, while the deed, which cannot be undone, "is covered over by the hand of God's mercy and is held as if not committed." [Pelagius](#c-cd9870af01b821d0), whom a council condemned, puts it simply: "What is forgiven is not retained in the mind, and what is covered does not come to light".
+
+**An application**: [Tertullian](#c-19c6334c4f58eedf) applies David's blessing to martyrs, who lay down their lives in the baptism of blood.
+'''

@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "07fbddadefb2b244"
+covering_hash = "c6edfe9640ea4207"
+input_count = 14
+text = '''
+The verse is read as a promise and as the ground of the commands before it, and readings differ over what being "under the law" means. [Aquinas](#c-9497f30d403316d1) makes it Paul's answer to anyone who pleads sin's dominion as an excuse: "you do not find sin dominating and holding you," for Christ has set us free.
+
+**Grace as help**: [Chrysostom](#c-15880ac85dcd5c13) asks why Paul commands if sin no longer rules, and answers that before Christ the body ran "as some horse that answereth not the rein," with no Spirit to help and only the law's words, whereas grace "remitted our former sins, and secures us against future ones"; "the Law convinceth of transgression, but grace undoes transgression." [Theophylact](#c-5578048b9ca65ae7) follows him, including the point that greater help means harder labors are asked. For [Theodoret](#c-40efebb730de8b3c), "nature no longer fights singly, but has for her assistant the grace of the Spirit"; [Augustine](#c-c2156642b63564ef) says the law makes guilty "by imposing commandments, not by aiding," and [Augustine](#c-a225b11a346a93b0) warns: "do not trust in yourself." [Pelagius](#c-d68bf916dcbfd6fc), whom a council condemned, instead compares the believers to students now taught "from a professor," Paul offering "teaching and example."
+
+**"Not under the law"**: [Origen](#c-a3947b876ed00f64) notes that Paul said of Christ that death would not rule him, of us that sin would not, "For in him there was room for death, none for sin"; the law meant is the law of the members, or, if Moses' law, the letter that kills. [Ambrosiaster](#c-e2f37f940c0252b1) holds that when we sin "we come under the Law" until forgiven. [Augustine](#c-b2896dbb00cb126c) assigns the verse to the stage under grace, where desires still solicit but are not obeyed; one ruled by sin, even wishing to resist, "is still under the law." [Aquinas](#c-9497f30d403316d1) distinguishes voluntary observance from being "compelled by fear" without grace, a grace given through Christ's sacraments. [John Cassian](#c-18c970a8469cc799) has Abbot Theonas teach that "to be under grace is to do those things which grace commands," the perfection of continence, renunciation and love of enemies; grace "tears up the very roots of an evil will," and a baptized monk who refuses this is still under the law.
+
+**Not a licence**: [Clement](#c-846ebac0898df9e6) reports that the licentious quote the verse, and answers with Paul's next words, "Shall we sin ... God forbid." Elsewhere [Clement](#c-fb664d1046ddb790) grounds it in sin being "voluntary," and [Theodore of Mopsuestia](#c-7c5ba263dccfcd87) says they should "live as though they were incapable of sinning at all."
+'''

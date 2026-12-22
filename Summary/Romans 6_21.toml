@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "7be14bb0822c656d"
+covering_hash = "38ec9554abbdec7f"
+input_count = 11
+text = '''
+[Aquinas](#c-99c9f6e4706ec381) divides the verse into sin's lack of fruit, its effect (shame) and its end (death), and the other commentaries take up one or more of these, differing most over which death is meant.
+
+**"What fruit had ye"**: [Origen](#c-f80b86e1468b0398), recalling the Savior's good and evil trees, calls the will the tree and works its fruit. For [Aquinas](#c-99c9f6e4706ec381) sin is unfruitful "because they do not help man to obtain happiness"; [Ambrose](#c-80cc085e1f1f9519) finds in it "no fruit... but only a loss of honour," and [Theophylact](#c-d47c4d1d09daae88) nothing but dishonor and death. [Pelagius](#c-e684c2a62f935c66), whom a council condemned, sees no blessing in what one is ashamed of when repenting, or reads the question as asking what those shameful deeds earned. [Ambrosiaster](#c-ac2bd02da3a41961) points to the foul pagan rites of Phrygia.
+
+**"Whereof ye are now ashamed"**: [Chrysostom](#c-a83e3b390ef98dda) says "even the recollection of it now makes you ashamed," so the converts gain twice, freed from the shame and knowing their former state, and only then moves to the more fearful thing, death. [Theodoret](#c-3246bdf4db52ce62) says their silence confesses sin's harm, since even the barefaced feel shame when the pleasure is over. [Theophylact](#c-d47c4d1d09daae88) adds that the shame "still remains not without benefit." [Lewis](#c-f2d4f91da98c4d53), in the 20th century, holds that "the perception of ourselves which we have in moments of shame must be the only true one."
+
+**"The end of those things is death"**: [Origen](#c-f80b86e1468b0398) rules out common death, since no one repents after it, and leaves open the death of the soul that sins or the death by which we die with Christ to sin. [Theodoret](#c-3246bdf4db52ce62) means eternal, not temporal, death; [Theophylact](#c-d47c4d1d09daae88) death "both bodily very often, and spiritual always"; [Aquinas](#c-99c9f6e4706ec381) both, not intended by the sinner but brought by sin's nature. [Ambrosiaster](#c-ac2bd02da3a41961) takes "end" as the close of life and finds a double death, "from death to death." [Clement](#c-34b69b7770503692) ventures that death is "the fellowship of the soul in a state of sin with the body," so bodily death is no evil, and [Jerome](#c-75f9bf380e38adfc) applies the verse to marriage: "I suppose too that the end of marriage is death."
+'''

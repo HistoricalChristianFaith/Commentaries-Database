@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "67a1dae67f698124"
+covering_hash = "67a1dae67f698124"
+input_count = 12
+text = '''
+Paul here cites Genesis 15:6, and [Aquinas](#c-bbd312076cad8547) sees him proving from Scripture that Abraham did have glory before God. The commentaries ask what Abraham believed, why that faith counted as righteousness, and how it relates to law and works.
+
+**What Abraham believed.** [Irenaeus](#c-db6dd5a66fb65148) says Abraham believed first that God is "the maker of heaven and earth, the only God," and then that his seed would be as the stars. So he left his kindred to follow the Word. [Origen](#c-ff9807a4f479a86d) asks whether Abraham's faith was reckoned for the Genesis 15 promise alone. Earlier acts, like leaving his land, were faith "in part"; here "a perfect faith is declared." For [Cyril](#c-6cda808048bb6559), Abraham was an old man when he was promised a son, and he believed that "all things are possible with God." [Hilary](#c-b1dbefbdceed6890) praises a faith that trusts God's omnipotence beyond the limits of human weakness: "Nothing is more righteous than Faith." [Chrysostom](#c-6add65b09f98c188), in a baptismal instruction, says Abraham "outran the weakness of his human nature." [Theophylact](#c-c407a8c5d11702d5) says the believer glorified God "by believing that He can do what seems impossible to us."
+
+**Counted for righteousness.** [Origen](#c-ff9807a4f479a86d) holds that faith is not counted as righteousness for every believer: the Israelites "believed the Lord and his servant Moses," yet Scripture does not say this of them. For [Aquinas](#c-bbd312076cad8547), Abraham's justice lay "in the inward faith of the heart, which God alone sees." He distinguishes believing in God, believing God, and believing unto God. "To believe God", believing something because God said it, is the act that gives faith its nature. [Pelagius](#c-2b72792ee7ae3005), whom a council condemned, says Abraham's earlier sins were forgiven and righteousness credited "by faith alone"; afterwards, burning with love for God, he piled up good works. [Cyril](#c-6cda808048bb6559) also names "the forgiveness of his previous sins" as the reward.
+
+**Not by the law.** [Ambrosiaster](#c-c5f1f96959f57a42) says Abraham has glory before God not because he was circumcised or kept from iniquity, "but because he believed God." [Theodoret](#c-b4b48010dc8f057f) says Abraham won God's approval not by living according to the law but "by believing on Him that called him."
+
+**Faith proved.** [Tertullian](#c-4fdc18c1bff12999) applies the verse to patience: "it was patience which proved his faith" when Abraham was told to sacrifice his son. [Cyril](#c-6cda808048bb6559) calls that willingness proof of a faith already strong. [Clement](#c-002ad6afe913c74e) cites the verse to warn that good works done now are of no use after this life to those who lack faith.
+'''

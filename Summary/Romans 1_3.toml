@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "e1f6b5db94045c6d"
+covering_hash = "a743203581da2e08"
+input_count = 28
+text = '''
+For [Tertullian](#c-bb1f2924a919c46d) the apostle here teaches Christ's "two substances." Others find a divine sonship implied in "according to the flesh," and press "of the seed of David" against those who denied him real flesh.
+
+**"According to the flesh."** For [Chrysostom](#c-82ef645c410677ee) the phrase hints "that there is also a Generation of the Same after the Spirit"; Paul starts from the lower birth, as the Gospels did, to lead hearers up to God. [Theophylact](#c-ee35e16f58d4c427) follows, finding "two births" here. [Theodoret](#c-289e2f17acd0cc56) observes that Matthew's genealogy never adds "according to the flesh" of mere men, so the phrase itself declares the Godhead, as he argues again in his [Eranistes](#c-dca89aeaff8684e8). [Augustine](#c-f2af3e25cddbc89e) sees it solving the Lord's question how David's son is David's Lord; [Origen](#c-c6d4b6b00612bf2d) and [Ambrose](#c-39562a4a1594f3e6) refer the Davidic birth to his body or manhood, not his divinity. [Pelagius](#c-d37765da4ba370f2) turns it against Photinus and Arius, and [Aquinas](#c-69b42d08db5154bd) finds a whole list of errors excluded by the verse's words.
+
+**"Of the seed of David."** [Ignatius](#c-9704d0018256caf2) praises faith that the Lord was "truly of the seed of David according to the flesh," born of a virgin and truly crucified. [Irenaeus](#c-2f1a6dbbcb975fc2) argues that unless he took flesh from a human being "He neither was made man nor the Son of man"; [Tertullian](#c-3e4444388e270556) traces David's flesh down to the virgin, and [Augustine](#c-7610b5c6641cf6f4) holds the Manichaean heresy opposed to the gospel. How, if not born of Joseph? [Origen](#c-bfa8f60b4c0dcb61) reports the answer that Mary was of David's tribe, leaves it to the reader, and prefers a spiritual reading; [Augustine](#c-24425bec25104a80) infers that Mary was of David's blood. [Ambrosiaster](#c-580d1305a50ee0b9) says he took "royal origin from a king"; [Aquinas](#c-69b42d08db5154bd) that David the sinner was chosen to give sinners hope.
+
+**"Was made."** [Ambrosiaster](#c-b3e68d8734cc2d33) and [Aquinas](#c-69b42d08db5154bd) explain "made" rather than "begotten" by a conception without male seed. [Augustine](#c-78dabc69035b96a6) says he who was always Son of God became "that which He had not been before," and [Origen](#c-bfa8f60b4c0dcb61) that "there was not a time when he was not."
+
+**Which Son?** [Theodore](#c-473ed0a2e8819a34) holds that "it is not God who became flesh nor was it God who was made of the seed of David" but the assumed man, called Son by union. [Augustine](#c-e93aac03d79df2e9) instead makes one person Son of man and Son of God, "so that a Trinity and not a Quaternity might be believed in"; [Theophylact](#c-ee35e16f58d4c427) and [Aquinas](#c-69b42d08db5154bd) read the verse against Nestorius.
+'''

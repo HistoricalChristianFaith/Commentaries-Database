@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "04486924eb531c03"
+covering_hash = "04486924eb531c03"
+input_count = 7
+text = '''
+[Chrysostom](#c-15b6852905288ba1) and [Theophylact](#c-5bee164ff61af2a1) take the verse as Paul's answer to an unspoken objection. Chrysostom imagines the hearer asking, after so much praise of Abraham, "What is this to us, for it is he that was justified?" and Theophylact puts the same objection: "what is that to us?" Chrysostom answers that Paul sets even a Gentile newly come near beside the patriarch, not inferior to him but greater: "For so noble is our birth, that his faith is but the type of ours." Nor does Paul argue that it is "probable" the same holds for us, which would make it "matter of syllogism"; he declares it from Scripture.
+
+**Written for whom** [Origen](#c-1dc2ebd43153f4d3) reads "not for his sake alone" as "concerning him": Moses did not write Genesis 15:6 "in order that Abraham might read it, who had of course long since died," but so that later readers might profit in faith. [Theodoret](#c-f98f2c2f1cbf35ba) says these things were "not for nothing" recorded, but so that we "might exhibit the like faith ourselves." [Aquinas](#c-1710140d3c78844a), citing Romans 15:4, says it was written for Abraham "that he might be an example to us." For [Ambrosiaster](#c-9a46dd12c6ee37cf) Abraham is "a pattern given to Jews and Gentiles": what is believed now differs, but faith "has one and the same gift."
+
+**More than one saying** In a second passage [Origen](#c-4ac57d2d71305ca3) asks whether only "Abraham believed God" was written for us, and argues that everything said about Abraham, and about Isaac, Jacob and the other patriarchs, was written for us too. He takes his warrant from the Lord's words to those who claimed Abraham as father: those who do Abraham's works are his sons, and what was written of him was written for them. A wise reader should therefore see how each of Abraham's works, such as the command "Go out from your land," is to be fulfilled in himself.
+'''
