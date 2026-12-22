@@ -2,14 +2,14 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 input_hash = "bdf1299190691449"
 covering_hash = "bbbdaf34360e5f9a"
 input_count = 6
 text = '''
 Paul's closing blessing draws short comments on who "the God of peace" is and why Paul names peace at this point. [Origen](#c-cb3780ab57b41c68) calls it "an immense blessing" and explains it as the peace of God, which surpasses all understanding, guarding the Romans' hearts in Christ Jesus, "who is our peace." [Ambrosiaster](#c-36b15ebdc37fbb2a) says outright that "The God of peace is Christ," who gives his peace and promised to be with his own all days; Paul wants the Romans to be such that Christ, who cut off the conflict born of human error and showed the truth, stays with them, "so that they may remain peaceful in that very truth."
 
-Pelagius, Theodoret and Aquinas read the wish against the Romans' divisions. [Pelagius](#c-9aa98b530b30e422), whom a council condemned, says the God of peace "dwells only in those who are peaceable," and that Paul fittingly ends with peace because "the two parties are here called back to peaceful agreement with each other." [Theodoret](#c-7c8f90d79fd181ab) gives two reasons for the title: Paul needed peace himself, facing open opponents and brethren who suspected him, and he implores it for the Romans "on account of the differences they had between themselves, respecting legal observances." [Aquinas](#c-8e1264c288e2b241) glosses God as "the giver of peace," who will be with them "by the fact that you are at peace with one another," citing 2 Corinthians 13:11, and takes "amen" as "let it be so."
+Pelagius and Theodoret read the wish against the Romans' divisions. [Pelagius](#c-9aa98b530b30e422), whom a council condemned, says the God of peace "dwells only in those who are peaceable," and that Paul fittingly ends with peace because "the two parties are here called back to peaceful agreement with each other." [Theodoret](#c-7c8f90d79fd181ab) gives two reasons for the title: Paul needed peace himself, facing both open opponents and people who regarded him with suspicion, and he implores it for the Romans "on account of the differences they had between themselves, respecting legal observances." [Aquinas](#c-8e1264c288e2b241) also ties the blessing to mutual peace: he glosses God as "the giver of peace," who will be with them "by the fact that you are at peace with one another," citing 2 Corinthians 13:11, and takes "amen" as "let it be so."
 
 [Theophylact](#c-cd8fb6a6208559ae) remarks only on the form: "To join prayer to exhortation is the apostle's constant custom."
 '''
