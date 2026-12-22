@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "96cfefad526586b1"
+covering_hash = "96cfefad526586b1"
+input_count = 8
+text = '''
+The commentators read this verse as Paul's promise that Israel's present unbelief is not final ([Origen](#c-95952db0569ebbe9), [Chrysostom](#c-897456fffce03c97)). They differ over how the Gentiles' mercy becomes Israel's.
+
+**Not left in unbelief.** [Origen](#c-95952db0569ebbe9) says Israel was left so that God's mercy might turn to the Gentiles, but "will not be left forever in their unbelief." After the fullness of the Gentiles, they too will obtain mercy. [Chrysostom](#c-897456fffce03c97) notes that Paul ends with mercy shown again, not with rejection: "they will not perish forever." [Ambrosiaster](#c-f5eb9182fd8d7504) argues from the lesser to the greater: if the rebellious Gentiles found mercy, "Why, then, should these not receive mercy when converted," who lived under God's law and received the promise?
+
+**"Through your mercy."** [Pelagius](#c-0e63942982cc9de4) identifies this mercy: "Christ is the mercy of the Gentiles." The Jews, now unbelievers, will also be justified by mercy and not by works. [Cyril](#c-f3e1104dc7e76e5d) sees both peoples guilty alike and cleansed by the same grace. [Theophylact](#c-f7d8af63b6910fc9) has the Gentiles' mercy become the Jews' own, because "they will emulate you and believe." [Chrysostom](#c-897456fffce03c97) also says the Gentiles are saved "so as to draw them over through jealousy while ye abide." [Aquinas](#c-4f17667e7124e35d) offers three readings: "your mercy" is Christ's grace, by which the Gentiles obtained mercy; or the Jews did not believe so that they might enter that mercy; or their unbelief occasioned mercy to the Gentiles, "that they also at some time may obtain mercy."
+
+**The force of "that".** [Theodoret](#c-3179f4cde727018a) says it is "nothing inconsistent" that those who now gainsay should be accepted whenever they will believe. He takes "that" as Paul's familiar idiom of result, not purpose: "they did not therefore disbelieve, in order that they might find mercy, but they disbelieved because of the hardness of their hearts." They will find mercy by a change of mind.
+'''

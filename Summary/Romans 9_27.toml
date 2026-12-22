@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "dc780ef662b4a066"
+covering_hash = "dc780ef662b4a066"
+input_count = 15
+text = '''
+Isaiah's cry is read as proof from the prophets that God never meant to save all Israel. [Chrysostom](#c-59f5995dff18a6ce) takes "crieth" as "speaks out boldly": the prophet "does not say that all are to be saved, but that those that are worthy shall", and "sand of the sea" recalls "the ancient promise whereof they had made themselves unworthy", so the promise has not failed. [Theophylact](#c-d797fdcf42d8df7e) follows him closely, glossing the remnant as "the chosen". For [Theodoret](#c-288da3edc238bed2), the verse answers the Jews' charge that few of them had accepted the gospel: it was foretold that "not all, but such (only) as were furnished with faith, should obtain salvation."
+
+**Who the remnant are**: [Ambrosiaster](#c-704efe6449497344) calls them the true Israelites, "the remnant who persist by believing in the faith of the promise made to the fathers"; those who reject Christ are the ones who break the Law. [Eusebius](#c-9f7505bfe3ae7adb) says salvation was promised not to the whole nation "but only to a small and quite scanty number who should believe". [Jerome](#c-bd66c3dfdb8b8e84) speaks of "a few, very few", and in his commentary on Isaiah [Jerome](#c-3b2bef2640637e97) lets Paul's authority end "every other interpretation", citing Josephus on the crowds in Jerusalem when the Lord suffered: "scarcely a few of the Jews were saved, among the Apostles and apostolic men." [Pelagius](#c-8b01230ee6c70c87), whom a council condemned, says the same in one line. [Aquinas](#c-2b7ec266e73e7c8b) has "not all, not the majority, but a certain few who will be left after the pruning". [Augustine](#c-3530c0b05779458d) finds this remnant in Zephaniah's "meek and humble people", and in another work [Augustine](#c-2cf61a3bd6fde2d2) pairs Isaiah's word for Israel with Hosea's for the Gentiles, as Christ the cornerstone joins both peoples. [Ambrose](#c-a447db2e2fbc5991) says they are saved "through the election of grace".
+
+**Sand and stars**: [Origen](#c-e121c06d2f71dc98) says Paul cites Isaiah to confirm that vessels of wrath become so by their own hardness. Abraham's promise held both: "Those who are not saved are as the sand of the sea; but the remnant which shall be saved are as the stars of heaven."
+
+**Hidden election, a future conversion**: [Augustine](#c-bda708508b61c76a), writing to Simplician, says that if the remnant means election of those yet to be justified, it "is truly hidden and cannot be known by us", and confesses his weakness. [Bonaventure](#c-375c108332186f3f) takes the verse, with Romans 11:25, as making it certain that "the Jews will be converted"; the prophesied peace, not yet come, belongs to the last calling, not the first advent.
+'''

@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "ce52792468bd3e90"
+covering_hash = "ce52792468bd3e90"
+input_count = 14
+text = '''
+Having mourned Israel's unbelief, Paul denies that God's word has failed. The commentaries read the verse as a defence of God's faithfulness that rests, as [Jerome](#c-eb256535ee6ff8a5) puts it, on "two different concepts of Israel".
+
+**"The word of God."** [Origen](#c-c7eb273a4b57ac87) takes it as "the promise which was made to them"; [Chrysostom](#c-165c33d947ef5af6), "the promise made to Abraham", tying the verse to Paul's wish to be accursed so that no one could say "the promise of God has fallen to the ground". [Pelagius](#c-f8152a0b0e93dc4c) has Paul meeting the retort "Did God then lie to Abraham?", and [Diodorus](#c-c82ef4e270adde5d) the charge that God lied when the promises "had been transferred to the Gentiles". [Theodoret](#c-37234c9abcb51ba3) says the promises would stand even if the Jews refused salvation; [Theophylact](#c-289be971f1772882) that God fulfilled them, "even though the blasphemers say that He promised to some and gave to others". [Aquinas](#c-dc94f4497024ec06): the word "has found no place in those who had fallen" but "has a place in others".
+
+**"Not all Israel."** Jerome sees Paul answering the objection that he and many Jews believed: of the two Israels, one "is in the flesh and the other in the spirit and promise". What marks the true Israel varies. For [Origen](#c-c7eb273a4b57ac87) the name means seeing God, so whoever does not see Christ, who shows the Father, "cannot be called Israel"; [Theophylact](#c-2e3d58474efc8026) likewise speaks of "the virtue of Israel, through which he saw God", noting Paul uses the "more honorable name" rather than Jacob, and [Aquinas](#c-dc94f4497024ec06) of those "upright and see God by faith", like Nathanael. [Theodoret](#c-37234c9abcb51ba3) says God "seeks not the relationship of nature, but of virtue"; [Cyril](#c-21988c606634ba39), against Israel's boasting in its fathers, "the likeness of works"; [Diodorus](#c-c82ef4e270adde5d), godliness. [Ambrosiaster](#c-d8c7e225be43bf7c) points to the faith by which Isaac was born, now "universal" in Christ; [Theophylact](#c-9765e782c0367134) names the true seed as Gentile believers. [Origen](#c-197036268ecafc5f), in a homily, turns it around: an Israelite becomes a Gentile "because of unbelief", and a believing Gentile is reckoned Israel. [Augustine](#c-d4577336189098fe) uses the verse to limit the "all" of "They shall all know me" to the seed of the promise, "the called according to His purpose".
+'''

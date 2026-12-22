@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "51aa7c3b7e6fa065"
+covering_hash = "b3b52e85a42e5df6"
+input_count = 31
+text = '''
+Many of these commentaries read the verse as a promise of bodily resurrection, [Augustine](#c-d09c73966e904cb2) calling it "a very explicit witness to the resurrection of the body"; others draw from it teaching on the Trinity, on what "mortal bodies" are, and on what keeps the indwelling Spirit.
+
+**"The Spirit of him that raised up Jesus"**: [Diodorus](#c-4c30000a2092daa5) and [Hilary](#c-d23d95bdacd4f3ac) argue that because the Spirit of Christ is also the Spirit of the Father, Father and Son share one nature; Hilary concludes "Christ, therefore, is God, one Spirit with God." [Theodoret](#c-1e696e162cbaa333) adds that the Spirit is not created but "of one substance with the Father and the Son," and [Ambrose](#c-aa738f3ff0556d05) that "God Himself quickens through the Spirit," so the quickening is one work. Against Praxeas, [Tertullian](#c-fa718b0b40118e31) reasons that the one who raised Christ must be distinct from the Christ who died. [Irenaeus](#c-71d6ecff7355fdbd) hears in "Jesus" and "Christ" a warning that the Son of God "is one and the same." [Aquinas](#c-4c09491ba2940f26) answers that Christ was raised both by the Father's power and by his own, since the power is one.
+
+**"Your mortal bodies"**: [Irenaeus](#c-1ca3a19b9e7ab786) rules out the soul and the spirit, leaving "the flesh," which dies and decays; [Tertullian](#c-28e90d2b0cdb74b1) finds here "the resurrection of the flesh" and Christ's bodily substance, and [Tertullian](#c-ebf60ef84da05fd9) elsewhere insists that the flesh shares the restoration. [Jerome](#c-902116f987f265a6) calls it flesh "mortal according to nature, but eternal according to grace." [Ambrosiaster](#c-5c1b4ef420b569cd) takes "bodies" for "the whole human being." [Hippolytus](#c-82ab0cd4529bdd4b) reports the Italian Valentinians reading it of "mortal and natural bodies." [Augustine](#c-e7effcf4be5a7b6d), like [Aquinas](#c-188c9239551aa507), notes Paul says "mortal," not "dead": risen bodies will not even be capable of dying.
+
+**"Shall quicken"**: [Chrysostom](#c-a4a86f5300680adb), followed by [Theophylact](#c-6aab9c7183947809), observes that all will rise, "yet not all to life," so Paul writes "quicken," given "to the just only." Augustine elsewhere describes the natural body becoming spiritual ([Augustine](#c-49039621e21b6519), [Augustine](#c-1d11f1a2bae39106), [Augustine](#c-2ea40dba12172b64)), lust no longer remaining ([Augustine](#c-721f0cd6fd9eea15)), a fourth stage "not found in this life" ([Augustine](#c-5250fcf77f028d13)), and the Church awaiting what was "shown first in the body of our Lord Jesus Christ" ([Augustine](#c-ba608656e9000632)); against the Pelagians he calls the verse "so clear a light" ([Augustine](#c-0ff0ca5b77029984)). [Pelagius](#c-a1c0a387d5caa589): "God will not allow the temple of his Spirit to perish."
+
+**"By his Spirit that dwelleth in you"**: several tie the promise to how one lives now. [Polycarp](#c-f5fbed7058b66b32) says God will raise us "if we do His will"; [Clement](#c-14633d2cc0d92bfa) speaks of the body "dedicated to God"; [Origen](#c-059610e925f5e655) holds the Spirit is "won by merits, and preserved by innocence of life"; [Macarius](#c-e39be7dc63e439d8) urges receiving the Spirit's glory now, and [Macarius](#c-530972465c2788d0) elsewhere says bodies will share the light souls already wear. Chrysostom and Theophylact warn that one who drives the Spirit away rises only to perish.
+'''

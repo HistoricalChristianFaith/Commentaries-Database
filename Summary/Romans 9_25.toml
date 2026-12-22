@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "63ec31a84e431c38"
+covering_hash = "63ec31a84e431c38"
+input_count = 11
+text = '''
+Paul brings in Hosea to prove that God calls a people from the Gentiles. For [Irenaeus](#c-78b71afef4fa88a4) the prophet's naming of his children "Not a people" and "Not having obtained mercy" was a type: what Hosea did "typically," Christ did "truly... in the Church." The readings differ over whom Hosea himself meant, and so over how Paul uses him.
+
+**The Gentiles foretold**: [Chrysostom](#c-dab75986eff0f36c) says Paul cites the prophet so that no one can accuse him of "specious reasoning": "Who then are the not-people? Plainly, the Gentiles." [Theophylact](#c-1bb0538e06cab459) follows him, making the not-beloved "the Gentile Church." [Ambrosiaster](#c-35cf66298c57d954) calls it clearly "foretold concerning the Gentiles," adopted as sons after the Jews were rejected, and [Augustine](#c-2cf61a3bd6fde2d2) says Hosea's testimony "was spoken for the Gentiles" as Isaiah's was for Israel, so that Christ the cornerstone joins both peoples. [Irenaeus](#c-b7e6178bf053c9d1) uses the verse against a second God: the God of Abraham's promise is the one who called us "from the worship of stones." [Aquinas](#c-16ba434fcc44f032) finds three Jewish privileges given to the Gentiles through Christ (being God's people, his beloved, and receiving mercy) and notes that Paul quotes Hosea "according to the Septuagint."
+
+**Israel in the prophecy**: [Theodoret](#c-66395dc234de5fd6) insists "this God spake not of the Gentiles, but of the Jews themselves," named in Hosea's children Loammi and Loruhamah: Israel was a people, then not, then a people again, so its present casting off is nothing strange and it can be a people again if it will. [Origen](#c-887e072fa3c0acb2) grants that in Hosea itself the words seem to be spoken of Israel, but says "Paul takes his example from a similar case" to show that we Gentiles too are called. [Jerome](#c-bd66c3dfdb8b8e84) reads it of the Gentiles yet adds that it "does not apply exclusively to the Gentiles," and in his [commentary on Hosea](#c-2352e35540dee482) says Paul expounded it of the Gentiles and believing Jews, fulfilled in Christ's time.
+
+**A warning**: [Origen](#c-887e072fa3c0acb2) draws the moral that Israel too was once called and beloved but did not keep the grace it received; unless we "walk as sons of light," we may incur the saying, "if God did not spare the natural branches, neither will he spare you."
+'''

@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "9c02ddecfbd4dfdc"
+covering_hash = "67f71708ed996753"
+input_count = 20
+text = '''
+Two questions run through these readings: how the links of the chain depend on one another ([Origen](#c-4b0771f9440f4ca3), [Aquinas](#c-927921feebed0271)), and what being justified and glorified mean ([Chrysostom](#c-0aa3a842ef037e6e)).
+
+**The order of the chain** [Origen](#c-4b0771f9440f4ca3) sets out the sequence. God justifies only those he called and calls only those he foreordained, but foreknowledge comes first, and it does not cause what it foresees. [Diodorus](#c-4ee0cea47f4797cb) reads the chain backwards: "Whom did God glorify? Those whom he justified." [Augustine](#c-2d1105930342c830) presses how exclusive it is: "Not others, therefore, but those whom He predestinated, them He also called". [Aquinas](#c-927921feebed0271) treats the links as predestination carried out in time. The call is external, through a preacher, and internal, God moving the heart, and it is "efficacious in the predestined". Justification fails in some who do not persevere, never in the predestined. Paul writes "glorified" in the past tense because the future is certain or already fulfilled in others.
+
+**Are all the called justified?** [Origen](#c-9724bcce02569de1) raises the objection: Judas was called, not justified. Only those called "according to purpose" are justified, chiefly their own good purpose, salvation lying "in his own purpose and acts", though he allows it may be God's, who knows "there is in them a religious mind". [Augustine](#c-d5b2b2a2358139b7) also limits it to them, but rules out their own: "the purpose is to be understood as God's, not their own". [Augustine](#c-b7ce998ce1b918c6) adds elsewhere that no one can know he belongs to this calling until he leaves this world. [Ambrosiaster](#c-e1ccbfb1c4253c23) defines calling as help to "one who is thinking about faith". [Pelagius](#c-22e48be36661c936) writes that "A call gathers together those who are willing to come". [Cyril](#c-f50f87e416f316d4) says "He calls everyone to himself". [Theodoret](#c-cf9cf425ad1e347b), with his horse whose fall is merely foretold, and [Symeon](#c-494edf9417b23214), with his emperor watching the games, deny that foreknowledge causes anything. Symeon refuses to let the chain excuse sloth, since God turns no sinner away.
+
+**Justified and glorified** [Chrysostom](#c-0aa3a842ef037e6e), followed by [Theophylact](#c-ac8915d8fe7634dc), places justification in the laver of baptism and glory in adoption. [Theodoret](#c-cf9cf425ad1e347b) adds the grace of the Spirit. [Pelagius](#c-22e48be36661c936) has glory come "now or in the resurrection to come"; [Origen](#c-9724bcce02569de1) sees it partly in this life, partly hoped for. [Augustine](#c-0dd77e8b9e889fe2), reading Psalm 62, says "Justification therefore to salvation belongeth, glorifying to honour." [Ambrose](#c-dba9719c776482bc) draws assurance from the chain: God will not "desert those whom he has attended with such great benefits". [Augustine](#c-e2d4585367e2a798) says not one of the predestined "shall perish with the devil".
+'''

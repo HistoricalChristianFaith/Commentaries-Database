@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "01b9548228c5e835"
+covering_hash = "5977cbbe41d3cbc6"
+input_count = 29
+text = '''
+After teaching love of enemies, Paul turns to civil obedience. For [Chrysostom](#c-c4f2d0f261996816) this shows Christ's laws were not given "for the subversion of the commonwealth"; [Theodoret](#c-02e550a6f2324a7f) says Paul foresaw some despising rulers out of pride in their knowledge. [Pelagius](#c-94e1d15fd955fe19), [Augustine](#c-54a7e9334d789792) and [Aquinas](#c-37dd06c87572492c) aim the verse at believers who thought Christian freedom exempted them from rulers; [Apollinaris](#c-60f5660a47ade0c3) and [Jerome](#c-668b22766e9d559f) link it to Judas the Galilean's revolt against the census and tribute.
+
+**"Every soul."** Apostles, prophets, priests and monks included ([Chrysostom](#c-c4f2d0f261996816), [Theodoret](#c-332d52b47ddf60f1), [Theophylact](#c-7fe9a0885fae77c1)). [Origen](#c-0ee95169437aa316) stresses "soul," not "spirit": whoever still has money or business must be subject; Peter, having no gold, owed Caesar nothing. [Aquinas](#c-37dd06c87572492c) reads a synecdoche for every man, subject from a pure will.
+
+**"No power but of God."** [Chrysostom](#c-c4f2d0f261996816), followed by [Theophylact](#c-7fe9a0885fae77c1), says Paul means not each ruler but "the thing in itself," as God made marriage without joining every couple; "anarchy, be where it may, is an evil." [Theodoret](#c-332d52b47ddf60f1) credits God with the order of ruling, giving just rulers in kindness and letting evil ones govern to chastise transgressors. [Ambrosiaster](#c-5ecf4421ca9e9460) names God the author of civil law, a tutor toward higher justice, lest rulers be thought "mere human inventions." [Ambrose](#c-6c2ea5e668a149e0): "the ordering of powers is from God, the ambition for power from evil." [Aquinas](#c-37dd06c87572492c) separates power itself, always from God, from its acquisition and use, which may not be; [Origen](#c-0ee95169437aa316) compares power to sight, God-given but open to misuse. [Irenaeus](#c-4ad575d90291a6d8) answers the devil's boast: God, not he, appoints kingdoms, and Paul means human, not angelic, rulers. Rulers are to cities "what the tie-beams are in houses" ([Chrysostom](#c-54e37ce71c34ad3b)). [Ambrosiaster](#c-41030835b9556dcc) honours even an unworthy pagan ruler "for the sake of the order," as David honoured Saul.
+
+**Limits.** Obedience is bounded: "which entails no injury upon ourselves" ([Polycarp](#c-04fc1a1793c38356)); "within the limits of discipline" ([Tertullian](#c-39f6ae7788dfdaa7)); so long as no command of God is violated ([Basil](#c-20814aba39f81fb3)). [Augustine](#c-9a18d9a0d97c860f) ranks magistrate, proconsul, emperor, God: "thou threatenest a prison, He threateneth hell." Elsewhere [Augustine](#c-54a7e9334d789792) owes rulers toll and honour, but gives no man power over faith.
+
+**Applications.** [Augustine](#c-f23732661d41ab51) extends the phrase to the power to believe, noting Scripture never says "There is no volition but comes from God." [Bonaventure](#c-ceeda48b5834acee) reduces every bond of obedience to one supreme head: God, Christ, and by divine right Christ's Vicar, Peter's successor. [Chesterton](#c-4ec29824a45f6ff2) reports a priest calling the law God's voice "in all things reasonable"; and [Lewis](#c-bd56eaf3af41ef7a) reluctantly suggests leaving the final judgement on a war to government.
+'''

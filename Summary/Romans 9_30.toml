@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "1adc01c439d3c333"
+covering_hash = "1adc01c439d3c333"
+input_count = 11
+text = '''
+The verse is read as Paul's answer to the chapter's difficulty. [Chrysostom](#c-6686efddaea2cd0f), after proofs from facts, the patriarchs and the prophets, calls it "the clearest answer", and [Theophylact](#c-88baa02044a7530d) "the clearest resolution" of why the Gentiles were accepted and Israel rejected. For Chrysostom the surprise lies in "attained": "they who followed after it attained not, but they which followed not after it attained."
+
+**Question and answer**: [Augustine](#c-8cc6fb032b68318c) uses the verse as a lesson in punctuation: unless what follows "What shall we say then?" is read as the answer, the passage will not fit its context. [Theodoret](#c-6d15ff675e371852) likewise says to read it "interrogatively, putting a stop here". [Pelagius](#c-ffbb9478e4ca8da0), whom a council condemned, gives two readings: Paul imagining the Jews' objection, or Paul summing up against the objectors: "Righteousness is by faith, and the Jews refused to believe."
+
+**"Followed not after righteousness"**: [Origen](#c-7ddeda964b598cd1) asks how this fits his earlier claim that Gentiles use the natural law: "It is one thing to pursue, another to have implanted." To pursue is to seek by teaching and reading a written law; the Gentiles had righteousness implanted by nature, and so were near the righteousness of faith, "that is, to Christ." [Ambrosiaster](#c-5a9167280834875c) distinguishes the righteousness known by nature from the righteousness of faith in Christ: "those who then did not pursue what was lesser attained afterward what was greater". For [Theodoret](#c-6d15ff675e371852) the Gentiles had wandered in error, and faith made them "meet to receive the righteousness which is of grace". [Aquinas](#c-97a9b90d8e1daf9d) sees God's calling, "not from any merits".
+
+**"Of faith"**: [Augustine](#c-5a4dbe6215550134), in another work, says they had it "by obtaining it of God, not by assuming it of themselves". [Jerome](#c-77008e528cf1c48e) has the Gentiles believing "without the vanity of their works"; [Aquinas](#c-97a9b90d8e1daf9d) says they were "not converted in order to observe the justice of the law, but to be justified through faith in Christ". In a homily on John, [Chrysostom](#c-e477f98c2b02c875) reads the verse together with Israel's stumbling: seeing the heathen "called on equal terms through faith", the Jews were stung by envy and pride.
+'''

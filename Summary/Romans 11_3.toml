@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "2e9dc3c9facbd952"
+covering_hash = "014e6de32e7e86f3"
+input_count = 9
+text = '''
+Paul quotes Elijah's complaint. [Origen](#c-cd6b0ac251e84170) presents the prophet as "filled with zeal for God," laying before God the sins of a people who killed the prophets, overthrew the altars and were trying to kill Elijah, "who seemed to be the only one left of the prophets of the Lord." [Diodorus](#c-c9f96f905d06f62e) says Paul applies Elijah's words "by analogy to the Savior": in both times only a remnant received the grace of the promise.
+
+**Why Paul quotes the charges**: [Chrysostom](#c-70451ab706368c19) notes that Paul gives the whole passage, not just the seven thousand. In this way he "covertly augments the charge," showing that what the Jews did to Christ and the Apostles "was no strange thing... but their habitual practice." He quotes it as if to prove something else, so the point does not sting. [Theophylact](#c-1844468a343d81d0) makes the same argument: if they killed Christ as a deceiver, were the prophets deceivers too? "Did the altars too give offense?" [Theodoret](#c-cb4febad6fec2e6f) asks the same about the altars and concludes that their hatred "was against the God thereof." [Aquinas](#c-7470fad84c9c5c63) finds three charges here: impiety against God's ministers, impiety against his holy places, and the impiety they intended against Elijah. On the altars, he notes that Hezekiah removed local altars piously once the temple stood, but "Achab and Jezebel did in a spirit of impiety in their desire to root out the worship of God entirely."
+
+**"I am left alone"**: Several of them stress that Elijah was mistaken. [Pelagius](#c-dd1c9a5cd79ac2c8) says prophets knew only what the Lord revealed to them, and "Elijah was unaware that there were others besides himself who worshiped God." [Theodoret](#c-cb4febad6fec2e6f) says Elijah imagined true piety survived in him alone. [Augustine](#c-1347c0f2f54883a1) gives God's reply in his own words: "Thou thinkest that thou art the only servant who is working faithfully: there are others too who fear Me." [Ambrosiaster](#c-7027fba53228ab11) adds the history: many hid in caves from Ahab and Jezebel, "just as not a few of the Jews believed."
+'''
