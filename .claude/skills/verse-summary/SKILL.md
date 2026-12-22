@@ -132,7 +132,11 @@ quoting the same verse don't match). If it finds pairs, one agent with `prompts/
   its primary). One father's overlapping filings where neither range contains the other, or that
   share a long passage (60+ words) without one containing the other, are FLAGs ("duplicate in an
   overlapping filing", "partial duplicate"): trimming them by hand must keep every verse covered
-  (the user, 2026-12-19, after six such pairs survived the 1 Samuel run). A delete whose reason
+  (the user, 2026-12-19, after six such pairs survived the 1 Samuel run). NEAR-duplicates (75%+ of a
+  block's 4-word runs in a longer one of the same father, same or overlapping filing) are FLAGs too,
+  never deletes: each names the words only the shorter copy has, which copy can stay, and whether the
+  two cite different pages (the user, 2026-12-22, after ten such pairs survived the Romans run, some
+  missed, some unread among 577 flags). A delete whose reason
   says "the host's notes don't list ..." needs a `notes-amend` line adding that verse to the host
   (plan's UNCOUNTED can't see it, since the host still counts elsewhere): write it when you apply
   the delete.
@@ -140,7 +144,14 @@ quoting the same verse don't match). If it finds pairs, one agent with `prompts/
   partially duplicate Catena excerpts). Flags get no reviewer, but they must reach the user:
   `vs.py flags "<Book>" <ch>` writes `work/<run>/flags.md` (blocks about no verse of the book and
   other flags that may need a decision in full; catena tags, missing urls and the like only
-  counted). Report it in step 6.
+  counted). Report it in step 6. Its first section, "Perhaps one passage filed twice", is settled
+  **after step 4 and before step 5** (from a fresh `snapshot`, `manifest` and `flags`: an approved move
+  can take away the copy that was to stay, and a merge changes the hash an approved proposal names;
+  later, it makes summaries stale): read both blocks and the source;
+  if they are one passage, merge any wording only one copy has, then delete that copy; have a separate
+  agent review the edits; commit. A merged block has a new hash, so it needs new notes. A pair that is
+  two passages gets `[-]` in the manifest, then `apply`. `plan` warns while a near pair is undecided. Two translations of one passage share too few words for
+  the script: only the notes agents' flags catch them.
 
 Then `vs.py review-packets "<Book>" <ch>` writes one self-contained packet per actionable
 proposal (`work/<run>/review/P###.md`: the proposal, the block, its notes, the KJV around the
@@ -181,7 +192,7 @@ It logs `[x]` and `[-]` in `decisions.jsonl` and writes the touched paths to
   a winner skipped for a dirty folder decides nothing.
 
 After applying it reports `OVERLAP-DUPLICATE` for any touched file whose block is now the same as,
-inside, or contains a same-father block in an overlapping filing (a widened range can make two old blocks
+nearly the same as, inside, or contains a same-father block in an overlapping filing (a widened range can make two old blocks
 overlap): re-run `snapshot` and `manifest` and review what they propose, before the summaries.
 
 It skips (and reports) any proposal in a father folder with uncommitted changes: another session

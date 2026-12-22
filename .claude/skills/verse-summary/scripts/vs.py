@@ -72,6 +72,10 @@ OVERLAP_MIN_WORDS = 60          # one father's blocks in overlapping filings sha
 NEAR_DUP_MIN_CHARS = 120        # a block whose normalized text (this long or more) is inside another
                                 # block of the same file is a duplicate (an editorial prefix, a trailing
                                 # '...', a different title spelling don't make it a different passage)
+NEAR_DUP_MIN_SHARE = 0.75       # ... and so (near_pairs: flagged, never proposed for deletion) is one of
+NEAR_DUP_MIN_WORDS = 15         # this many words or more, this share of whose 4-word runs are in a longer
+                                # one in an overlapping filing (a verse reference, a heading or an OCR
+                                # slip breaks exact containment)
 VOICES = {'own', 'reported', 'opponent', 'mixed', 'scripture'}
 LEVELS = {'expounds', 'applies'}
 BANNED = ['all the fathers', 'the fathers agree', 'fathers are agreed', 'unanimous', 'unanimously',
@@ -646,6 +650,8 @@ def signature(p):
     """A keep-one delete of an exact duplicate ('copies': 'extra') is a different decision from
     deleting every copy, so it signs differently: deciding one never suppresses the other."""
     sig = '|'.join([p['action'], p['file'], p['hash'], ','.join(sorted(p.get('targets', [])))])
+    if p.get('near'):  # one decision per pair, apart from any other flag on the block
+        return sig + '|near|' + '|'.join(p['near'])
     return sig + '|extra' if p.get('copies') == 'extra' else sig
 
 
@@ -738,6 +744,11 @@ def cmd_manifest(a):
     for (bfile, bh), (x, how) in list(overlap_flag.items()):
         if (bfile, bh) in inside or (bfile, bh) in inside_flag:
             del overlap_flag[(bfile, bh)]
+    near = [(s, g, own) for s, g, own in near_pairs(blocks)
+            if not any((k['file'], k['hash']) in inside and signature(
+                {'action': 'delete', 'file': k['file'], 'hash': k['hash']}) not in decided
+                for k in (s, g))]  # an undecided delete of either comes first
+    near_keys = {frozenset([(s['file'], s['hash']), (g['file'], g['hash'])]) for s, g, _ in near}
     shared_flag = {}
     for fbs in by_father.values():
         for i, b in enumerate(fbs):
@@ -745,6 +756,7 @@ def cmd_manifest(a):
                 if (x['hash'] == b['hash'] or not set(b['filed']) & set(x['filed'])
                         or (b['file'], b['hash']) in inside or (x['file'], x['hash']) in inside
                         or (b['file'], b['hash']) in overlap_flag or (x['file'], x['hash']) in overlap_flag
+                        or frozenset([(b['file'], b['hash']), (x['file'], x['hash'])]) in near_keys
                         or contained(b['quote'], x['quote']) or contained(x['quote'], b['quote'])):
                     continue
                 n = shared_run(b['quote'], x['quote'])
@@ -768,7 +780,7 @@ def cmd_manifest(a):
             x = inside_flag[key]
             add({'action': 'flag', 'file': b['file'], 'hash': b['hash'], 'targets': [],
                  'father': b['father'], 'title': b['source_title'],
-                 'reason': (f'it is filed again in {where(x, b)}' if x['hash'] == b['hash']
+                 'reason': (f'it is filed again ({x["hash"]}) in {where(x, b)}' if x['hash'] == b['hash']
                             else f'its text is inside {x["hash"]} in {where(x, b)}')
                            + f', which is less well sourced ({x["source_title"] or "no title"}): keep both, '
                            'or merge by hand'})
@@ -873,7 +885,7 @@ def cmd_manifest(a):
                                + ' (once its own proposals are applied)')
                 add({'action': 'flag', 'file': sf['file'], 'hash': s['hash'], 'targets': [],
                      'father': s['father'], 'title': s['source_title'],
-                     'reason': f'same passage as {p["file"]} but kept: ' + '; '.join(why)})
+                     'reason': f'same passage as {p["hash"]} in {p["file"]} but kept: ' + '; '.join(why)})
 
     leaving |= {(x['file'], x['hash']) for x in props if x['action'] == 'delete' and x.get('copies') != 'extra'}
     for b, n, pieces in pending_splits:
@@ -904,7 +916,7 @@ def cmd_manifest(a):
     # split or be deleted (then the copy may be all that stays on this verse: flag it instead).
     for (file, h), x in inside.items():
         b = next(y for y in blocks if y['file'] == file and y['hash'] == h)
-        what = 'it is filed again in' if x['hash'] == h else f'its text is inside {x["hash"]} in'
+        what = f'it is filed again ({h}) in' if x['hash'] == h else f'its text is inside {x["hash"]} in'
         if (x['file'], x['hash']) in leaving:
             add({'action': 'flag', 'file': file, 'hash': h, 'targets': [], 'father': b['father'],
                  'title': b['source_title'],
@@ -919,6 +931,17 @@ def cmd_manifest(a):
                  'reason': f'{what} {where(x, b)} ({x["source_title"]}), sourced at least as well'
                            + (f'; the host\'s notes don\'t list {", ".join(lost)}: amend them (plan '
                               'reports nothing here), or no summary counts the passage there' if lost else '')})
+
+    # Near copies are flagged, never proposed for deletion: whether they are one passage, and what
+    # of the wording to merge first, is a judgement (the user, 2026-12-22, after ten such pairs
+    # survived the Romans run, some missed and some unread among 577 flags).
+    # Last, once every move, split and delete is known: a copy about to leave can't be the one kept.
+    leaving = {(x['file'], x['hash']) for x in props if x['action'] in ('move', 'split')
+               or (x['action'] == 'delete' and x.get('copies') != 'extra')}
+    for s, g, own in near:
+        add({'action': 'flag', 'file': s['file'], 'hash': s['hash'], 'targets': [],
+             'father': s['father'], 'title': s['source_title'], 'near': [g['file'], g['hash']],
+             'reason': near_reason(s, g, own, leaving)})
 
     order = {'move': 0, 'copy': 1, 'split': 2, 'delete': 3, 'flag': 4}
     props.sort(key=lambda p: (order[p['action']], p['file'], p['hash']))
@@ -937,7 +960,8 @@ def cmd_manifest(a):
     lines = [f'# Proposals: {a.book} {a.chapter} (snapshot {snap["commit"][:10]})', '',
              'Tick each line: [x] apply, [-] reject (recorded, never proposed again), '
              '[ ] undecided (proposed again next run). Flags are informational: [x] or [-] only '
-             'records that you saw them. Then run `vs.py apply`.', '']
+             'records that you saw them, except a near-duplicate: merge and delete by hand, or [-] if '
+             'they are two passages. Then run `vs.py apply`.', '']
     for p in props:
         tgt = (' -> ' + ' + '.join(p['targets'])) if p['targets'] else ''
         tick = old_ticks.get(p['signature'], ' ')
@@ -975,6 +999,69 @@ def contained(a, b):
     whitespace ignored), and a is at least NEAR_DUP_MIN_CHARS long once normalized."""
     na, nb = norm(a), norm(b)
     return len(na) >= NEAR_DUP_MIN_CHARS and na in nb
+
+
+@functools.lru_cache(maxsize=100_000)
+def shingles(s, n=4):
+    w = norm(s).split()
+    return frozenset(tuple(w[i:i + n]) for i in range(len(w) - n + 1))
+
+
+def near_contained(a, b):
+    """None unless quote a is nearly all inside quote b, which is at least as long (NEAR_DUP_MIN_SHARE);
+    then the phrases only a has (normalized; [] when b has all its words in order), so whoever
+    decides sees what a delete would lose."""
+    wa, wb = norm(a).split(), norm(b).split()
+    if len(wa) < NEAR_DUP_MIN_WORDS or len(wa) > len(wb):
+        return None
+    sa = shingles(a)
+    if len(sa & shingles(b)) < NEAR_DUP_MIN_SHARE * len(sa):
+        return None
+    ops = difflib.SequenceMatcher(None, wa, wb, autojunk=False).get_opcodes()
+    return [' '.join(wa[i:j]) for op, i, j, _, _ in ops if op != 'equal' and j > i]
+
+
+def near_pairs(blocks):
+    """One father's near-identical blocks in one file or in overlapping filings, that `contained`
+    misses: [(shorter, longer, phrases only the shorter has)], each pair once. Modern authors are
+    left out (PROTECTED_FOLDERS)."""
+    by_father, out = {}, []
+    for b in {(x['file'], x['hash']): x for x in blocks if not protected(x['file'])}.values():
+        by_father.setdefault(b['father'], []).append(b)
+    for fbs in by_father.values():
+        for i, b in enumerate(fbs):
+            for x in fbs[i + 1:]:
+                if (x['hash'] == b['hash'] or not set(b['filed']) & set(x['filed'])
+                        or contained(b['quote'], x['quote']) or contained(x['quote'], b['quote'])):
+                    continue
+                for s, g in ((b, x), (x, b)):
+                    own = near_contained(s['quote'], g['quote'])
+                    if own is not None:
+                        out.append((s, g, own))
+                        break
+    return out
+
+
+def near_reason(s, g, own, leaving=frozenset()):
+    """The flag on the shorter block s of a near pair: what only it has, and which copy can go. The
+    copy that stays must cover the other's verses and be sourced at least as well (CLAUDE.md)."""
+    out = (f'near-duplicate: nearly all of it is in {g["hash"]} in '
+           + ('the same file' if g['file'] == s['file'] else g['file'])
+           + '; only here: ' + ('; '.join(f'"{o}"' for o in own) or 'nothing'))
+    if s['source_url'] and g['source_url'] and s['source_url'] != g['source_url']:
+        out += ('; they cite different pages: check in the source that it is one passage, not one verse '
+                'quoted in two works (a bare quotation may be a comment cut short: extend it)')
+    if {(s['file'], s['hash']), (g['file'], g['hash'])} & leaving:
+        return out + ('. One of the two is itself proposed to move, split or be deleted: decide after '
+                      'that is applied, from a new manifest')
+    sf, gf = set(s['filed']), set(g['filed'])
+    if sf <= gf and source_rank(g) >= source_rank(s):
+        return out + '. If it is one passage, merge that wording into the other, then delete this one'
+    if gf <= sf and source_rank(s) >= source_rank(g):
+        return out + ('. If it is one passage, KEEP this one (filed wider or better sourced): merge the '
+                      'other\'s extra text into it, then delete the other')
+    return out + ('. If it is one passage, merge by hand: neither copy can simply go (the wider filing is '
+                  'the worse sourced, or neither range contains the other); keep every verse covered')
 
 
 def where(x, b):
@@ -1036,7 +1123,9 @@ def overlap_duplicates(book, bible, paths):
                     if key in seen:
                         continue
                     how = ('the same block' if hq == hr else 'inside' if contained(q, r)
-                           else 'contains' if contained(r, q) else None)
+                           else 'contains' if contained(r, q)
+                           else 'nearly the same as' if near_contained(q, r) is not None
+                           or near_contained(r, q) is not None else None)
                     if how:
                         seen.add(key)
                         out.append((t, hq, str(g.relative_to(ROOT)), hr, how))
@@ -1245,6 +1334,10 @@ def cmd_apply(a):
                 rejected += 1
                 continue
             if tick != 'x':
+                continue
+            if p.get('near'):  # nothing to apply; recording it would hide a pair still filed twice
+                skipped.append(f'{pid}: a near-duplicate is settled by hand (merge, then delete one copy) '
+                               'or rejected with [-]; [x] does nothing')
                 continue
             if protected(p['file']):  # a manifest written before the rule: never applied
                 skipped.append(f'{pid}: {p["file"].split("/")[0]}/ is a modern author, never curated')
@@ -1509,6 +1602,16 @@ def cmd_plan(a):
     if incomplete:
         print(f'WARNING: {len(incomplete)} blocks lack complete notes (missing, or no spans): '
               'run snapshot and the notes agents first')
+    decided = {e['signature'] for e in ledger()}
+    near = [(s, g) for s, g, _ in near_pairs(snap['blocks'])
+            if signature({'action': 'flag', 'file': s['file'], 'hash': s['hash'],
+                          'near': [g['file'], g['hash']]}) not in decided]
+    if near:
+        print(f'WARNING: {len(near)} near-duplicate pairs undecided: merge or delete them before writing '
+              '(a later delete makes the summaries stale), or reject the flag ([-], then apply) if they '
+              f'are two passages: see `vs.py manifest` and `vs.py flags "{a.book}" {a.chapter}`')
+        for s, g in near:
+            print(f'  {s["file"]} {s["hash"]} / {g["file"]} {g["hash"]}')
     plan, vi = build_plan(a.book, a.chapter, snap)
     report_uncounted(a.book, a.chapter, snap, d)
     # --revise: rewrite current summaries a review found faults in (same inputs, new text). The
@@ -1978,6 +2081,8 @@ FLAG_INFO_RE = re.compile(r'catena|tagged|tag[: ]|marked \[|complexio|paraphrase
                           r'voice not checked|no writings_path', re.I)
 FLAG_DECIDE_RE = re.compile(r'misfiled|misattribut|garbled|corrupt|spurious|dubious|not by |wrong|'
                             r'run-together|duplicate|no verse|lacks|truncat|inside|merge by hand|decide', re.I)
+DUP_FLAG_RE = re.compile(r'duplicate|same (passage|text|sentence|argument)|another translation|its text is '
+                         r'inside|filed again|repeats|contained in|also (in|under|filed|ends|appears)', re.I)
 
 
 def cmd_flags(a):
@@ -1987,26 +2092,43 @@ def cmd_flags(a):
     d = run_dir(a.book, a.chapter)
     flags = [p for p in load_json(d / 'manifest.json', []) if p['action'] == 'flag'
              and not protected(p['file'])]  # an older manifest may still list modern authors
+    decided = {e['signature'] for e in ledger()}
+    flags = [p for p in flags if not (p.get('near') and p['signature'] in decided)]
     live = {}
     for p in flags:
         f = ROOT / p['file']
         if f.is_file() and any(quote_hash(parse_block(t)['quote']) == p['hash']
                                for t in split_blocks(f.read_text(encoding='utf-8'))[1]):
             live.setdefault((p['file'], p['hash']), []).append(p['reason'])
+    # A block the script or a notes agent calls a duplicate of another named one, when that one is
+    # still filed by the same father on an overlapping range (a copy under other verses is welcome).
+    now = scan(a.book, a.chapter, Bible(a.book))
+    filed = {(b['file'], b['hash']): b for b in now}
+
+    def twice(key, reason):
+        b = filed.get(key)
+        named = set(re.findall(r'\b[0-9a-f]{16}\b', reason))
+        return bool(b and DUP_FLAG_RE.search(reason) and any(
+            x['hash'] in named and x['father'] == b['father'] and set(x['filed']) & set(b['filed'])
+            and (x['file'], x['hash']) != key for x in now))
+    dups = {k: v for k, v in live.items() if any(twice(k, r) for r in v)}
+    live = {k: v for k, v in live.items() if k not in dups}
     placement = {k: v for k, v in live.items()
                  if any(r.startswith('expounds no verse') or 'no verse anchor' in r.lower() for r in v)}
     other = {k: [r for r in v if FLAG_DECIDE_RE.search(r) or not FLAG_INFO_RE.search(r)]
              for k, v in live.items() if k not in placement}
     other = {k: v for k, v in other.items() if v}
     info = len(live) - len(placement) - len(other)
-    lines = [f'# Flags: {a.book} {a.chapter} ({len(live)} flagged blocks still in place)', '',
-             f'## About no verse of {a.book} ({len(placement)}): refile, keep (an application), or remove', '']
+    lines = [f'# Flags: {a.book} {a.chapter} ({len(live) + len(dups)} flagged blocks still in place)', '',
+             f'## Perhaps one passage filed twice ({len(dups)}): settle these before the summaries', '']
+    lines += [f'- `{f}` {h}: ' + ' || '.join(v) for (f, h), v in dups.items()]
+    lines += ['', f'## About no verse of {a.book} ({len(placement)}): refile, keep (an application), or remove', '']
     lines += [f'- `{f}` {h}: ' + ' || '.join(v) for (f, h), v in placement.items()]
     lines += ['', f'## Other flags that may need a decision ({len(other)})', '']
     lines += [f'- `{f}` {h}: ' + ' || '.join(v) for (f, h), v in other.items()]
     lines += ['', f'Informational only (catena tags, missing url, voice unchecked...): {info} blocks.']
     (d / 'flags.md').write_text('\n'.join(lines) + '\n')
-    print(f'{a.book} {a.chapter}: {len(placement)} about no verse, {len(other)} other, {info} informational '
+    print(f'{a.book} {a.chapter}: {len(dups)} perhaps filed twice, {len(placement)} about no verse, {len(other)} other, {info} informational '
           f'-> {d / "flags.md"}')
 
 
