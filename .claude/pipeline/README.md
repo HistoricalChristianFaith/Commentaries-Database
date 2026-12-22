@@ -44,7 +44,8 @@ filings that overlap (`5_1-3` and `5_2`). The same passage under separate verses
    (the others are skipped). Filings that overlap in a chain stay together, in the chapter where the first one starts; over
    300,000 characters they are shared out. For each passage found twice the agent proposes a new arrangement: a copy kept, cut or
    filed anew, or a stretch of the original page in the Writings-Database, which the script then copies out. A copy
-   linked to historicalchristian.faith goes before any other, then the fuller one.
+   linked to historicalchristian.faith goes before any other, then one with a source title, then the fuller
+   one; an untitled copy that stays because it is fuller takes over the title of the one that goes.
 2. **Review.** As above. The reviewer gets the blocks as they are and as they would be, the verses that would lose or gain
    the passage, and the runs of six words or more that would be gone.
 3. **Apply.** As above, one commit per chapter. An arrangement is refused if it leaves no block, drops a verse its reason

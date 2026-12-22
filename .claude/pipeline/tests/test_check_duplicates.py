@@ -25,8 +25,8 @@ def w(a, b, stem='word'):
     return ' '.join(f'{stem}{i}' for i in range(a, b))
 
 
-def keep(label, *targets, starts='', ends=''):
-    return {'from': label, 'starts_with': starts, 'ends_with': ends, 'targets': list(targets)}
+def keep(label, *targets, starts='', ends='', **more):
+    return {'from': label, **more, 'starts_with': starts, 'ends_with': ends, 'targets': list(targets)}
 
 
 def source(file, starts, ends, *targets, title=''):
@@ -277,6 +277,95 @@ class Tests(Dup):
         self.assertIn('2 passages were filed twice, 4 blocks removed, 2 re-cut', self.commits()[0])
         packet = next(c['prompt'] for c in self.calls('review') if 'First: ours' in c['prompt'])
         self.assertIn('Just before it: "Front." Just after it: "Beyond."', packet)
+
+    # ---- source titles
+
+    BARE = "[[commentary]]\nquote='''\nFirst: %s and more\nsource_title=\"\"\n'''\n%s"
+
+    def untitled(self, line='', review=None, *answers):
+        """A fuller copy without a title (B01, between two others) and a titled one of its beginning (B04)."""
+        self.bare = self.BARE % (w(0, 20), line)
+        self.put('Abel/Colossians 4_1.toml', self.bare, block('between'), block('last'))
+        self.put('Abel/Colossians 4_1-2.toml', block(w(0, 20), title='ON IT 2.15.1'))
+        self.plan({'First': list(answers)}, {'First': review or [{}]})
+        return keep('B01', 'Colossians 4_1'), keep('B01', 'Colossians 4_1', source_title='On "It" \\')
+
+    GONE = {'reason': '4:2 is not addressed'}
+
+    def test_an_untitled_copy_takes_over_the_title(self):
+        for line, now in (('', '%s'), ('source_title = ""  # none\ntime=4\n', 'source_title = %s  # none\ntime=4\n'),
+                          ("source_url='u'\nsource_title=' '\n", "source_url='u'\nsource_title=%s\n")):
+            with self.subTest(line):
+                bare, titled = self.untitled(line)
+                self.plan({'First': [found('B01 B04', titled, **self.GONE)]})
+                self.commit()
+                self.go()
+                value = '"On \\"It\\" \\\\"'
+                text = self.bare.removesuffix(line) + (now % value if line else f'source_title={value}\n')
+                self.assertEqual((self.repo / 'Abel/Colossians 4_1.toml').read_text(), '\n'.join((text, block('between'), block('last'))))
+                self.assertIsNone(self.quotes('Abel/Colossians 4_1-2.toml'))
+                self.assertEqual(len(self.calls('read')), 1)
+                packet = self.calls('review')[0]['prompt']
+                for words in ('Colossians 4_1 (stays here; only its title is new)\ntitle: On "It" \\', '- B01 would stay as it is, but for its new title',
+                              'B01 (Colossians 4_1) with the title "On "It" \\"'):
+                    self.assertIn(words, packet)
+                self.assertNotIn('would stand without one', packet)
+                self.assertIn('with the title "On "It" \\"', self.report())
+                self.clean()
+                self.assertIn('already done', self.go())
+                shutil.rmtree(self.pipe / 'runs')
+                shutil.rmtree(self.repo / 'Abel')
+                self.put('Abel/metadata.toml', '')
+                for f in (self.fake / 'calls').iterdir():
+                    f.unlink()
+
+    def test_a_title_left_behind_is_asked_about_once(self):
+        bare, titled = self.untitled()
+        self.plan({'First': [found('B01 B04', bare, **self.GONE)] * 2})
+        self.commit()
+        self.go()
+        self.assertEqual(len(self.calls('read')), 2)
+        self.assertIn('B04 has a source title and goes, while B01 stays without one', self.calls('read')[1]['prompt'])
+        self.assertIn('- B04 has a source title and would go, while filing 1 would stand without one', self.calls('review')[0]['prompt'])
+        self.assertTrue((self.repo / 'Abel/Colossians 4_1.toml').read_text().startswith(self.bare))  # a second time it stands, byte for byte
+
+    def test_a_missed_copy_and_a_left_title_are_each_asked_about(self):
+        bare, titled = self.untitled()
+        self.plan({'First': [{'same': []}, found('B01 B04', bare, **self.GONE), found('B01 B04', titled, **self.GONE)]})
+        self.go()
+        self.assertEqual((len(self.calls('read')), self.statuses()), (3, ['applied']))
+        self.assertEqual(self.fields('Abel/Colossians 4_1.toml')[0]['source_title'], 'On "It" \\')
+
+    def test_a_reviewers_edit_that_leaves_the_title_is_sent_back(self):
+        bare, titled = self.untitled()
+        self.plan({'First': [found('B01 B04', keep('B04', 'Colossians 4_1-2'))]},
+                  {'First': [edit(bare, **self.GONE), edit(titled, **self.GONE), {}]})
+        self.go()
+        self.assertIn('B04 has a source title and goes, while B01 stays without one', self.calls('review')[1]['prompt'])
+        self.assertEqual((len(self.calls('review')), self.fields('Abel/Colossians 4_1.toml')[0]['source_title']), (3, 'On "It" \\'))
+
+    def test_a_title_on_a_cut_and_on_a_second_filing(self):
+        self.untitled()
+        self.plan({'First': [found('B01 B04', keep('B01', 'Colossians 4_1', 'Colossians 4_3', source_title='T'), **self.GONE)]})
+        self.go()
+        for v in (1, 3):
+            self.assertEqual(self.fields(f'Abel/Colossians 4_{v}.toml')[0]['source_title'], 'T')
+        self.assertEqual(self.quotes('Abel/Colossians 4_1.toml')[1:], ['between', 'last'])
+        self.put('Basil/Colossians 4_1.toml', "[[commentary]]\nquote='''Second %s. End %s'''\n" % (w(0, 9), w(9, 20)), block(w(9, 20), title='W 1'))
+        self.plan({'Second': [found('B01 B02', keep('B01', 'Colossians 4_1', starts='End word9', source_title='W'))]})
+        self.commit()
+        self.go()
+        self.assertEqual(self.fields('Basil/Colossians 4_1.toml'), [{'quote': 'End ' + w(9, 20) + '\n', 'source_title': 'W'}])
+
+    def test_titles_that_are_not_allowed(self):
+        self.twice()
+        self.bad_answer(found('B01 B03', keep('B01', 'Colossians 4_1-3', source_title='Other')), 'B01 has a title of its own')
+        self.put('Abel/Colossians 4_1-3.toml', block('First ' + w(0, 30), title=''), block('bystander'))
+        self.put('Abel/Colossians 4_2.toml', block('First ' + w(0, 30), title=' '))
+        self.commit()
+        self.plan({'First': [found('B01 B03', keep('B01', 'Colossians 4_1-3', source_title='Made up'))]})
+        self.go(code=1)
+        self.assertIn('for an untitled block when a titled one of the set is taken out', self.result()['errors'][0])
 
     def test_a_clash_with_a_block_outside_the_set(self):
         self.put('Abel/Colossians 4_1.toml', block('First ' + w(0, 9)), block('Short ' + w(0, 9)))
@@ -542,6 +631,14 @@ class Pure(unittest.TestCase):
         self.assertEqual(cd.lost_words(w(0, 10) + '. ' + w(0, 6, 'X') + '! ' + w(10, 20), [kept]), [(6, w(0, 6, 'X'))])
         self.assertEqual(cd.lost_words(w(0, 100, 'y'), [kept])[0][0], 100)
 
+
+    def test_set_title(self):
+        raw = "[[commentary]]\r\nsource_title = ''\r\nquote='''\r\nsource_title=\"\"\r\n'''"
+        self.assertEqual(common.set_title(raw, 'A'), raw.replace("= ''", '= "A"'))
+        raw = raw.replace("source_title = ''\r\n", '')
+        self.assertEqual(common.set_title(raw, 'A'), raw + '\r\nsource_title="A"')
+        with self.assertRaises(common.ToolError):
+            common.set_title(raw + '\r\nsource_title="B"', 'A')
 
     def test_stretch_takes_whole_words(self):
         text = 'take the wordiness out, and take the word in'

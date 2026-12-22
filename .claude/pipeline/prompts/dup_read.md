@@ -48,9 +48,16 @@ belongs to. Everything in `blocks` is taken out, and `filings` says what stands 
    copy holds anything of substance ours lacks, ours is extended from its source file, so that nothing is lost.
    A block can carry such a url and still hold another translation: if the packet says "the page has other wording", it
    does not count as ours; the page's own wording does.
-2. Then the fuller one. A catena's quotation of him (its page is in the compiler's folder, such as Thomas Aquinas) is
+2. Then a copy with a source title over one without.
+3. Then the fuller one. A catena's quotation of him (its page is in the compiler's folder, such as Thomas Aquinas) is
    condensed: it comes after any copy taken from his own work. Never blend two translations into one text.
-3. If two are equal: one with another working url over one with none; else the better placed one.
+4. If two are equal: one with another working url over one with none; else the better placed one.
+
+Losing nothing of substance comes before 2 to 4. If the titled copy lacks something the untitled one has, and no source
+page can supply it, the fuller untitled copy stays and **takes over the title of the work** from the copy that goes, in
+its filing's `source_title`. The title must be true of the whole text kept: the work's name, with a section number only if
+the text covers just that section ("COMMENTARY ON GENESIS 2.15.1" becomes "Commentary on Genesis" when the text kept
+runs further). A url is never carried over: another translation has another source.
 
 If each has something the other lacks, or the filings only partly overlap, do not just pick one: **reconsider how the
 passage should be filed**, from the full source where there is one, by the filing rules below, and propose that. Before
@@ -93,11 +100,13 @@ as it is. Take from the source only what the departing copies hold, not further 
     want all of it. Give the words as a reader sees them, without tags, footnote marks or section numbers. A page may
     hold its editors' bracketed notes on readings, "(most mss. ...)", which come along: where a block already has the
     same words clean, cut from the block;
-  - `source_title` (only with `source`): the title for this block, in the form the packet's titles for that work have, with
-    the chapter or section this stretch stands in;
+  - `source_title`: with `source`, the title for this block, in the form the packet's titles for that work have, with the
+    chapter or section this stretch stands in. With a label, only if that block has no title and a titled one of the set
+    is taken out: the title it takes over;
   - `targets`: its filings, written like filenames: `Galatians 5_2`, `Galatians 5_1-3`, `Galatians 5_26-6_2`; KJV
     verses, this book only, not overlapping each other.
-- To keep a block just as it is: its label, both phrases `""`, and its present filing as the only target.
+- To keep a block just as it is: its label, both phrases `""`, its present filing as the only target, and no
+  `source_title`.
 - `reason`: 2 to 4 sentences: how you know it is one passage, why this copy stays, where the substance of the copies
   that go is found in what stays, and any verse dropped.
 

@@ -261,6 +261,8 @@ def cut_filing(f, group):
     quote = text[slice(*at)].strip()
     if f['from'] != 'source':
         raw = b['raw'] if quote == text else common.replace_quote(b['raw'], quote)
+        if f['source_title'] and not b['title'].strip():
+            raw = common.set_title(raw, f['source_title'])
     else:
         mine = [x for x in map(fields_of, group['labels'].values()) if is_page(x.get('source_url'), origin)]
         known = mine + cited(group['father'], origin)
@@ -276,8 +278,23 @@ def cut_filing(f, group):
             'before': text[max(0, at[0] - 200):at[0]], 'after': text[at[1]:at[1] + 200]}, []
 
 
+def titles(p, group):
+    """(titled blocks of the set that no filing uses, untitled blocks that a filing uses without giving them a title)."""
+    labels, used = group['labels'], {f['from'] for f in p['filings']}
+    return ([k for k, b in labels.items() if k not in used and b['title'].strip()],
+            [k for k, b in labels.items() if not b['title'].strip() and any(f['from'] == k and not f['source_title'] for f in p['filings'])])
+
+
+def title_doubt(p, group):
+    going, bare = titles(p, group)
+    return (f'{", ".join(going)} has a source title and goes, while {", ".join(bare)} stays without one: keep the titled copy if nothing of '
+            f'substance is lost by it, or give {", ".join(bare)} a "source_title" from it, true of the whole text kept; if neither is '
+            'right, answer the same again') if going and bare else ''
+
+
 def arrange(p, group):
-    """([the blocks a proposal results in], what is wrong with it). One that `stays` is a block of the set left just as it is."""
+    """([the blocks a proposal results in], what is wrong with it). One that `stays` is a block of the set left just as it is;
+    one that is `in_place` keeps its text and filing, and at most gets a title."""
     out, bad, labels = [], [], group['labels']
     book = parse_range(group['stem'])[0]
     if not p['reason']:
@@ -287,11 +304,16 @@ def arrange(p, group):
     for n, f in enumerate(p['filings'], 1):
         wrong = target_problems(f['targets'])
         wrong = wrong or [f'"{t}" is in another book: this tool adds no such filings' for t in f['targets'] if parse_range(t)[0] != book]
+        b = labels.get(f['from'])
+        if b and f['source_title'] and b['title'].strip() not in ('', f['source_title']):
+            wrong = wrong + [f'"source_title": {f["from"]} has a title of its own, which stays']
+        elif b and f['source_title'] and not b['title'].strip() and not titles(p, group)[0]:
+            wrong = wrong + ['"source_title" is only for a source cut, or for an untitled block when a titled one of the set is taken out']
         made, more = cut_filing(f, group)
         bad += [f'filing {n}: {x}' for x in wrong + more]
         if not wrong and not more:
             out += [{**made, 'n': n, 'stem': t, 'file': f'{group["father"]}/{t}.toml',
-                     'stays': made['whole'] and made['origin'] in labels and labels[made['origin']]['stem'] == t}
+                     'in_place': (here := made['whole'] and bool(b) and b['stem'] == t), 'stays': here and made['raw'] == b['raw']}
                     for t in f['targets']]
     if bad:
         return out, bad
@@ -305,7 +327,7 @@ def arrange(p, group):
                     bad.append(f'filings {r["n"]} and {s["n"]} have the same words under overlapping verses ({r["stem"]}, {s["stem"]})')
                 elif rel and rel[0] in SAME:
                     bad.append(f'filings {r["n"]} and {s["n"]} would still be one passage filed twice ({r["stem"]}, {s["stem"]})')
-        if not r['stays']:
+        if not r['in_place']:
             bad += [f'{r["stem"]}: {clash}' for clash in clashes(r, others(group, r['stem']))]
     before, after = verses(b['stem'] for b in labels.values()), verses(r['stem'] for r in out)
     filings = {parse_range(x['stem'])[1:] for x in [*labels.values(), *out]}
@@ -364,8 +386,10 @@ def describe(p, group):
         return 'leave ' + ', '.join(map(name, p['blocks'])) + ' as they are'
     out = []
     for f in p['filings']:
-        what = name(f['from']) if f['from'] in group['labels'] else (
-            f'the source {Path(f["source_file"]).name}' + (f' ({f["source_title"]})' if f['source_title'] else ''))
+        b = group['labels'].get(f['from'])
+        what = name(f['from']) if b else f'the source {Path(f["source_file"]).name}'
+        if f['source_title'] and not (b and b['title'].strip()):
+            what += f' with the title "{f["source_title"]}"' if b else f' ({f["source_title"]})'
         if f['starts_with'] or f['ends_with']:
             what += f' from "{f["starts_with"] or "(its start)"}" to "{f["ends_with"] or "(its end)"}"'
         out.append(f'{what} -> {" + ".join(f["targets"])}')
@@ -519,10 +543,18 @@ class Chapter(common.Chapter):
                   if rel in SAME and k < j and not any({k, j} <= s for s in sets)]
         result = {'blocks': [{'block': labels[x['id'].strip()]['id'], 'label': x['id'].strip(), 'about': x['about'],
                               'same_as': sorted(same[x['id'].strip()])} for x in rows], 'proposals': proposals}
-        doubt = '' if doubted or not missed else (
-            f'by their words one of these holds all of the other, but you did not put them in "same_as": {"; ".join(missed)}. '
-            'Look again; if they really are not one passage, leave them out again')
-        return result, bad, doubt
+        # Each kind of doubt is asked about once.
+        asked, doubts = (doubted or {}).get('asked', []), {}
+        if missed:
+            doubts['missed'] = (
+                f'by their words one of these holds all of the other, but you did not put them in "same_as": {"; ".join(missed)}. '
+                'Look again; if they really are not one passage, leave them out again')
+        if why := [title_doubt(p, self.group([labels[k] for k in p['blocks']], p['blocks'])) for p in proposals if not p['leave']]:
+            doubts['title'] = '; '.join(filter(None, why))
+        new = {k: why for k, why in doubts.items() if why and k not in asked}
+        if new:
+            result['asked'] = [*asked, *new]
+        return result, bad, '; '.join(new.values())
 
     # -------- review
 
@@ -546,11 +578,14 @@ class Chapter(common.Chapter):
                 bad = ['your edit is the proposal as it stands: that is "approve"']
         return p, bad
 
-    def doubt(self, answer):
+    def doubts(self, answer, proposal, group):
+        out = {}
+        if proposal and (why := title_doubt(proposal, group)):
+            out['title'] = why
         if answer['decision'] == 'approve' and re.search(r'\w', answer['lost']) and not re.match(r'(?i)\W*(none|nothing)\W*$', answer['lost']):
-            return ('you approved, but wrote that this would be lost: "' + answer['lost'].strip() + '". Edit so that it is kept, or deny; or '
+            out['lost'] = ('you approved, but wrote that this would be lost: "' + answer['lost'].strip() + '". Edit so that it is kept, or deny; or '
                     'approve again, and say in "reason" why the loss does not matter')
-        return ''
+        return out
 
     def past_rulings(self, group):
         hashes = {b['hash'] for b in group['labels'].values()}
@@ -568,10 +603,16 @@ class Chapter(common.Chapter):
         before, after = verses(b['stem'] for b in labels.values()), verses(r['stem'] for r in out)
         lines = [f'- verses filed now that would no longer be: {ranges(book, before - after) or "none"}',
                  f'- verses not filed now that would be: {ranges(book, after - before) or "none"}']
-        stay = {r['origin'] for r in out if r['stays']}
+        stay = {r['origin'] for r in out if r['in_place']}
         made = [{'url': parse_block(r['raw']).get('source_url', ''), 'quote': r['quote']} for r in out]
         if not any(ours(b, group['father']) for b in made) and (mine := [k for k, b in labels.items() if ours(b, group['father'])]):
             lines.append(f'- {", ".join(mine)} has the text of a historicalchristian.faith page in his own folder, but no resulting block has')
+        going = [k for k, b in labels.items() if b['title'].strip() and k not in {r['origin'] for r in out}]
+        if going and (bare := [f'filing {n}' for n in dict.fromkeys(r['n'] for r in out if not parse_block(r['raw']).get('source_title', '').strip())]):
+            lines.append(f'- {", ".join(going)} has a source title and would go, while {", ".join(bare)} would stand without one')
+        for r in out:
+            if r['in_place'] and not r['stays']:
+                lines.append(f'- {r["origin"]} would stay as it is, but for its new title')
         for k, b in labels.items():
             if k in stay:
                 continue
@@ -597,7 +638,7 @@ class Chapter(common.Chapter):
             r, c = rows[0], parse_block(rows[0]['raw'])
             origin = f'{"all" if r["whole"] else "part"} of {r["origin"]}'
             new += [f'### filing {n}: {origin}', 'filed under: ' + ', '.join(
-                x['stem'] + (' (left just as it is)' if x['stays'] else '') for x in rows),
+                x['stem'] + (' (left just as it is)' if x['stays'] else ' (stays here; only its title is new)' if x['in_place'] else '') for x in rows),
                 f'title: {c.get("source_title") or "(none)"}', f'url: {c.get("source_url") or "(none)"}', '<<<', r['quote'], '>>>', '']
             for x in rows:
                 there += [f'Filing {n}, target {x["stem"]}:', *common.at_target(
@@ -666,7 +707,7 @@ class Apply(common.Apply):
             chosen.append(o)
         while True:
             now = self.build(chosen)
-            clash = next(((o, c) for o in reversed(chosen) for r in o['results'] if not r['stays']
+            clash = next(((o, c) for o in reversed(chosen) for r in o['results'] if not r['in_place']
                           for c in self.clashes(o, r, now)), None)
             if not clash:
                 break
@@ -677,19 +718,26 @@ class Apply(common.Apply):
 
     @staticmethod
     def leaving(o):
-        """The blocks of the set that don't stay just as they are."""
-        stay = {r['origin'] for r in o['results'] if r['stays']}
+        """The blocks of the set that don't stay where they are."""
+        stay = {r['origin'] for r in o['results'] if r['in_place']}
         return [b for k, b in o['block']['labels'].items() if k not in stay]
 
     def build(self, chosen):
-        """{file: new text} after every cut, then every append."""
+        """{file: new text} after every cut and new title, then every append."""
         now = {}
         for o in chosen:
             for b in self.leaving(o):
                 now[b['file']] = common.cut_block(now.get(b['file'], self.disk(b['file'])), b['raw'])
+            for r in o['results']:
+                if r['in_place'] and not r['stays']:
+                    pre, blocks = common.split_blocks(now.get(r['file'], self.disk(r['file'])))
+                    old = o['block']['labels'][r['origin']]['raw']
+                    i = [b.rstrip() for b in blocks].index(old)
+                    blocks[i] = r['raw'] + blocks[i][len(old):]
+                    now[r['file']] = pre + ''.join(blocks)
         for o in chosen:
             for r in o['results']:
-                if not r['stays']:
+                if not r['in_place']:
                     now[r['file']] = common.append_block(now.get(r['file'], self.disk(r['file'])), r['raw'])
         return {f: text if common.split_blocks(text)[1] else '' for f, text in now.items()}
 

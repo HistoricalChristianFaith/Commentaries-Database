@@ -329,6 +329,22 @@ def replace_quote(raw, quote):
     return out
 
 
+def set_title(raw, title):
+    """The block, which has no source title (no such line, or an empty one), with this one; every other byte is kept."""
+    value = json.dumps(title, ensure_ascii=False).replace('\x7f', '\\u007F')
+    nl = '\r\n' if '\r\n' in raw else '\n'
+    empty = re.finditer(r"""^source_title[ \t]*=[ \t]*(\"{3}\s*\"{3}|'{3}\s*'{3}|"[ \t]*"|'[ \t]*')""", raw, re.M)
+    tries = [raw[:m.start(1)] + value + raw[m.end(1):] for m in empty] + [f'{raw.rstrip()}{nl}source_title={value}']
+    want = {**parse_block(raw), 'source_title': title}
+    for out in tries:  # what looks like the line may stand inside the quote
+        try:
+            if parse_block(out) == want:
+                return out
+        except ToolError:
+            pass
+    raise ToolError('a block could not be given a title without changing it')
+
+
 def read_file(folder, f):
     """The blocks of one commentary file, as the tools pass them about."""
     texts, blocks, seen = read_blocks(f), [], collections.Counter()
@@ -670,9 +686,9 @@ class Chapter:
     PREFIX = ''
     REVIEW_KEPT = ()  # fields of a reviewer's answer to keep beside the usual ones
 
-    def doubt(self, answer):
-        """Why a sound review is asked for once more, or ''."""
-        return ''
+    def doubts(self, answer, proposal, block):
+        """{kind: why a sound review is asked for once more}; each kind is asked about once."""
+        return {}
 
     def __init__(self, book, number, claude, jobs):
         self.book, self.number, self.claude, self.jobs = book, number, claude, jobs
@@ -689,8 +705,8 @@ class Chapter:
 
     def ask_parts(self, name, extra, prompt, head, shown, title, schema, judge):
         """{part: its answer}, asked for in one job and kept in the run folder; only the parts whose answer is bad are
-        asked for again. `shown` is {part: its text in the packet}. judge(part, answer, doubted) gives (result, what is
-        wrong, a doubt); a doubted result is asked once more, which is no failure, and the second one stands."""
+        asked for again. `shown` is {part: its text in the packet}. judge(part, answer, the doubted result or
+        None) gives (result, what is wrong, a doubt); after a doubt it is asked once more, which is no failure."""
         key = sha16('|'.join([self.claude.model, READ_EFFORT, prompt, head, *shown.values()]))
         path = self.dir / f'{name}.json'
         saved = read_json(path, {})
@@ -704,7 +720,7 @@ class Chapter:
             answer = self.claude.ask(f'{self.name} {name}', f'{prompt}\n{head}{again}\n{title(todo)}\n\n'
                                      + '\n'.join(shown[k] for k in todo), schema, READ_EFFORT)
             for k in todo:
-                result, bad, doubt = judge(k, answer, k in saved['doubted'])
+                result, bad, doubt = judge(k, answer, saved['doubted'].get(k))
                 if bad:
                     failures[k] += 1
                     saved['problems'][k] = '; '.join(bad)
@@ -764,17 +780,18 @@ class Chapter:
     def one_review(self, name, block, current, shown):
         rulings = self.past_rulings(block)  # not in the key: recording this chapter's outcomes must not undo its reviews
         prompt = f'{self.prompts["review"]}\n{shown}\n## Past rulings on this block\n' + ('\n'.join(rulings) or '(none)')
-        problem, doubted, failures = '', False, 0
+        problem, asked, failures = '', set(), 0
         while failures < ANSWER_ATTEMPTS:
             a = self.claude.ask(name, prompt + problem, self.REVIEW_SCHEMA, REVIEW_EFFORT)
             p, bad = None, [] if a['reason'].strip() else ['"reason" is missing']
             if a['decision'] == 'edit':
                 p, bad = self.check_edit(a, block, current)
             if not bad:
-                if doubted or not (why := self.doubt(a)):
+                if not (doubts := {k: why for k, why in self.doubts(a, p, block).items() if k not in asked}):
                     return {'decision': a['decision'], 'reason': a['reason'].strip(), 'proposal': p,
                             **{k: a[k].strip() if re.search(r'\w', a[k]) else '' for k in self.REVIEW_KEPT}}
-                doubted, bad = True, [why]  # asked once more, which is no failure
+                asked |= set(doubts)  # asked once more, which is no failure
+                bad = list(doubts.values())
             else:
                 failures += 1
             problem = '\n\n## An earlier answer was not usable; judge it afresh\n- ' + '\n- '.join(bad)
