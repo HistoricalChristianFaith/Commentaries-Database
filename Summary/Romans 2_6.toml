@@ -2,7 +2,7 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 input_hash = "8cad3b25d127ef31"
 covering_hash = "23a69185789b94b0"
 input_count = 11
@@ -11,5 +11,5 @@ Several inputs place the rendering at the last judgment. [Ignatius](#c-42849864e
 
 **Works, not nature or faith alone**: [Origen](#c-a4e9c90049964215) turns the verse against heretics who teach good and evil natures of souls ("not according to nature, but according to his works") and warns the faithful not to suppose that believing alone suffices; he notes it seems not to exclude Gentiles who do good. He squares it with Ezekiel's lapsed just man: his justice is all forgotten only if he commits all the iniquities of the unjust. [Chrysostom](#c-84933609ef34c81f) likewise says "it is not right to trust in faith only", for the tribunal inquires into deeds, and [Chrysostom](#c-521a40d50e199a89) says God gave a natural and then a written law so as to demand an account and crown the righteous, so we will have no pardon if we neglect our salvation.
 
-**Eternal punishment and proportion**: [Aquinas](#c-9c1b05f2cb5a5152) notes God does not repay by works in this life (Paul received grace) but will at judgment. To the objection that a temporal sin earns eternal punishment he answers, with Augustine, that human law punishes a brief adultery with death, and adds three reasons: God's infinite dignity, the sinner's will to remain in sin, and the loss of grace. Rendering "according to his works" means proportion, not equality: "good to the good and better to the better". [Augustine](#c-7a2d2d63755a8317) cites 2:5-9 as a plain severe saying, not to be read figuratively.
+**Eternal punishment and proportion**: [Aquinas](#c-9c1b05f2cb5a5152) notes God does not repay by works in this life (Paul received grace) but will at judgment. To the objection that a temporal sin earns eternal punishment he answers, with Augustine, that human law punishes a brief adultery with death, and adds three reasons: God's infinite dignity, the sinner's will to remain in sin, and the loss of grace. Rendering "according to his works" means proportion, not equality: "good to the good and better to the better". [Augustine](#c-7a2d2d63755a8317) cites 2:5-9 as a severe saying whose meaning is clear and is not to be read figuratively, though he grants that some words in it, such as "the wrath of God", are figurative.
 '''

@@ -2,14 +2,14 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 input_hash = "00d07de2f09663e8"
 covering_hash = "486b8899fd27c61c"
 input_count = 19
 text = '''
 These commentaries read the verse three ways: as a charge against Jews who trusted in hearing the Law, as a call to practise what is heard, and as a puzzle beside Paul's teaching that no one is justified by works of the law, which [Apollinaris](#c-16df344931512a8e) and [Aquinas](#c-81b0d2f88253f8f0) both raise.
 
-**Against the hearers**: [Chrysostom](#c-be1730fb66655d65) notes that Paul adds "before God," because before men hearers "may be able to appear dignified," and a Gentile who does the Law will stand before the Jew; [Theophylact](#c-26c1a961fdce5c9b) follows him: the Jew needs grace more than the Gentile. [Ambrosiaster](#c-8da312f103a85536) makes doing the Law believing "in Christ, whom that same Law promised," so an uncircumcised believer fulfils it while the unbelieving Jew is only a hearer. [Origen](#c-433dd2b608a29391) says one in the law of Christ is judged by Moses' law only "in which the law is spiritual," not for neglecting circumcision or the Sabbath.
+**Against the hearers**: [Chrysostom](#c-be1730fb66655d65) notes that Paul adds "before God," because before men hearers "may be able to appear dignified," and a Gentile who does the Law will stand before the Jew; [Theophylact](#c-26c1a961fdce5c9b) follows him: the Jew needs grace more than the Gentile. [Ambrosiaster](#c-8da312f103a85536) makes doing the Law believing "in Christ, whom that same Law promised," so an uncircumcised believer fulfils it while the unbelieving Jew is only a hearer. [Origen](#c-433dd2b608a29391) says one in the law of Christ is judged by that law, not for neglecting circumcision or the Sabbath; even if he is judged by Moses' law, it is only in "that respect in which the law is spiritual."
 
 **Doing what is heard**: [Theodoret](#c-15b58ddd1c1db0e8) says the law was sent not "to gratify our ears," and [Ambrose](#c-aa8ccd9f5c842bf4) that its good things must be done, not only heard. [Cyprian](#c-5d67bf5ccfb9b0a0) files the verse under "That we must labour not with words, but with deeds." [Chrysostom](#c-01b959199488c683) warns his congregation that hearing without practice makes punishment heavier; [Philoxenus](#c-65c5534790cf1a22) prefers the doer who does not listen to "the man who is constant in listening and empty of works." [Basil](#c-f7398216d7a8e686) turns it on the solitary who claims Scripture alone corrects his character, like one who "learns the theory of building but never practises the art." [Gregory](#c-6109abaa30267a40) says the disciples were enlightened by doing God's precepts, not hearing them, and [Bonaventure](#c-56d25794201b121b), citing Gregory, makes understanding of Scripture a fruit of keeping the commandments. [Tertullian](#c-30e0c90f7f480d74) applies it to the layman, who must keep a priest's discipline.
 

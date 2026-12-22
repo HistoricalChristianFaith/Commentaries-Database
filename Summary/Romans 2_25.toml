@@ -2,7 +2,7 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 input_hash = "d2c1d5a8a7a39d83"
 covering_hash = "973d2c512d766aa9"
 input_count = 11
@@ -13,5 +13,5 @@ Paul now turns to circumcision, the Jew's other boast. [Chrysostom](#c-faa60fc54
 
 **Two circumcisions**: [Chrysostom](#c-954cc941d045ac9e) sees "two uncircumcisions, and two circumcisions, as also two laws," and has Paul reject circumcision on the ground of Abraham's case. [Theophylact](#c-917f1a53e11a5b08) defines them as outward and inward, the inward being "the rejection of fleshly passions."
 
-**Against Galatians 5:2?**: [Jerome](#c-5069586b32526735) answers that Paul, writing to Jewish and Gentile believers in Rome, "tempered his judgment on circumcision" so each people kept its privilege. [Origen](#c-186a0d45a889775f) suggests it profited early Jewish believers who could not give it up, "lest he shut the door of faith against them," and notes that Paul says "transgressor," not "if you do not keep it": Paul "does not always keep the law, yet he is never a transgressor." [Aquinas](#c-25c4330c47aca899) refers the verse to the time before Christ's passion: circumcision "remits original sin" and binds the adult to the law like a religious to his rule, so the transgressor is "more guilty for not observing what they promised."
+**Against Galatians 5:2?**: There Paul says Christ profits the circumcised nothing. [Jerome](#c-5069586b32526735) answers that in Romans, written to Jewish and Gentile believers, Paul "tempered his judgment on circumcision" for the sake of the Jewish believers, so that neither people would be offended, but that he goes on to show that circumcision in fact "profits nothing." [Origen](#c-186a0d45a889775f) suggests that fleshly circumcision did profit early Jewish believers who would have been kept from the faith had it been forbidden, and that Paul seems to speak to them here "lest he shut the door of faith against them." Origen also notes that Paul says "transgressor," not "if you do not keep it": Paul "does not always keep the law, yet he is never a transgressor." [Aquinas](#c-25c4330c47aca899) refers the verse to the time before Christ's passion: circumcision "remits original sin" and binds the adult to the law like a religious to his rule, so the transgressor is "more guilty for not observing what they promised."
 '''
