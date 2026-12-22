@@ -2,7 +2,7 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 input_hash = "f3cb84ec9cd7b855"
 covering_hash = "f3cb84ec9cd7b855"
 input_count = 11
@@ -13,5 +13,5 @@ text = '''
 
 **"This grace wherein we stand."** For Chrysostom the grace is the knowledge of God, freedom from error and "all the blessings that come through Baptism". [Theophylact](#c-c4a6f03205ecfeb2) likewise speaks of the good things "bestowed upon us through baptism". [Bonaventure](#c-da29b214ffd32bc3) applies it to the grace that remits guilt and "liberates from the servitude of sin and of the devil." For Ambrosiaster, "We stand, therefore, because previously we lay low". [Pelagius](#c-7b802718beccec88), whom a council condemned, says the same: we stand "because previously we were flat on our faces." Chrysostom takes standing as a sign that grace "hath no end" but always advances. Theophylact sees in it the firmness of divine blessings, which "always stand and never fall away". Aquinas reads it as standing firm "through love".
 
-**"Hope of the glory of God."** [Augustine](#c-303577d2fbe46432) notes that Paul does not say "of our glory," because justice "hath looked down from heaven". [Origen](#c-8de19e8f68abfe1e) asks why Paul says the *hope* of glory. The glory hoped for is eternal, unlike the glory seen in Moses' face or seen by the apostles in the incarnate Word. It is the glory in which the Son of man will come "of the Father, and of the holy angels", and to be capable of it one must practise it now, as in a mirror. [Theodoret](#c-a8d41bf6a0f20de8) notes that Paul calls the reward "not payment, but glory, to show the excess of our reward." To Pelagius the hope, the glory of God's children, is so great that no one would dare it on his own; Aquinas makes it the inheritance due to sons, begun now through hope. Theophylact holds that it is sure because it pertains to God's own glory.
+**"Hope of the glory of God."** [Augustine](#c-303577d2fbe46432) notes that Paul does not say "of our glory," because justice "hath looked down from heaven". [Origen](#c-8de19e8f68abfe1e) asks why Paul says the *hope* of glory. The glory hoped for "shall never be destroyed", unlike the glory in Moses' face; nor is it the glory the apostles saw in the incarnate Word, since no one hopes for what he already sees. It is the Father's glory in which the Son of man will come to judge, so great that only angels, and saints made like them, can receive it. To be capable of it one must practise it now, as in a mirror. [Theodoret](#c-a8d41bf6a0f20de8) notes that Paul calls the reward "not payment, but glory, to show the excess of our reward." To Pelagius the hope, the glory of God's children, is so great that no one would dare it on his own; Aquinas makes it the inheritance due to sons, begun now through hope. Theophylact holds that it is sure because it pertains to God's own glory.
 '''
