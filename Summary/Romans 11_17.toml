@@ -2,12 +2,12 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 input_hash = "7db6cd00ab9217a4"
 covering_hash = "0de6766d0d8faa07"
 input_count = 19
 text = '''
-The inputs read the wild olive as the Gentiles grafted into Israel's tree; for [Augustine](#c-73e62f527bdc0cf7) it is "the Church coming out of the Gentiles". They differ over what the root and "fatness" are, and use the graft to teach about faith, free choice and pride.
+[Ambrosiaster](#c-a7c326a412ddde4c), [Theodoret](#c-c5c231bdce608d4c) and [Aquinas](#c-d57c6eb8330056b7), among others, read the wild olive as the Gentiles grafted into Israel's tree; for [Augustine](#c-73e62f527bdc0cf7) it is "the Church coming out of the Gentiles". [Irenaeus](#c-9baed2ad75f708a5) applies it instead to anyone changed by the Spirit, and [Clement of Alexandria](#c-a2111613aad094ab) to the philosopher who comes to faith. The commentaries also differ over what the root and "fatness" are.
 
 **The root and the fatness.** For [Augustine](#c-999f506b355f6df9) the olive is "that people founded by the Patriarchs", whose roots are Abraham, Isaac and Jacob ([Augustine](#c-3f3c8e4fc0e66334)). It is "the holy stock of the Hebrews", in which "Christ was always preached" ([Augustine](#c-1b72731257d2b036)). [Theodoret](#c-c5c231bdce608d4c) takes the richness as "the doctrines of religion". [Pelagius](#c-93944ab5ba0e5815) calls it "the root of their fathers, the richness of Christ." [Origen](#c-f6a38634aa95a4ab) says the stranger is grafted "into Christ, who was the true Israel", or into the apostles and prophets. In his Matthew commentary the olive is "of the fathers, of Moses and of the rest of the prophets" ([Origen](#c-d1e7ec26fcf6c24f)). [Aquinas](#c-d57c6eb8330056b7), citing a Gloss, makes the fatness the Spirit's grace, which the apostles had most. [Cyril of Jerusalem](#c-9b3ee570c571fdf7) applies the verse to the anointing before baptism, which made candidates "partakers of the good olive-tree, Jesus Christ".
 

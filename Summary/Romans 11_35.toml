@@ -2,18 +2,18 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 input_hash = "16bf1588f190b4d3"
 covering_hash = "5265f10a5ed4f7c7"
 input_count = 17
 text = '''
-The expected answer is "no one", and these commentators ground it in the fact that every gift starts with God. [Aquinas](#c-b2f26a1a7d225a40) traces the wording to Job 41:2. [Tertullian](#c-602e61d706ed0805) reads it as part of the Isaiah quotation, so it is the Creator's word, and he asks why Marcion kept it.
+The expected answer is "no one", and several of these commentators ground it in the fact that every gift starts with God. [Aquinas](#c-b2f26a1a7d225a40) traces the wording to Job 41:2. [Tertullian](#c-602e61d706ed0805) reads it as part of the Isaiah quotation, so it is the Creator's word, and he asks why Marcion kept it.
 
 **Nothing to give that was not received**: [Origen](#c-75fd1f029c92a673) says no one has given his Maker anything first, "since even this very thing that he is, each one has received from his Creator." [Aquinas](#c-5d8e3b656bc8cb9e) agrees: "man can give God only what he has received from God." [Ambrosiaster](#c-1b36e368c44525cd) says God "alone needs nothing; for all things are from Him." Against Hermogenes, [Tertullian](#c-7a5af83d7d0a4e1b) answers "Surely none!", because no material belonging to anyone else was there when God made the world. [Hilary](#c-2af28427a923121d) says God received his being from no one, so "no antecedent giver can claim service from Him."
 
 **God gives first, not as repayment**: [Chrysostom](#c-8f218360651307ee) says God gives "as always being Himself the first to do the benefits." [Theophylact](#c-339a3f6b67237100) likewise says God gives "not as one obligated to repay." [Theodoret](#c-6838caf2d26ab6f9) connects it with the "riches" of 11:33: God freely gave being and well-being, though in mercy he calls the gift a repayment. For [Augustine](#c-3e172bcbaef102ef), God became our debtor by promising, not by borrowing, so we cannot say "Give what Thou hast received," but we can say "Give what Thou hast promised."
 
-**Grace and merit**: [Pelagius](#c-800dbdd6da791000), whom a council condemned, uses the verse against anyone who claims to have done something first and so "boasts that he has received what he deserved." [Augustine](#c-20a96ccca615e6f2) turns it against those who want to give God something of free will first, so that grace comes back to them as a reward. In another treatise [Augustine](#c-6c2c5602e82033cb) applies it to the beginning of faith: if that were ours, grace would be repaid to merit, which "Pelagius himself condemned." [Prosper](#c-f4d786b1dc5a21e1) concludes that salvation "is gratuitous and is therefore the glory of God." For [Bonaventure](#c-e8708a762383fd9e), salvation is by special grace and damnation by common justice, so no one can complain.
+**Grace and merit**: [Pelagius](#c-800dbdd6da791000), whom a council condemned, uses the verse against anyone who claims to have done something first and so "boasts that he has received what he deserved." [Augustine](#c-20a96ccca615e6f2) turns it against those who want to give God something of free will first, so that grace comes back to them as a reward. In another treatise [Augustine](#c-6c2c5602e82033cb) applies it to the beginning of faith: if that were ours, grace would be repaid to merit, which "Pelagius himself condemned, that he might not be condemned." [Prosper](#c-f4d786b1dc5a21e1) concludes that salvation "is gratuitous and is therefore the glory of God." For [Bonaventure](#c-e8708a762383fd9e), salvation is by special grace and damnation by common justice, so no one can complain.
 
 **The Son and the Father**: [Ambrose](#c-a2eeedc60859667f) reads the verse of the Son. It does not deny that the Son received from the Father by nature, but it shows that neither is before the other. On another Greek reading, the one to whom nothing can be added is not unequal to the perfect Father.
 '''
