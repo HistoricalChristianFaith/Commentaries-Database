@@ -33,13 +33,37 @@ Written here, none of it tracked:
   settle an apply that was cut off)
 - `decisions.jsonl`: every outcome; reviewers of a later run see the past rulings on their block
 
+## check_duplicates.py: is a passage filed twice where a reader sees both?
+
+    python3 .claude/pipeline/check_duplicates.py "Colossians" 4 --dry-run    # and the other options, as above
+
+A duplicate is one father's same passage (the same words, or another translation of them) twice in one file, or in
+filings that overlap (`5_1-3` and `5_2`). The same passage under separate verses is wanted and left alone.
+
+1. **Read.** One agent per father reads those of his blocks in the chapter that share a verse with another of his blocks
+   (the others are skipped). Filings that overlap in a chain stay together, in the chapter where the first one starts; over
+   300,000 characters they are shared out. For each passage found twice the agent proposes a new arrangement: a copy kept, cut or
+   filed anew, or a stretch of the original page in the Writings-Database, which the script then copies out. A copy
+   linked to historicalchristian.faith goes before any other, then the fuller one.
+2. **Review.** As above. The reviewer gets the blocks as they are and as they would be, the verses that would lose or gain
+   the passage, and the runs of six words or more that would be gone.
+3. **Apply.** As above, one commit per chapter. An arrangement is refused if it leaves no block, drops a verse its reason
+   doesn't name, or leaves or makes a duplicate.
+
+Where nothing settles which copy should stay, the reader leaves them all, and the report lists them for the owner.
+
+Exit codes, resuming, refusals and files are those of check_filing.py; the run folder is `runs/dup_<Book>_<ch>/`, with
+a `read_<father>.json` per father. Both tools write to `decisions.jsonl`, told apart by `tool`.
+
 ## common.py
 
-What the next tools will need too: KJV lookup and verse ranges, block reading/cutting/appending, the `claude -p` runner.
+What the tools share: KJV lookup and verse ranges, block reading/cutting/appending, the `claude -p` runner, and the frame
+of a tool (`Chapter`, `Apply`, `main`): saved jobs, the review loop, report, ledger, commit, crash recovery, command line.
 
 ## Tests
 
     python3 .claude/pipeline/tests/test_check_filing.py            # all, in parallel
     python3 .claude/pipeline/tests/test_check_filing.py split      # those with "split" in the name
+    python3 .claude/pipeline/tests/test_check_duplicates.py
 
 They use throwaway repos and a fake `claude`.
