@@ -56,6 +56,31 @@ Where nothing settles which copy should stay, the reader leaves them all, and th
 Exit codes, resuming, refusals and files are those of check_filing.py; the run folder is `runs/dup_<Book>_<ch>/`, with
 a `read_<father>.json` per father. Both tools write to `decisions.jsonl`, told apart by `tool`.
 
+## write_summaries.py: the summary above each verse's commentaries
+
+    python3 .claude/pipeline/write_summaries.py "Colossians" 4 --dry-run       # and the other options, as above
+    python3 .claude/pipeline/write_summaries.py "Colossians" 4 --verses 5,7-9  # only these verses
+
+It takes the filings as right and proposes no change to them: run the two checks first. A verse gets a summary with 3 or more
+commentaries that have 1,000 characters between them, or with 3,000 characters. Verses with exactly the same commentaries
+share one. A summary whose commentaries have not changed is left alone; one whose commentaries have is revised, and it is
+removed once fewer than 2 commentaries and fewer than 1,000 characters are left. Over 300,000 characters, a verse is
+only listed, unless named with `--verses`.
+
+1. **Write.** One agent per summary reads every commentary in full, says which of them speak of the verse, and writes,
+   revises or declines. A script checks links, names, quotations and length, then shows it each quotation where it stands in its
+   source, to check what the words mean there.
+2. **Review.** A fresh adversarial reviewer approves or edits, by exact replacements; an edited text goes to another. With
+   13 or more commentaries that count, two must approve the same text, the second reading them in reverse order.
+   A summary that a reviewer still faults after 4 edits is left for the owner. A decline is reviewed too.
+3. **Publish.** Once every summary of the run is settled, the script writes `Summary/<Book C_V>.toml` and makes one commit per
+   chapter. A verse whose commentaries changed meanwhile is skipped and reported.
+
+The run folder is `runs/sum_<Book>_<ch>/`: `unit_<verse>.json` has each step's answer, `draft_<verse>.md` the reviewed text (with
+`--no-apply`, read it there). Outcomes go to `decisions.jsonl`; a decline there is not asked again until the commentaries change.
+A published summary is never declined while the rule above keeps it. `--import-declines <file>` adds the old skill's declines to
+`decisions.jsonl` once (repeating it does no harm).
+
 ## common.py
 
 What the tools share: KJV lookup and verse ranges, block reading/cutting/appending, the `claude -p` runner, and the frame
@@ -66,5 +91,6 @@ of a tool (`Chapter`, `Apply`, `main`): saved jobs, the review loop, report, led
     python3 .claude/pipeline/tests/test_check_filing.py            # all, in parallel
     python3 .claude/pipeline/tests/test_check_filing.py split      # those with "split" in the name
     python3 .claude/pipeline/tests/test_check_duplicates.py
+    python3 .claude/pipeline/tests/test_write_summaries.py
 
 They use throwaway repos and a fake `claude`.

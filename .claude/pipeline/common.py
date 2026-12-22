@@ -685,6 +685,17 @@ class Chapter:
 
     PREFIX = ''
     REVIEW_KEPT = ()  # fields of a reviewer's answer to keep beside the usual ones
+    SECTIONS = [('Applied', ['applied'], True), ('Approved, not yet applied', ['approved'], True),  # of the report: title,
+                ('For the owner: left as they are', ['unresolved', 'needs owner', 'stale', 'left'], True),  # statuses, in full?
+                ('Denied', ['denied'], False)]
+
+    @classmethod
+    def options(cls, ap):
+        """Add a tool's own options to the command line."""
+
+    @classmethod
+    def configure(cls, args):
+        """Take them in."""
 
     def doubts(self, answer, proposal, block):
         """{kind: why a sound review is asked for once more}; each kind is asked about once."""
@@ -887,7 +898,7 @@ def report(chapter, r):
     out = [f'# {chapter.HEADING}: {chapter.name}', '', f'Status: {r["status"]}' + (f', commit {r["commit"]}' if r['commit'] else '')]
     out += [f'- {e}' for e in r['errors']]
 
-    def section(title, statuses, full=True):
+    def section(title, statuses, full):
         chosen = [o for o in rows if o['status'] in statuses]
         if not chosen:
             return
@@ -901,10 +912,8 @@ def report(chapter, r):
             out.extend(f'  - review {i}: {x["decision"]}: {x["reason"]}' + (f' (lost: {x["lost"]})' if x.get('lost') else '')
                        for i, x in enumerate(o['reviews'], 1))
             out.extend(f'  - note: {n}' for n in o['notes'])
-    section('Applied', ['applied'])
-    section('Approved, not yet applied', ['approved'])
-    section('For the owner: left as they are', ['unresolved', 'needs owner', 'stale', 'left'])
-    section('Denied', ['denied'], full=False)
+    for title, statuses, full in chapter.SECTIONS:
+        section(title, statuses, full)
     log = read_jsonl(chapter.dir / 'jobs.jsonl')
     seconds = sum(x['seconds'] for x in log)
     out += ['', '## Stats', '', f'- {chapter.tally()}',
@@ -1081,7 +1090,9 @@ def main(argv, doc, tool):
     ap.add_argument('--dry-run', action='store_true', help='show the work, launch nothing')
     ap.add_argument('--no-apply', action='store_true', help='stop after the reviews; a later run without it applies')
     ap.add_argument('--model', default=MODEL)
+    tool.options(ap)
     a = ap.parse_args(argv)
+    tool.configure(a)
     billing = [v for v in BILLING_VARS if os.environ.get(v)]
     if a.jobs < 1 or a.book not in canonical_books():
         ap.error('--jobs must be 1 or more' if a.jobs < 1 else f'"{a.book}" is not a name in book_names.json')
