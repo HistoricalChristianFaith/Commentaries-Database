@@ -2,14 +2,14 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 input_hash = "f5f01439cf243d7a"
 covering_hash = "fb0d821dbf748703"
 input_count = 8
 text = '''
 These commentaries take "without repentance" in two main ways. Either God does not go back on his gifts and calling ([Origen](#c-95952db0569ebbe9), [Aquinas](#c-9c2bde3513f5c8bf)), or the gift (in baptism) asks for no penance from the one who receives it ([Ambrosiaster](#c-093e3198935251b8)). [Augustine](#c-fc7d6433228e9a1e) applies it to the calling of the predestined, and [Theodoret](#c-6cd01ba23c84c1eb) reads it differently from all of these.
 
-**God does not change his mind.** [Origen](#c-95952db0569ebbe9) applies the verse to Israel's election: God keeps his gifts toward the seed of the fathers, "nor does repentance come upon God, even if those upon whom the benefits promised to the fathers are conferred appear to be less worthy." [Pelagius](#c-468dada9f838625d), in his first reading, says the same of God's promise to Abraham's descendants. [Aquinas](#c-9c2bde3513f5c8bf) sees Paul answering the objection that the Jews' hostility to the Gospel bars their future salvation. Texts where God "repents" speak of his effects, as his "anger" does. The gifts and callings that are lost "are not voided by a change in God, as though he repented of them, but by a change in man who casts them off."
+**God does not change his mind.** [Origen](#c-95952db0569ebbe9) applies the verse to Israel's election: God keeps his gifts toward the seed of the fathers, "nor does repentance come upon God, even if those upon whom the benefits promised to the fathers are conferred appear to be less worthy." But he distinguishes the Israel that cries out against Christ, God's enemy, from the believing remnant who follow the fathers' faith: it is "toward such a seed" that the gifts and calling are without repentance. [Pelagius](#c-468dada9f838625d), in his first reading, says that God does not repent of his promise to Abraham's descendants, so if they believe, their sins will not be counted against them. [Aquinas](#c-9c2bde3513f5c8bf) sees Paul answering the objection that the Jews' hostility to the Gospel bars their future salvation. Texts where God "repents" speak of his effects, as his "anger" does. The gifts and callings that are lost "are not voided by a change in God, as though he repented of them, but by a change in man who casts them off."
 
 **No penance required.** [Ambrosiaster](#c-093e3198935251b8) reads the verse of baptism: "God's grace in baptism does not seek groaning, or weeping, or any work, but only a profession from the heart." So the Jews' grave sin does not shut them out of mercy. [Pelagius](#c-468dada9f838625d) gives this as his alternative reading, and [Aquinas](#c-9c2bde3513f5c8bf) as his second one. Aquinas limits it: interior contrition is still required, but not exterior satisfaction or confession, since baptism frees a person from all penalty.
 
