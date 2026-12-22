@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "359748105da02607"
+covering_hash = "8df157e3fa894f5c"
+input_count = 16
+text = '''
+Paul puts two questions, one against judging and one against despising, and grounds both in the coming judgment. [Ambrosiaster](#c-0d099de04a522e55) gives two reasons not to judge here: the matter "is not contained in the Law" and "we await God as judge." [Pelagius](#c-3ec7cbca58e848de), whom a council condemned, says no one may condemn the eater as a glutton or despise the faster, since "The Lord will judge our consciences."
+
+**Who judges, who despises**: [Theodore of Mopsuestia](#c-aedabaf037e151f4) says the first question was put to the Jews and the second to the Gentiles; [Theodoret](#c-d7d69fce32d2a922) also has "why dost thou judge" addressed "to the Jew." [Origen](#c-01c5bcab6477a687) sees the learned despising the simple and the unlearned judging those who search deeper; judging is the graver fault, for it usurps "the judgment seat of God." [Chrysostom](#c-f9597eb36914cb7d) says the word "brother" ends disputatiousness, and [Gennadius](#c-6896c20b44de53d7) that it shows "how inappropriate this kind of judging is." Paul seems to rebuke the advanced, Chrysostom adds, but "he is putting the mind of the Judaizer to confusion" with fear of punishment, as [Theophylact](#c-99d433d72706a63d) also says. [Aquinas](#c-6c26149b3915a26f) calls judging now useless, "rashly judging hidden matters not committed to your judgment."
+
+**"The judgment seat of Christ"**: [Origen](#c-01c5bcab6477a687) explains the tribunal as an image from earthly courts for Christ, who "looks into the hearts and consciences of individuals." His text reads "of God," and he takes it as one tribunal with Corinthians' "of Christ," or else "Christ" for the time of reconciliation and "God" for after the kingdom is handed to the Father. [Cassian](#c-31012f72cf739831) argues from the same pairing that "Christ is God." [Tertullian](#c-ca49b156a496986c), against Marcion, makes Christ "the Judge, of course, and the Avenger, and therefore the Creator's." [Aquinas](#c-6c26149b3915a26f) says good and evil alike will stand, though some will sit as judges (Matthew 19:28); in the Summa, [Aquinas](#c-1ddd5b70eee543c3) adduces the verse to show that Christ, Lord of all by his death, judges all.
+
+**Applied**: [Polycarp](#c-e75f4e6fc05f16da) wants presbyters "not severe in judgment," forgiving as they ask forgiveness. [Chrysostom](#c-28b6691bef682cff) tells the judge to examine his own sins: "there is no, no not any, such powerful stimulus to virtue, as the recollecting of our sins." In [Cassian](#c-6a6037a7eef26b19), an old man found himself doing all he had rebuked in others, and rash judging is "no light sin." The [Desert Fathers](#c-fa07b5c4fc35902d) record Ammon telling a monk to ask daily, "Alas, how shall I stand before the judgement seat of Christ?"
+'''

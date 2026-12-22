@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "6547572cbf3a6e0f"
+covering_hash = "6547572cbf3a6e0f"
+input_count = 13
+text = '''
+Paul opens his letter with thanksgiving, and several commentaries take that as teaching. [Chrysostom](#c-a4ff5bc7e0dc29b1) says thanks for others' good "maketh the soul pure from envy," and [Theophylact](#c-64d90d33921d5bc7), following him, says "in this consists love"; [Theodore](#c-774bc2a95fa500b1) also has Paul teach thanks for others. [Aquinas](#c-b1e5cf6f88084805) holds that thanks for past blessings must come before all else.
+
+**"My God"**: [Origen](#c-7a67a60d63d0b2b6) says only saints can say this, not one "whose God is the belly"; [Chrysostom](#c-a4ff5bc7e0dc29b1) and [Theophylact](#c-64d90d33921d5bc7) compare the prophets and "the God of Abraham." [Pelagius](#c-2662ad325c46e1d6), condemned by a council, explains that God is God of all by nature "but of some only by their own choice," and [Aquinas](#c-b1e5cf6f88084805) makes him God of the just by special care, worship and reward.
+
+**"Through Jesus Christ"**: [Origen](#c-7a67a60d63d0b2b6) calls thanksgiving a sacrifice of praise offered through Christ "as through the great High Priest"; [Theophylact](#c-64d90d33921d5bc7) and [Aquinas](#c-b1e5cf6f88084805) call him mediator. [Theodore](#c-774bc2a95fa500b1) says it was added not "to qualify Christ's ministry, as it seemed to some of the heretics," but because he is the cause of our thanks, and [Gennadius](#c-31773c187c05b3e3) likewise says he is no mere intermediary. [Tertullian](#c-7d3ffae231bc9689) cites the verse as Paul distinguishing God the Father and the Lord Jesus Christ; [Ambrosiaster](#c-f7da5c6b2e57b802) says salvation is ordered through Christ, not the Law.
+
+**"For you all"**: [Origen](#c-7a67a60d63d0b2b6) observes that Paul gives thanks "for all" only where he has no grave faults to reprove; for [Pelagius](#c-2662ad325c46e1d6) it means not only the Jews.
+
+**"Spoken of throughout the whole world"**: [Chrysostom](#c-a4ff5bc7e0dc29b1) and [Theodoret](#c-14243f249f3b9a76) explain the fame by Rome's prominence; Chrysostom marvels that fishermen carried the word to "the very head of all cities," Theodoret insists Paul speaks "not thus to flatter them." [Ambrosiaster](#c-f7da5c6b2e57b802) and [Aquinas](#c-b1e5cf6f88084805) see the rulers of the world drawing others by example, though their faith was not yet perfect. [Origen](#c-7a67a60d63d0b2b6) offers wider senses: angels rejoicing, or the one faith preached everywhere. [Theodore](#c-774bc2a95fa500b1) and [Gennadius](#c-31773c187c05b3e3) see Paul winning a church taught by Peter; [Theophylact](#c-64d90d33921d5bc7) praises him for thanking God for Peter's converts "so free is he from envy!" [Cyprian](#c-22af223498ed10e3) and [Novatian](#c-4347637513e467f7), in nearly the same words, cite the praise to prove Rome's strict discipline is ancient; in another letter [Cyprian](#c-20f9aa88de4fcfee) says Paul foresaw the confessors, "in praising the parents he provokes the children."
+'''

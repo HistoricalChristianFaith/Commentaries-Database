@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "f1338d7eb23d8562"
+covering_hash = "f1338d7eb23d8562"
+input_count = 9
+text = '''
+[Origen](#c-642f1a2237f13730), [Chrysostom](#c-ee9f85463f31c58c), [Theodoret](#c-c74b495445827370), [Theophylact](#c-731cb510bbbaaff5) and [Aquinas](#c-c6115931aeaaa34e) each dwell on Paul's qualifiers: pleasing the neighbour is right only when it is for his good and builds him up, not when it seeks praise or indulges what harms.
+
+**Pleasing men** [Origen](#c-642f1a2237f13730) condemns self-love and orders the duties as love is ordered: please God first, then the neighbour. He meets the objection from "If I pleased men, I should not be the servant of Christ": "it is one thing to have a zeal for pleasing men so as to seek praise from them", another to live blamelessly so that others profit and God is glorified. [Pelagius](#c-b9fb03c5f7b7e9c4) also has Paul specify how and why to please "so that we do not do it for worthless glory", adding that "nobody can build up another person if he has not first attracted him by his good life." [Ambrosiaster](#c-1fd30f1396f776a0) notes that Paul sets his own person apart here and calls what is useful to the neighbour "edification", citing "I please all people in all things".
+
+**"For his good to edification"** [Chrysostom](#c-ee9f85463f31c58c) reads each phrase as closing a loophole: "for his good", and then "to edification", lest the advanced person say he is already drawing the other to good. He tells the rich and powerful to please the poor, and stresses that "each of you" leaves no one out. [Theophylact](#c-731cb510bbbaaff5), following him, adds that a good deed done out of season destroys: "untimely reproof does not edify." [Theodoret](#c-c74b495445827370) gives the reason for the qualifier: "it is very possible to please a neighbour both to his and our own injury". [Aquinas](#c-c6115931aeaaa34e) has the strong "condescend to him in matters that please him, but not in matters that are evil", and not for human favour but so that the weak are strengthened in the faith and love of Christ.
+
+**Application** In the 20th century, [Lewis](#c-380b00949c8720d1) makes "a humble acquiescence in anything that may edify their uneducated brethren" the first lesson for educated converts, and his Screwtape boasts that only the devils' "ceaseless labour" has kept churchmen from yielding to one another's weak consciences ([Lewis](#c-fae1434ee155a215)).
+'''

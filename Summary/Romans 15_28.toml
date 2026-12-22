@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "3a1d168371ce7e36"
+covering_hash = "8ddcd47cbea15461"
+input_count = 5
+text = '''
+The commentators dwell on "sealed", "fruit" and Spain. [Chrysostom](#c-e6a7cf66621fa345), followed by [Theophylact](#c-08ddb29f015b45af), takes sealing as laying the gift up "as it were in the royal treasuries, as in a place secure from robbers and danger." [Theodoret](#c-981a4daf5e7f2c7d) refers "to them" to the Macedonians and Achaians: Paul offers their gifts "to the right hand of God through the hands of the saints", which keeps them safe. [Origen](#c-4800fc289d544680) reads the seal morally, as the seal "by which the image of God is expressed": the work is done with no alien thought, not for human praise, given in simplicity and cheerfully, for "God loves a cheerful giver."
+
+[Chrysostom](#c-e6a7cf66621fa345) notes that Paul says "fruit", not alms, to show that the givers gain by it, and [Theophylact](#c-08ddb29f015b45af) likewise takes "fruit" to show that almsgivers "receive great profit from it". For [Aquinas](#c-8da399f11b3751e4) the fruit is "the alms of the gentiles, which is a fruit of their conversion".
+
+On Spain, [Chrysostom](#c-e6a7cf66621fa345) hears Paul's eagerness and warmth toward the Romans, and [Theophylact](#c-08ddb29f015b45af) has him show that the journey is necessary and that he will pass through Rome "not out of contempt for them." [Aquinas](#c-8da399f11b3751e4) raises the difficulty that there is no record of Paul in Spain. Some say he went during his two years in Rome, but since this is uncertain he prefers to say that Paul spoke of his intention, under the condition "if the Lord wills". He cites Pope Gelasius for the same answer: Paul meant it truly, but was prevented by a divine plan he could not know, since "not all things are revealed to the prophets".
+'''

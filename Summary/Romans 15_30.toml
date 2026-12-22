@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "4cdf7952ffc59ac6"
+covering_hash = "4cdf7952ffc59ac6"
+input_count = 7
+text = '''
+Paul's request leads [Origen](#c-17edc5342846b289) and [Ambrosiaster](#c-700667cb22201cca) to ask why an apostle needs others' prayers; [Chrysostom](#c-2e0f31efc23f6b3f) dwells on the naming of Christ and the Spirit, and Origen on the word "strive together".
+
+**Why Paul asks.** [Origen](#c-17edc5342846b289) argues that even what Paul knew by prophecy (15:29) needed prayer to be fulfilled, so no one should think it beneath him to ask the Church's prayers, even from those who seem inferior in merits. [Ambrosiaster](#c-700667cb22201cca) says Paul asks "not because he himself deserves it less, but he follows the order that the Church should pray for its leader", and that the prayers of many united cannot fail. [Aquinas](#c-0d15d8665df302d4), citing the Gloss, gives the same order and adds a third reason: when many pray, many give thanks (2 Cor 1:11). [Pelagius](#c-b96ffab4272ecf65) points to Peter, freed from prison by the brethren's prayers after James was killed. [Theophylact](#c-c5aeea6bb60f0d86) sees in the request "the greatest humility". [Theodoret](#c-2fba600dc861e5cf) praises Paul for going on to Jerusalem though he foresaw the bonds awaiting him (Acts 20:23; 21:13), and says that, seeing "the madness of the Jews", he asks for prayer about both unbelievers and believers.
+
+**"For the Lord Jesus Christ's sake, and for the love of the Spirit".** [Chrysostom](#c-2e0f31efc23f6b3f) notes that the Father is not named, so that when only the Father is named the Son and Spirit are not slighted; "the love of the Spirit" means "as Christ loved the world, and as the Father doth, so doth the Spirit also." [Theophylact](#c-c5aeea6bb60f0d86) follows him, and adds that Paul puts forward Christ and the Spirit as mediators. [Aquinas](#c-0d15d8665df302d4) finds three motives: divine charity ("brethren"), reverence for Christ, whose minister Paul was, and the Spirit's charity poured into our hearts (Rom 5:5). [Origen](#c-17edc5342846b289) calls them "strong and religious oaths".
+
+**"Strive together".** [Origen](#c-17edc5342846b289) prefers the Greek *synagōnisasthai* to the Latin "help me": prayer is a contest against the principalities and powers (Eph 6:12), who try to bring anger into it and the empty thoughts that drag the mind away from God. "And therefore great is the contest of prayer."
+'''

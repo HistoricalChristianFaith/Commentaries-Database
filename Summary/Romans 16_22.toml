@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "1784749aae4bc86e"
+covering_hash = "1784749aae4bc86e"
+input_count = 6
+text = '''
+[Origen](#c-823cbcf49221b934), [Ambrosiaster](#c-54745c390b734643), [Chrysostom](#c-69e8762aceb70157), [Theodoret](#c-1c461fa3a3dd8f0c), [Theophylact](#c-0f4ea4becaf951c6) and [Aquinas](#c-ee23d6caf4592d71) take Tertius to be the scribe who wrote out the letter for Paul. They differ on why he adds his own greeting.
+
+[Ambrosiaster](#c-54745c390b734643) and [Aquinas](#c-ee23d6caf4592d71) say Paul allowed him to greet the Romans in his own name. Ambrosiaster adds that "at that time there were still few leaders in the churches". [Chrysostom](#c-69e8762aceb70157), followed by [Theophylact](#c-0f4ea4becaf951c6), first calls the task an honour: "This too is no small encomium, to be Paul's amanuensis." He then explains that Tertius does not mention it to praise himself. He wants the Romans to feel a warm love for him in return for this service.
+
+[Origen](#c-823cbcf49221b934) also denies that Tertius is boasting, but his text reads "who wrote this Epistle in the Lord", joining the phrase to the writing rather than the greeting, and he builds on that. Tertius did more than a scribe's job: the righteous man does everything for God's glory, so he wrote in the Lord. Origen offers a second reading too. Having taken down Paul's meaning, Tertius "had understood that it was not a man but the Lord who was writing". [Theodoret](#c-1c461fa3a3dd8f0c) is close to this. He calls Tertius one of Paul's disciples, who received "the outpourings of his holy spirit through the tongue" and was told to put them on paper.
+'''

@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "02b54c747c9cf8c9"
+covering_hash = "02b54c747c9cf8c9"
+input_count = 15
+text = '''
+[Chrysostom](#c-f73fedb9fdf4f6cf) reads the whole verse of the scrupulous eater who acts against his own conscience, while [Origen](#c-06dfb123c7b74dac) and [Augustine](#c-fd5e8cb99dec4d9d) take its closing clause as a general principle.
+
+**"He that doubteth is damned if he eat."** [Origen](#c-06dfb123c7b74dac) says the doubter is condemned by "his accusing conscience," and [Theodoret](#c-6091acb096767073) that whoever eats while distinguishing foods "passes sentence on himself." [Ambrosiaster](#c-54ca0ab96e50f20d) defines the sin as what "is done otherwise than it has been approved," and leaves the weak to their own purpose. [Chrysostom](#c-f73fedb9fdf4f6cf), followed by [Theophylact](#c-93a446e62c5a9891), stresses that the man is condemned "Not because it is unclean, but because it is not of faith." Chrysostom turns this on the strong, who do great harm by compelling rather than persuading. [Aquinas](#c-8d2de11cf4d71910) explains that "faith" here may mean the virtue or conscience, which applies what faith holds to a particular deed. Others extend the principle: [Origen](#c-fd78a65e2fa3da26), in his Matthew commentary, to food that may have been offered to idols, where even doubt condemns; [Dionysius](#c-1234c7445e975c2e) to a nocturnal emission, where each should follow his own conscience; [Basil](#c-a96494ff5a84351e) to a monk who doubts a superior's order: he should state his objection, so that if the order is shown to be reasonable he may be freed "from vain and perilous doubts."
+
+**"Whatsoever is not of faith is sin."** Chrysostom limits this to "the subject in hand, not of everything." Origen calls it "a general sentence upon all things": do, say and think nothing apart from faith. He adds that heretics' "credulity" is only falsely called faith, so even their seeming good works may turn to sin. [Augustine](#c-fd5e8cb99dec4d9d) argues that a man of fine morals without catholic faith is condemned, since "without it, even those things which seem good works are turned into sins"; in a second treatise [Augustine](#c-a7665a6e2f725e2a) adds that without love no work is truly good. [Leo](#c-3eafeeffe38891ae) applies the verse to the fasting of those deceived by error, [Basil](#c-8bcf3319b5e93554) concludes that "everything outside holy Scripture, not being of faith, is sin," and [Gregory of Nyssa](#c-5a37773d5f7b594d) that whatever does not look to Christ "looks completely to the adversary of Christ." [Pelagius](#c-133c063694da7279) ties it to harming a neighbour: "Whatever destroys another is not of faith." Aquinas cites a Gloss that the entire life of unbelievers is sin, but qualifies it: an unbeliever's good deed done by reason is not sin, only not meritorious, so the meaning is "Everything against faith or against conscience is a sin."
+'''

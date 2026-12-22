@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "298f896f080f0cd8"
+covering_hash = "244260684541f654"
+input_count = 7
+text = '''
+[Origen](#c-c485a22e9ad7e248) traces the citation to Psalm 116, which has "praise together" where Paul has "magnify". [Pelagius](#c-3562edc97500d5cf) draws the plain lesson: "The Gentiles must praise God because they have been brought to salvation."
+
+The two halves of the verse are read differently. [Ambrosiaster](#c-38b17caf20ef476b) takes "all ye people" as Israel: while the nations praise God, "all peoples may magnify him, the twelve tribes worshipping one God" who enlarged his people by adding the nations, and he sees this fulfilled when the Jews who disputed with Peter over Cornelius ended by "magnifying the Lord" (Acts 11:18). [Aquinas](#c-eae7977ea3d6486a) reads "all you people" as "not only the Jewish people", and distinguishes the verbs: to praise is to confess God's goodness, to magnify is to confess "that his greatness exceeds all praise".
+
+[Chrysostom](#c-dfdda68f3332b277) comments on the testimonies together: they show that Jew and Gentile ought to be united, humbling the Jew, since the prophets called the Gentiles, and persuading the Gentile to be lowly, "by showing him that he had a larger grace to answer for". [Theophylact](#c-45978fc14c71bac8) follows him closely, saying the Gentiles are "more indebted to God, as having received greater mercy". [Theodoret](#c-ab8a434f42941a8b) says they teach Jewish converts not to be offended at the Gentiles' salvation.
+'''

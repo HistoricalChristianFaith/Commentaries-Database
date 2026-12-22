@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "441d1942107630ac"
+covering_hash = "441d1942107630ac"
+input_count = 7
+text = '''
+The commentators identify Gaius and Erastus and ask why Paul gives each his title. They disagree over which Gaius is meant, and [Origen](#c-38a8823c7e02bac4) floats a deeper sense for Erastus's office.
+
+**Gaius "mine host".** [Origen](#c-191629aa44a52047) and [Theodoret](#c-e65f4902de8c0887) identify him with the Corinthian Gaius whom Paul baptized (1 Corinthians 1:14). Origen adds that a tradition "of our forebears" makes him the first bishop of Thessalonica. [Ambrosiaster](#c-5973493e8e0e2f65) ("I believe") and [Aquinas](#c-23330c0878379b88) instead take him to be the Gaius of 3 John, who was praised for his care of the brethren. [Theodoret](#c-e65f4902de8c0887) calls it "the greatest testimony of praise" to have opened one's house to believers and teachers. [Chrysostom](#c-cc575456d8551080) says "See what a crown he has framed for him". He also praises Gaius's "strictness of life", because Paul would only lodge with "worthy" persons. [Theophylact](#c-409636b93a8ae25a) repeats this point.
+
+**"Of the whole church".** [Origen](#c-191629aa44a52047) says Gaius's house was a meeting place for the whole Church. For [Aquinas](#c-23330c0878379b88) the phrase means those gathered in his house or living in that region. [Ambrosiaster](#c-5973493e8e0e2f65) holds that the second greeting from the churches is not idle. It may mean the ordinary people as well as the saints, since "in every Church there are two peoples", or the churches of two provinces, or those of Jews and Gentiles.
+
+**Erastus "the chamberlain of the city".** [Origen](#c-38a8823c7e02bac4) and [Theodoret](#c-e65f4902de8c0887) identify him with the Erastus who "abode at Corinth" (2 Timothy 4:20). Theodoret stresses that he was treasurer "not ... of the church, but of the city", and [Aquinas](#c-23330c0878379b88) and [Ambrosiaster](#c-5973493e8e0e2f65) describe the office. [Chrysostom](#c-cc575456d8551080), followed by [Theophylact](#c-409636b93a8ae25a), gives a moral reason for the title. It shows that the gospel had reached "great folk" and that, for one who pays heed, neither riches nor the cares of government are a hindrance. [Origen](#c-38a8823c7e02bac4) asks whether Paul, who does not name the city, might mean steward "of that city whose maker and builder is God". He leaves the reader to decide whether the plain sense is enough.
+'''

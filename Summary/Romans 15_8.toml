@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "67cf64a56d015f02"
+covering_hash = "67cf64a56d015f02"
+input_count = 14
+text = '''
+Paul sets the Jews' share in Christ against the Gentiles' to curb pride on both sides. [Chrysostom](#c-c916a33072d05e5c), followed by [Theophylact](#c-bb7e6a9c364ff631), says the Jews received the good things by the "promise made to the fathers," the Gentiles by mercy alone, so the Gentiles should not exalt themselves. [Augustine](#c-02099ea683326e00) says Paul writes so that the Gentiles "may understand that the Lord Christ was sent to the Jews, and may not be proud"; [Pelagius](#c-d4b6524a3dad2327), whom a council condemned, grants the Jews that Christ came to them first, yet "both peoples have now been made into one."
+
+**"A minister of the circumcision"**: The inputs read the phrase in three ways. Some take it of Christ's own circumcision. [Theodoret](#c-548e340a3874fdf7) says Jewish converts pointed to it as proof that the Lord "had embraced the polity of the law," and [Theodoret](#c-3514227e508d0fc7) answers that as Abraham's "seed after the flesh" he had to bear "the sign of his kindred." For [Chrysostom](#c-c916a33072d05e5c) Christ fulfilled the Law, circumcision included, to undo the curse the transgressed Law brought, "not that the Law might continue, but that He might put an end to it"; [Theophylact](#c-bb7e6a9c364ff631) likewise says he accepted circumcision "not in order to establish the law." [Origen](#c-f7a193e2348a5de9) gives this reading first. Others read it of his mission to the Jews: [Augustine](#c-9d2c78ab2a2e43a3) says he was sent to show his bodily presence only to the Jews, "who saw and killed Him," and [Aquinas](#c-7d4a08a7fa027b98) that "he showed himself in person only to the Jews"; in the Summa [Aquinas](#c-ba53bb08034e6ee9) glosses "the apostle and preacher of the Jews." [Ambrosiaster](#c-bc0c70ede6a57f51) takes it first of Abraham's sons, to whom Christ was sent with the promised grace, and then, like [Origen](#c-f7a193e2348a5de9) in his second reading (the inward "circumcision of Christ" received in baptism), makes him the preacher of the promised circumcision of the heart.
+
+**"For the truth of God, to confirm the promises"**: [Augustine](#c-9d2c78ab2a2e43a3) says "He owed it to have come to those by whose fathers and to whose fathers He was promised." On the Psalms [Augustine](#c-98f871677897b493) sees God's truth fulfilled "in those Israelites who believed," one wall from the circumcision meeting the corner stone, the Gentile wall answering to God's mercy. [Cyril](#c-1e2e7923e1a2924c) says the Word became man to fulfil the promised blessing though the Jews rejected him. [Ambrosiaster](#c-8177f6e6d3e28c82) applies the verse to John the Baptist, who knew Christ but not, until the Spirit descended, "that through Him the faith of Abraham was to be fulfilled."
+'''

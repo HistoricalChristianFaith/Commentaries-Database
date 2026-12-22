@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "2a31e8bc0c4bbd8f"
+covering_hash = "9a6df194d12463ba"
+input_count = 11
+text = '''
+Paul draws the conclusion of his argument against judging. [Ambrosiaster](#c-1fd8bebc2401fd12) puts it simply: "since we will each give an account for ourselves, let us not condemn one another." [Theodoret](#c-3fe4fbe33cecc576) has Paul, having shown the Lord's tribunal, exhorting them "not to judge one another, but to await that judgment." [Aquinas](#c-6d20333a228b88d8) draws it from the bowing of every knee before Christ.
+
+**Answering to Christ, not the Law**: [Chrysostom](#c-c3e30716d3a4c8eb) hears a hint aimed at the Judaizer, "How does it affect you? Are you to be punished for him?" and stresses that "it is not the Law that will demand an account of thee, but Christ." [Theophylact](#c-e8b01dc2f435be23) follows him: "Not to the law, but to Christ. So then, why do you submit yourself to the law?"
+
+**What the account covers**: [Origen](#c-01c5bcab6477a687) says it reaches idle words and evil thoughts, with conscience convicting. Like Daniel's opened books, the heart will be read by every rational creature, so that we shall face "innumerable throngs of heavenly powers as witnesses." In another passage [Origen](#c-7e4bcead6abaf316) asks how good and evil are weighed, since no one is wholly either; even Judas repented and returned the silver. He concludes that "only in those in whom evils greatly preponderate is no account taken of the good," and the evil is not counted where good preponderates and repentance has wiped it out. [Pelagius](#c-29384d457fd37ae1), whom a council condemned, includes things "about which the law is silent" and failing to rebuke a sinner. [Aquinas](#c-6d20333a228b88d8) cites the account for "every careless word" (Matthew 12:36). Prelates who answer for their subjects (Hebrews 13:17), he says, are really answering for their own duties toward them.
+
+**Applied**: [Cyprian](#c-35b70b2e17f54901) prescribes his view to no bishop, since each "shall give an account of his own doings to the Lord." [Polycarp](#c-e75f4e6fc05f16da) uses the verse to urge presbyters to be merciful and to forgive as they ask forgiveness. The [Desert Fathers](#c-fa07b5c4fc35902d) record Ammon telling a monk to ask himself, "How shall I give an account of my actions?"
+'''

@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "3bf217856e26c633"
+covering_hash = "e4c3585dfe814501"
+input_count = 11
+text = '''
+The commentators ask what "ministry" means, why Paul names it before teaching, and how the minister and teacher should hold their gifts. For [Origen](#c-e9c1d01769604eb1) both belong to the gifts of the Spirit, showing that "everything which is good is from God".
+
+**What "ministry" is.** [Chrysostom](#c-859b11ae2cb52287) calls it "a comprehensive thing": "the Apostleship even is called a ministry, and every spiritual work is a ministry", though it is also the name of the diaconate. [Theophylact](#c-93ef25ae4efe821a) follows him: there is the special ministry "of the seven deacons", but here "understand generally every spiritual work." Others narrow it to one office: [Pelagius](#c-7ae929ffcc4515d2), whom a council condemned, to "the office of elder or deacon"; [Theodoret](#c-294f25c22c7b0c49) to "the office of preaching the gospel", with teaching as "the instructing in the divine doctrines"; [Aquinas](#c-4611b89c5b13bd39) to administering the sacraments by "the bishop or priest who are called God's ministers", with the teacher having "the office or grace of teaching" and bound to "teach diligently and faithfully."
+
+**The lesser before the greater.** [Chrysostom](#c-859b11ae2cb52287) observes: "See with what indifference he places them, the little first and the great afterwards", a lesson "not to be puffed up or elated." [Theophylact](#c-93ef25ae4efe821a) makes the point only if ministry means the diaconate, and supplies "abide": "do not seek anything greater, and do not exalt yourself above another."
+
+**Keeping within the gift.** [Origen](#c-16ea089d064f25db) refers both offices to the rule of 12:3, "Not to be wise beyond what one ought to be wise", since many with a ministry or teaching office, "lifted up into arrogance, or dissolved into luxuries", have fallen. [Ambrosiaster](#c-c8f0774aa3021f87) ties each to faith: the minister serves to the extent he believes, "lest, laboring beyond faith in service, he be wearied in vain", and the teacher is helped as far as "his faith is directed toward teaching." [Apollinaris](#c-60505706267d1633), likewise condemned by a council, keeps the teacher "in subjection to the prophets", third after apostles and prophets, since "teachers are interpreters of the prophetic word." [Cassian](#c-0870eadc09d3731e) draws the moral that "no members can claim the offices of other members."
+
+[Augustine](#c-879a806d14863bae) cites the whole passage as an example of "the temperate style of eloquence".
+'''

@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "188ba0e4097677f4"
+covering_hash = "2ba731555d8d19be"
+input_count = 8
+text = '''
+Several commentators see the mention of Macedonia and Achaia as an example held up to the Romans. [Origen](#c-724cdf61396434d1), who points to 2 Corinthians for a fuller account of the collection, says that "subtly and modestly, while he praises the Corinthians, he exhorts the Romans. For devout minds are more easily invited to do good by examples than by words." In his Galatians commentary [Chrysostom](#c-3a88498882c2af9e) reads this added sentence as what shows Paul's hidden aim of stirring emulation, and [Theophylact](#c-3be9f8e0c7d6f81d) says it "instills in them a zeal to imitate them."
+
+**The wording** [Chrysostom](#c-28c7189129f927df), followed closely by [Theophylact](#c-3be9f8e0c7d6f81d), weighs each phrase. "It hath pleased them" means it was their own desire. Paul says "contribution", not alms; Theophylact explains that he calls almsgiving this "as a common profit for both givers and receivers." "A certain" is chosen so as not to seem to reproach the Romans; Theophylact takes it to mean a small one, lest they think themselves charged as "stingy and ungenerous." "Poor saints" commends the recipients twice over, for their poverty and for their virtue.
+
+**The poor at Jerusalem** [Pelagius](#c-42e407260195b65e) calls them "the saints who had voluntarily become poor for their edification." [Aquinas](#c-387babd6d0f48b65) has the givers be the faithful of both regions whom Paul had converted, gathering "for the use of the poor who are among the saints", and adds Sirach's "give to the godly man, but do not help the sinner". [Theodoret](#c-fa68e6efda56b9dc) links the collection to the agreement of Galatians 2:9-10, under which Peter, James and John asked Paul and Barnabas, going to the Gentiles, to "remember the poor"; here Paul praises the zeal of Macedonia and Achaia and calls their gift "both a benevolence and a debt". For [Ambrosiaster](#c-040bcc9952f731ab), "those who live by mercy and have been justified before God ought to serve this cause."
+
+**A spiritual reading** [Origen](#c-724cdf61396434d1) refuses to confine the spiritual poor to one city of Palestine. Whoever lives according to the spirit "dwells in Jerusalem, that is, in the place of peace," and is one of the poor in spirit of the Beatitude: "His gold is wisdom, his silver the word of knowledge". These are the riches the Gentiles hasten to share.
+'''

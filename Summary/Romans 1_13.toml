@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "3b750963f0c01e2b"
+covering_hash = "3b750963f0c01e2b"
+input_count = 12
+text = '''
+Comment on this verse turns on two phrases: who "let" Paul, and what "fruit" he wanted at Rome. [Origen](#c-f57ec9944eef9789) first rearranges the sentence (a hyperbaton puts "have been hindered until now" at its end), then, like [Chrysostom](#c-09b5fe3d29b76208) and [Theophylact](#c-ca01aad020398c11), takes Paul's often-renewed purpose as proof of his love for the Romans. [Severian](#c-d71a02b0c755080c) adds that many went to Rome for human reasons, but Paul's motive "was a godly one". [Ambrosiaster](#c-a5b67f70c35be1ba) and [Pelagius](#c-46e101cca7a409e1) explain that the Romans knew his plans through travelling brothers; Ambrosiaster names Aquila and Priscilla.
+
+**"But was let hitherto"**: [Origen](#c-f57ec9944eef9789) and [Aquinas](#c-c4634348b80f6532) leave open whether God or Satan hindered him, and both recall the Spirit barring Paul from Bithynia. If God, Origen says, it shows God cares "whither each of the apostles ought or ought not to go"; if Satan, Paul prays to overcome him. [Ambrosiaster](#c-a5b67f70c35be1ba) says God held him back because the Romans, "kept back by carnal vices", were not yet ready. [Theodore](#c-3099eec593a1a1c0) has Paul make them fear their own unworthiness was the cause, and Aquinas has him tell them so that they amend their lives. [Chrysostom](#c-09b5fe3d29b76208) stresses that Paul says he was hindered but not why: "he does not pry into the command of his Master, but only obeys", and so teaches us to accept Providence. [Theophylact](#c-ca01aad020398c11) follows him, and [Theodoret](#c-b679ceaa5f991587) also sees Providence overruling Paul's plan. [Pelagius](#c-46e101cca7a409e1) takes "prevented" to mean "busy" preaching in other provinces.
+
+**"Some fruit ... as among other Gentiles"**: [Chrysostom](#c-ff2e190cad2b0c28) hears modesty: not "that I may teach", only "some fruit". By ranking Rome with the other nations Paul also checks its pride, since "it is not the rich that we are seeking, but the faithful". This leads Chrysostom to contrast the tentmaker who converted Greeks and barbarians with Plato. [Theophylact](#c-ca01aad020398c11) follows: "you all stand in the same rank." Whose fruit it is varies. [Apollinaris](#c-d190c5887311b393) makes it the hearers' benefit ("a few gleaners have harvested the entire church"). [Gennadius](#c-6204a1668646d13b) makes it Paul's gain, the converted nations adding "to his own riches". [Aquinas](#c-c4634348b80f6532) allows both, a harvest he reaps among them or a reward from their conversion. For [Ambrosiaster](#c-a5b67f70c35be1ba) it is fruit with God from his ministry. [Origen](#c-f57ec9944eef9789) says Paul bears fruit as a branch of the true vine, pruned "in labors, in tribulations, in persecutions", and notes that Paul's "fruit" of good things is singular.
+'''

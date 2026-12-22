@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "41185640e607b06e"
+covering_hash = "41185640e607b06e"
+input_count = 9
+text = '''
+The commentaries read the verse as Paul's verdict after indicting both Gentiles and Jews: neither side is better off before God. [Origen](#c-8e80f965e55c3f09) sees Paul as "a kind of arbiter" between believers from the circumcision and from the Gentiles, now humbling both: "if all are under sin, then there will be no cause of boasting for the one against the other, since each comes to salvation not out of his own righteousness, but out of God's mercy."
+
+**"Are we better than they?"**: [Theophylact](#c-e340dcd1fc0aada7) has Paul speak "as if from the person of the Jews" and answer "Not at all": the Jews had an advantage in the law, but by dishonoring the One who chose them they "will also be subjected to greater condemnation." [Pelagius](#c-16c55703486588b0), whom a council condemned, likewise finds "no reason for saying that the Jews are better than others." [Aquinas](#c-19b4822a6dea805d) takes the question as aimed at Jews who preferred themselves to gentile converts, and squares it with 3:2: there Paul said something greater was conferred on the Jew, here he denies the Jews are excellent persons, since "in spite of receiving God's blessings they did not use them properly." He finds the Gloss's solution (the time of the law against the time of grace) not "altogether in keeping with the Apostle's intention." [Theodoret](#c-b32c20c45b3a0b9d) says Paul asks this "wishing to show the pre-eminence of the grace of the gospel."
+
+**"All under sin"**: [Ambrosiaster](#c-712fe735a2f29fae) has the Greeks guilty by the law of nature and the Jews for despising the promise to the fathers, so "the Law is kept in vain." For [Aquinas](#c-19b4822a6dea805d), "we have charged" means "we have supported with reasons." [Origen](#c-ac9ba331929b15dc) asks who "all" are: a child without discernment is without law and sin is not imputed; Paul means the natural law, since Cain, the flood and Sodom were punished before Moses, a law present in all "apart from the first age of childhood."
+
+**What follows**: [Theodoret](#c-9a907fbf3e6f0fc8) likens Paul to "a skilful physician" who shows the disease of both parties before offering the medicine of faith. [Chrysostom](#c-a3f3967ff6f424c0) says the righteousness of faith should come next, "But as yet he does not venture, as having an eye to the violence of the Jews," and turns to accusing them again. [Origen](#c-8e80f965e55c3f09) sees in Paul's appeal to Scripture an example to teachers of the Church.
+'''

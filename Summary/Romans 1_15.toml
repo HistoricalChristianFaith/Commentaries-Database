@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "7edec39e88ac2937"
+covering_hash = "7edec39e88ac2937"
+input_count = 7
+text = '''
+[Origen](#c-f57ec9944eef9789) reads the verse as completing the thought of verses 13-14: as Paul has fruit among the other nations to whom he is debtor, so he is ready to preach at Rome. In another passage [Origen](#c-5850c61d2473bafb) links that readiness to preaching willingly for a reward (1 Corinthians 9:17), "For one is ready to speak to the prudent"; to the unwise belongs instead the "dispensation" entrusted to him and "Woe is me if I preach not the Gospel."
+
+On "as much as in me is", [Theodoret](#c-48ce21e8e06adf25) explains that not all would receive the gospel: "it is mine to preach, but the believing depends on the hearers." [Aquinas](#c-6d927bf3ba0fd55c) paraphrases "as far as I am concerned, I am ready, unless prevented", and says both reasons he has given account for Paul's readiness.
+
+Why Rome in particular: [Ambrosiaster](#c-a270d25d546623fc) notes that though sent to all nations Paul is ready to preach to the Romans, "among whom is the head and seat of the Roman Empire"; the limbs rest when the head is at peace, so Satan is not to boast and Paul's work will bear richer fruit. [Chrysostom](#c-2440947047c69a32) dwells on what readiness cost: a city "under the tyrannic sway of impiety" meant dangers and in the end his death there, yet he was "ready-minded". [Theophylact](#c-825b1d2ce2181023) says the same briefly: ready "even if dangers are before my eyes".
+'''

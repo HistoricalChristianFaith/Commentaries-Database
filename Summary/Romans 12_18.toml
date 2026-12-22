@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-22"
+model = "claude-opus-5-5"
+input_hash = "cdfd09d994a7e979"
+covering_hash = "cdfd09d994a7e979"
+input_count = 16
+text = '''
+Much of the commentary turns on Paul's two qualifiers, "if it be possible" and "as much as lieth in you," which [Theodoret](#c-c9d0073ff4a25c3c) calls exact: "let nothing, says he, be done on your part, but try every means for peace." He and [Aquinas](#c-3c45089447857872) tie the verse to the surrounding ban on revenge; [Tertullian](#c-9e7374d4d99f74e0), against Marcion, lists it among precepts the Creator's law already taught.
+
+**Peace takes two** [Origen](#c-e8a764cb01405e4b) explains the qualifiers by the fact that peace needs both parties, so our mind must always be ready for it and "the fault of discord should rest not with us but with the other." [Jerome](#c-73dfc276860ccb36), able only to wish for peace, reads the verse the same way, and [Gregory](#c-3dd2abcfd80231e5) says peace "stands in the consent of two parties." [Jerome](#c-fa07181e3ee90a64), preaching, comforts a man whose brother refuses reconciliation: "if another is angry, he has war, and through his war peace is born for you," as when the Lord offered Judas the kiss. [Chrysostom](#c-0abd40220eee7776) adds bearing ill-treatment nobly; [Pelagius](#c-c095a02a6defa253), whom a council condemned, desiring the others' conversion; [Gennadius](#c-03e3684ebe4079e8), keeping the right spirit "even if others think differently." The [Desert Fathers](#c-8a14a7574cb0a9a1) tell of two hermits who could not manage a quarrel over a brick, because one simply gave it up.
+
+**When peace is not possible** [Chrysostom](#c-9f15c3e997a734dc), followed by [Theophylact](#c-204853cf6137e4d6), names the exceptions: contending for religion or for the wronged. Then "do not prize concord above truth," yet fight "with the things only," not in soul; Theophylact adds pity for the person. [Aquinas](#c-3c45089447857872) calls peace bought by consenting to another's malice illicit. [Origen](#c-e8a764cb01405e4b) excludes fellowship with the wicked, and [Ambrosiaster](#c-9b04c82098aab501) the profane and blasphemous, whom John would not have greeted; if such men will not have peace, the fault is not ours. [Gregory](#c-c7d321ba6c1c0fbc) says "the good cannot have peace with the bad," but keeps peace in the heart even when the bad reject it; he and [Origen](#c-e8a764cb01405e4b) both say to love the man while hating his vice. In his Pastoral Rule [Gregory](#c-3dd2abcfd80231e5) tells the peaceable not to fear rebuking, so long as the peace their rebuke disturbs outwardly is kept "undiminished in the mind of you who reprove." [Ambrose](#c-851646206e395e2e) reads a fallback: peace with all if possible, otherwise "at least neither discords nor enmities."
+'''
