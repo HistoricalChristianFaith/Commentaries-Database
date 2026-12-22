@@ -15,8 +15,10 @@ phrase) or his neighbouring filings, listed at the end. They help you understand
 
 ## 2. Choose
 
-Give fewer views, each with its reason and its limit. With 13 or more that count, choose the readings that matter (weight,
-distinctness, the verse's main questions). Leaving a father out is fine; bending him is not.
+Decide by what a father adds, not by who he is or how many there are. He goes in if he tells the reader something about
+THIS verse that the others don't, and you give it with its reason and its limit. He stays out if he only repeats what
+another has said, uses the verse for another subject, or can't be explained in the space: a claim squeezed until the reader
+can't tell what it means helps nobody. No list of bare names. Give most room to the readings that matter most.
 
 `decline`, with a true reason in a sentence, if a summary would add nothing: one reading restated, short glosses taken in
 at a glance, or a summary nearly as long as its sources. A single commentary is summarized only if its text needs a
@@ -27,7 +29,7 @@ guide (long, or slow to reach the verse). Never decline because it is hard.
 - **A quotation or point cut before the words that limit or turn it**, or aimed at the wrong thing. Read on past the cut;
   ask what "it", "this", "they" refer to there.
 - **A condition, doubt or alternative lost in a short clause.** If he says "perhaps", "if", "only", or gives two readings,
-  so do you. When it gets too long, drop a view, never a condition.
+  so do you. Never shorten by dropping a condition.
 - **Fathers wrongly joined or opposed**: "X and Y", "others", "likewise", "both", "many", "these commentators", a lead that
   speaks for all. Check it against each father in it, one by one. A detail or quotation only one of them has is his alone.
   A disagreement needs two texts that really conflict.
@@ -52,7 +54,8 @@ guide (long, or slow to reach the verse). Never decline because it is hard.
 - Markdown, no heading, no count of commentaries. A lead paragraph; then, if there is enough, short paragraphs each opening
   with a bold label taken from what they discuss (a phrase of the verse, a live question). With under 5 that count, prose
   only. Above 40, go by the phrases of the verse.
-- Keep to the packet's length for the number that count; shorter is better when the matter is thin.
+- The packet gives the usual length for the number that count: a target, not a limit. What each father adds decides: go past it
+  for a view worth having, stop short of it when there is no more to say. Never pad, never trim a condition to fit.
 - Link each view: `[Chrysostom](#c-<hash>)`. Only his name, or a short form of it, stands in the brackets, also for a second
   work of his: "[Augustine](#c-...) elsewhere says", never "[elsewhere](#c-...)". Every paragraph has a link.
   Name nobody who is neither an author here nor named in one of the texts.

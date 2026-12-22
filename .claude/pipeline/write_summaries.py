@@ -32,7 +32,9 @@ MAX_CHARS = 300_000     # more commentary than this is written only when named w
 TWO_APPROVALS = 13      # with this many counted blocks, two reviewers must approve
 MAX_EDITS = 4
 AROUND = 300            # characters shown on either side of a quotation
-BANDS = [(4, 40, 240), (30, 120, 440), (40, 150, 550), (10 ** 9, 200, 880)]  # (counted blocks up to, words from, to)
+# (counted blocks up to, words from, to): a target, not a limit
+BANDS = [(4, 40, 240), (12, 120, 440), (30, 200, 520), (40, 250, 640), (10 ** 9, 400, 950)]
+LONG = 1.5              # a summary this many times over its target is pointed out in the report
 KEPT = (f'These verses have a published summary, and one stays while {KEEP_BLOCKS} commentaries, or {KEEP_CHARS:,} characters of them, '
         'speak of the verse: "decline" is not open then.')
 NOWHERE = 'not word for word in any commentary here, nor in the verse'
@@ -289,12 +291,6 @@ def paragraph_faults(p, unit):
     return out
 
 
-def outside(text, counted):
-    """How many words a summary is over (+) or under (-) the length allowed."""
-    n, (lo, hi) = len(plain(text).split()), band(len(counted))
-    return max(0, n - hi) + min(0, n - lo)
-
-
 def touched(words, text, edits):
     """Whether what an edit put into a text overlaps some words of it."""
     def spots(x):
@@ -302,9 +298,9 @@ def touched(words, text, edits):
     return any(a < z and b < y for a, y in spots(words) for e in edits for b, z in spots(e['new']))
 
 
-def faults(text, unit, counted, edits=()):
+def faults(text, unit, edits=()):
     """(what must be mended, what may stay). In a revision only this may stay: what was wrong in the published text already,
-    in a paragraph without a dead link, and no edit touched, but never a quotation found nowhere; and a length no further off than it was."""
+    in a paragraph without a dead link, and no edit touched, but never a quotation found nowhere."""
     must, old, was = [], [], unit['published']['text'].strip() if unit['published'] else ''
     if "'''" in text or re.search(r'[\x00-\x08\x0b-\x1f\x7f]', text):
         must.append("it has ''' or a control character in it")
@@ -314,11 +310,6 @@ def faults(text, unit, counted, edits=()):
         for fault in paragraph_faults(p, unit):
             stays = fault in before and not fault[0].startswith(NOWHERE) and not touched(fault[1], text, edits)
             (old if stays else must).append(fault[0])
-    if off := outside(text, counted):
-        lo, hi = band(len(counted))
-        off_before = outside(was, counted) if was else 0
-        (old if off_before * off > 0 and abs(off) <= abs(off_before) else must).append(
-            f'it has {len(plain(text).split())} words; {lo} to {hi} are allowed with {len(counted)} commentaries that count')
     return list(dict.fromkeys(must)), list(dict.fromkeys(old))
 
 
@@ -462,7 +453,7 @@ class Chapter(common.Chapter):
             out.append('These verses have the same commentaries and get one summary: say which verse a reading is about when it matters.')
         if unit['had']:
             out += ['', KEPT]
-        out += ['', '## Length, by how many commentaries count', *(
+        out += ['', '## The usual length (a target, not a limit), by how many commentaries count', *(
             f'- {"up to " + str(most) if most < 10 ** 9 else "above 40"}: {lo}-{hi} words' for most, lo, hi in BANDS), '',
             f'## The commentaries ({len(labels)})', '']
         for k, b in reversed(labels.items()) if backwards else labels.items():
@@ -528,7 +519,7 @@ class Chapter(common.Chapter):
         """A summary, with what counts: what the writer said counts, and whatever a later edit links."""
         linked = linked_labels(text, unit)
         counted = [k for k in unit['labels'] if k in counted or k in linked]
-        return {'text': text, 'decline': '', 'counted': counted}, faults(text, unit, counted, edits)[0]
+        return {'text': text, 'decline': '', 'counted': counted}, faults(text, unit, edits)[0]
 
     # -------- write
 
@@ -627,10 +618,10 @@ class Chapter(common.Chapter):
     def one_review(self, unit, p, history, backwards, step):
         ids, shown = show_quotations(p['text'], unit)
         lo, hi = band(len(p['counted']))
-        draft = (f'# THE DRAFT ({len(plain(p["text"]).split())} words; {lo}-{hi} are allowed)\n\n<<<\n{p["text"]}\n>>>\n\n'
+        draft = (f'# THE DRAFT ({len(plain(p["text"]).split())} words; the usual length is {lo}-{hi}: a target, not a limit)\n\n<<<\n{p["text"]}\n>>>\n\n'
                  f'## Its quotations, where they stand\n\n{shown or "(none, or only words of the verse)"}\n' if p['text'] else
                  f'# THE DRAFT: a decline, that is, no summary for this verse\n\nReason: {p["decline"]}\n')
-        if p['text'] and (old := faults(p['text'], unit, p['counted'])[1]):
+        if p['text'] and (old := faults(p['text'], unit)[1]):
             draft += '\n## Faults the script finds in what stands from the published text: mend those that matter\n- ' + '\n- '.join(old) + '\n'
         prompt = (f'{self.prompts["review"]}\n{self.packet(unit, backwards)}\n{draft}'
                   + ('\n# HISTORY of this draft, oldest first (finish your own reading before you weigh it)\n' + '\n'.join(history)
@@ -683,6 +674,9 @@ class Chapter(common.Chapter):
 
     def report_body(self, o):
         out = [f'{o["covering"]} commentaries' + (f', {len(o["counted"])} count' if o['counted'] else '')]
+        n, (lo, hi) = len(plain(o['text']).split()), band(len(o['counted']))
+        if n > LONG * hi:
+            out.append(f'LONG: {n} words, where {lo}-{hi} are usual')
         if o['status'] == 'applied' and o['state'] != 'remove':
             return out + [f'`{common.ROOT / o["file"]}`']
         if o['text']:

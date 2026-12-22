@@ -288,19 +288,34 @@ text = '''
                 (text(a, more=' He “said ("no such thing") to them”.'), 'use single'),
                 (text(a, more=' It is unanimous.'), '"unanimous": say who'),
                 (text(a, more=' All three commentators agree.'), '"three commentators"'),
-                (text(a, words=5), 'words; 40 to 240 are allowed'),
-                (text(a, words=300), 'words; 40 to 240 are allowed'),
                 (text(a, more=" '''"), "it has '''"),
-                ('', 'words; 40 to 240 are allowed')):
+                ('', 'a paragraph has no link: ""')):
             with self.subTest(message):
                 self.bad_draft({'summary': summary}, message)
         self.bad_draft({'summary': text(a, b), 'levels': {'B02': 'nothing'}}, 'it links B02, which you labelled "nothing"')
         self.bad_draft({'summary': text(a), 'decline': 'one reading restated'}, 'not both')
         self.bad_draft({'summary': '', 'decline': 'no'}, 'needs a reason')
         good = text(a, b, c, more=' Basil "ran to the hill \u2026 and slept" by \u201cthe sea\u201d, of four fathers, "Colossians 4:1" (\\d).\n\n**More**: ' + c)
-        self.plan(write={'4_1': [{'summary': text(a, words=5)}, {'summary': good}]})
+        self.plan(write={'4_1': [{'summary': 'No link.'}, {'summary': good}]})
         self.go()
         self.assertEqual(self.summary()['text'].strip(), good)  # its backslash too
+
+    def test_length_is_a_target(self):
+        a, b, c = (self.three(f'4_{v}')[0] for v in (1, 2, 3))
+        self.plan(write={'4_1': [{'summary': text(link(a), words=5)}], '4_2': [{'summary': text(link(b), words=350)}],
+                         '4_3': [{'summary': text(link(c), words=400)}]})
+        self.go()
+        self.assertEqual(self.kinds().split().count('write'), 3)  # nothing was asked again
+        self.assertEqual(self.report().count('LONG:'), 1)
+        self.assertIn('LONG: 402 words, where 40-240 are usual', self.report())
+        for kind, words in (('write', '- up to 12: 120-440 words'), ('review', 'the usual length is 40-240: a target, not a limit')):
+            self.assertIn(words, self.calls(kind)[0]['prompt'])
+        self.put('Basil/Colossians 4_3.toml', block('new'))
+        self.commit()
+        self.forget()
+        self.plan(write={'4_3': [{'edits': [{'old': '.', 'new': ' word word.'}]}]})
+        self.go()
+        self.assertEqual((self.kinds(), 'Faults the script' in self.calls('review')[0]['prompt']), ('write review', False))
 
     def test_odd_commentaries(self):
         self.put('Abel/Colossians 4_1.toml', *["[[commentary]]\nquote=\"\"\"\n" + x + " ''' and \\\\ back" + LONG + '"""\n' for x in 'abc'])
@@ -408,8 +423,8 @@ text = '''
     def test_a_touched_fault_must_be_mended(self):
         unit = {'published': {'text': 'He "was never there".'}, 'labels': {}, 'verses': [], 'book': 'x'}
         with unittest.mock.patch.object(ws, 'paragraph_faults', lambda p, u: [('wrong', 'was never there')]):
-            self.assertEqual(ws.faults('He "was never there".', unit, [])[1][0], 'wrong')
-            self.assertIn('wrong', ws.faults('She "was never there".', unit, [], [{'new': 'She "was never there".'}])[0])
+            self.assertEqual(ws.faults('He "was never there".', unit)[1][0], 'wrong')
+            self.assertIn('wrong', ws.faults('She "was never there".', unit, [{'new': 'She "was never there".'}])[0])
 
     def test_import_declines(self):
         self.three()
@@ -594,7 +609,7 @@ class Pure(unittest.TestCase):
         self.assertEqual((ws.places('it ... say', text), ws.places('sai', text), ws.places('...', text)), ([], [], []))
 
     def test_band(self):
-        self.assertEqual([ws.band(n)[0] for n in (4, 5, 30, 31, 40, 41)], [40, 120, 120, 150, 150, 200])
+        self.assertEqual([ws.band(n)[0] for n in (4, 5, 12, 13, 30, 31, 40, 41)], [40, 120, 120, 200, 200, 250, 250, 400])
 
 
 def main():

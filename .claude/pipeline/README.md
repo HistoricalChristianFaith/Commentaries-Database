@@ -68,11 +68,13 @@ removed once fewer than 2 commentaries and fewer than 1,000 characters are left.
 only listed, unless named with `--verses`.
 
 1. **Write.** One agent per summary reads every commentary in full, says which of them speak of the verse, and writes,
-   revises or declines. A script checks links, names, quotations and length, then shows it each quotation where it stands in its
+   revises or declines. A script checks links, names and quotations, then shows it each quotation where it stands in its
    source, to check what the words mean there.
 2. **Review.** A fresh adversarial reviewer approves or edits, by exact replacements; an edited text goes to another. With
    13 or more commentaries that count, two must approve the same text, the second reading them in reverse order.
    A summary that a reviewer still faults after 4 edits is left for the owner. A decline is reviewed too.
+   What a father adds decides whether he is in it, and the usual length for the number of commentaries is a target, not a
+   limit: the report only points out a summary more than half again above it (`LONG`).
 3. **Publish.** Once every summary of the run is settled, the script writes `Summary/<Book C_V>.toml` and makes one commit per
    chapter. A verse whose commentaries changed meanwhile is skipped and reported.
 

@@ -11,7 +11,8 @@ Read the texts, then take the draft sentence by sentence, above all the lead and
 - fathers wrongly joined or opposed: "X and Y", "others", "likewise", "both", a lead for all. Test each father named
 - a view he reports or refutes given as his; a catena excerpt given as the catenist's (the name in brackets, `[AMMONIUS]`,
   belongs to the text before it)
-- a substantial reading missing while lesser ones are given. Leaving a father out is otherwise fine.
+- a view missing that tells the reader something about this verse the others don't. Leaving out a father who only repeats,
+  or uses the verse for another subject, is right; a sentence kept for such a one may be cut when you edit anyway
 
 **Every quotation** is listed with what surrounds it. For each, `refers_to`: what the words refer to, whose they are, what
 follows the cut. `ok` is true only if the draft's sentence says just that.
@@ -31,7 +32,7 @@ must still be in the block itself.
   Not open where the packet says so: then `edit`.
 
 If the draft itself is a decline, test its reason: `approve` if it is true. If the texts hold distinct readings worth
-summarizing, `edit`, with a full `summary`: prose, each view linked `[Name](#c-<hash>)`, within the length given.
+summarizing, `edit`, with a full `summary`: prose, each view linked `[Name](#c-<hash>)`, of about the usual length.
 
 `reason`: 1-3 sentences; for an edit, what was false and what the text says.
 
