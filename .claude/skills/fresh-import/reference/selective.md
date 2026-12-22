@@ -85,6 +85,8 @@ keys, see `reference/old-blocks.md`, *Comparing after the import*.
 
 **Paragraph breaks:** where sections start mid-paragraph, agents copying across a section join tend to put a paragraph break there; `--check` and the audit collapse whitespace and can't see it. Sweep every block spanning sections against the source's paragraphing and rejoin.
 
+**Openings:** agents told to avoid a dangling "he" start too early instead, on the neighbouring verse's exposition. Have independent reviewers read every opening for that verse's reader, and recut by a script that takes the text from the source.
+
 **Reviewing:** the agents are generous (one stretch under several verses, thin one-sentence
 blocks); that has been kept unless the user decided otherwise. One exposition copied whole under
 each verse of one passage is a scope slip: merge it into a range file. Say so in the prompt with examples
