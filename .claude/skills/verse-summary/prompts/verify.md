@@ -21,7 +21,18 @@ Check every sentence:
 - **omission**: a substantial reading in the inputs that is missing while lesser ones are given.
 - **verse drift**: the claim is about a neighbouring verse, not this one.
 
+The gist and key quote in a packet were written by an earlier agent and may be wrong: only the text between <<< and >>>
+is the source. For each quotation, check what the quoted words refer to and what follows the place where they are cut.
+Report whatever would mislead a reader, and say so in the problem's detail.
+An input the draft does not link is a problem only when its reading is more substantial than ones the draft gives. Leave
+borderline points out of `problems` and mention them in your reply.
+
+First, before reading, run `python3 .claude/skills/verse-summary/scripts/vs.py draft-keys "{BOOK}" {CHAPTER} <each unit>`
+from the repo root: it prints the key of each draft as it stands.
+
 Write one JSON line per verse to `{OUTFILE}`:
-`{"unit": "5_1", "ok": false, "problems": [{"type": "voice", "sentence": "...", "detail": "...", "fix": "..."}]}`
-`ok` is true only with no problems (style preferences are not problems). Reply with the count
-of problems per verse (under 80 words).
+`{"unit": "5_1", "draft_key": "<its key>", "ok": false, "problems": [{"type": "voice", "sentence": "...", "detail": "...", "fix": "..."}]}`
+`ok` is true only with no problems (style preferences are not problems). Then run
+`python3 .claude/skills/verse-summary/scripts/vs.py verdicts "{BOOK}" {CHAPTER} {OUTFILE} <each unit>` and fix what it
+rejects: an unrecorded unit cannot be published. Don't edit the drafts. Reply with the count
+of problems per verse and any borderline points (under 120 words).

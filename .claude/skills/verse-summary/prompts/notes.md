@@ -52,7 +52,8 @@ filed range. Keys are `C:V` (KJV numbering).
 **voice**: whose view the text states. `reported`: the father reports another's view without
 endorsing it; `opponent`: he states a view he is about to refute (heretics, Jews, pagans,
 "they say"); `mixed`: both, in parts; `scripture`: the block is only Scripture. **If the block is
-under ~800 characters, or starts mid-argument, or reads like an objection, open its
+under ~800 characters, or starts mid-argument (or with "he", "it", "that one" whose referent is not in the
+block: settle it for the gist too), or reads like an objection, open its
 `writings_path` (grep a distinctive phrase) and read around it to decide.** Excerpts often cut
 the "they say" that precedes them. Getting this wrong reverses a father's view.
 

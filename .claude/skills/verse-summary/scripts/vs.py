@@ -19,7 +19,9 @@ Commands (in run order):
     flags         digest of the manifest's FLAGs for the user (work/<run>/flags.md)
     plan          per-verse inputs, eligibility, input_hash; packets for the writers
     check         deterministic checks of a draft summary (one or more C_V, or --all)
-    mark-verified record that the verifier passed a draft (C_V ...)
+    draft-keys    print each draft's key, which a verifier takes before reading and returns in its verdict
+    verdicts      check a verifier's verdicts and append them to the run's record (verdicts.jsonl)
+    mark-verified record that the verifier passed a draft (C_V ...); needs its recorded verdict
     publish       write Summary/<Book C_V>.toml for verified drafts whose inputs are unchanged
     stale         list Summary files whose inputs changed since they were written (book optional)
 """
@@ -646,6 +648,14 @@ def ledger():
     return [json.loads(l) for l in LEDGER.read_text().splitlines() if l.strip()] if LEDGER.is_file() else []
 
 
+def ledger_fields(p):
+    """What the ledger keeps of a proposal, the reviewer's own words included (cmd_tick's note)."""
+    out = {k: p[k] for k in ('action', 'file', 'hash', 'targets', 'reason')}
+    if p.get('review'):
+        out['review'] = p['review']
+    return out
+
+
 def signature(p):
     """A keep-one delete of an exact duplicate ('copies': 'extra') is a different decision from
     deleting every copy, so it signs differently: deciding one never suppresses the other."""
@@ -668,6 +678,7 @@ def cmd_manifest(a):
     blocks = snap['blocks']
     hashes = {b['hash']: b for b in blocks}
     decided = {e['signature'] for e in ledger()}
+    kept = {(e['file'], e['hash']) for e in ledger() if e['status'] == 'applied' and e.get('action') == 'copy'}
     filings = book_filings(a.book)
     props = []
 
@@ -843,12 +854,16 @@ def cmd_manifest(a):
         if not targets and key in inside_flag:
             continue  # flagged above: a worse-sourced copy elsewhere is no reason to delete this one
         if not targets:
-            add({'action': 'delete', 'file': b['file'], 'hash': b['hash'], 'targets': [],
-                 'father': b['father'], 'title': b['source_title'],
-                 'reason': 'the verses it expounds already hold this quote: '
-                           + ', '.join(sorted(other_files))
-                           + f'; delete if one of these files covers {here}, else only if it says nothing '
-                           f'about {here} (a copy under another verse is no reason by itself: CLAUDE.md)'})
+            # The other copies are on other verses (one whose range covers this filing is handled above
+            # as an overlapping duplicate), so CLAUDE.md gives no reason to delete. This was a DELETE
+            # until 2026-12-22: 56 of 64 were rejected, and 3 of the 8 applied were wrong. A block a
+            # reviewer already chose to keep here (an applied COPY, a rejected delete) is not raised again.
+            if key not in kept and not set(n['verses']) & set(b['filed']) and signature({'action': 'delete', 'file': b['file'], 'hash': b['hash']}) not in decided:
+                add({'action': 'flag', 'file': b['file'], 'hash': b['hash'], 'targets': [],
+                     'father': b['father'], 'title': b['source_title'],
+                     'reason': f'its notes name no verse of {here}, and the verses they name already hold a copy: '
+                               + ', '.join(sorted(other_files)) + f'. If it does treat {here}, amend the note; '
+                               'remove it only if it says nothing about that verse'})
             continue
         kind = ('narrower' if set(rel) < set(filed) else 'wider' if set(rel) > set(filed)
                 else 'different')
@@ -1324,12 +1339,12 @@ def cmd_apply(a):
             if tick == 'x' and pid in losers:
                 print(f'SUPERSEDED {pid}: {losers[pid]}')
                 led.write(json.dumps({'date': today, 'status': 'superseded', 'signature': p['signature'],
-                                      **{k: p[k] for k in ('action', 'file', 'hash', 'targets', 'reason')},
+                                      **ledger_fields(p),
                                       'superseded_by': losers[pid]}, ensure_ascii=False) + '\n')
                 continue
             if tick == '-':
                 led.write(json.dumps({'date': today, 'status': 'rejected', 'signature': p['signature'],
-                                      **{k: p[k] for k in ('action', 'file', 'hash', 'targets', 'reason')}},
+                                      **ledger_fields(p)},
                                      ensure_ascii=False) + '\n')
                 rejected += 1
                 continue
@@ -1354,7 +1369,7 @@ def cmd_apply(a):
                     for x in split_blocks(src.read_text(encoding='utf-8'))[1])):
                 print(f'SUPERSEDED {pid}: block {p["hash"]} is no longer in {p["file"]}')
                 led.write(json.dumps({'date': today, 'status': 'superseded', 'signature': p['signature'],
-                                      **{k: p[k] for k in ('action', 'file', 'hash', 'targets', 'reason')}},
+                                      **ledger_fields(p)},
                                      ensure_ascii=False) + '\n')
                 continue
             if p['action'] == 'copy':
@@ -1391,7 +1406,7 @@ def cmd_apply(a):
             if p['action'] != 'flag':
                 touched.add(p['file'])
             led.write(json.dumps({'date': today, 'status': 'applied', 'signature': p['signature'],
-                                  **{k: p[k] for k in ('action', 'file', 'hash', 'targets', 'reason')}},
+                                  **ledger_fields(p)},
                                  ensure_ascii=False) + '\n')
             if p.get('orig_signature'):
                 led.write(json.dumps({'date': today, 'status': 'edited', 'signature': p['orig_signature'],
@@ -1632,9 +1647,16 @@ def cmd_plan(a):
         if plan['units'][u]['state'] != 'current':
             die(f'--revise {u}: state is {plan["units"][u]["state"]}, not current')
         plan['units'][u]['state'] = 'revise'
+        ver = load_json(d / 'verified.json', {})
+        if ver.pop(u, None):  # the published text was verified once; a revision needs its own verdict
+            write_json(d / 'verified.json', ver)
         dp = draft_path(a.book, a.chapter, u)  # start from the published text
         dp.parent.mkdir(exist_ok=True)
         dp.write_text(existing_summary(summary_path(a.book, u))['text'].strip() + '\n')
+        # The published text may still have the ok it was published on: a revision needs a newer one.
+        record_verdicts(a.book, a.chapter, [{
+            'unit': u, 'draft_key': draft_key(a.book, a.chapter, u, plan), 'ok': False, 'file': 'plan --revise',
+            'problems': [{'type': 'in revision', 'detail': 'a review found faults in this text'}]}])
     for u, info in plan['units'].items():
         if info['state'] in ('current', 'declined'):
             continue
@@ -1812,7 +1834,7 @@ def cmd_notes_amend(a):
             continue
         groups.setdefault(r['key'], []).append(r)
     today = datetime.date.today().isoformat()
-    good = 0
+    good, changed = 0, []
     for h, rs in groups.items():
         n = load_note(a.book, h)
         if not n:
@@ -1842,6 +1864,11 @@ def cmd_notes_amend(a):
         hist_rows = [{'verse': r['verse'], 'date': today, **({'removed': True} if r.get('level') == 'none' else {})}
                      for r in rs if r.get('level') != 'none' or r['verse'] in before]
         n.setdefault('amended', []).extend(x for x in hist_rows if x not in n.get('amended', []))
+        was = (load_note(a.book, h) or {}).get('verses', {})
+        for v in dict.fromkeys(r['verse'] for r in rs if r['verse'] in was):
+            now = n['verses'].get(v, {}).get('gist', '(removed)')
+            if now != was[v].get('gist'):
+                changed.append((h, v, was[v].get('gist'), now))
         write_json(note_path(a.book, h), n)
         good += 1
         print(f'amended {h}: ' + ', '.join(r['verse'] for r in rs))
@@ -1851,6 +1878,15 @@ def cmd_notes_amend(a):
             text = files[0].read_text()
             out.write(text if text.endswith('\n') else text + '\n')
         files[0].unlink()
+    for h, v, was, now in changed:  # input_hash covers the blocks, not their notes: nothing goes stale by itself
+        print(f'GIST CHANGED {h} {v}\n  was: {was}\n  now: {now}')
+        c = parse_vs(v)[0]
+        for u in existing_summaries(a.book, c):
+            if f'#c-{h}' in (existing_summary(summary_path(a.book, u)) or {}).get('text', '') and v in unit_verses(u):
+                print(f'  published summary {u} may rest on the old gist: plan "{a.book}" {c} --revise {u}')
+        for f in sorted((run_dir(a.book, c) / 'drafts').glob('*.md')):
+            if v in unit_verses(f.stem) and f'#c-{h}' in f.read_text():
+                print(f'  draft {f.stem} may too: check it before publishing')
     print(f'amended {good} notes, rejected {bad}; re-run plan'
           + ('' if a.files or bad else f' (lines moved to {d / "amend_done.jsonl"})'))
 
@@ -1974,17 +2010,99 @@ def draft_key(book, chapter, u, plan):
     return sha16(draft_path(book, chapter, u).read_text() + plan['units'][u]['input_hash'])
 
 
+def cmd_draft_keys(a):
+    """Print each unit's draft key. A verifier takes it BEFORE reading and gives it back in its verdict, so a
+    verdict can't be recorded for a draft that changed while it was being read, or since."""
+    plan = load_plan(a.book, a.chapter)
+    for u in norm_units(a.units):
+        if u not in plan['units'] or not draft_path(a.book, a.chapter, u).is_file():
+            die(f'{u}: no such unit, or no draft')
+        print(f'{u} {draft_key(a.book, a.chapter, u, plan)}')
+
+
+def record_verdicts(book, chapter, rows):
+    """Append rows to work/<run>/verdicts.jsonl (ASCII-escaped: a U+2028 in a problem must not split a line)."""
+    with (run_dir(book, chapter) / 'verdicts.jsonl').open('a', encoding='utf-8') as out:
+        for r in rows:
+            out.write(json.dumps({**r, 'at': datetime.datetime.now().isoformat(timespec='seconds')}) + '\n')
+
+
+def cmd_verdicts(a):
+    """The verifier's last step: check its line for each unit named ({"unit", "draft_key", "ok", "problems"}; the
+    last line for a unit counts) and append it to work/<run>/verdicts.jsonl, the append-only record that
+    mark-verified and publish trust. Running it again on the same line records nothing new."""
+    plan = load_plan(a.book, a.chapter)
+    f, log = Path(a.file), run_dir(a.book, a.chapter) / 'verdicts.jsonl'
+    if f.resolve() == log.resolve():
+        die('give your own output file, not the record')
+    rows, errs = {}, []
+    for i, r in enumerate(read_jsonl(f) if f.is_file() else [], 1):
+        if not isinstance(r, dict) or not isinstance(r.get('unit'), str):
+            errs.append(f'line {i}: not a verdict ({(r.get("_error") if isinstance(r, dict) else "") or "no unit"})')
+        else:
+            rows[r['unit'].replace(':', '_')] = r
+    good = []
+    for u in norm_units(a.units):
+        r = rows.get(u)
+        if r is None:
+            errs.append(f'{u}: no verdict in {f.name}')
+        elif u not in plan['units'] or not draft_path(a.book, a.chapter, u).is_file():
+            errs.append(f'{u}: no such unit, or no draft')
+        elif not isinstance(r.get('ok'), bool) or not isinstance(r.get('problems'), list):
+            errs.append(f'{u}: needs "ok" (true/false) and "problems" (a list)')
+        elif r['ok'] == bool(r['problems']):
+            errs.append(f'{u}: "ok" is {json.dumps(r["ok"])} but {len(r["problems"])} problems are listed')
+        elif r.get('draft_key') != draft_key(a.book, a.chapter, u, plan):
+            errs.append(f'{u}: "draft_key" is not this draft\'s: it was missing, or the draft changed since you read '
+                        'it. Run `vs.py draft-keys`, read the draft again and write a new line')
+        else:
+            good.append({'unit': u, 'draft_key': r['draft_key'], 'ok': r['ok'], 'problems': r['problems'],
+                         'file': f.name})
+    old = [{k: v for k, v in x.items() if k != 'at'} for x in read_jsonl(log)] if log.is_file() else []
+    for x in good:
+        same_draft = [y for y in old if y.get('draft_key') == x['draft_key']]
+        if x not in old:
+            record_verdicts(a.book, a.chapter, [x])
+        elif same_draft[-1] != x:
+            errs.append(f'{x["unit"]}: this line is already recorded, and a later verdict on the draft followed it; '
+                        'a new check needs an output file of its own')
+            continue
+        print(f'recorded: {x["unit"]} ' + ('ok' if x['ok'] else f'{len(x["problems"])} problem(s)'))
+    if errs:
+        die('not recorded:\n  ' + '\n  '.join(errs))
+
+
+def last_verdict(book, chapter, key):
+    """The latest recorded verdict on the draft with this key, or None."""
+    log = run_dir(book, chapter) / 'verdicts.jsonl'
+    rows = [r for r in read_jsonl(log) if r.get('draft_key') == key] if log.is_file() else []
+    return rows[-1] if rows else None
+
+
 def cmd_mark_verified(a):
+    """Record units as verified. Each needs a recorded verdict (cmd_verdicts) on its present text, the latest one
+    ok: a draft edited since, by hand too, needs a fresh verifier. Good units are saved even if others are refused."""
     d = run_dir(a.book, a.chapter)
     plan = load_plan(a.book, a.chapter)
     snap = snapshot_data(a.book, a.chapter)
-    ver = load_json(d / 'verified.json', {})
+    ver, refused = load_json(d / 'verified.json', {}), []
     for u in norm_units(a.units):
         if check_draft(a.book, a.chapter, u, plan, snap):
-            die(f'{u} fails the checks; fix it first')
-        ver[u] = draft_key(a.book, a.chapter, u, plan)
-        print(f'{u}: verified')
+            refused.append(f'{u} fails the checks; fix it first')
+            continue
+        key = draft_key(a.book, a.chapter, u, plan)
+        r = last_verdict(a.book, a.chapter, key)
+        if not r:
+            refused.append(f'{u}: no recorded verdict on this draft as it stands (edited since, or the verifier did '
+                           'not run `vs.py verdicts`): it needs a fresh verifier')
+        elif not r['ok']:
+            refused.append(f'{u}: its last verifier found problems in this draft: fix it, then a fresh verifier')
+        else:
+            ver[u] = key
+            print(f'{u}: verified')
     write_json(d / 'verified.json', ver)
+    if refused:
+        die('not verified:\n  ' + '\n  '.join(refused))
 
 
 def cmd_publish(a):
@@ -2005,6 +2123,10 @@ def cmd_publish(a):
             continue
         if ver[u] != draft_key(a.book, a.chapter, u, plan):
             print(f'{u}: draft changed after verification: verify again')
+            continue
+        r = last_verdict(a.book, a.chapter, ver[u])
+        if r and not r['ok']:
+            print(f'{u}: a later verifier found problems in this draft: not published')
             continue
         if live['units'].get(u, {}).get('input_hash') != info['input_hash']:
             print(f'{u}: inputs changed since plan (another commit?): re-run snapshot and plan')
@@ -2085,6 +2207,33 @@ DUP_FLAG_RE = re.compile(r'duplicate|same (passage|text|sentence|argument)|anoth
                          r'inside|filed again|repeats|contained in|also (in|under|filed|ends|appears)', re.I)
 
 
+def write_dup_review(book, chapter, d, blocks, dups):
+    """work/<run>/dup_review.md: every pair the duplicate flags name, both texts in full, for one
+    agent per ~10 pairs (prompts/dup_review.md). One reviewer per pair cost ~40k tokens for ~800
+    of text."""
+    at = {(b['file'], b['hash']): b for b in blocks}
+    pairs = {}
+    ruled = {frozenset([(e['file'], e['hash']), tuple(e['signature'].split('|near|')[1].split('|'))])
+             for e in ledger() if '|near|' in e.get('signature', '') and e['status'] == 'rejected'}
+    for key, reasons in dups.items():
+        b = at[key]
+        for r in reasons:
+            for h in re.findall(r'\b[0-9a-f]{16}\b', r):
+                for x in blocks:
+                    if (x['hash'] == h and x['father'] == b['father'] and (x['file'], h) != key
+                            and set(x['filed']) & set(b['filed'])
+                            and frozenset([key, (x['file'], h)]) not in ruled):
+                        pairs.setdefault(frozenset([key, (x['file'], h)]), []).append(r)
+    lines = [f'# Possible duplicates: {book} {chapter} ({len(pairs)} pairs)', '']
+    for i, (pair, reasons) in enumerate(sorted(pairs.items(), key=lambda kv: sorted(kv[0])), 1):
+        x, y = (at[k] for k in sorted(pair))
+        lines += [f'## {book} {chapter} D{i:02d} | {x["father"]}', 'flagged: ' + ' || '.join(dict.fromkeys(reasons)), '']
+        for tag, b in (('A', x), ('B', y)):
+            lines += [f'### {tag}: {b["file"]} {b["hash"]} | {b["source_title"] or "(no title)"} | '
+                      f'{writings_path(b["source_url"]) or b["source_url"] or "(no url)"}', '<<<', b['quote'], '>>>', '']
+    (d / 'dup_review.md').write_text('\n'.join(lines))
+
+
 def cmd_flags(a):
     """The manifest's FLAGs for the user: the ones that may need a decision listed in full
     (blocks about no verse of the book, misattributions, corrupt text...), informational ones
@@ -2112,6 +2261,7 @@ def cmd_flags(a):
             x['hash'] in named and x['father'] == b['father'] and set(x['filed']) & set(b['filed'])
             and (x['file'], x['hash']) != key for x in now))
     dups = {k: v for k, v in live.items() if any(twice(k, r) for r in v)}
+    write_dup_review(a.book, a.chapter, d, now, dups)
     live = {k: v for k, v in live.items() if k not in dups}
     placement = {k: v for k, v in live.items()
                  if any(r.startswith('expounds no verse') or 'no verse anchor' in r.lower() for r in v)}
@@ -2169,6 +2319,7 @@ def cmd_review_packets(a):
     props = [p for p in load_json(d / 'manifest.json', [])
              if not protected(p['file'])]  # an older manifest may still list modern authors
     filings = book_filings(a.book)
+    history = ledger()
     out_dir = d / 'review'
     out_dir.mkdir(exist_ok=True)
     for f in out_dir.glob('P*.md'):
@@ -2207,6 +2358,21 @@ def cmd_review_packets(a):
                      f'{q["id"]} {q["action"].upper()} {q["file"]}' + (' -> ' + ' + '.join(q['targets']) if q['targets'] else '')
                      for q in props if q['hash'] == p['hash'] and q['id'] != p['id'] and q['action'] != 'flag') or '(none)'),
                  '<<<', b['quote'], '>>>', '']
+        folder = p['file'].split('/')[0]
+        past = [e for e in history if e.get('hash') == p['hash'] and e.get('file', '').split('/')[0] == folder
+                and e.get('action') != 'flag']
+        if past:
+            lines.append('## Past rulings on this block (to reverse one, say what it got wrong)')
+            for e in past:
+                if e['status'] == 'edited':  # the proposal as it was before the reviewer changed it
+                    lines.append(f'- {e.get("date", "?")} a reviewer changed the proposal {e.get("signature")}'
+                                 + (f' to {e["now"]}' if e.get('now') else ''))
+                    continue
+                lines.append(f'- {e.get("date", "?")} {e["status"]} {e.get("action")} {e["file"]}'
+                             + (' -> ' + ' + '.join(e['targets']) if e.get('targets') else '')
+                             + f': {e.get("reason", "")}'
+                             + (f' | the reviewer: {e["review"]}' if e.get('review') else ''))
+            lines.append('')
         if n:
             lines.append('## What the notes pass said the block treats (per verse)')
             for k, e in n.get('verses', {}).items():
@@ -2312,6 +2478,10 @@ def main():
     p.add_argument('--all', action='store_true')
     chap('notes-amend', cmd_notes_amend).add_argument('files', nargs='*')
     chap('flags', cmd_flags)
+    chap('draft-keys', cmd_draft_keys).add_argument('units', nargs='+')
+    p = chap('verdicts', cmd_verdicts)
+    p.add_argument('file')
+    p.add_argument('units', nargs='+')
     chap('mark-verified', cmd_mark_verified).add_argument('units', nargs='+')
     chap('publish', cmd_publish).add_argument('--model', required=True)
     p = sub.add_parser('stale')

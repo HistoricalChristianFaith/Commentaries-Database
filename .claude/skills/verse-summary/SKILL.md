@@ -128,7 +128,7 @@ quoting the same verse don't match). If it finds pairs, one agent with `prompts/
 - **DELETE**: a duplicate (exact in one file; one block's text inside another's of the same
   father, in the same file or in a file whose range contains this one's, as an editorial prefix,
   a trailing "..." or a title spelling leaves it; the same block filed again under a containing
-  range; a copy already filed on the right verse; or a Catena/url-less excerpt fully contained in
+  range; or a Catena/url-less excerpt fully contained in
   its primary). One father's overlapping filings where neither range contains the other, or that
   share a long passage (60+ words) without one containing the other, are FLAGs ("duplicate in an
   overlapping filing", "partial duplicate"): trimming them by hand must keep every verse covered
@@ -148,10 +148,17 @@ quoting the same verse don't match). If it finds pairs, one agent with `prompts/
   **after step 4 and before step 5** (from a fresh `snapshot`, `manifest` and `flags`: an approved move
   can take away the copy that was to stay, and a merge changes the hash an approved proposal names;
   later, it makes summaries stale): read both blocks and the source;
-  if they are one passage, merge any wording only one copy has, then delete that copy; have a separate
-  agent review the edits; commit. A merged block has a new hash, so it needs new notes. A pair that is
+  `flags` also writes the pairs, both texts in full, to `work/<run>/dup_review.md`: give them all, notes-only
+  ones included, to reviewers with `prompts/dup_review.md` (`PAIRS`, `OUTFILE` = a file of its own per agent, `work/dup_review_<n>.jsonl`),
+  about 10 pairs per agent across chapters. Read the whole section, never only its count (all 19 duplicates of the
+  Romans run had been flagged). For one passage, merge any wording only one copy has, then delete that copy;
+  have a separate agent review the edits; commit. A merged block has a new hash, so it needs new notes. A pair that is
   two passages gets `[-]` in the manifest, then `apply`. `plan` warns while a near pair is undecided. Two translations of one passage share too few words for
   the script: only the notes agents' flags catch them.
+
+A block whose notes name only verses that already hold a copy is a FLAG, not a delete (its other copies are on
+other verses, so nothing is filed twice): amend its note if it does treat its filed verse. Packets show every past
+ruling on a block, with the reviewer's words, so a new reviewer doesn't undo one unknowingly (Tertullian, Romans 7:17).
 
 Then `vs.py review-packets "<Book>" <ch>` writes one self-contained packet per actionable
 proposal (`work/<run>/review/P###.md`: the proposal, the block, its notes, the KJV around the
@@ -211,7 +218,8 @@ where they are filed. They are written with their text and ledger history to
 `work/<run>/amend_out.jsonl` lines `{key, verse, level, gist, quote, spans}` for the filed verses
 the block does treat (a verse already in the note only gains spans, unless the line says
 `"replace": true`; `"level": "none"` removes a verse a refiled block no longer treats), a
-different agent checks them, and `vs.py notes-amend "<Book>" <ch>` merges the checked lines into
+different agent checks them (against the old gist, the new one and the block's text, side by side; a gist says only
+what the BLOCK says, never its surroundings in the source), and `vs.py notes-amend "<Book>" <ch>` merges the checked lines into
 the cached notes (refusing verses the block isn't filed on) and moves them to `amend_done.jsonl`;
 then `plan` again (the user, 2026-12-19, after the 10:22
 and 26:9 summaries left out blocks filed on them). A block that treats none of its filed verses
@@ -237,9 +245,17 @@ or leave them unpublished.
   - there is no unanimity wording;
   - the length fits.
 - **Verify:** verifier agents with `prompts/verify.md` (a different agent from the writer,
-  declines included, `DRAFTS` = `work/<run>/drafts`, `OUTFILE` = `work/<run>/verify_*.jsonl`).
-  A fixer revises the drafts for each problem and a fresh verifier re-checks them. Then
-  `vs.py mark-verified "<Book>" <ch> <unit> ...` for the clean ones.
+  declines included, `DRAFTS` = `work/<run>/drafts`, `PACKETS`, `BOOK`, `CHAPTER`, `OUTFILE` = `work/<run>/verify_*.jsonl`).
+  Each verifier takes the drafts' keys before reading (`vs.py draft-keys`) and ends with `vs.py verdicts`, which adds
+  its verdicts to `work/<run>/verdicts.jsonl` (each verifier needs an OUTFILE of its own) and refuses one on a draft that changed meanwhile: don't edit a draft
+  while a verifier has it. A fixer revises
+  the drafts for each problem and a fresh verifier re-checks them. Then
+  `vs.py mark-verified "<Book>" <ch> <unit> ...` for the clean ones: it refuses a draft whose latest recorded
+  verdict isn't ok, or that was edited since, by hand too (a word trimmed for length can drop a condition).
+  Then read the writers' `work/<run>/gist_problems.jsonl` (may not exist): fix real ones with `notes-amend`
+  (`"replace": true`), which prints the old and new gist and the published summaries that may rest on the old one.
+  (Tested 2026-12-22 on 24 summaries holding 24 real or planted errors: this prompt and a claim-by-claim ledger both
+  caught 22 and missed the same 2, so the simpler one stayed. More verifiers of the same kind add little.)
 - **Publish:** `vs.py publish "<Book>" <ch> --model <your model id>`. It writes
   `Summary/<Book unit>.toml` for verified drafts whose draft and inputs are unchanged since
   verification (the text is the summary only: no counts footer, per the user 2026-12-19; the

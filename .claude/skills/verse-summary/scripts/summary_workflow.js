@@ -44,16 +44,25 @@ log(`${batches.length} batches, ${batches.reduce((n, b) => n + b.units.length, 0
 
 function paths(b) {
   const w = `${BASE}/work/${b.dir}`
-  return { packets: `${w}/packets`, drafts: `${w}/drafts`, verify: (round) => `${w}/verify_wf_${b.k}_${round}.jsonl` }
+  return { packets: `${w}/packets`, drafts: `${w}/drafts`, gists: `${w}/gist_problems.jsonl`, verify: (round) => `${w}/verify_wf_${b.k}_${round}.jsonl` }
 }
 
 function verifyPrompt(b, round, earlier) {
   const p = paths(b)
   return `Read ${BASE}/prompts/verify.md and follow it, with VERSES = ${b.units.join(', ')}, DRAFTS = ${p.drafts}, ` +
-    `PACKETS = ${p.packets}, OUTFILE = ${p.verify(round)}. Work from /Users/seankooyman/Desktop/Commentaries-Database.` +
+    `PACKETS = ${p.packets}, OUTFILE = ${p.verify(round)}, BOOK = ${b.book}, CHAPTER = ${b.chapter}. Work from /Users/seankooyman/Desktop/Commentaries-Database.` +
     (earlier ? `\nThese drafts were revised after an earlier check found the problems below; confirm each is fixed and ` +
       `re-check every sentence, since edits introduce new problems:\n${JSON.stringify(earlier)}` : '') +
     `\nAlso return the verdicts as structured output (one entry per unit).`
+}
+
+// A unit the verifier left out of its answer has not passed.
+function complete(v, b) {
+  if (!v) return v
+  v.units.forEach(u => { u.unit = u.unit.replace(':', '_'); if (u.problems.length) u.ok = false })
+  const got = new Set(v.units.map(u => u.unit))
+  const missing = b.units.filter(u => !got.has(u))
+  return { units: [...v.units, ...missing.map(unit => ({ unit, ok: false, problems: [{ type: 'no verdict', detail: 'the verifier gave no verdict on this unit: nothing to fix, it needs checking' }] }))] }
 }
 
 const results = await pipeline(
@@ -61,9 +70,9 @@ const results = await pipeline(
   (_, b) => agent(
     `Read ${BASE}/prompts/write.md and follow it exactly, with VERSES = ${b.units.join(', ')}, PACKETS = ${paths(b).packets}, ` +
     `BOOK = ${b.book}, CHAPTER = ${b.chapter}. Run commands from /Users/seankooyman/Desktop/Commentaries-Database. ` +
-    `Write only the draft files the packets name.`,
+    `Write only the draft files the packets name, and gist problems to ${paths(b).gists}.`,
     { label: `write ${b.dir} ${b.units.join(',')}`, phase: 'Write' }),
-  (_, b) => agent(verifyPrompt(b, 1), { label: `verify ${b.dir} batch ${b.k}`, phase: 'Verify', schema: VER }),
+  (_, b) => agent(verifyPrompt(b, 1), { label: `verify ${b.dir} batch ${b.k}`, phase: 'Verify', schema: VER }).then(v => complete(v, b)),
   async (v, b) => {
     let verdict = v
     const rounds = [v]
@@ -71,15 +80,17 @@ const results = await pipeline(
       const bad = verdict.units.filter(u => !u.ok)
       if (!bad.length) break
       const p = paths(b)
-      await agent(
+      const broken = bad.filter(u => u.problems.some(x => x.type !== 'no verdict'))
+      if (broken.length) await agent(
         `You are fixing AI-written verse summaries. Read ${BASE}/prompts/write.md (the rules). A verifier found the ` +
         `problems below. For each, edit the draft ${p.drafts}/<unit>.md, checking against its packet ${p.packets}/<unit>.md ` +
         `(and the block files it names). Change only what the problems require. Then run ` +
         `\`python3 .claude/skills/verse-summary/scripts/vs.py check "${b.book}" ${b.chapter} <unit>\` from ` +
-        `/Users/seankooyman/Desktop/Commentaries-Database for each unit until OK. Edit only these draft files.\n` +
-        JSON.stringify(bad),
+        `/Users/seankooyman/Desktop/Commentaries-Database for each unit until OK. Edit only these draft files ` +
+        `(and append to ${p.gists} if a gist is wrong, as write.md says; its PACKETS is ${p.packets}).\n` +
+        JSON.stringify(broken),
         { label: `fix ${b.dir} batch ${b.k} r${round}`, phase: 'Fix' })
-      verdict = await agent(verifyPrompt(b, round, bad), { label: `re-verify ${b.dir} batch ${b.k} r${round}`, phase: 'Fix', schema: VER })
+      verdict = complete(await agent(verifyPrompt(b, round, bad), { label: `re-verify ${b.dir} batch ${b.k} r${round}`, phase: 'Fix', schema: VER }), b)
       rounds.push(verdict)
     }
     return { dir: b.dir, book: b.book, chapter: b.chapter, units: b.units, first: rounds[0], final: verdict, rounds: rounds.length }

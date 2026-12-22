@@ -26,16 +26,14 @@ The filing rules (the project's CLAUDE.md and the owner's rulings):
   brackets or another translation aside) in the same file, or in a file whose range contains all
   this block's verses, and the copy that stays holds all of it; (b) the block doesn't comment on,
   expound or apply its filed verse at all (e.g. it got there only through a modern editor's
-  footnote); or (c) it is only verse text. A "the verses it expounds already hold this quote"
-  delete removes the filed verse's copy: agree if a file holding the copy covers every verse of
-  the filed range (rule (a): an overlapping duplicate, e.g. `7_33` inside `7_30-34`); otherwise
-  only if the block says nothing about the filed verse(s). If it applies them, drop (both filings are
-  right). A block that looks like bare
+  footnote); or (c) it is only verse text. Copies under other verses never justify a delete: if the
+  block applies its filed verse, drop (both filings are right). A block that looks like bare
   quotation may be an application cut short: read the source before agreeing to delete it.
 - A MOVE takes the block off its filed verse. If the block also comments on or applies the
   filed verse and the target does not overlap the filed range, the right action is COPY (edit),
   not MOVE. When they overlap (`7_33` -> `7_30-34`, or the reverse), MOVE stands: a copy would
   be the overlapping duplicate this rule forbids.
+- The packet lists past rulings on this block. To reverse one, say in `reason` what it got wrong.
 - When in doubt, leave the database as it is (drop the proposal): a wrong move does more harm
   than a missed one.
 
