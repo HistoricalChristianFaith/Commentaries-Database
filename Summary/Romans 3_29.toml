@@ -2,10 +2,10 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "d7308fb6022309ae"
-covering_hash = "d7308fb6022309ae"
-input_count = 11
+model = "claude-opus-5-6"
+input_hash = "ab1a7c9be4df5213"
+covering_hash = "ab1a7c9be4df5213"
+input_count = 10
 text = '''
 [Chrysostom](#c-03339db8c84cec86) hears Paul's question as a rebuke: those who flout the Gentiles are "offering an insult to God's glory," for "if He is of all, then He taketh care of all; and if He care for all, then He saveth all alike by faith," unlike the partial gods of the Gentile fables. [Theophylact](#c-a036727405942a70) follows him: "God is not a partial God," and Paul frightens the Jews as fighters against God if they deny that the Gentiles are saved through faith. [Theodoret](#c-e1b3a8c1bccb9318) grounds it in creation: the one God is "the Maker of all," and it is not possible "that He should be careful for some, and leave others uncared for."
 
@@ -13,5 +13,5 @@ text = '''
 
 **Against two Gods.** [Origen](#c-a5f0adca624e2027) turns the verse on those who make the God of the Law one and the God of the Gospels another: Paul says there is one God of Jews and Gentiles, who justifies both.
 
-**Applications.** [Tertullian](#c-9ac6db309f8386d6) uses it to read the lost sheep: since all mankind is "one flock of God" with one Shepherd, the sheep is the heathen recalled by Christ (also in a shorter form: [Tertullian](#c-c5dd9d3c2b74dc35)). [Clement of Alexandria](#c-4bb9bb14c3dfecc8) hears Paul saying prophetically that believing Greeks would know God, and that "in power the Lord is the God of all, and truly Universal King," though the Greeks do not know him without being taught. Elsewhere [Clement](#c-251562a3b896d491) concludes that a righteous Greek does not differ from a righteous man of the Law, since God is Lord of all "and more nearly the Father of those who know Him," and that those outside the Law who lived rightly believed on hearing the Lord's voice in Hades.
+**Applications.** [Tertullian](#c-9ac6db309f8386d6) uses it to read the lost sheep: since all mankind is "one flock of God" with one Shepherd, the sheep is the heathen recalled by Christ. [Clement of Alexandria](#c-4bb9bb14c3dfecc8) hears Paul saying prophetically that believing Greeks would know God, and that "in power the Lord is the God of all, and truly Universal King," though the Greeks do not know him without being taught. Elsewhere [Clement](#c-251562a3b896d491) concludes that a righteous Greek does not differ from a righteous man of the Law, since God is Lord of all "and more nearly the Father of those who know Him," and that those outside the Law who lived rightly believed on hearing the Lord's voice in Hades.
 '''

@@ -2,10 +2,10 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "1e3c827f651f44c0"
-covering_hash = "e9c138911e4c8bbb"
-input_count = 46
+model = "claude-opus-5-6"
+input_hash = "c461ed58792bb88f"
+covering_hash = "db7846797f3aa4ce"
+input_count = 45
 text = '''
 Most of these commentaries read the verse as a description of baptism: going under the water is burial with Christ, coming up is sharing his resurrection ([Theodoret](#c-70be33b9dca01167): baptism "carries in it the representation of our Lord's death"), and "newness of life" is the changed conduct that must follow. They differ over how the rite relates to the death it signifies, what "the glory of the Father" means, and how far the new life is present or still hoped for.
 
@@ -17,5 +17,5 @@ Most of these commentaries read the verse as a description of baptism: going und
 
 **"By the glory of the Father"**: [Theodoret](#c-70be33b9dca01167) says "The divinity of Christ is what he here calls the glory of the Father," and if heretics insist the Father raised him, he raised him as man; [Theophylact](#c-242f599d74ccda9d) likewise reads it as Christ's own divinity, and [Ambrosiaster](#c-b1206966e41a7c7a) has Christ raising his own body. [Aquinas](#c-6dd0d6c1cc7ca184) reads it as the Father's power. [Origen](#c-eca4133f67389a17) and [Pelagius](#c-6c8f2c7ee4fb9cd8), whom a council condemned, apply it to us: the Father is glorified by our new way of life (for Origen, when others see our good works).
 
-**"Newness of life"**: [Chrysostom](#c-81a0a4c6b32757b4) sees Paul hinting at the future resurrection and demanding a present one: when the fornicator becomes chaste, "even here a resurrection has taken place, the prelude to the other"; [Theophylact](#c-242f599d74ccda9d) follows him. [Pacian](#c-c76b102231d5ef6a) lists the vices laid aside, [Bonaventure](#c-d2a86f77cbb1bed7) compares it to Israel not returning to Egypt, and [Cyril of Alexandria](#c-c091179ea9a0120a) makes rising with Christ "living in righteousness." [Origen](#c-eca4133f67389a17) insists that "that very newness must be renewed" daily, and that "walk" means progress until one stands in perfection. [Augustine](#c-3e450fe3d41be4a3) holds the new life is begun in faith and kept by hope, so we walk "in the flesh of the old life, but in faith of the new"; [Origen](#c-aafe23fa430ba738) calls it an earnest of the resurrection, and [Theodore](#c-8b0b431af1f354d2) a confirmation of hope in future things. [Augustine](#c-6cd563b3bb14d3bc) and [Aquinas](#c-f8a956f075dd58fb) cite it for a resurrection of souls, while [Tertullian](#c-c208d2ba14813a4e) and [Jerome](#c-5c94cf30828770b6) use it for the flesh, which is reborn in the laver. [Irenaeus](#c-a0fa8272f74ed2cc) cites the verse to show that the Christ who died and rose is one, not two.
+**"Newness of life"**: [Chrysostom](#c-af641c8ba51eab4a) sees Paul hinting at the future resurrection and demanding a present one: when the fornicator becomes chaste, "even here a resurrection has taken place, the prelude to the other"; [Theophylact](#c-242f599d74ccda9d) has the same example. [Pacian](#c-c76b102231d5ef6a) lists the vices laid aside, [Bonaventure](#c-d2a86f77cbb1bed7) compares it to Israel not returning to Egypt, and [Cyril of Alexandria](#c-c091179ea9a0120a) makes rising with Christ "living in righteousness." [Origen](#c-eca4133f67389a17) insists that "that very newness must be renewed" daily, and that "walk" means progress until one stands in perfection. [Augustine](#c-3e450fe3d41be4a3) holds the new life is begun in faith and kept by hope, so we walk "in the flesh of the old life, but in faith of the new"; [Origen](#c-aafe23fa430ba738) calls it an earnest of the resurrection, and [Theodore](#c-8b0b431af1f354d2) a confirmation of hope in future things. [Augustine](#c-6cd563b3bb14d3bc) and [Aquinas](#c-f8a956f075dd58fb) cite it for a resurrection of souls, while [Tertullian](#c-c208d2ba14813a4e) and [Jerome](#c-5c94cf30828770b6) use it for the flesh, which is reborn in the laver. [Irenaeus](#c-a0fa8272f74ed2cc) cites the verse to show that the Christ who died and rose is one, not two.
 '''
