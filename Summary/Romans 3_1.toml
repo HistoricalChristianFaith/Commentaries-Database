@@ -2,12 +2,12 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 input_hash = "98caa4b10c48caee"
 covering_hash = "98caa4b10c48caee"
 input_count = 6
 text = '''
-These commentators read the question as one Paul puts to himself after closing chapter 2: if the true Jew and true circumcision are inward, what is the outward Jew, or circumcision in the flesh, worth? [Origen](#c-a05660a836e5f9fb) has Paul, after seemingly making the Gentiles' cause superior, "meeting the complaints of those who are of the circumcision". [Theodoret](#c-c19671198dc005a4) says he raises it "lest any one should suppose that he spoke thus from an angry or hostile feeling", and takes the Jew's "more" as "advantage above the Gentiles".
+[Origen](#c-a05660a836e5f9fb), [Chrysostom](#c-f36af1c4e7e1a950) and [Aquinas](#c-e30397ad1e5aa531) read the question as one Paul puts to himself after closing chapter 2: if the true Jew and true circumcision are inward, what is the outward Jew, or circumcision in the flesh, worth? Origen has Paul, after seemingly making the Gentiles' cause superior, "meeting the complaints of those who are of the circumcision". [Theodoret](#c-c19671198dc005a4) says he raises it "lest any one should suppose that he spoke thus from an angry or hostile feeling", and puts it differently: if pious and virtuous Gentiles "share in the divine favour", why did God separate Israel and give it circumcision? He takes the Jew's "more" as "advantage above the Gentiles".
 
 [Chrysostom](#c-f36af1c4e7e1a950), followed by [Theophylact](#c-5e08f01eddfbaec1), frames the objection as: if these things are no use, why was the nation called (Theophylact: chosen)? Chrysostom adds that Paul will answer by recounting God's benefits, not Jewish merit, since knowing God's will "was no well doing of their own, but came of the grace of God". [Aquinas](#c-e30397ad1e5aa531) sharpens both halves: Paul's teaching seems to make the Jew's advantage and circumcision worth nothing, yet that "is not fitting", since God chose the people (Deut 7:6) and himself imposed circumcision (Isa 48:17).
 
