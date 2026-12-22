@@ -2,7 +2,7 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 input_hash = "1e557f88e2a072ee"
 covering_hash = "1e557f88e2a072ee"
 input_count = 6
@@ -11,5 +11,5 @@ Paul's two praises are taken in turn: what "chosen" says about Rufus, and how Ru
 
 **"Chosen in the Lord"**: [Origen](#c-fd2cea46fd13593e) holds that Paul's varied titles in these greetings are given "according to merit", and that Paul knew Rufus "to be of the number not of the many who are called, but of the few who are chosen". [Theodoret](#c-c8170726e3208a71) likewise calls it a "most enviable" encomium, "for many are called but few chosen". [Ambrosiaster](#c-0aaef5ccd9a0c387) reads it as an office: Rufus was "promoted by the Lord to carry out His affairs", which is why he is named before his mother, since in "the administration of God's grace" "a woman has no place". [Aquinas](#c-980397f2b3928944) glosses "in the Lord" as "in the grace of Christ", citing Ephesians 1:4.
 
-**"His mother and mine"**: Most explain the phrase as Paul's tribute to her holiness. [Chrysostom](#c-100d803b7a1a39a0) says Paul would not have used it without "bearing testimony to the woman for great virtue", and sees son and mother alike: "the root agreeth with the fruit". [Theophylact](#c-5322f3122ad4880b) follows him: "both the son is blameless and the mother is irreproachable". [Theodoret](#c-c8170726e3208a71) puts it neatly: "of Rufus indeed nature made her the mother, but of the holy Paul respect for her virtue." [Ambrosiaster](#c-0aaef5ccd9a0c387) says Paul "regarded his mother as so holy" that he called her his own, and [Origen](#c-fd2cea46fd13593e) adds that Paul shares with her "one affection of a mother", as Jesus did with John. [Aquinas](#c-980397f2b3928944) gives a different reason: she was Paul's mother "as a benefactor", for "she had served the Apostle at one time, although she was not in Rome", and he cites 1 Timothy 5:2 on treating older women as mothers.
+**"His mother and mine"**: Most explain the phrase as Paul's tribute to her holiness. [Chrysostom](#c-100d803b7a1a39a0) says Paul would not have used it without "bearing testimony to the woman for great virtue", and sees son and mother alike: "the root agreeth with the fruit". [Theophylact](#c-5322f3122ad4880b) follows him: "both the son is blameless and the mother is irreproachable". [Theodoret](#c-c8170726e3208a71) puts it neatly: "of Rufus indeed nature made her the mother, but of the holy Paul respect for her virtue." [Ambrosiaster](#c-0aaef5ccd9a0c387) says Paul "regarded his mother as so holy" that he called her his own, and [Origen](#c-fd2cea46fd13593e) says she "had so much merit" that Paul named her so, sharing with Rufus "one affection of a mother", just as Jesus did with John. [Aquinas](#c-980397f2b3928944) gives a different reason: she was Paul's mother "as a benefactor", for "she had served the Apostle at one time, although she was not in Rome", and he cites 1 Timothy 5:2 on treating older women as mothers.
 '''
