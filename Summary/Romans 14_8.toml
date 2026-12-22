@@ -2,14 +2,14 @@
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
 generated = "2026-12-22"
-model = "claude-opus-5-5"
+model = "claude-opus-5-6"
 input_hash = "17e6bc4c1733835e"
 covering_hash = "5e9d73dabbc8bb88"
 input_count = 9
 text = '''
-"Whether we live... or die, we are the Lord's" is read of spiritual life and death, of bodily life and death, or as the ground for not lording it over a brother. Chrysostom, [Theophylact](#c-a0551239fc338b98) and [Aquinas](#c-5667fb9d612c33ce) give more than one of these readings.
+"Whether we live... or die, we are the Lord's" is read of spiritual life and death, of bodily life and death, or as the ground for not lording it over a brother. Chrysostom, [Theophylact](#c-a0551239fc338b98) and [Aquinas](#c-5667fb9d612c33ce) give more than one of these readings. [Theodore of Mopsuestia](#c-f14c29e70d72ef10) does not say which life and death he means: "If we live, it is Christ's life that we live; if we die, we die with him, under his custody."
 
-**Life and death in faith.** [Origen](#c-a3b2936b002f81bf) explains that the newness of life we live in Christ is reckoned to the Lord "because it takes its beginning not from us but from him". The death is the one by which, "buried together with Christ" and baptized into his death, "we have died to sin". [Theodore of Mopsuestia](#c-f14c29e70d72ef10) puts it briefly: "If we live, it is Christ's life that we live; if we die, we die with him, under his custody." [Chrysostom](#c-60f2d5fb76f63f48) first takes death as death from the faith. Our life is the Master's wealth and our death his loss, for "we do not die to ourselves alone, but to our Master also". In Theophylact's matching passage life is "the life in faith" and death "the falling away from faith".
+**Life and death in faith.** [Origen](#c-a3b2936b002f81bf) explains that the newness of life we live in Christ is reckoned to the Lord "because it takes its beginning not from us but from him". The death is the one by which, "buried together with Christ" and baptized into his death, "we have died to sin". [Chrysostom](#c-60f2d5fb76f63f48) first takes death as death from the faith. Our life is the Master's wealth and our death his loss, for "we do not die to ourselves alone, but to our Master also". In Theophylact's matching passage life is "the life in faith" and death "the falling away from faith".
 
 **Bodily life and death.** Chrysostom says that with "we are the Lord's" Paul passes to physical death, so as not to seem harsh. [Theophylact](#c-cd6a0205d2038384) likewise has him turn here to "the natural life" and "a natural death." Aquinas gives both readings. Living and dying unto the Lord is bodily life and death to his glory (Phil 1:20), or spiritual life and death under the judgment of the Lord appointed judge of the living and the dead.
 
