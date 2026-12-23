@@ -204,6 +204,25 @@ text = '''
         self.assertIsNotNone(self.summary('4_8-9'))
         self.assertEqual(sorted(o['status'] for o in self.result()['outcomes']), ['left', 'unresolved'])
 
+    def test_a_range_is_split_at_once_or_not_at_all(self):
+        both = self.three('4_1-3')
+        self.put('Abel/Colossians 4_2.toml', block('for the second'))
+        self.put('Abel/Colossians 4_3.toml', block('for the third'))
+        self.old('4_1-3', [*both, 'for the second', 'for the third'])
+        self.plan(review={'4_3': [edit(('.', '!')), edit(('!', '.'))] * 3})
+        self.go('--rewrite')
+        self.assertEqual(self.commits(), ['files'])
+        self.assertEqual([o['status'] for o in self.result()['outcomes']], ['left', 'left', 'left', 'unresolved'])
+        self.assertIn('held back while Colossians 4_1-3 stays', self.report())
+        self.assertIn('nothing to write', self.go('--rewrite'))
+        self.plan()
+        self.put('Basil/Colossians 4_3.toml', block('new'))
+        self.commit()
+        self.forget()
+        self.go('--rewrite')
+        self.assertEqual(sorted(c['ref'] for c in self.calls()), ['4_3', '4_3'])  # the others are at hand
+        self.assertEqual([self.summary(x) is not None for x in ('4_1-3', '4_1', '4_2', '4_3')], [False, True, True, True])
+
     def test_a_range_that_breaks_up_keeps_its_verses(self):
         self.three('4_1-3')
         self.go()
@@ -536,6 +555,107 @@ text = '''
         self.assertIn('which blocks are new is not known', self.calls('write')[1]['prompt'])
         self.assertEqual((after['text'], after['model'], after['input_count']), (before['text'], 'old-model', 4))
         self.assertIn('nothing to write', self.go())
+
+    # ---- writing afresh
+
+    def old(self, stem, quotes, text='an old one', covering=None):
+        h = ws.sha16('\n'.join(sorted(map(common.quote_hash, quotes))))
+        self.put(f'Summary/Colossians {stem}.toml', f"[summary]\ngenerated = '2020-01-01'\nmodel = 'old'\ncovering_hash = '{covering or h}'\ntext = '''\n{text}\n'''\n")
+
+    def test_rewrite(self):
+        self.old('4_1', self.three('4_1'))
+        self.old('4_2', self.three('4_2'), covering='stale')
+        self.old('4_3', ['alone'])
+        self.put('Abel/Colossians 4_3.toml', block('alone'))  # too little for the keep rule, but unchanged: left alone
+        self.old('4_8-9', self.three('4_8-9'))
+        self.three('4_5')
+        out = self.go('--dry-run', '--rewrite')
+        self.assertIn('4 to write, by number of commentaries: 4 with up to 4, 0 with up to 12, 0 with up to 30, 0 with up to 40, 0 with more', out)
+        self.assertIn('Colossians 4_1: rewrite, 3 commentaries', out)
+        self.assertIn('2 to write', self.go('--dry-run'))
+        self.plan(write={'4_1': [{'decline': 'one reading restated'}, {}]},
+                  review={'4_2': [{'decision': 'decline', 'reason': 'one reading restated'}, {}]})
+        self.go('--rewrite')
+        self.assertIn('4: 1 written, 3 rewritten, 0 revised, 0 removed', self.commits()[0])
+        for c in self.calls():
+            for words in ('an old one', 'published summary', 'YOUR TASK: a published', 'Faults the script'):
+                self.assertNotIn(words, c['prompt'].split('# PACKET')[1])
+        self.assertIn('is not open then', self.calls('write')[-1]['prompt'] + ''.join(c['prompt'] for c in self.calls('write')))
+        self.assertEqual([self.summary(x)['model'] for x in ('4_1', '4_2', '4_3', '4_8-9')], [common.MODEL, common.MODEL, 'old', common.MODEL])
+        self.forget()
+        self.assertIn('nothing to write', self.go('--rewrite'))
+        self.put('Basil/Colossians 4_1.toml', block('new'))      # revised by this tool: rewritten when asked
+        self.commit()
+        self.plan()
+        self.go()
+        self.assertEqual([('# YOUR TASK' in c['prompt'], c['ref']) for c in self.calls('write')], [(True, '4_1')])
+        self.forget()
+        self.go('--rewrite')
+        self.assertEqual([('# YOUR TASK' in c['prompt'], c['ref']) for c in self.calls('write')], [(False, '4_1')])
+        path = self.repo / 'Summary/Colossians 4_2.toml'         # changed by hand since
+        path.write_text(path.read_text().replace(' word word', ' by hand', 1))
+        self.commit()
+        self.assertIn('1 to write', self.go('--dry-run', '--rewrite'))
+
+    def test_rewrite_that_fails_leaves_the_old_one(self):
+        self.old('4_1', self.three('4_1'))
+        self.old('4_2', self.three('4_2'))
+        edits = [edit(('.', '!')), edit(('!', '.'))] * 3
+        self.plan(review={'4_1': edits, '4_2': [{'special': 'fail'}, {}]})
+        self.go('--rewrite', code=1)
+        self.assertEqual(self.commits(), ['files'])
+        self.go('--rewrite')
+        self.assertEqual((self.summary('4_1')['text'].strip(), self.summary('4_2')['model']), ('an old one', common.MODEL))
+        self.assertIn('the published summary stays as it is', self.report())
+        n = len(self.calls())
+        self.assertEqual((n, self.kinds().split().count('write')), (2 + 5 + 2, 2))
+        self.assertIn('left as the last run left it', self.go('--rewrite'))
+        self.assertEqual(len(self.calls()), n)
+        self.assertIn('nothing to write', self.go())
+
+    def test_rewrite_takes_nothing_away(self):
+        self.old('4_1', self.three('4_1'))
+        self.old('4_3', self.three('4_3'), covering='stale')
+        self.put('Abel/Colossians 4_3.toml', block('alone'))
+        self.plan(write={'4_1': [{'levels': {f'B0{i}': 'nothing' for i in (1, 2, 3)}}]})
+        self.go('--rewrite')
+        self.assertEqual((self.commits(), [o['status'] for o in self.result()['outcomes']]), (['files'], ['left', 'left']))
+        self.assertIn('too little: 0 of the 3', self.report().split('For the owner')[1])
+        self.assertIn('nothing to write', self.go('--rewrite'))
+        self.go()                                                # without it, the keep rule
+        self.assertEqual([self.summary(x) is not None for x in ('4_1', '4_3')], [True, False])
+
+    def test_rewrite_ends_when_commentaries_come_back(self):
+        self.old('4_1', self.three('4_1'))
+        self.go('--rewrite')
+        self.put('Basil/Colossians 4_1.toml', block('new'))
+        self.commit()
+        self.go()
+        (self.repo / 'Basil/Colossians 4_1.toml').unlink()
+        self.commit()
+        self.go('--rewrite')
+        self.assertIn('nothing to write', self.go('--rewrite'))
+
+    def test_rewrite_after_a_crash_before_the_record(self):
+        self.three('4_1')
+        self.go('--rewrite', code=9, patch='import os; write_summaries.finish = lambda *a: os._exit(9)')
+        self.assertEqual((len(self.commits()), len(self.calls())), (2, 2))
+        self.assertIn('nothing to write', self.go('--rewrite'))
+        self.assertEqual((len(self.calls()), len(self.decisions())), (2, 1))
+
+    def test_rewrite_splits_a_range(self):
+        self.three('4_1-2')
+        self.put('Abel/Colossians 4_2.toml', block('for the second only'))
+        both = [f'{x} 4_1-2' + LONG for x in ('one', 'two', 'three')]
+        self.old('4_1-2', [*both, 'for the second only'])
+        self.commit()
+        self.assertIn('nothing to write', self.go())
+        h = ws.sha16('\n'.join(sorted(map(common.quote_hash, both))))  # a decline of old does not cost 4:1 its summary
+        (self.pipe / 'decisions.jsonl').write_text(json.dumps(
+            {'key': 'k', 'tool': 'write_summaries', 'status': 'declined', 'stem': 'Colossians 4_1', 'covering_hash': h}) + '\n')
+        self.go('--rewrite', '--verses', '2')
+        self.assertEqual([self.summary(x) is not None for x in ('4_1-2', '4_1', '4_2')], [False, True, True])
+        self.assertIn('nothing to write', self.go('--rewrite'))
 
     # ---- publishing, stopping, resuming
 

@@ -1065,7 +1065,7 @@ def recover(chapter):
     else:
         say(f'{chapter.name}: the last run was cut off while applying; undoing that')
         put_back(chapter, journal)
-        chapter.blocks = chapter.scan()
+    chapter.blocks = chapter.scan()
 
 
 # ---------------------------------------------------------------- command line

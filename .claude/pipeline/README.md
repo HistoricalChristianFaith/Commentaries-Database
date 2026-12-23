@@ -60,12 +60,18 @@ a `read_<father>.json` per father. Both tools write to `decisions.jsonl`, told a
 
     python3 .claude/pipeline/write_summaries.py "Colossians" 4 --dry-run       # and the other options, as above
     python3 .claude/pipeline/write_summaries.py "Colossians" 4 --verses 5,7-9  # only these verses
+    python3 .claude/pipeline/write_summaries.py "Colossians" all --rewrite     # published ones too, afresh (see below)
 
 It takes the filings as right and proposes no change to them: run the two checks first. A verse gets a summary with 3 or more
 commentaries that have 1,000 characters between them, or with 3,000 characters. Verses with exactly the same commentaries
 share one. A summary whose commentaries have not changed is left alone; one whose commentaries have is revised, and it is
 removed once fewer than 2 commentaries and fewer than 1,000 characters are left. Over 300,000 characters, a verse is
 only listed, unless named with `--verses`.
+
+With `--rewrite` a published summary is written anew, as if there were none, and is replaced only by an approved text. Those that
+this tool wrote from scratch, for the same commentaries, are skipped, so the command can be repeated; a range whose verses
+don't have exactly the same commentaries is split up, all at once or not at all. It takes no summary away: where the new process
+finds none worth having, the old one stays and the verse is on the owner's list. `--dry-run --rewrite` counts the work by size.
 
 1. **Write.** One agent per summary reads every commentary in full, says which of them speak of the verse, and writes,
    revises or declines. A script checks links, names and quotations, then shows it each quotation where it stands in its

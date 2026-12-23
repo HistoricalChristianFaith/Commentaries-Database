@@ -2,7 +2,7 @@
 """Write the summary shown above a verse's commentaries, a chapter at a time (see README.md).
 
     python3 .claude/pipeline/write_summaries.py "<Book>" <5 | 5-8 | all> [--verses 5,7-9] [--jobs N] [--dry-run]
-                                                [--no-apply] [--model M]
+                                                [--no-apply] [--rewrite] [--model M]
     python3 .claude/pipeline/write_summaries.py --import-declines <file>    # once: the verse-summary skill's declines
 
 1. WRITE    one agent per verse (or run of verses with the same commentaries) reads them all and writes, revises or
@@ -37,8 +37,10 @@ BANDS = [(4, 40, 240), (12, 120, 440), (30, 200, 520), (40, 250, 640), (10 ** 9,
 LONG = 1.5              # a summary this many times over its target is pointed out in the report
 KEPT = (f'These verses have a published summary, and one stays while {KEEP_BLOCKS} commentaries, or {KEEP_CHARS:,} characters of them, '
         'speak of the verse: "decline" is not open then.')
+WANTED = KEPT.replace('have a published summary, and one stays', 'are to have a summary')  # for one written afresh: nothing on the old one
 NOWHERE = 'not word for word in any commentary here, nor in the verse'
 EDGE_RE = re.compile('^[\\s\u2010-\u2015-]|[\\s\u2010-\u2015-]$')
+TO_WRITE = ('new', 'revise', 'rewrite')
 COUNTED = ('expounds', 'applies')
 LINK_RE = re.compile(r'\[([^\]]+)\]\(#c-([0-9a-f]{16})\)')
 QUOTE_RE = re.compile('["\u201c]([^"\u201c\u201d]*)["\u201d]')
@@ -341,15 +343,16 @@ class Chapter(common.Chapter):
     PROMPTS = {'read': 'sum_write', 'review': 'sum_review'}
     SECTIONS = [('Published', ['applied'], True), ('Approved, not yet published', ['approved'], True),
                 ('For the owner: not published', ['unresolved', 'stale', 'left'], True), ('Declined', ['declined'], True)]
-    only = ''
+    only, afresh = '', False
 
     @classmethod
     def options(cls, ap):
         ap.add_argument('--verses', default='', help='only these verses, like 5,7-9')
+        ap.add_argument('--rewrite', action='store_true', help='write published summaries afresh, unless this tool wrote them so')
 
     @classmethod
     def configure(cls, args):
-        cls.only = args.verses
+        cls.only, cls.afresh = args.verses, args.rewrite
 
     def scan(self):
         blocks = chapter_blocks(self.book, self.number)
@@ -380,16 +383,23 @@ class Chapter(common.Chapter):
         """Every verse or range that has a summary or has enough commentary for one, with its state."""
         bib, units, taken, freed = bible(self.book), [], set(), set()
         cover = {v: covering(blocks, [v]) for v in bib.order if v[0] == self.number}
+        rows = [e for e in common.read_jsonl(common.DECISIONS) if e.get('tool') == self.TOOL]
+        afresh = {(e['stem'], e['covering_hash'], e['text']) for e in rows if e['status'] == 'applied' and e['state'] in ('new', 'rewrite')}
         for f in sorted((common.ROOT / common.SUMMARY_FOLDER).glob(f'{self.book} {self.number}_*.toml')):
             if problem := common.range_problem(f.stem):
                 raise ToolError(f'{f}: {problem}')
             verses = bib.around(*parse_range(f.stem)[1:], 0)
             u = self.unit(verses, covering(blocks, verses), common.read_text(f))
             same = u['covering_hash'] == u['published'].get('covering_hash')
-            if same and len(verses) == 1 or all(passes(cover.get(v, []), True) for v in verses):
+            keeps = all(passes(cover.get(v, []), True) for v in verses)
+            alike = len({set_hash(cover.get(v, [])) for v in verses}) == 1
+            if self.afresh and keeps and alike:
+                mine = (u['stem'], u['covering_hash'], u['published']['text'].strip()) in afresh
+                u.update({'state': 'current'} if mine and same else {'state': 'rewrite', 'published': None})
+            elif same and len(verses) == 1 or keeps and not self.afresh:
                 u['state'] = 'current' if same else 'revise'
             else:
-                u['state'] = 'remove'
+                u['state'] = 'too little' if self.afresh and not keeps else 'remove'  # a rewrite takes no summary away
             if u['state'] != 'remove' or len(verses) == 1:
                 taken.update(verses)
             else:  # its verses get summaries of their own, by the rule for those that have one
@@ -411,11 +421,10 @@ class Chapter(common.Chapter):
                 before = len(reach)
                 reach.update(v for u in units if reach & set(u['verses']) for v in u['verses'])
             units = [u for u in units if reach & set(u['verses'])]
-        declined = {(e['stem'], e['covering_hash']) for e in common.read_jsonl(common.DECISIONS)
-                    if e.get('tool') == self.TOOL and e['status'] == 'declined'}
+        declined = {(e['stem'], e['covering_hash']) for e in rows if e['status'] == 'declined'}
         for u in units:
-            if u['state'] in ('new', 'revise'):
-                if (u['stem'], u['covering_hash']) in declined:
+            if u['state'] in TO_WRITE:
+                if (u['stem'], u['covering_hash']) in declined and not u['had']:
                     u['state'] = 'declined'
                 elif size(u['labels'].values())[1] > MAX_CHARS and (wanted is None or u not in named):
                     u['state'] = 'too large'
@@ -427,10 +436,14 @@ class Chapter(common.Chapter):
     def already_done(self):
         return False
 
+    def mark(self, unit):
+        """How result.json names a unit that is not to be tried again as it is."""
+        return [unit['stem'], unit['covering_hash'], *(['rewrite'] if self.afresh else [])]
+
     def run(self, apply):
         last = common.read_json(self.dir / 'result.json', {})
         settled = {tuple(x) for x in last.get('covered', [])} if last.get('signature') == self.signature() else set()
-        if all((u['stem'], u['covering_hash']) in settled or u['state'] == 'too large' for _, u in self.read_jobs()):
+        if all(tuple(self.mark(u)) in settled or u['state'] == 'too large' for _, u in self.read_jobs()):
             say(f'{self.name}: nothing to write; {self.tally()}')
             for _, u in self.read_jobs():
                 say(f'  {u["stem"]}: ' + ('too large, name it with --verses to have it written' if u['state'] == 'too large'
@@ -452,7 +465,7 @@ class Chapter(common.Chapter):
         if first != last:
             out.append('These verses have the same commentaries and get one summary: say which verse a reading is about when it matters.')
         if unit['had']:
-            out += ['', KEPT]
+            out += ['', KEPT if unit['published'] else WANTED]
         out += ['', '## The usual length (a target, not a limit), by how many commentaries count', *(
             f'- {"up to " + str(most) if most < 10 ** 9 else "above 40"}: {lo}-{hi} words' for most, lo, hi in BANDS), '',
             f'## The commentaries ({len(labels)})', '']
@@ -525,7 +538,7 @@ class Chapter(common.Chapter):
 
     def read(self, job):
         ref, unit = job
-        if unit['state'] in ('remove', 'too large'):
+        if unit['state'] in ('remove', 'too little', 'too large'):
             return [(unit, {'text': '', 'decline': '', 'counted': []})]
         packet = f'{self.prompts["read"]}\n{self.packet(unit)}'
         revise = unit['state'] == 'revise'
@@ -550,7 +563,7 @@ class Chapter(common.Chapter):
         if not enough([labels[k] for k in counted], unit['had']):
             reason = f'too little: {n} of the {len(labels)} commentaries speak of this verse, with {chars:,} characters'
         elif reason and unit['had']:
-            return None, [KEPT]
+            return None, [KEPT if unit['published'] else WANTED]
         elif reason and (text or edits):
             return None, ['give a summary or a decline, not both']
         if reason:
@@ -586,8 +599,11 @@ class Chapter(common.Chapter):
         if unit['state'] == 'remove':
             n, chars = size(unit['labels'].values())
             return {**done, 'proposal': p, 'status': 'approved', 'notes': [
-                f'to be removed: {n} commentaries with {chars:,} characters are left' + (
-                    ' on these verses, too few on one of them' if len(unit['verses']) > 1 else '')]}
+                'to be removed: ' + ('its verses no longer have the same commentaries, and stand on their own now' if len(unit['verses']) > 1
+                                     else f'{n} commentaries with {chars:,} characters are left')]}
+        if unit['state'] == 'too little':
+            return {**done, 'proposal': p, 'status': 'left', 'notes': [
+                'too few commentaries are left for it by the rule; --rewrite takes none away, a run without it does']}
         if unit['state'] == 'too large':
             return {**done, 'proposal': p, 'status': 'left', 'notes': [
                 f'{size(unit["labels"].values())[1]:,} characters of commentary: not attempted unless named with --verses']}
@@ -612,6 +628,8 @@ class Chapter(common.Chapter):
         if status == 'unresolved' and unit['published']:
             dead = {h for _, h in LINK_RE.findall(unit['published']['text'])} - {b['hash'] for b in unit['labels'].values()}
             done['notes'].append(f'the published summary stays, though its commentaries changed ({len(dead)} dead links in it)')
+        if status == 'unresolved' and unit['state'] == 'rewrite':
+            done['notes'].append('the published summary stays as it is')
         say(f'{unit["stem"]}: {status}{" (no summary)" if p["decline"] else ""} after {len(reviews)} review(s)')
         return {**done, 'proposal': p, 'status': status}
 
@@ -636,7 +654,7 @@ class Chapter(common.Chapter):
                 if not p['text']:
                     out['decision'] = 'approve'
                 elif unit['had'] and enough([unit['labels'][k] for k in p['counted']], True):
-                    bad.append(KEPT)
+                    bad.append(KEPT if unit['published'] else WANTED)
                 out['proposal'] = {**p, 'text': '', 'decline': reason}
             elif decision == 'approve':
                 bad += [f'{", ".join(wrong)} not "ok", so "approve" cannot be: edit'] if wrong else []
@@ -668,7 +686,7 @@ class Chapter(common.Chapter):
         return {'key': sha16(json.dumps({k: v for k, v in row.items() if k != 'date'})), **row}
 
     def report_head(self, o):
-        what = {'new': 'new', 'revise': 'revised', 'remove': 'removed', 'too large': 'too large'}[o['state']]
+        what = {'new': 'new', 'revise': 'revised', 'rewrite': 'rewritten', 'remove': 'removed', 'too large': 'too large', 'too little': 'not rewritten'}[o['state']]
         return f'{o["stem"]}: ' + (f'no summary: {o["decline"]}' if o['decline'] else what
                                    + (f', {len(plain(o["text"]).split())} words' if o['text'] else ''))
 
@@ -692,7 +710,10 @@ class Chapter(common.Chapter):
         for u in self.units:
             n, chars = size(u['labels'].values())
             print(f'{u["stem"]}: {u["state"]}, {n} commentaries, {chars:,} characters')
-        print(f'{self.name}: {self.tally()}; {sum(u["state"] in ("new", "revise") for u in self.units)} to write')
+        writing = [size(u['labels'].values())[0] for u in self.units if u['state'] in TO_WRITE]
+        sizes = collections.Counter(next(most for most, *_ in BANDS if n <= most) for n in writing)
+        print(f'{self.name}: {self.tally()}; {len(writing)} to write' + (', by number of commentaries: ' + ', '.join(
+            f'{sizes[most]} with {"up to " + str(most) if most < 10 ** 9 else "more"}' for most, *_ in BANDS) if writing else ''))
 
 
 # ---------------------------------------------------------------- publish
@@ -705,6 +726,8 @@ class Apply(common.Apply):
             u, p = o['block'], o['proposal']
             if set_hash(covering(blocks, u['verses'])) != u['covering_hash'] or self.disk(u['file']) != u['was']:
                 o['status'], o['notes'] = 'stale', ['its commentaries or its file changed while this ran: nothing was done; run again']
+            elif not p['text'] and self.chapter.afresh and u['had'] and u['state'] != 'remove':
+                o['status'], o['notes'] = 'left', ['no new summary was found worth having; the published one stays, your decision']
             elif not p['text']:
                 now[u['file']] = ''
             else:
@@ -716,12 +739,21 @@ class Apply(common.Apply):
                     [u['labels'][k] for k in p['counted']], u['labels'].values(), len(u['verses']) > 1)
                 if read_summary(now[u['file']], u['file'])['text'].strip() != p['text']:
                     raise ToolError(f'check failed: {u["file"]} would not hold its text')
-        for o in self.outcomes:  # a range is given up only once its verses are settled
-            u = o['block']
-            if u['state'] == 'remove' and o['status'] == 'approved' and any(
-                    x['status'] in ('unresolved', 'stale', 'left') and set(x['block']['verses']) & set(u['verses']) for x in self.outcomes):
-                o['status'], o['notes'] = 'left', ['kept until its verses have summaries of their own']
-                del now[u['file']]
+        def beside(u, statuses):
+            return any(x['status'] in statuses and x['block'] is not u and set(x['block']['verses']) & set(u['verses']) for x in self.outcomes)
+        held = True
+        while held:  # a range is given up only when all its verses are settled; until then their new files wait too
+            held = False
+            for o in [o for o in self.outcomes if o['status'] == 'approved']:
+                u, kept = o['block'], [x['block'] for x in self.outcomes if x['block']['state'] == 'remove' and x['status'] == 'left']
+                if u['state'] == 'remove' and beside(u, ('unresolved', 'stale', 'left')):
+                    o['notes'] = ['kept until all its verses have summaries of their own']
+                elif over := [k for k in kept if u['state'] != 'remove' and set(k['verses']) & set(u['verses'])]:
+                    o['notes'] = [f'approved, but held back while {over[0]["stem"]} stays']
+                else:
+                    continue
+                o['status'], held = 'left', True
+                now.pop(u['file'], None)
         return now
 
     def write(self, journal, put):
@@ -740,11 +772,12 @@ class Apply(common.Apply):
         for o in self.outcomes:
             if o['status'] == 'approved':
                 was, text = o['block']['was'], now[o['block']['file']]
-                n['removed' if not text else 'revised' if was else 'written'] += bool(was or text)
+                n['removed' if not text else 'written' if not was else 'rewritten' if o['block']['state'] == 'rewrite' else 'revised'] += bool(was or text)
                 o['status'] = 'declined' if o['proposal']['decline'] else 'applied'
-        message = (f'verse summaries {self.chapter.name.lower()}: {n["written"]} written, {n["revised"]} revised, {n["removed"]} removed '
+        message = (f'verse summaries {self.chapter.name.lower()}: {n["written"]} written, '
+                   + (f'{n["rewritten"]} rewritten, ' if self.chapter.afresh else '') + f'{n["revised"]} revised, {n["removed"]} removed '
                    '(each approved by its reviewers)')
-        journal = self.journal(message, now, [[o['block']['stem'], o['block']['covering_hash']] for o in self.outcomes
+        journal = self.journal(message, now, [self.chapter.mark(o['block']) for o in self.outcomes
                                               if o['status'] in ('unresolved', 'left') and o['block']['state'] != 'too large'])
         if journal['files']:
             self.write(journal, put)
