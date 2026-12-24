@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "5d7610d463cf048b"
 covering_hash = "648345b8556b7c90"
 input_count = 4
 text = '''
-[Chrysostom](#c-3110b3870e112dee) reads Eliab's rebuke as envy: the brothers, "unable to bear the courage of his spirit, were roused to envy" and claimed he had come only to see the war.
+[Chrysostom](#c-3110b3870e112dee) takes the rebuke as a scene between brothers. David had come in obedience to his father, to visit them; they were "unable to bear the courage of his spirit" and, roused to envy, charged him with coming only to see the war. Chrysostom draws attention to how gently David answers: he says nothing rash or harsh, but goes about "quelling their flame and soothing their envy".
 
-[Caesarius](#c-fb85c4b52a7f9874) and [Bede](#c-a7a8d9321057b60f) make Eliab Christ's Jewish opponents, envious of him. For Bede, the envious lawyers and chief priests branded him with "pride and fury" because he revealed himself as the author of sobriety and humility; Caesarius hears the devil speaking through Eliab's lips, jealous of humanity's salvation.
+[Caesarius](#c-fb85c4b52a7f9874) reads David as a type of Christ, and the elder brother as the Jewish people who slandered him though he had come to save the human race. In the question about the sheep he also hears, as it were, the devil speaking through the brother's lips, envious of that salvation: why leave the ninety-nine to look for the one that was lost? The brother thus "spoke the truth, although in a wicked and haughty spirit", since Christ did intend to leave the ninety-nine, to seek the one and bring it back to the company of the angels.
 
-[Caesarius](#c-fb85c4b52a7f9874) reads "those few sheep" through the parable of the lost sheep: Eliab "spoke the truth, although in a wicked and haughty spirit," for Christ left the ninety-nine to seek the one and bring it back to the company of the angels. In another note [Bede](#c-e45c4066a28b41d9), using the same parable, has the Jews reproach Christ's coming and makes the few sheep the angels themselves, numberless but "not unreasonably called a few sheep, until the hundredth sheep that had strayed is brought back." "That thou mightest see the battle" also becomes true for him: Christ "came down of His own will to see our battle" and to defeat the enemy.
+[Bede](#c-a7a8d9321057b60f) likewise sees Christ's opponents here: the envious lawyers and chief priests, who branded him with pride and fury because he revealed himself as "the author of sobriety and humility". In his comment on Eliab's question, [Bede](#c-e45c4066a28b41d9) says that the sheep left behind are the hosts of angels in heaven. Though innumerable, they can be called few until the strayed hundredth sheep is brought back and, "with us added", their number is complete. Even the taunt about coming to see the battle becomes a cause for joy: Christ came down of his own will to see our battle, and to conquer the enemy in it.
 '''

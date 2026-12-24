@@ -1,19 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "d0ef067f194679b1"
-covering_hash = "0c223f4ea20f1e51"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6d634f1676196331"
+covering_hash = "2323aac5cfd607ca"
+input_count = 4
 text = '''
-[Bede](#c-7130852512256020) reads Goliath's weapons as the devil's instruments against the Church, while [Chrysostom](#c-194120496549dd6a) sets the armed giant against David's faith and [Orosius](#c-1e882fb2353fc23c), writing against the Pelagians, makes him the self-confident heretic.
+[Bede](#c-7130852512256020) reads Goliath as the devil and separates his spear from the rest of his arms. Helmet, mail and shield protect, and so stand for the persons or arguments by which the wicked cover their crimes. A spear strikes, and so stands for the speeches or men by which "even the virtue of the good is wounded and disturbed": the devil takes it up when he tries to attack the Church's faith through "some men of sharper intellect."
 
-**The spear.** [Bede](#c-7130852512256020) distinguishes defensive from offensive arms: helmet, mail and shield signify "those persons or speeches by which the wicked cover their crimes," but the spear, with which the adversary strikes, signifies men "of sharper intellect" through whom the devil attacks the faith of the Church and wounds "even the virtue of the good."
+[Bede](#c-0b1344dc4f4af24c) then explains the spear's details. Its shaft suggests weaving, because to the eyes of the foolish the work of those the devil sends against the Church seems "to weave a garment of righteousness and holiness." But their webs are the spider webs of Isaiah 59, no garment to warm the soul. The sharpness of their speech cannot see or speak beyond this world, "which persists through six ages": they are clever enough to judge the age, yet do not know how to find its Creator.
 
-**"Like a weaver's beam."** For [Bede](#c-0b1344dc4f4af24c) the shaft is the work of the devil's champions, which to the foolish seems "to weave a garment of righteousness and holiness," yet "they have woven spider webs," as Isaiah says. The sharpness of their speech cannot see beyond this world of six ages: clever enough to judge the age, "they do not know how to find its Creator." He adds Psalm 143, which he says is written against Goliath: "Whose mouth has spoken vanity."
-
-**The shield-bearer.** In [Bede](#c-69ba431304b8040d) the armour-bearer going before Goliath stands for "the weapons of iniquity and the examples of the wicked" that "precede and assist the devil as he tries to deceive the faithful." [Orosius](#c-1e882fb2353fc23c), against the Pelagians, also makes the armour-bearer a helper, one who stands behind him, "does not himself fight" but "furnishes this Goliath with all kinds of aid in bronze and iron," while Goliath stands "confident that he can do everything by himself."
-
-**Armour and faith.** [Chrysostom](#c-194120496549dd6a) sets Goliath's "full set of armor" and "glittering breastplate and shield" against David, who "had none of that panoply" but "was fortified by his faith."
+The shield-bearer who goes ahead of Goliath is, for [Bede](#c-69ba431304b8040d), "the weapons of iniquity and the examples of the wicked," which precede and assist the devil as he tries to deceive the faithful. [Orosius](#c-1e882fb2353fc23c), writing against the Pelagians, turns the scene on his own day. His Goliath is the heretic standing within the church, "confident that he can do everything by himself," and the armor bearer, whom he places behind Goliath, is one who "does not himself fight" but still supplies him with every kind of aid.
 '''

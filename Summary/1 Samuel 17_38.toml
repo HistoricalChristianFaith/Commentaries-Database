@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "3e54110e30094e58"
-covering_hash = "56d557fcd834bfef"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c220d2c23f13511d"
+covering_hash = "6d1819619fc35257"
+input_count = 6
 text = '''
-[Chrysostom](#c-943b8e7cb077a7a6), [Ambrose](#c-87f6d61973fd2b90), [Cassian](#c-7fa48604212afd9b) and [Maximus](#c-081c694d8c665200) read Saul's arming of David with an eye to David putting the armour off again, and draw from it lessons that overlap only in part. [Bede](#c-e33dd3a24a03f5aa) alone makes the arming itself an allegory.
+Why does Saul's armour go on David only to come off again? [Chrysostom](#c-943b8e7cb077a7a6) finds God's purpose in it: David could not bear the armour, so that God's power working through him "might be shown bare" and people "might not credit what happened to the armor." [Bede](#c-e33dd3a24a03f5aa) instead reads the arming itself as a figure of Christ under the Law.
 
-**Why the armour failed.** In [Chrysostom](#c-943b8e7cb077a7a6)'s telling, Saul armed David after "seeing the firmness of his resolve," but David "was not even able to bear it." It happened so "that the power of God working through him might be shown bare," and the victory would not be credited to the armour. [Ambrose](#c-87f6d61973fd2b90) says only that David "rejected the armour with which he was laden," for "His strength depended more on his own arm than on the weapons of others."
+**The weapons of this world.** For [Maximus of Turin](#c-081c694d8c665200) the scene is figurative. David could hardly walk in the armour and removed it at once, signifying that worldly weapons are "vain and superfluous" and that whoever chooses to involve himself in them will be too encumbered for the road to heaven. It also teaches that victory is not to be hoped for "from arms alone" but prayed for in the Savior's name. David looked weaponless to human eyes, yet was "adequately armed with divine grace."
 
-**A moral lesson.** [Cassian](#c-7fa48604212afd9b) draws a lesson about fitness: Saul's armour was "fit only for men," and it would have brought "certain danger to the stripling" had David not "with prudent discretion chosen the sort of weapons suitable to his youth." [Maximus](#c-081c694d8c665200) makes the heavy armour a sign "that the weapons of this world are vain and superfluous things": whoever wraps himself in them "will have no unimpeded road to heaven," and victory is "to be prayed for in the name of the Savior."
+**Armour that does not fit.** [Cassian](#c-7fa48604212afd9b) gives the words of Abbot Abraham, who does not fault the armour itself: a man of stronger age could have laid low countless foes with it, but it would have brought the young David only danger. So each person should first weigh his own powers and choose his "system" within their limits, for "though all are good, yet all things cannot be fit for all men." [Ambrose](#c-87f6d61973fd2b90) cites David's refusal of the armour as an example of prudence joined to fortitude: his strength "depended more on his own arm than on the weapons of others."
 
-**An allegory of the law.** [Bede](#c-e33dd3a24a03f5aa) reads Saul as the Jewish people, who "applied to the incarnate Lord the figures of legal observations": circumcising him on the eighth day, presenting him in the temple, offering sacrifice, teaching sabbaths and the Paschal Lamb. He does not dismiss this armour: those things "in their time were most beneficial," arming the people against "the fiery darts of the wicked one."
+**Victory without a panoply.** [Theodoret](#c-16adbd15f9500435) turns David's lack of full armour against critics who scoff from a safe distance at those doing the fighting. Nobody accuses a victor of cowardice for winning without the usual weapons, and the defenders of true religion should be judged in the same way.
+
+**Christ clothed in the Law.** For [Bede](#c-e33dd3a24a03f5aa), Saul's garments are the observances the Jewish people applied to the incarnate Lord, such as circumcision on the eighth day, the offering in the temple, sabbaths and the yearly Paschal lamb. He does not dismiss them: "in their time" they were "most beneficial," and under the Law there was very useful armour in them against all the "fiery darts of the wicked one."
 '''
