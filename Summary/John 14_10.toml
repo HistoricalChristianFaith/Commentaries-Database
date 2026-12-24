@@ -1,0 +1,29 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3f0e43ab3feb8712"
+covering_hash = "3f0e43ab3feb8712"
+input_count = 58
+text = '''
+This verse was claimed from opposite sides. [Augustine](#c-ea60e45268b060ca) describes the quarrel: Arians seize on "I speak not of myself" to make the Son less than the Father, Sabellians on "the Father that dwelleth in me" to make him the Father himself. He sends each to learn from the other, the Sabellian that the Son is distinct, the Arian that he is equal. [Aquinas](#c-2fa1758456d7285b) finds both errors refuted by the words themselves: one who was the Father would not say that he does not speak of himself, and an inferior would not say that the Father dwelling in him does the works.
+
+**One person or two?** [Hippolytus](#c-24899eb2839e5621) reports that Callistus used the verse to teach a single person, the visible man being the Son and the Spirit contained in him the Father. [Tertullian](#c-ebf88e757fb7af27) replies to such a reading that Christ ought then to have asked, "Believest thou not that I am the Father?" [Hippolytus](#c-ac236c802e0a3b0f) himself answers the Noetians that the Father is known through the Son as through an image that is like him. [Pope Dionysius](#c-711f1fe21803a2f3) guards the other flank: the saying forbids dividing God into three Godheads. For [Bonaventure](#c-c83c0556d959cb31) the word "in" implies both distinction and unity of essence, which is why no one says that the Father is in the Father.
+
+**"I am in the Father, and the Father in me."** [Hilary](#c-4c3acf3ef9199b0d) admits that the words "confuse many minds" and that no analogy will ever be found for what they describe. His answer is the Son's birth: the Father is in the Son because the Son is from him, and the Son in the Father because the Father is his sole origin. [Hilary](#c-7eb036903af27bed) also rejects those who reduce this to a harmony of will, since the Lord could have said that if he had meant it.
+
+[Athanasius](#c-1a4516c69558d571) says the two do not fill each other like empty vessels, nor is God in the Son as he is in the saints, whom he strengthens. The Son is in the Father, [Athanasius](#c-360d842b6181bfba) says, as radiance is from light and a stream from its fountain. Asterius had explained the saying by the words and works being the Father's gift; Athanasius objects that any prophet or apostle could then say the same.
+
+[Gregory of Nyssa](#c-b9f2dc6ee307d947) distinguishes two senses: the Son is in the Father as an image's beauty is in its original, the Father in the Son as the original beauty is in its image, but with no interval of time between them. [Gregory](#c-40e3d2f4806ae9e5) also finds meaning in the order: "I am in the Father" comes first because the Son is of the Father, and the reversal warns that whoever thinks his way past the Son has passed beyond the Father too. [Bernard](#c-3e82ae71df3d89d5) hears in this mutual indwelling the "kiss of the mouth" of the Song of Songs, beyond the claim of any creature.
+
+**"Believest thou not?"** [Augustine](#c-6dcdec968fe41928) thinks Philip was reproved for supposing the Father somehow better than the Son. The question is also a remedy, [Augustine](#c-209a9654a5c5a122) says in a sermon: Philip's inner eye was too weak to see either Father or Son, so he had first to believe, that it might be healed for seeing. Augustine draws the lesson for anyone who cannot yet see: "believe what as yet thou seest not".
+
+**"I speak not of myself."** [Hilary](#c-201cd31057bfe5c0) weighs both halves: by saying "I" the Son shows himself a real speaker, and by speaking "not of Himself" he witnesses to his birth from God. [Ambrosiaster](#c-ab38534c7a967372) likewise finds the Son's origin here, so that his seeming humility is his praise. For [Chrysostom](#c-b9b16bbf758259c7) the phrase is "not an abrogation of authority but a demonstration of agreement". [Ambrose](#c-2ed770af02603db7) allows two explanations, the obedience of the flesh or the unity of Father and Son, and denies that any actual hearing of words is meant.
+
+[Cyril](#c-ea4afc7f0f2ea5e3) says Christ does not speak as a prophet passing on received words; the Father could use no words different from the Son's. [Cyril](#c-eebb3fa6d93c3083) adds a second meaning drawn from the Incarnation: because he was seen in human form, Christ refers his words to the divine nature, so that they are not taken for those of a mere man.
+
+**"He doeth the works."** Why turn from words to works? [Chrysostom](#c-459310587f18c186) answers that Christ means both teaching and miracles, or perhaps that the words were works too. [Augustine](#c-ea60e45268b060ca) holds the latter, since whoever edifies a neighbor by speech does a good work.
+
+Nor does the Father act alone. [Augustine](#c-15706265d1ac0e0d) says the works of Father, Son and Spirit are inseparable, and are ascribed to the Father as their first principle. [Gregory of Nyssa](#c-190676cbc96aa6c1) uses the words against Eunomius: the Father was not idle in our salvation, so thanks are not owed to the Son alone. For [Ambrosiaster](#c-9fb1a65d9bd4bac7) these works are how the Father draws people to Christ, by testimony and not by violence. [Cassian](#c-c8d2fba8c77c9649), who joins the words to Christ's saying that he can do nothing of himself and takes them as spoken in his human nature, makes them a lesson in humility: how can we, "dust and ashes", think we need no help from God for our salvation?
+'''

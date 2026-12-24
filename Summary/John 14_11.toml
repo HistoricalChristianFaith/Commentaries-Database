@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "7d9b80c1302a5e28"
+covering_hash = "7d9b80c1302a5e28"
+input_count = 23
+text = '''
+Two questions run through these commentaries: how the Father and the Son can each be in the other, and what the works prove. [Hilary](#c-43c80c997384c38e) and [Cyril](#c-3c2fa8e52156464e) treat both at length. For each of them the words mean that the Son, born of the Father, has the Father's own nature, and the works are given as evidence of it.
+
+**"Believe me."** [Hilary](#c-43c80c997384c38e) hears an answer to Philip's "Shew us the Father": those who asked to see are told to believe. [Augustine](#c-7c033b239dc806da) notes that Philip alone was reproved before, but now he is shown not to be the only one who needed it. [Bonaventure](#c-91625c5dfc3c2535) takes the first half as a call to believe "Simply, without persuasion", as right faith does; otherwise, they are to believe because of the works.
+
+**"I am in the Father, and the Father in me."** [Hilary](#c-4c3acf3ef9199b0d) admits that the words confuse many, since no human analogy shows two beings containing each other. His answer is the Son's birth: the Son is in the Father as his sole origin, and the Father is in the Son because the Son is from him and has the fulness of the Godhead. This is not one body inside another, [Hilary](#c-43c80c997384c38e) adds elsewhere; for Christ "to be, and to be in God" is the same thing. [Hilary](#c-9c88f5a20ca535ed) also finds two errors excluded, that of two Gods and that of a single God, since those who are one in essence "are not one person", and yet the Son is so free from difference from the Father that the two are one God.
+
+**Only a harmony of will, or an indwelling like ours?** [Hilary](#c-7eb036903af27bed) rejects those who refer the words to agreement of will: the Lord could have said "My will is in the Father" had he meant that. [Cyril](#c-3c2fa8e52156464e) answers a pamphlet claiming that the Father worked in the Son just as Christ worked in Paul. Paul's grace came from outside and could be lost, he replies, and on that view the Son would be a mere instrument. We are "in God" by love and by imitating Christ's virtue; the Son is in the Father by identity of essence. [Cyril](#c-d2b0c2030c36445c) also compares a human father and son, who share one nature, but notes the limit: men withdraw into separate lives, while the divine Persons are never separated.
+
+**"For the very works' sake."** [Chrysostom](#c-cd3479b729e62e96), followed by [Theophylact](#c-40943f8458dcb65c), says that the names Father and Son should be enough to show their kinship in essence; if they are not, the works can teach it. [Cyril](#c-3c2fa8e52156464e) explains why works persuade: anyone, however foolish, might falsely use divine words, but no creature could display divine power. [Hilary](#c-43c80c997384c38e) thinks of those for whom Christ's flesh and passion make his Godhead seem doubtful: let them at least believe on the evidence of the works. For [Augustine](#c-7c033b239dc806da) the proof is that Father and Son work inseparably, which they could not do if they were separated. [Ambrose](#c-3323e71d63bd49e6) similarly takes unity in operation as the sign of one Godhead.
+
+**The cross.** [Irenaeus](#c-20dce7494e536128) turns the saying against those who held that angels made the world. If the Father is in the Son, he asks, how could the angels' workmanship have borne both at once? The creation that bore the crucified Word must be God's own.
+'''

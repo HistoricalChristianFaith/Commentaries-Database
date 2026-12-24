@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "cb72624bf9ae7b66"
+covering_hash = "ea25898c2ceac07e"
+input_count = 7
+text = '''
+Jesus has just said that the disciples know where he is going and know the way; Thomas, as [Augustine](#c-efdd43e68cda72e1) and [Aquinas](#c-84d44cd77e070625) both point out, denies the one and the other. The main questions here are whether he was right to deny it, and what moved him to speak.
+
+**"We know not"**: [Augustine](#c-efdd43e68cda72e1) says that Thomas speaks falsely without knowing it: the disciples "knew, therefore, and did not know that they knew." They knew Christ, and he is himself the way; he is also the truth and the life, to which he was going. [Aquinas](#c-84d44cd77e070625) also holds that they knew without knowing that they knew, and so counts both statements true. They had learned many things about the Father and the Son from Christ, but did not realize that the Father was the destination and the Son the way, because they recognized his divinity only imperfectly. [Bede](#c-f6b8653e6cad9848), as Aquinas quotes him, is reconciling "the way ye know" with Jesus' later words, "If ye had known Me"; he concludes that some of the disciples knew and others did not, Thomas being among those who did not.
+
+**"How can we know the way?"**: [Aquinas](#c-84d44cd77e070625) finds a real argument here: knowledge of the way depends on knowledge of the destination. Since God "dwells in unapproachable light," those who do not know the destination cannot discover the way.
+
+**Why Thomas asks**: [Chrysostom](#c-054d0c4d7aae2e51), followed by [Theophylact](#c-d102f1f8b44e01ba), contrasts him with Peter: Thomas speaks out of fear, whereas Peter had asked out of love (so Chrysostom) or out of a desire to follow the Lord (so Theophylact). Yet Chrysostom also notices how submissively Thomas speaks, not demanding "tell us the place," and says of the disciples together that they were afraid to ask, but asked all the same "from their great love and anxiety." [Bonaventure](#c-deccc4d9047cc68d) calls Thomas slow to understand, but for our benefit: as Peter's denial served to remove presumption, Thomas's ignorance served to strengthen and clarify faith.
+
+**A question not answered as asked**: For [Cyril of Alexandria](#c-9ce5bad832c873f6), Christ had so far only hinted that he was returning to his Father, and Thomas's question, with its "sort of argument," all but forces him to say plainly both where he is going and by what path. Christ evades this "excessive curiosity," keeps the question for a more convenient moment, and in kindness teaches what the disciples needed to learn: that he is himself the way, the truth and the life. Since they knew him as the leader and cause of the blessings that would bring them to the world above, they had no further need of knowing the way.
+'''
