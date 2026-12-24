@@ -1,11 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "1bf9c9766691eb5b"
 covering_hash = "1bf9c9766691eb5b"
 input_count = 3
 text = '''
-Saul's offer of Merab, promised to David but never given, is read figuratively. [Gregory](#c-00abb14424e9160a) takes the elder daughter as the contemplative life and the younger, Michal, as the active: those who take up the care of souls may love inward rest, but they are needed outside to rule the flock, so "Merab is promised to David and never given; Michal alone is given." Unlike Jacob, who received Leah and then Rachel, David as king never reaches the elder's chamber. [Bede](#c-61e3faed4b64c676) notes that here, unlike earlier, Saul stands for the envious Jews; the elder daughter is the larger, powerful part of the people whose leaders flocked to hear Christ, and Saul's offer with its hidden aim is the Pharisees' trap about tribute to Caesar. [Aphrahat](#c-460872dc2febde95) simply sets David's marriage to the king's two daughters beside Christ's to "the congregation of the People and the congregation of the Gentiles."
+Saul offers David his elder daughter Merab, who in the end is given to another man. [Bede](#c-61e3faed4b64c676) and [Gregory](#c-00abb14424e9160a) each build a figurative reading on that unkept promise, Bede about Christ and his own people, Gregory about those who take up the care of souls.
+
+[Bede](#c-61e3faed4b64c676) had earlier taken Saul as a type of Christ, but says that here the order of events has changed: David is Christ, and the envious Saul is the Jewish people. Merab is the part of that people greater in number and power. She was promised, as it were, when its leaders flocked to hear Christ and called him a good teacher, whether to learn or to tempt him; she was not given, because those same teachers forced as many as they could to listen to them instead. The younger daughter, who loved David, is the small and despised portion of the Jewish people that chose to follow the Lord. Bede puts Saul's offer in the leaders' mouths: they entrust the greater part of the Synagogue to Christ for teaching, if only he will "fight with word for the freedom of the people." Then they ask about tribute to Caesar in front of Herod's ministers, so that if he forbade it and was punished, the leaders "might seem exempt from his death."
+
+[Gregory](#c-00abb14424e9160a) sees in Saul's two daughters the active and the contemplative life, both taught by a good ruler. He first makes Merab the active life, but allows the reverse, and it is with Merab as the contemplative life that he explains the promise. Some love the beauty of contemplation but are not permitted its embrace, because they are needed to rule the faithful. Jacob could have both sisters, but David, a king, did not attain the elder: one who governs souls may not abandon the flock for a life of retreat. Merab is promised and never given because some expect to find in office a freedom for themselves, and never find that rest. Yet many others, he says, do receive the elder after the younger, coming to contemplation after works of charity.
+
+[Aphrahat](#c-460872dc2febde95), listing likenesses between David and Jesus as persecuted men, instead counts both daughters as David's wives: so Jesus wedded two, "the congregation of the People and the congregation of the Gentiles."
 '''

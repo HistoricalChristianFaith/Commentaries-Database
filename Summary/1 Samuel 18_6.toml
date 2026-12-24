@@ -1,13 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "3faf9966c33c0afa"
 covering_hash = "3faf9966c33c0afa"
 input_count = 3
 text = '''
-In his Apology for David, [Ambrose](#c-73a9720578628752) asks what the girls who came out with timbrels figure, "if not of souls, which sing together a triumphal psalm to Christ." In his Exposition of Psalm 118, [Ambrose](#c-858008b87bd49535) gives the timbrels a meaning of their own: the singers resound "on their own bodies dead to sin." These are souls that once bewailed their sins and now sing psalms in security.
+[Ambrose](#c-73a9720578628752) takes David, who set the whole people free by single combat, as a type of Christ, and the singing women as a figure of souls "which sing together a triumphal psalm to Christ". In his exposition of Psalm 118, [Ambrose](#c-858008b87bd49535) says that these souls once bewailed the torments of their sins and now sing in safety, because the true Goliath has been laid low by the humility of the Son of God. Their timbrels are "their own bodies dead to sin". Saul, angered by the song, is here the devil, who deceived a few, while Christ redeemed the whole world.
 
-[Bede](#c-ffeb6f6766c83c3c) takes David's return as the Lord coming back from defeating the ancient enemy through his suffering. The women are "the lowly souls, conscious of their own frailty," who come out from the many churches that form one catholic church. He presses the wording: "not all the women of Israel, but women from all the cities of Israel came forth." Not everyone has faith, but believers come from every kind of person. The women came out to meet Saul yet sang David's praise, and for Bede this means believers proclaiming the gospel to "the people zealous for the law" to call them to grace. He also offers a second reading: angelic hosts coming to meet Christ as he returned to the heavens.
+[Bede](#c-ffeb6f6766c83c3c) places the scene after the resurrection: Christ returns from defeating the ancient enemy through his suffering, and lowly souls, conscious of their own frailty, come out to praise him through the many churches that form one catholic church. For Bede the song sets the law, not the devil, beside Christ: the law too destroyed enemies and rescued souls, but Christ's grace tore down the very gates of death. He notes that the text speaks of women from all the cities, not of all the women, since "not all have faith", yet believers come from every kind of person, condition, place and age. The women go to meet Saul but praise David, as believers proclaim to those zealous for the law what is shadow and what is the light of the gospel, to summon them also to grace. Bede adds that the scene can also be read of the angelic hosts who met Christ with praise when he returned to heaven in immortal flesh.
 '''
