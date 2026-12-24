@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "359aa3f6987e128a"
-covering_hash = "359aa3f6987e128a"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "9f399547fde71119"
+covering_hash = "9f399547fde71119"
+input_count = 4
 text = '''
-David's display of the cut skirt is read three ways. For [Chrysostom](#c-55bb68080da87182), David showed it, with the bottle of water, "not with a view to display and ostentation," but to convince Saul by deeds that he suspected him without cause, and so to win him into friendship. [Gregory of Nyssa](#c-ab89cbb468a8128e) calls it "a bloodless trophy against his enemies": David's excellence shows "in the salvation of his opponent" rather than in his fall, and the story teaches that the virtuous man fights the passions, not "those of his own race", as David "destroyed his own wrath by means of reason". [Bede](#c-fee84baaf9962c49) makes Christ the speaker to his people: in cutting off "the summit of your earthly kingdom" he did not "extend the hand of open vengeance", and there is "nothing evil or wicked in my work", for he is the one of whom the prophet says, "He committed no sin, nor was deceit found in his mouth".
+Why does David hold up the piece of Saul's robe? [Chrysostom](#c-55bb68080da87182) sees in it David's "lovingkindness and tender care": he showed it "not with a view to display and ostentation", but to convince Saul by deeds that he was wrong to suspect him as an enemy, and so to win him into friendship. [Theodoret](#c-2baa2be9b1bb5101) says that David made known to Saul the benefit granted him, that he had him in his power and did not strike; and it was "a very great reproach" to Saul that he was making war on the one who had saved him.
+
+[Gregory of Nyssa](#c-ab89cbb468a8128e) calls the end of the robe, held out in David's hand, "a bloodless trophy": David's excellence is not attested by his enemy's fall, but his superior power is made clearer by his opponent's being saved from danger. Gregory then draws the lesson that the virtuous person fights not "against those of his own race" but against the passions. David destroyed his own wrath by reason, and Saul, because of the clemency he had experienced, put to death his evil against David.
+
+[Bede](#c-fee84baaf9962c49) reads the verse allegorically, as the Lord speaking to his people. The cut skirt is the summit of their earthly kingdom, which he cut off, calling many from its defense by arms to "the simplicity of my faith and religion" and giving many into the hands of enemies "for the guilt of perfidy"; yet he did not wish to extend "the hand of open vengeance" against them. David's claim that there is no evil in his hand becomes Christ's own sinlessness, of which the prophet testifies: "He committed no sin, nor was deceit found in his mouth".
 '''

@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "7ddbc482f08fe4f9"
+covering_hash = "7ddbc482f08fe4f9"
+input_count = 4
+text = '''
+For [Gregory of Nyssa](#c-ab89cbb468a8128e), David tells Saul of a new kind of heroism, "in which the hero was victorious and the one defeated was saved from death." Sparing Saul shows David's power more clearly than killing him would have, and shows his confidence too: he did not think his own safety depended on destroying his enemies. But the story's real lesson, Gregory says, is that the virtuous person fights the passions, not his own people. David destroyed his own wrath by reason, and Saul, having met with such clemency, put to death his evil against David. [Theodoret](#c-2baa2be9b1bb5101) says that David made known to Saul that he had him in his power and did not strike, and that it was a very great reproach to Saul that he "was making war on the one who had saved him."
+
+[Ambrose](#c-4199f4b2e80626f3) uses the act to show that usefulness follows when virtue is put first. David spared the king though he could have injured him, and this helped him when he came to the throne himself, since all had learned to keep faith with their king and not to seize the kingdom.
+
+[Bede](#c-3f2ea6e7cd48a6d4) reads David's speech as Christ's, addressed to the Jewish people through the preachers of the Gospel. That the Lord had delivered them into his power could be seen in the armed band that fell at his word "I am He," and in the signs at his death and resurrection. He thought to destroy them if they did not repent, but his compassion spared them, so that through penance they "might deserve pardon and salvation." He says that he will not strike completely, nor remove this people, though sinful and hostile to him: the people from whom he received "the form of a servant," in which he would win back the whole world, and whose fathers God had long ago blessed with singular grace.
+'''
