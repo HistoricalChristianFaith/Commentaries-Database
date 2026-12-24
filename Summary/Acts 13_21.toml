@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "97ab62f257a4ff3d"
 covering_hash = "93f08f5512f22055"
 input_count = 4
 text = '''
-[Chrysostom](#c-6388ade7c7d67268) notes that even when Israel asked for a king there is "not a word of their ingratitude, but throughout he speaks of the kindness of God." In another passage [Chrysostom](#c-b8ebb2a14f5b56cf) sums up Paul's recital in the same spirit: "They asked, He gave."
+[Chrysostom](#c-6388ade7c7d67268) listens to how Paul tells the story: when the people desired a king there is "not a word of their ingratitude", only the kindness of God, who gave them Saul. Yet Paul does not flatter them either. [Chrysostom](#c-b8ebb2a14f5b56cf) also observes that Paul nowhere mentions right deeds of theirs, only God's benefits: that God chose them, exalted them and suffered their manners is no praise to them, and so too with the king, "They asked, He gave."
 
-Bede is concerned with Saul's "forty years," which the Book of Kings does not state. In his Commentary [Bede](#c-aa1dfa797ff0156a) suggests that Paul, "speaking popularly," gave what common rumor held, but then reckons from the 480 years between the exodus and the temple: after the judges' 396 years, David's forty and Solomon's four, forty years remain for Samuel and Saul, twenty each "as Josephus testifies." In his Retractions [Bede](#c-e25ee711c65e9025) corrects this: on closer reading Josephus gives Samuel twelve years and Saul twenty; Eusebius departed from Josephus to keep the 480 years, adding years where convenient; and the 396 years of the judges came from the Chronicles and do not agree with the Hebrew. He concludes that here "the apostle seems to have followed popular opinion."
+[Bede](#c-aa1dfa797ff0156a) asks about Saul's "forty years". Since the Book of Kings does not explicitly say how long Saul reigned, he believes that the Apostle, "speaking popularly", gave what common rumor held. By his own reckoning the forty years belong to Samuel and Saul together. The temple was begun in the 480th year after the exodus; take away 396 years for the judges, forty for David and four for Solomon, and forty remain, which he divides, citing Josephus, into twenty for Samuel and twenty for Saul.
+
+In his later Retractions, [Bede](#c-e25ee711c65e9025) still thinks Paul seems to have followed popular opinion, but corrects his sums. On rereading Josephus he found twenty years for Saul but only twelve for Samuel. The equal division of forty came from Eusebius, who, following the Septuagint, had left out the ten-year judge Ahialon and made up the missing years elsewhere, eight of them in the times of Samuel and Saul. Bede says that whoever follows the Hebrew finds this should not be done, and that his own figure of 396 years for the judges does not agree with the Hebrew either.
 '''

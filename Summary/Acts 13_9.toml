@@ -1,21 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "b65f609b2d1a2221"
 covering_hash = "b65f609b2d1a2221"
 input_count = 12
 text = '''
-Comment on this verse falls into two parts: why Saul is now called Paul, where [Origen](#c-6acfe29ec9193b95), Chrysostom, Jerome, Augustine and Bede give different reasons, and the phrase "filled with the Holy Ghost."
+Two questions occupy these commentaries: why Saul is called Paul from this point, and what "filled with the Holy Ghost" says about the harsh words that follow. On the name they give several answers: a trophy of the proconsul's conversion ([Jerome](#c-f2afb3fb0b77be93)), a mark of apostolic rank ([Theophylact](#c-162d2d7b02cb084e)), a sign of humility ([Augustine](#c-5bbccb1ec282d504)), or a sign of changed character ([Origen](#c-6acfe29ec9193b95)).
 
-**Saul renamed at a change of character.** [Origen](#c-6acfe29ec9193b95) holds that a name sums up a person's particular character, so when the character changes Scripture changes the name: as Abram became Abraham and Simon became Peter, "when that of Saul the persecutor of Jesus, he was designated Paul."
+**A name won from Sergius Paulus.** [Jerome](#c-f2afb3fb0b77be93) says that Paul took his name from the proconsul, the first to believe in his preaching, because he had subdued him to faith in Christ. [Bede](#c-ebb1d6669de3a38f), in his commentary, gives the same reason, and adds that the account now turns to Paul's miracles. In the *Confessions*, [Augustine](#c-e03e88bb4f0168bb) says that Paul desired the new name "in testimony of so great a victory": the enemy is more overcome in a man on whom he has a stronger hold, as he has on the proud because of their nobility, and through whom he holds more people, because of their authority.
 
-**Renamed with his ordination.** [Chrysostom](#c-cbdbfddac2b1fd00) says "his name is changed at the same time that he is ordained, as it was in Peter's case." [Theophylact](#c-162d2d7b02cb084e) follows this: "He was renamed so that in this respect too he would be no less than the apostles," and, it seems, shared the esteem of Peter, the chief disciple. [Oecumenius](#c-f1e08ad6dfba3bfb), in a passage marked as Chrysostom's, says God changed his name "So that Paul might not seem lesser than the other apostles in this respect."
+**A name given with apostleship.** [Chrysostom](#c-cbdbfddac2b1fd00) notes that the name is changed when Paul is ordained, as in Peter's case. [Theophylact](#c-162d2d7b02cb084e) also ties it to the ordination, and explains that Paul was renamed so as to be no less than the apostles in this respect too. [Oecumenius](#c-f1e08ad6dfba3bfb), in an excerpt his catena gives to Chrysostom, has the same reason and says that it was God who changed the name.
 
-**Named after Sergius Paulus.** [Jerome](#c-f2afb3fb0b77be93) says the proconsul was the first to believe through his preaching, and Paul "took his name from him because he had subdued him to faith in Christ"; [Bede](#c-ebb1d6669de3a38f) says the same. [Augustine](#c-e03e88bb4f0168bb), in the Confessions, has Saul take the name "in testimony of so great a victory," since the enemy "is more overcome in one of whom he hath more hold, and by whom he hath hold of more."
+**"Least of the apostles."** Elsewhere [Augustine](#c-5bbccb1ec282d504) gives a different motive: as it seems to him, Paul chose the name only to show himself little, as one who commends God's grace against those proud of their own works. [Bede](#c-1090314521e323cf), in his *Retractions*, joins rank and humility. Saul was renamed after receiving apostleship, as Barnabas was after his renunciation, and rightly so, because he had become humble instead of proud: "Saul" recalls the persecuting king, while "Paul" means "small."
 
-**Named for humility.** In another work [Augustine](#c-5bbccb1ec282d504) suggests a different reason, "as it seems to me": Paul chose the name "because he would show himself little," the least of the apostles, as he fought the proud to commend God's grace. [Bede](#c-1090314521e323cf), in his Retractions, compares the change of Joseph's name to Barnabas and reads it the same way: "Because he had become humble from being proud, he was rightly called Paul instead of Saul." Saul was named after the persecuting king, while Paul means "small."
+**A changed man.** For [Origen](#c-6acfe29ec9193b95), a name sums up the peculiar character of its bearer. So when the character of Saul the persecutor was changed he was called Paul, as Abram became Abraham and Simon Peter.
 
-**"Filled with the Holy Ghost."** [Chrysostom](#c-5ff0023e5f5e6f5e) says the writer sets the phrase first to show that Paul's words "were not prompted by anger." [Oecumenius](#c-b5ccc11df991fd2d) makes the same point and adds that "these words were not of punishment but of conversion." [Cassiodorus](#c-2f060739c55bd09b) says that so filled, Paul "vigorously reproved Bar-jesu the false prophet." [Bede](#c-ebb1d6669de3a38f) notes that from here the account turns to Paul's miracles, since he was to complete the apostolic acts.
+**"Filled with the Holy Ghost."** [Chrysostom](#c-5ff0023e5f5e6f5e) says that the writer puts this first to show that Paul's rebuke was not prompted by anger; he takes it to mean filled with the Spirit's "operation." [Oecumenius](#c-b5ccc11df991fd2d), in another excerpt given to Chrysostom, says the same and adds that the words aimed at conversion, not punishment: otherwise Paul would have blinded Elymas forever, not for a time, "that he might convince the proconsul." [Cassiodorus](#c-2f060739c55bd09b) says that Paul told the false prophet he would be blind for a time to show that his invective had been "for the love of the Lord."
 '''

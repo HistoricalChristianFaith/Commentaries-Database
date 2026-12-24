@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "11960b14c26fa4fa"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "b0a5fc9c830a754d"
 covering_hash = "b0a5fc9c830a754d"
-input_count = 6
+input_count = 7
 text = '''
-The comments on this verse deal with why Elymas opposed the apostles, what became of his opposition, and his name, which [Jerome](#c-9f8f908e55dca1fa) glosses.
+[Chrysostom](#c-43466bf079ae5987), followed by [Theophylact](#c-8363cf8334511144), draws attention to when Elymas resisted: while the apostles preached to other people he was not greatly troubled, but he took it amiss when they approached the proconsul. [Chrysostom](#c-53ad70548f02d279) explains that, though he saw the rest attending to them, Elymas "looked only to this one object, that the proconsul might not be won over." He also observes that nothing was said to the sorcerer until he gave an occasion for it; until then they only preached the word.
 
-**Why he resisted.** [Chrysostom](#c-43466bf079ae5987) notes that the sorcerer did not take it much amiss while the apostles preached to others, "but only when they approached the proconsul," and draws the moral: "Everywhere, vainglory and love of power are a (fruitful) source of evils!" [Theophylact](#c-8363cf8334511144) follows him closely: "he became especially indignant when they came to the proconsul." In another passage [Chrysostom](#c-53ad70548f02d279) observes that the apostles said nothing to the sorcerer "until he gave him an occasion" and only preached the word, while Elymas, seeing the rest attending to them, "looked only to this one object, that the proconsul might not be won over."
+**"Seeking to turn away the deputy":** The wonder, for [Chrysostom](#c-43466bf079ae5987), is that the proconsul was willing to hear the apostles although already prepossessed by the man's sorcery. He compares the Samaritans and Simon, also a Jewish sorcerer: the contest itself shows the victory, with sorcery worsted. He adds that everywhere vainglory and love of power are a source of evils. [Bede](#c-7bcd96dee078bc1e) notes that the Greek has something more here: "Because he was gladly listening to them."
 
-**The outcome.** [Cassiodorus](#c-f81f2ac708840d0b) says Bar-jesus tried to oppose Barnabas and Saul before the prudent proconsul, "but, subdued by the Lord's power, he achieved nothing."
+**The failure of his opposition:** [Cassiodorus](#c-f81f2ac708840d0b) says that he tried to oppose Barnabas and Saul but, "subdued by the Lord's power, he achieved nothing." [Tertullian](#c-5b0b70b1aabd3a2a) names Simon and Elymas as sorcerers who made many attempts against the apostles, and sets against these the blindness that struck, which "was no enchanter's trick."
 
-**The name and the text.** [Jerome](#c-9f8f908e55dca1fa) glosses the name: "Elymas: to transgression, or causing to transgress." [Bede](#c-7bcd96dee078bc1e) notes a Greek reading that has more at this point: "Because he was gladly listening to them."
+**The name Elymas:** [Jerome](#c-9f8f908e55dca1fa) gives its meaning as "to transgression, or causing to transgress."
 '''

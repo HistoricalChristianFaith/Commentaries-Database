@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "308550841e6b43c8"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "af22b88f69e621e8"
 covering_hash = "873dd7915e053892"
-input_count = 4
+input_count = 5
 text = '''
-For [Chrysostom](#c-e834d90966e3d830) this psalm is the last link in Paul's chain of proofs: after the prophets and the apostles as witnesses, "then David bearing witness", the Old Testament texts and the present testimonies being made to "mutually confirm each other".
+Two of these commentaries take up in what sense, and from when, Christ's body was free from "corruption". [Theophylact](#c-ec5b11060be0e68b) says that the Lord's body is called incorruptible and immortal because it "possessed the property of incorruption from the time of the incarnation itself, since Christ was sinless."
 
-The others ask what it means that the Holy One does not see corruption. [Severus](#c-c89c442062df2692) reads it of the resurrection's fruit for us: Christ "rose as the true lord of incorruptibility", so that we too may rise from our tombs and run to meet him in the clouds at his return. [Oecumenius](#c-d44f80b87fb24535), in an excerpt marked as from Severus's letter to Timothy of Alexandria, holds that one need not call the body passible after the resurrection, nor imperishable and immortal before it: what was present from the Incarnation was "the incorruption according to sinlessness". [Theophylact](#c-ec5b11060be0e68b) goes further: the body is called incorruptible and immortal because it had incorruption from the incarnation, "since Christ was sinless".
+**Before and after the resurrection:** [Oecumenius](#c-d44f80b87fb24535), in an excerpt his catena gives to a letter of Severus of Antioch, also traces an incorruption "according to sinlessness" to the Incarnation, but distinguishes the body's state before and after the rising. It is "not necessary to say" that the body is passible, that is, open to suffering, after the resurrection, nor that it is imperishable and immortal before it.
+
+**What it means for us:** [Severus](#c-c89c442062df2692), in a passage under his own name, turns to the effect of the rising. Christ was raised from the tomb "for us" and rose as "the true lord of incorruptibility", so that we too, rising from our tombs at the awaited resurrection, may run toward heaven and the clouds in which he returns in glory.
+
+**The psalm as testimony:** [Chrysostom](#c-e834d90966e3d830) looks at how Paul argues. After the prophets, John and the apostles who witnessed the Resurrection, he brings in David "bearing witness". Neither the Old Testament proofs nor the later testimonies would seem so cogent alone, so Paul "makes them mutually confirm each other."
 '''

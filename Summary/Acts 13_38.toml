@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "11b120dbaa9c7ce5"
-covering_hash = "fc9aff9bc8493dc6"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "41b71b38fab9cf06"
+covering_hash = "41b71b38fab9cf06"
+input_count = 6
 text = '''
-[Chrysostom](#c-ae7bd9bb02f91dd9) stresses how unlikely the message sounded: what could be less persuasive than "that He who was buried forgives sins, yea, more than the Law"? That is why Paul brings forgiveness in late, showing it the greater because it accomplishes what was otherwise impossible. In another passage [Chrysostom](#c-07f2a8fd7ca291d4) sharpens "through this man" to "nay more, by Him", says Paul wanted to rouse their longing for this great gift, and concludes that "His death was not dereliction, but fulfilling of Prophecy."
+Paul announces forgiveness of sins through Jesus without citing a scripture to prove it, and [Chrysostom](#c-f8dbf734baaa4e83) asks why. His answer is that the great point with these hearers was to show first that Christ had risen; once that was acknowledged, forgiveness through him "was unquestionable." [Oecumenius](#c-03069c8ab12d29be) gives the same question and answer in nearly the same words. [Theophylact](#c-2ec8a4ab97b33cdd) also notes that Paul brings forward no testimony here, and says that the remission of sins through Jesus "was beyond doubt," but he does not spell out the argument from the resurrection.
 
-[Oecumenius](#c-03069c8ab12d29be) asks why Paul cites no scriptural testimony that forgiveness comes through Christ, and answers that the point to prove was first that he had risen: "This being admitted, the other is indisputable." [Theophylact](#c-2ec8a4ab97b33cdd) likewise notes that Paul does not finish speaking of the promised seed and brings no testimony for forgiveness through Jesus, since "this was beyond doubt."
+**"Through this man."** [Chrysostom](#c-07f2a8fd7ca291d4) strengthens the phrase: not only through him but, "nay more, by Him." He adds that Paul wished to stir in his hearers a longing for "this great thing," and concludes that Christ's death was no abandonment but the fulfilling of prophecy.
+
+**Forgiveness and the Law.** [Chrysostom](#c-ae7bd9bb02f91dd9) remarks how unpersuasive the message might seem: that one who was crucified and buried forgives sins, and does more than the Law could. Reading on into the next verse, he observes that Paul says they "could not" be justified by the Law, rather than that they would not. Ordinances are of no use, he explains, unless some benefit comes from them; this is why Paul brings in forgiveness later, and he shows it to be greater in that what was otherwise impossible is now accomplished. [Cassiodorus](#c-e0e72b1c53dec13f), summing up the whole sermon, has Paul assure the people that Christ was "the only one who justified the severity of the law by the gift of his grace."
 '''

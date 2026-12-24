@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "a478aa572fe312e4"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "72a60ca98b639acc"
 covering_hash = "72a60ca98b639acc"
-input_count = 3
+input_count = 4
 text = '''
-[Ammonius](#c-55fb6ecfd2900cc4) says that "those who believe in Christ are justified and obtain absolution from their sin," and explains why the law could not do this: "the law of Moses was not unjust," but it was difficult and could justify only those who kept all of it perfectly. Since one who fell into a single crime "was made guilty of all," the law's precepts could justify no one.
+Why could the law of Moses not justify? [Ammonius](#c-55fb6ecfd2900cc4) answers that the law "was not unjust" but difficult: it could justify only those who kept the whole of it perfectly, and whoever fell into a single crime "was made guilty of all." It therefore could not correct people, and so they could not be justified by its precepts. Those who believe in Christ, by contrast, are justified and absolved from their sin.
 
-[Chrysostom](#c-ae7bd9bb02f91dd9) weighs Paul's wording: he does not say "From which ye would not, but, "from which ye could not be justified,"" and "every one" means whoever he may be. Because justification was otherwise impossible, the forgiveness Paul brings in is shown to be the greater. In another passage [Chrysostom](#c-128b901fb53b3767) notes that "Paul here is more vehement in his discourse: we nowhere find Peter saying this."
+[Chrysostom](#c-ae7bd9bb02f91dd9) weighs Paul's wording. Paul does not say "From which ye would not" but "from which ye could not be justified," and he shows the forgiveness to be greater in that what was otherwise impossible is nevertheless brought about. "Every one" he takes to mean "be who he may." He also asks what in such a message could persuade: that Christ was crucified, that he was buried, and that the one who was buried forgives sins, even "more than the Law" has power to do. In another comment, on the speech through this verse, [Chrysostom](#c-128b901fb53b3767) finds Paul "more vehement" here and says that "we nowhere find Peter saying this."
+
+[Cassiodorus](#c-e0e72b1c53dec13f), summing up the whole sermon, puts the point in terms of grace: Paul assured his hearers that Christ alone "justified the severity of the law by the gift of his grace."
 '''

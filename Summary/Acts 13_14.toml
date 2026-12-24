@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "2863c34091d253b9"
-covering_hash = "2863c34091d253b9"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2bb02c807dae84ee"
+covering_hash = "2bb02c807dae84ee"
+input_count = 7
 text = '''
-[Chrysostom](#c-fa3b6eca0af7ef6d), [Oecumenius](#c-aa2f3710667d5dd7) and [Theophylact](#c-c8abf3e6d2b776f7) read the entry into the synagogue as a deliberate approach, while [Bede](#c-f834decf873de99f) explains which Antioch is meant.
+The main question here is why Paul and his company go into the synagogue at all. [Chrysostom](#c-fa3b6eca0af7ef6d) answers that they entered "in the character of Jews", so that they would not be treated as enemies and driven away, and that in this way they carried the whole matter through successfully. [Oecumenius](#c-aa2f3710667d5dd7) gives the same reason in brief, speaking of Paul's "appearance of a Jew", while [Theophylact](#c-c8abf3e6d2b776f7) takes it of their dress: they went in "in Jewish clothing".
 
-**Entering as Jews**: [Chrysostom](#c-fa3b6eca0af7ef6d) says they went into the synagogues "in the character of Jews, that they might not be treated as enemies, and be driven away", and so carried the whole matter through. [Oecumenius](#c-aa2f3710667d5dd7) says the same ("in the appearance of a Jew"); [Theophylact](#c-c8abf3e6d2b776f7) makes it literal: they came "in Jewish clothing."
+**"On the sabbath day, and sat down":** [Chrysostom](#c-f800a701188cd68d) approves the choice of day, since everyone was then gathered together. They sat there to "prepare the way beforehand for the Word", and they did not speak first but only when invited, for it was as strangers that they were called upon to speak. Had they not waited, he says, there would have been no discourse.
 
-**"On the sabbath day, and sat down"**: In another passage [Chrysostom](#c-f800a701188cd68d) praises Luke's concision: they chose the sabbath, when all were gathered, to prepare the way for the Word, and spoke only when invited, as strangers. "Here for the first time we have Paul preaching": Chrysostom sees prudence in his going where Christ was not yet named, courage in his standing unappalled "in the midst of a host", not angry with John, and wisdom in his preaching far from Jerusalem, where hatred of him would not have let him speak. [Cassiodorus](#c-e0e72b1c53dec13f) simply retells their arrival and their hearing of the law and the prophets.
+**The road to Antioch:** From Perga, says [Chrysostom](#c-f914ea880c0d3c05), they passed quickly by the other cities because they were hurrying to Antioch, the metropolis. Elsewhere in the same homily [Chrysostom](#c-f800a701188cd68d) sees Paul's prudence in this: where the word was already sown he passes on, and where it was not he stays, as Paul himself writes of striving to preach "not where Christ was named" (Romans 15:20). He also finds it wisely ordered that Paul should preach far away, where he was not known, and not at Jerusalem, where he was so hated that they would never have endured his preaching.
 
-**"Antioch in Pisidia"**: [Bede](#c-f834decf873de99f) distinguishes the two Antiochs: the one in Coele-Syria, founded by Seleucus, where the disciples were first called Christians, and this one "in the province of Pisidia."
+**Which Antioch:** [Bede](#c-f834decf873de99f) distinguishes two cities of the name. The one in Coele-Syria, founded by King Seleucus, is where the disciples were first named Christians; the one meant here is in the province of Pisidia.
 '''

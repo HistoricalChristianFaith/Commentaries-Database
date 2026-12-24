@@ -1,21 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "b9b2b9b93e1dee4e"
-covering_hash = "b9b2b9b93e1dee4e"
-input_count = 10
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2e5b7b2dcb19bd6e"
+covering_hash = "2e5b7b2dcb19bd6e"
+input_count = 11
 text = '''
-[Chrysostom](#c-c0992391ed24bac8), with Oecumenius and Theophylact after him, studies the tone of Paul's saying: bold, yet measured. Others use the verse for the order of salvation, for human responsibility, or as a testimony about the Gentiles.
+[Chrysostom](#c-c0992391ed24bac8), who returns to this verse in several homilies, hears gentleness in the apostles' boldness, and asks how the turn to the Gentiles can follow a refusal and still be God's plan. [Ammonius](#c-8922e946275d6066) draws from it that the judgment lies in ourselves, and [Augustine](#c-70ad638544514316) sees in it the withering of a tree that has only leaves.
 
-**"Waxed bold."** For [Chrysostom](#c-c0992391ed24bac8) the Jews' envy brought about the opposite of what they intended: it made the apostles speak out and go to the Gentiles, clearing them of blame with their own people. Yet "with great gentleness is the boldness fraught": Paul does not say "Woe unto you" but "We turn unto the Gentiles," and not "Ye are unworthy" but "Have judged yourselves unworthy."
+**"Judge yourselves unworthy":** [Ammonius](#c-8922e946275d6066) says that God declares nothing unworthy of salvation; it is we who, through "our freely committed malice", judge ourselves unworthy of eternal life. [Chrysostom](#c-beefc8e34b799bb1) guards against taking the words as a sign of the hearers' piety: that is why Paul first says, "ye put it from you". [Theophylact](#c-575f510e36d07ed1) gives the same explanation, as does [Oecumenius](#c-2190fee7e03022a4) in an excerpt his catena gives to Chrysostom.
 
-**"Ye put it from you... we turn."** Later in the same homily [Chrysostom](#c-beefc8e34b799bb1) notes that Paul says "it," not "us," and puts "ye put it from you" first so that "judge yourselves unworthy" would not sound like piety; "He does not say, We abandon you," leaving room to turn back. [Oecumenius](#c-2190fee7e03022a4), in a passage marked as from Chrysostom, and [Theophylact](#c-575f510e36d07ed1) repeat these points; Theophylact takes the phrasing as allowing "for the possibility of his return to Antioch."
+**"Waxed bold":** [Chrysostom](#c-c0992391ed24bac8) notes that Paul does not say "Woe unto you", but that they turn to the Gentiles; and not "Ye are unworthy", but that they have judged themselves so. Nor, adds [Chrysostom](#c-beefc8e34b799bb1), does Paul say "We abandon you", which leaves it possible to turn back to them; [Theophylact](#c-575f510e36d07ed1) takes this as a possible return to Antioch. [Chrysostom](#c-c0992391ed24bac8) also observes that the opponents' envy achieved what they did not look for: it made the apostles speak out and extended the preaching. It also gave the apostles their defence before their own people for going to Gentiles who had not called them.
 
-**"Unworthy of everlasting life."** [Ammonius](#c-8922e946275d6066) draws the moral: God judges no one unworthy of salvation; "we judge ourselves, through our freely committed malice, to be unworthy of eternal life," so the judgment lies in ourselves.
+**"First ... to you":** For [Chrysostom](#c-6c61ad9a23e4a0ce) the natural order was that the Jews should come to Christ first, but by their own choice it was inverted, as when the wise men from Persia came before those at Jerusalem. Yet the Gentiles had to hear in any case, [Chrysostom](#c-beefc8e34b799bb1) says, since the Lord commanded it; but that the Gentiles should hear "before you" is, he has Paul tell the Jews, their own doing. On Ephesians, [Chrysostom](#c-8c214fc58983cd26) insists that God called the Gentiles "not merely because the Jews did not listen", but according to a purpose formed from the very first.
 
-**"First to you."** [Chrysostom](#c-6c61ad9a23e4a0ce), preaching on the Magi, says the natural order was Jews first, but since they "of their own choice gave up their proper benefit, the order of things was inverted," and cites this verse. In the Acts homily [Chrysostom](#c-beefc8e34b799bb1) adds that the "before you" was their own doing.
-
-**The turn to the Gentiles.** [Tertullian](#c-aa8f55564d19acf5) reads Paul's testimony as obedience to the Lord's precept, after which the apostles "departed into the way of the Gentiles," so that their sound went into all the earth. [Cyprian](#c-a798932fba934839) cites the saying among his testimonies that the Gentiles were to believe. [Augustine](#c-70ad638544514316) sees here the apostles "speaking to this tree which was about to be withered away, and casting the mountain into the sea." [Cassiodorus](#c-b38a04c95e3c6d3c) paraphrases, adding that they turned to the Gentiles "as we have been commanded."
+**"We turn to the Gentiles":** [Tertullian](#c-aa8f55564d19acf5) sees the apostles, "mindful of the precept of the Lord", saying this once they had filled Israel with their doctrine, and from then on taking the way of the Gentiles, so that their words reached the end of the world. [Cyprian](#c-a798932fba934839) sets the saying at the end of a long chain of scriptures to show that the Gentiles should rather believe in Christ. [Augustine](#c-70ad638544514316) reads it through the withered tree and the mountain cast into the sea. The tree is the Jewish nation, though only "that part of it which was reprobate, not that which was called": it has leaves without fruit, using the prophets' words but not acknowledging the one they foretold. The mountain is Christ, removed into the sea of the nations.
 '''

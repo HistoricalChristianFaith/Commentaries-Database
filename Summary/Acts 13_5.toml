@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "df510529b8ab5218"
 covering_hash = "df510529b8ab5218"
 input_count = 5
 text = '''
-The comments on this verse deal with the route of the mission, the order of its preaching, and the John who served as minister. [Chrysostom](#c-d96012a91a3ea862) calls Salamis "the metropolis of Cyprus" and explains why they moved on: "They had spent a year in Antioch: it behooved that they should go hither also", instead of staying where they were, since the converts in Cyprus needed greater teachers. [Cassiodorus](#c-f81f2ac708840d0b) sums up the mission: they "preached throughout the island all the way to Paphos the word that the Lord had thought fit to entrust to them."
+[Chrysostom](#c-9069964678d8f716) asks why the apostles begin in the synagogues, while [Dionysius of Alexandria](#c-a36f913024300c5d) considers whether the John of this verse could be the author of Revelation.
 
-On "the synagogues of the Jews", [Chrysostom](#c-9069964678d8f716) asks the reader to notice that they preach to the Jews first, "not to make them more contentious", recalling that those mentioned in chapter 11:19 had spoken to Jews only. [Bede](#c-bb4e2137f11de691) gives a rule for readers who do not know the places: "Wherever you see a synagogue of the Jews, know that occurrences in the city are described."
+**"In the synagogues of the Jews."** [Chrysostom](#c-9069964678d8f716) points out that they take care to preach to the Jews first, so as "not to make them more contentious". He compares the earlier preachers of Acts 11:19, who spoke to Jews only; so here too, he says, Barnabas and Saul "betook them to the synagogues". [Bede](#c-bb4e2137f11de691) adds a note on geography, given once for readers who do not know the places: wherever a synagogue of the Jews is mentioned, the events described are happening in a city.
 
-On "John to their minister", [Dionysius of Alexandria](#c-a36f913024300c5d) identifies him as the John surnamed Mark "whom Barnabas and Paul attached to themselves as companion". He brings this John up while asking who wrote Revelation, and leaves the question open: "For it is not written that he came with them into Asia."
+**Why Cyprus.** [Chrysostom](#c-d96012a91a3ea862), going over the passage again, calls Salamis the metropolis of Cyprus. After a year in Antioch, he says, it was right for them to go to Cyprus too and not settle where they were, since the converts there needed greater teachers. They did not stay in Seleucia, knowing that its people could have benefited from nearby Antioch, but hurried on to "the more pressing duties". [Cassiodorus](#c-f81f2ac708840d0b) paraphrases the journey as preaching throughout the island, from Salamis to Paphos, of the word the Lord had seen fit to entrust to them.
+
+**"They had also John to their minister."** [Dionysius](#c-a36f913024300c5d) identifies this John as the one surnamed Mark, whom Barnabas and Paul took as their companion. Whether he is the John who wrote Revelation, Dionysius "could not say", because it is not written that he went with them into Asia.
 '''

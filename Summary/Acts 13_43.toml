@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "fe3da513b9f14d31"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "df72ad7b54304d28"
 covering_hash = "9786b323aa0af6ec"
-input_count = 4
+input_count = 5
 text = '''
-[Chrysostom](#c-90a7979d9d003394) notes that from here Luke puts Paul first, and reads the following of the crowd as a sign of their eagerness. He asks why the apostles did not baptize these hearers at once: "It was not the proper time: there was need to persuade them in order to their steadfast abiding therein." In another passage [Chrysostom](#c-ddeb12c35dc0f8f3) takes the verse as a pattern of the apostles "on all occasions exhorting, not merely accepting men, nor courting them."
+[Chrysostom](#c-90a7979d9d003394) sees great eagerness in the people who "followed" Paul and Barnabas, and asks why the apostles did not baptize them at once. His answer is that it "was not the proper time": they first needed persuading, so that they would abide steadfastly in the grace of God. He also notices that from this point Paul is named first.
 
-The "religious proselytes" draw the other comments. [Bede](#c-d210b9564322dfcd) prefers the Greek reading "worshipers of God," meaning "those who were Gentiles by nature but Jews by religion." [Oecumenius](#c-6b8a320aed43b0a8) sees them as people fervent in their former worship, who received faith sooner from a love of truth, yet were for the same zeal more enraged against the preaching; alternatively, proselytes are those who worship privately, the ones Paul addressed as "you who fear God."
+**"Persuaded them to continue."** In a second passage, [Chrysostom](#c-ddeb12c35dc0f8f3) draws out how the apostles treat those who come to them: they are always exhorting, "not merely accepting men, nor courting them", but speaking to them and persuading them to continue in God's grace.
+
+**"Religious proselytes."** [Bede](#c-d210b9564322dfcd) prefers the reading "worshipers of God", which he has seen in the Greek, and explains it as those who were "Gentiles by nature but Jews by religion", called proselytes by the Greeks. [Oecumenius](#c-6b8a320aed43b0a8), in an excerpt his catena gives to Chrysostom, takes the description to mean people more fervent in their worship than the rest. Their zeal could work in two directions. Such people accepted faith in Christ sooner than others, perceiving its greatness out of regard for truth and love of devotion, not from human passion; yet such people were also more enraged against the disciples, being more zealous for their own worship. The excerpt also offers an alternative: proselytes may be "those who worship privately." It adds that Paul's earlier address, "Men of Israel and you who fear God" (Acts 13:16), meant the proselytes by its second phrase, setting them level with the Israelites in religion, since he could not call them members of the nation.
+
+**A sentence in the Greek.** [Bede](#c-85e19c609a24406b) reports in his Retractions that after this verse the Greek has words missing from his own copies: "But the word was spread throughout the whole city." Then comes the gathering of almost the whole city on the next Sabbath.
 '''
