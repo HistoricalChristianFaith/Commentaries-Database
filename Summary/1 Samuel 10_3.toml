@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "91a40ae19ba60bcb"
 covering_hash = "91a40ae19ba60bcb"
 input_count = 3
 text = '''
-[Gregory](#c-fd6c1bc27b2020e1) and [Bede](#c-7000f161d0945f7a) read the journey allegorically. For Gregory, Saul passing from one group to another is the untrained preacher gathering the examples of many saints, as bees gather from various flowers. The oak of Tabor ("coming light") is the hidden, strong life of contemplatives. The three men, strong "in the guard of speech, thought, and deed," find the king rather than being found, and go up to Bethel because they rise to "a certain light which is not God but which God inhabits." Their gifts show humility: three kids for sins of deed, word and thought, loaves for the affliction of penitence, and wine for the Spirit's warmth that forgets what is past. In another passage [Gregory](#c-d6c97c9cf554cf0d) suggests that one man carried three loaves so that the three could share them, since solitaries weep only for their own sins.
+[Gregory](#c-fd6c1bc27b2020e1) and [Bede](#c-7000f161d0945f7a) both read this meeting allegorically, and both take Tabor to mean "coming light" and Bethel "house of God", but they see different people in it. For Gregory, Saul is the untrained preacher, who learns by passing from one holy example to another. The three men are those perfect in the contemplative life, sheltered from the world as under the shade of a strong oak (his text has the "oak of Tabor"). They find Saul, not he them, because such people are hidden and show their light only to those who long to imitate it. They go up to God "in Bethel", which he takes as the light God inhabits and not God himself, because however far we advance in this life "we can see the very light of the Creator through a mirror, but we are by no means able to see it in itself".
 
-[Bede](#c-7000f161d0945f7a) makes the journey the Savior advancing to reveal his passion: Tabor "smiles upon the mysteries of the life-giving cross." The three men are confessors of the Holy Trinity going up in the Church (Bethel), offering penance (kids), Scripture "revealed by divine gift in a threefold manner" (loaves) and compunctive love "in earthen vessels of the heart" (wine). He links the loaves with Luke 11 and the three bakings of Leviticus 2, read as the literal, allegorical and anagogical senses.
+The kids, [Gregory](#c-fd6c1bc27b2020e1) says, are sins of deed, word and thought, kept in mind in penitence even by those who guard strongly against sinning; the loaves are the affliction of penitence; the wine is the warmth of the Holy Spirit, which makes the mind forget temporal things. [Gregory](#c-d6c97c9cf554cf0d) adds that each man carries, as it were, what all three offer, since each imitates the good in the others.
+
+For [Bede](#c-7000f161d0945f7a), it is Christ who goes "further", coming in his teaching to disclose the secret of his passion. The three men are confessors of the Trinity ascending to God in the Church, each according to the grace given: some offer penance for thought, speech and action, others the nourishment of Scripture, others fervent love in the "earthen vessels of the heart". Scripture, he says, is given in a threefold manner, and the three loaves, "if I am not mistaken", fit this. He compares the three ways of baking bread in Leviticus, which he reads as the literal sense, the allegorical (Christ, the Church and the correction of morals), and the anagogical, which looks to what we cannot yet see but hope to live out in the future.
 '''

@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "1f38b3a02f424cdf"
 covering_hash = "1f38b3a02f424cdf"
 input_count = 2
 text = '''
-[Gregory](#c-c52051644aeb0035) takes the hill of God first as "the holy intent of the Scriptures," lofty because it does not lie "on the plain of the letter," and then as the Redeemer himself. The Philistine garrison on it is the demons who deceive Jews and heretics by a false understanding of Scripture, or the heretics who pervert it. The prophets coming down are the Church's preachers, old and new, whose authority lets the elect climb safely: "when he ascends alone, he perishes." Psaltery, tabret, pipe and harp stand for proclaiming the heavenly kingdom, mortifying the flesh, mourning for eternal life and rejoicing in its hope; referred to Christ, his kingship, humiliation, death and resurrection.
+[Gregory the Dialogist](#c-c52051644aeb0035) takes Saul here as a man of great conduct who is still untrained in preaching, and the hill as the height of Scripture's spiritual meaning. The Philistine garrison is the demons, who deceive Jews and heretics there through false understanding. The prophets who come to meet Saul are the great preachers of the Church, whose teaching lets the faithful climb safely. They are met at the city because "we can see the great preachers of Holy Church where they descend, not where they are exalted." The hill can also be the Redeemer himself, and the garrison the heretics' opposition to him.
 
-[Bede](#c-2ed9b1cead906ff5) reads the hill (Gabatha) as the height of divine majesty that impure spirits claimed for themselves, and the prophets as the companions and witnesses Christ took for his preaching, as when he read Isaiah. Both stress that the instruments go before the prophets: for Gregory the reprobate "have what they preach behind them, because they say and do not do," as Caiaphas prophesied without understanding; for Bede the true teacher shows "by his actions what he will teach by his words."
+[Gregory](#c-c52051644aeb0035) gives the instruments two meanings as well. In preaching, the psaltery announces the kingdom of heaven; the timbrel, made from a dead animal's hide, the mortifying of the flesh; the flute, weeping for eternal joy; the harp, rejoicing in the certainty of eternal goods. Referred to Christ, they proclaim his eternal kingship, his mortification, his death, and his resurrection and ascension.
+
+[Bede](#c-2ed9b1cead906ff5) identifies the hill as the city Gabatha, whose name means a hill, and sees in Saul a figure of Christ instead. Coming to make known the height of his divine majesty, which impure spirits had claimed for themselves, the Lord took the prophets as "companions, helpers, and witnesses of His preaching," as when he taught by reading from Isaiah.
+
+Both notice that the instruments go before the prophets. For [Bede](#c-2ed9b1cead906ff5) this shows the teacher demonstrating by his actions what he will teach in words. [Gregory](#c-c52051644aeb0035) says the reprobate have what they preach behind them, "because they say and do not do"; he adds that true prophets understand what they say, as Caiaphas did not when he prophesied.
 '''

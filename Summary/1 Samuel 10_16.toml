@@ -1,13 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "eeca2cf20b3a0ccc"
 covering_hash = "eeca2cf20b3a0ccc"
 input_count = 2
 text = '''
-Both commentaries read Saul's silence about the kingdom spiritually, but they apply it differently. [Gregory](#c-49c1b55cc301a31f) takes "the word of the kingdom" as the pastor's dignity and holy life, which speaks through example. Saul does not reveal it because the chosen preacher "does not disclose the greatness of his holiness through vainglory": like the bells on the high priest's garment, his good works cry out while he stays silent. The uncle, "the brother of the father," stands for perfect fellow-heirs with Christ, whom humble preachers count greater than themselves. That Samuel had spoken this word means chosen men learned their spiritual way of life "from the speech of their elders."
+Both commentaries ask what Saul's silence about the kingdom signifies. [Gregory](#c-49c1b55cc301a31f) takes it morally, of the Church's pastors. The "word of the kingdom" is the pastor's dignity and holy life, which speaks to others by example. Not revealing it means not disclosing one's holiness "through vainglory": such a preacher "does not proclaim himself by boasting, but never ceases to speak by living well." He compares the bells on the high priest's garment, which sound as the priest walks though he himself is silent. The uncle, as a father's brother, stands for those mature in merit, whom Gregory calls brothers of the Redeemer; Saul's questioner is called his uncle because perfect preachers regard other chosen men as perfect in this way and themselves as imperfect. That Samuel had first spoken this word to Saul shows that chosen men learn their spiritual way of life from the speech of their elders.
 
-[Bede](#c-6732f9b492c81806) refers the verse to Christ. Saul's uncle, Ner, figures the Lord's relatives and brothers, who sought what testimony John had given of him but did not yet believe in him; as Saul reported only the asses, the Lord answered them, teaching that his forerunner had proclaimed the entrance of the heavenly kingdom to those who repent, "but he delayed saying that he was the God and Lord preached by that same precursor," and that he would be proclaimed king to all nations.
+[Bede](#c-6732f9b492c81806) reads the exchange as an allegory of Christ. He identifies the uncle as Ner, the father of Abner, and sees in him the Lord's relatives, who asked what testimony John had given of him but did not yet believe. Christ told them that his forerunner had proclaimed and promised the entrance of the heavenly kingdom to the repentant, but he "delayed saying" that he himself was the God and Lord whom John preached, and that he was to be proclaimed king to all nations.
 '''

@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "0ce774f6792491b5"
 covering_hash = "0ce774f6792491b5"
 input_count = 3
 text = '''
-All three commentaries take Saul's hiding "among the stuff" as a flight from office. [Eusebius](#c-3eb67bed57016baf) lists it, alongside Moses' plea that another be sent and Jeremiah's humble reluctance, among the Hebrew Scripture's examples of declining office, a point he says Plato confirms.
+[Gregory the Dialogist](#c-aad4b944dafb3aaf) reads Saul's hiding as a figure of those chosen for spiritual leadership, who flee an office "whose burden they judge themselves unequal to bear." Part of that burden is the honor itself: a pastor must accept it, so that his preaching may be commended, yet despise it in himself, so that he is not puffed up. The chosen flee as much as they can, but if the Lord has appointed them they cannot stay hidden, just as Saul is shown forth when the Lord reveals him. Gregory then turns the verse on those who thrust themselves forward for church honors: Saul was sought only for "the secular glory of a kingdom," so if kings flee that so cautiously, a priest should see how the summit of the Church ought to be fled.
 
-[Gregory](#c-aad4b944dafb3aaf), in his commentary, explains why chosen men hide: spiritual leadership carries outward honor and great inward labor, and honor itself is a burden because the pastor must accept it for the sake of his preaching while despising it in himself. Feeling unequal to this, they flee, counting the flight humility; yet "if they have been appointed by the Lord, they can by no means remain hidden," just as Saul was revealed by the Lord. He turns this against those who push themselves forward: Saul was sought for a secular kingdom, not the priesthood, so "Let the priest therefore see with what disposition the summit of holy Church ought to be fled from, if kings so cautiously flee from ascending the summit of the world."
+In his Pastoral Rule, [Gregory](#c-3b98411537637d6b) sets this flight against what came after. Saul "had before fled in consideration of his unworthiness," but was puffed up as soon as he held the government, an example of how a heart subdued by adversity is commonly changed by sudden rule.
 
-In the Pastoral Rule [Gregory](#c-3b98411537637d6b) grants that Saul "had before fled in consideration of his unworthiness," but uses him as a warning: a heart subdued "in the school of adversity" is changed by sudden power, and once he held the kingdom Saul "was puffed up."
+[Eusebius](#c-3eb67bed57016baf) places Saul, hiding "to avoid assuming the kingdom," between Moses and Jeremiah, who also sought to decline what God gave them to do, and says that Plato too confirms "the reasonableness of declining office."
 '''

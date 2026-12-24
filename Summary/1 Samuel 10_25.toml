@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "8343c851a60fd246"
 covering_hash = "8343c851a60fd246"
 input_count = 4
 text = '''
-On the law, [Gregory](#c-267cf050b4c4987b) offers alternatives. The law of kingship given earlier shows "what wicked kings will do" rather than prescribing it, or it is a just punishment of a people who rejected God, laid up before the Lord "to perpetual memory"; or this is a different law teaching king and people their mutual duties. Spiritually, Samuel is the teacher instructing the Church "with what humility they ought to submit to their superiors" and writing it in a book is fixing his words in their minds; or the law prefigured is that he who preaches the gospel should live by the gospel (1 Corinthians 9:14). [Bede](#c-eca8c31c4f1582e6) reads the earlier law as foretelling the king's pride to check the people, while this one declares "what kind of good ruler" he should be, "according to the commands of Deuteronomy"; allegorically, John the Baptist and the prophets spoke and wrote the law of the heavenly kingdom.
+What was the "manner of the kingdom" that Samuel wrote down? [Bede](#c-eca8c31c4f1582e6) distinguishes it from the earlier law of the king, which foretold a king's "proud presumption" to allay the people's obstinacy; here, he says, Samuel declares what a good ruler should be, and his spirit towards his subjects, according to Deuteronomy. [Gregory](#c-267cf050b4c4987b) first takes it as that earlier law, which does not prescribe but shows "what wicked kings will do and what good kings should avoid". If anyone insists that it was written to be carried out, then it is a law of tyrants, the just punishment of a people that rejected the Lord. But perhaps, he adds, it was a different law, telling king and people what the one may require and the other must render, written to be remembered and laid before the Lord to be revered.
 
-On the dismissal, [Gregory](#c-13ed6a9a38c388b4) notes the people are sent, not free like the departing king: "faithful subjects are not free to arrange what they wish, but only what is commanded," and each first plans his obedience inwardly. [Bede](#c-a23548a125efd113) compares a teacher sending hearers after the sermon "each to their own conscience" to meditate and act.
+Both also read the scene figuratively. For [Gregory](#c-267cf050b4c4987b), Samuel is the teacher who instructs the faithful to submit humbly to their superiors, and who writes in a book when he fixes his words in his hearers' minds. For [Bede](#c-eca8c31c4f1582e6), John the Baptist and the other prophets spoke the law of the heavenly kingdom given through Christ, and their books were placed among the Scriptures.
+
+In the sending home, [Bede](#c-a23548a125efd113) sees a teacher dismissing his listeners after the sermon, "each to their own conscience", to meditate on what they heard and then act on it. [Gregory](#c-13ed6a9a38c388b4) sees subjects who do what is commanded, not what they wish, but who first go within to consider how to do it well; or, since a king has just been chosen, who prepare themselves to obey commands still to come.
 '''
