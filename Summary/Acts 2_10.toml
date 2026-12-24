@@ -1,15 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "0629ee0b726caf33"
-covering_hash = "4cf930cf1c6b8c91"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d529cdf008ca1c73"
+covering_hash = "d529cdf008ca1c73"
+input_count = 14
 text = '''
-The commentators read this stretch of the roll-call of nations as a sign of the gospel's reach and of how broad the body of witnesses was. [Tertullian](#c-19e8a3b3906bb463), arguing against the Jews, takes the peoples listed, among them "inhabiters of the region of Africa which is beyond Cyrene, Romans and sojourners", as nations that have already believed in the Christ who has come, and carries the list on to Moors, Spaniards, Gauls and Britons, "inaccessible to the Romans, but subjugated to Christ."
+Among the questions raised here are who the people in this list were and how they came to be there, and what it meant that each heard their own tongue. [Chrysostom](#c-5fdee349a9ca7dbb) notes that the list runs "from east to west", and [Bede](#c-a373c14f418581d6) explains its "Jews and proselytes". [Tertullian](#c-48b15af1f5654273) and [Augustine](#c-bd73ecdb47f1de20) turn the many nations into an argument.
 
-**The order of the list.** [Chrysostom](#c-5fdee349a9ca7dbb) notes how the names "run from east to west." Elsewhere in the same homily [Chrysostom](#c-f8736dff1ec147f9) sees nations hostile to the Jews, Egyptians among them, named to show that the apostles "would conquer them all"; many Jews lived in those lands as captives, or else the Law had spread among the Gentiles there. [Bede](#c-f2699abcdf40127a) observes that these provinces "all speak Greek", yet are listed separately because each had its own manner of speech, and the Spirit made each one recognizable in the apostles' speech.
+**"Strangers of Rome, Jews and proselytes."** [Bede](#c-84f12a6394353b63) takes the Romans to be Jews who were living in Rome as foreigners. Proselytes, [Bede](#c-a373c14f418581d6) says, were Gentiles by origin who chose circumcision and Judaism, as Achior did in the book of Judith; so not only Jews by nature had gathered, but also those who had embraced their rite.
 
-**"Strangers of Rome, Jews and proselytes."** [Bede](#c-a373c14f418581d6) defines proselytes as those who, "originating from the Gentiles, preferred to choose circumcision and Judaism", as Achior did in the book of Judith, so the crowd held both Jews by birth and converts. In his Retractions [Bede](#c-84f12a6394353b63) renders the phrase "Roman wanderers", "that is, Jews who were living in Rome as foreigners." For [Chrysostom](#c-f8736dff1ec147f9), followed by [Theophylact](#c-3625c306fbd4a5b9), this mix means "the testimony comes from all quarters: from citizens, from foreigners, from proselytes."
+**How they came to be scattered.** [Gregory of Nazianzus](#c-9a54c86e40cb5aa7), on the reading that the hearers were Jews gathered from every nation, asks which captivity had dispersed them. Those in Egypt and Babylon had long since ended, and the Roman one had not yet come, so he proposes the one under Antiochus. For anyone who finds that too elaborate, he offers what is "perhaps the best way": the nation was removed many times, some of the tribes were left behind, and some of these were probably present. [Chrysostom](#c-f8736dff1ec147f9) also gives two possibilities: many were in those countries in captivity, or else the teachings of the Law had spread among the Gentiles there.
+
+**What the list meant for the apostles.** [Chrysostom](#c-f8736dff1ec147f9), followed by [Theophylact](#c-3625c306fbd4a5b9), says that the apostles learned from their hearers that they were speaking Parthian, and that this strengthened them. Both also see in the hostile nations named, Egyptians among them in Chrysostom's list, a sign that the apostles would conquer them all. The testimony thus came from every side: citizens, foreigners and proselytes.
+
+**One language, many provinces.** [Bede](#c-f2699abcdf40127a) observes that the provinces listed after Judea, Phrygia and Pamphylia included, all speak Greek. They would not be named separately unless each sounded different, so the Spirit's grace gave the apostles not only the various languages but also the distinct form each took in each province.
+
+**All nations believing.** [Tertullian](#c-48b15af1f5654273) uses the list to argue that the Christ has already come, since the nations have believed in no one else, and he extends it to Gauls, Britons, Germans and others. For [Augustine](#c-bd73ecdb47f1de20), the sounding of all tongues signified that all tongues would believe, which tells against the party of Donatus, who leave Christ only Latin and Punic. [Arator](#c-cbbdfb35bee54ac9) sees Babel reversed: the humble gather again "what arrogant people scattered". [Bede](#c-3ab671d3a9adea67) finds the Church foreshadowed, with one heart and soul among different nations and languages, and adds that not all believers are meant to speak in all tongues; the sign was the unity of different tongues in the faith of Christ.
 '''

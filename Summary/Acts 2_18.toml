@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "55565146fb165597"
-covering_hash = "4ec1d8dc8eff33e3"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "704a27152f5e63d2"
+covering_hash = "704a27152f5e63d2"
+input_count = 8
 text = '''
-These commentaries ask who receives the Spirit and when. [Cyril of Jerusalem](#c-863e4489b23d3701) takes "servants" and "handmaidens" as proof that "The Holy Ghost is no respecter of persons; for He seeks not dignities, but piety of soul," so the rich should not be puffed up nor the poor dejected. [Chrysostom](#c-c6ff3a12e8207d20) sees "a token of excellence" in the word servants, "for we have become His servants, by being freed from sin," and stresses that "the grace passes over to the other sex also," where of old it came only to one or two women such as Deborah and Huldah. [Chrysostom](#c-0c136a7f02e288eb) also reads the verse as Peter's claim that he and his company "have found favor" in receiving the Spirit, unlike his hearers, who had crucified the Lord.
+[Cyril of Jerusalem](#c-863e4489b23d3701) draws from the promise to servants and handmaidens that the Holy Spirit "is no respecter of persons; for He seeks not dignities, but piety of soul": the rich should not be puffed up nor the poor dejected, but each should prepare to receive the gift. The word "pour", he adds, implies a rich gift.
 
-[Jerome](#c-a2c4b5883e78ae98) turns the passage against a follower of Montanus: since Peter said "the prophecy and promise of the Lord were then and there fulfilled," no later fulfilment can be claimed. He states the Montanists' reply, that Philip's four daughters and Agabus prophesied afterwards, and answers that he does not reject prophecy but refuses "prophets whose utterances fail to accord with the Scriptures old and new."
+**"My servants and ... my handmaidens"**: [Chrysostom](#c-c6ff3a12e8207d20) hears an honour in the title, "for we have become His servants, by being freed from sin." He also calls the gift great because grace now passes to women too, and not, as of old, to just one or two such as Deborah and Huldah. [Chrysostom](#c-0c136a7f02e288eb) elsewhere finds tact in Peter's use of these words: they show that he and his company have received the Spirit, while his hearers, who crucified the Lord, have not. Yet Peter does not say in his own name that they "speak by the Spirit", but speaks "under shelter of" the prophet, whom he brings as witness to the grace.
+
+**"In those days"**: [Jerome](#c-a2c4b5883e78ae98), writing against the Montanists, argues that since Peter declared the promise fulfilled then and there, no one can claim another fulfilment for themselves. He does not so much reject later prophecy as refuse prophets whose utterances disagree with the Scriptures. [Jerome](#c-3f017654343337f5) on Joel finds it very hard to fit Peter's use of the prophecy to the rest of the book, and reports two explanations. One is that a promise made for the last time was fulfilled in part, as a foretaste. The other is that the apostles confirmed what was useful to their hearers by testimonies of another time, and said that what the Jews expect carnally at the end was fulfilled spiritually in Christ's first coming.
+
+**A pattern for prayer**: [Cassian](#c-818d7df19b086041) uses the fulfilment of these words at the third hour to explain why that hour is one of those especially assigned to religious offices.
 '''

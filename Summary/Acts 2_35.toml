@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "f99f69b4463e52f5"
 covering_hash = "9c49945bf9dc83cd"
 input_count = 5
 text = '''
-[Chrysostom](#c-878016f474a93fad) hears in this line a deliberate warning: Peter "has brought upon them a great terror," and ascribes the subjugation to the Father "not to provoke unbelief." [Oecumenius](#c-4ecc29efd892bd11) repeats both points, and [Theophylact](#c-5770f6212251d4c4) says Peter "instilled fear in them as a means of conquering them," then brought his discourse back to Jesus' humility.
+[Chrysostom](#c-878016f474a93fad) hears in these words a warning to Peter's audience: with them he "has brought upon them a great terror," having shown earlier what God does to his friends and what to his enemies. Yet Peter ascribes the act of subjugation to the Father, so as "not to provoke unbelief." [Oecumenius](#c-4ecc29efd892bd11) briefly makes the same two points. [Theophylact](#c-5770f6212251d4c4) also says that Peter instilled fear by these words, as "a means of conquering them," and that he ascribes everything to the Father so as not to undermine their faith in him. After speaking of great matters, he adds, Peter brings his discourse back to "the deeds of Jesus' humility."
 
-Others ask what the "until" covers and who the enemies are. For [Justin](#c-a664fff8927a81b8) Christ stays in heaven until he has subdued "His enemies the devils" and the number of the foreknown good is complete, which is why the consummation is delayed. [Bede](#c-ad1c9c007273df8a) joins the verse to Peter's later word, "Whom heaven must receive until the times of restoration of all things," when Christ will be sent to judge the living and the dead. [Theophylact](#c-5770f6212251d4c4) names the enemy from Paul: "The last enemy that shall be destroyed is death."
+**"Until":** [Justin Martyr](#c-a664fff8927a81b8), quoting the psalm itself, takes it as David's prophecy that the Father would bring the risen Christ to heaven and keep him there until two things are done: his enemies are subdued, and the number of those God foreknows as "good and virtuous" is complete. It is on their account that the consummation is still delayed. [Bede](#c-ad1c9c007273df8a) explains the whole phrase by what Peter says elsewhere, "Whom heaven must receive until the times of restoration of all things"; then the Lord will send Jesus Christ to judge the living and the dead.
+
+**"Thy foes":** For [Justin](#c-a664fff8927a81b8) the enemies are "the devils." [Theophylact](#c-5770f6212251d4c4) lets the apostle explain who they are, citing 1 Corinthians 15: "The last enemy that shall be destroyed is death, for He hath put all things under His feet."
 '''

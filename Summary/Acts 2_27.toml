@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "d5d461a8b5c7363f"
-covering_hash = "c3cf92ddedeac3b5"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "7cab9cb31b2b01b9"
+covering_hash = "bfd7b207854effc1"
+input_count = 10
 text = '''
-These commentaries take the verse as Christ's words through David: his soul was not left in Hades and his flesh did not decay. [Cyril](#c-37ac76bf39e176cb) and [Gregory of Nyssa](#c-eaeba2b390a7e4b4) both rest this on Peter's interpretation. [Theophylact](#c-0c413a8b2201d4da) reports that some take "You will not leave my soul in Hades" as spoken in David's person, which he says they cannot prove, though he grants they rightly say "the risen flesh after the resurrection is a spiritual and incorruptible body."
+[Origen](#c-765a189cb535a836) takes from Peter's speech that these words of the psalm were spoken "from the person of the Savior": Jesus' soul was not left in Hades, and he did not see corruption. Origen also says why he went down there. [Cyril](#c-37ac76bf39e176cb) and [Bede](#c-f50ff3cbd4ee8f4b) turn to his flesh, which did not decay, and [Gregory of Nyssa](#c-eaeba2b390a7e4b4) to the parting and rejoining of his soul and body.
 
-**"My soul in hell."** [Origen](#c-765a189cb535a836) explains why Christ went down at all: "since all places needed the sojourn of Christ Jesus, even the region under the earth itself, he went down into Hades." [Bede](#c-f50ff3cbd4ee8f4b) says the Lord's soul, "having taken away those for whom He descended there, soon returned to the heights above"; in his Commentary [Bede](#c-9128d59202ea541a) reads it as God not leaving the soul "to be possessed by Hell." [Gregory of Nyssa](#c-eaeba2b390a7e4b4) reads the verse doctrinally: the unchanging Godhead was "severing the soul for a season from the body, yet without being Itself separated from either" of them, then joined them again, giving human nature "a beginning and an example" of resurrection.
+**Whose words are they?** In a second homily [Origen](#c-5c7216bd3fe02f42) contrasts David, who "saw corruption", with the one whom God raised up. He finds the reading unusually well attested: where two or three witnesses would be enough, Peter spoke with the eleven, so all twelve apostles said this "by the one Spirit". [Theophylact](#c-0c413a8b2201d4da) knows of some who take the words about Hades as spoken in the person of David. He says they cannot prove it, though they rightly hold that the body rose incorruptible and spiritual.
 
-**"To see corruption."** For [Cyril](#c-37ac76bf39e176cb) the flesh did not see corruption because "on the third day he rose again"; [Cassiodorus](#c-41c93c0f1cbaef37) says the third-day quickening showed it "could not have suffered corruption." [Bede](#c-9128d59202ea541a) calls the Holy One's body the one "through which others too are sanctified." In his Retractions [Bede](#c-f50ff3cbd4ee8f4b) squares the verse with Psalm 29's "while I go down into corruption": there corruption means the piercing of the body by nails and lance; here what is denied is "putrefaction," which "had no power to come upon His most sacred body."
+**"Thou wilt not leave my soul in hell."** Christ went down, says [Origen](#c-765a189cb535a836), because all places needed his sojourn, "even the region under the earth itself". [Bede](#c-f50ff3cbd4ee8f4b) says that his soul took away those for whom he had descended and soon returned to the heights. [Chrysostom](#c-8b9bf514b6be4a6c) hears in the psalm the reason why death was not a grievous thing for Christ, and notes that Peter deliberately begins the citation with its lowlier matters.
+
+**"To see corruption."** [Cyril](#c-37ac76bf39e176cb) explains that Christ's flesh did not see corruption, for he rose on the third day, since he is "Life by nature" and could not be held by death. For [Bede](#c-fe3ab22c595de4e4), other bodies are known to have decayed after death, so this exemption shows one who surpasses the human condition and is more fittingly ascribed to God than to humans. In his Retractions [Bede](#c-f50ff3cbd4ee8f4b) asks how this agrees with another psalm, where Christ says, "I go down into corruption". There, he answers, the word can mean the piercing of his body by the nails and the lance; here it means putrefaction, which had no power over him.
+
+**Soul and body.** [Gregory of Nyssa](#c-eaeba2b390a7e4b4) uses the verse to argue that Christ's Godhead stayed unchanged through the Passion. It severed his soul from his body for a time, without itself being separated from either, and then joined them again, to give all human nature "a beginning and an example" of the resurrection from the dead.
 '''

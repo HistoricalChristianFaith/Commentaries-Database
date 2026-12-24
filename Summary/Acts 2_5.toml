@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "826788f86afb544c"
-covering_hash = "c71c968871bc3946"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3165f6a44aea8d82"
+covering_hash = "99252f423b652790"
+input_count = 9
 text = '''
-Two questions run through these commentaries: what made these Jews "devout," which [Chrysostom](#c-ff95d9eb729f742c) and those after him answer from their leaving home, and how Jews "out of every nation" came to be in Jerusalem at all, which [Gregory of Nazianzus](#c-9a54c86e40cb5aa7) answers from the history of the dispersions.
+Two questions draw most of the comment here: why these Jews are called devout, and how they came to be scattered among so many nations. [Chrysostom](#c-ff95d9eb729f742c) finds the answer to the first in the verse itself: "The fact of their dwelling there was a sign of piety", since they had left country, home and relations to stay in Jerusalem.
 
-**"Devout men"**: [Chrysostom](#c-ff95d9eb729f742c) reads the residence itself as the proof: "The fact of their dwelling there was a sign of piety," since men of so many nations had left country, home and relations to live there. In another passage [Chrysostom](#c-b894e177a9972dfb) gives the purpose: they settled in Jerusalem so that they could, "in compliance with the Law, ... appear thrice in the year in the Temple." [Oecumenius](#c-b5dd99cae7638501) joins the two points: having "forsaken possessions and houses," they chose Jerusalem in order to offer to God three times a year according to the ancestral law. [Theophylact](#c-5cd43a7f7ada3311) repeats the first, that leaving homelands and relatives was "a sign of their devoutness."
+**"Devout men."** [Theophylact](#c-5cd43a7f7ada3311) follows Chrysostom in this. [Chrysostom](#c-b894e177a9972dfb) also gives their purpose: they lived there so as to be able to appear in the Temple three times a year, as the Law required. [Oecumenius](#c-b5dd99cae7638501) likewise says they gave up homelands, possessions and houses to make their offerings to God three times in the year. Chrysostom sees their piety again in what follows, for they are perplexed by the tongues and pass no hasty judgment, unlike those who at once cry drunkenness. Yet he notes that the writer does not flatter them, saying only that they came together and were confounded; and well they might be, he adds, since they feared the matter was turning against them for the outrage against Christ, which troubled their conscience.
 
-**"Out of every nation under heaven"**: [Theophylact](#c-5cd43a7f7ada3311) takes "every nation" to mean "of many tongues," because "in Scripture the word "all" is often used instead of "many"," and cites Joel 2:28, Philippians 2:21 and Romans 3:10 as parallels.
+**Which captivity scattered them?** [Gregory of Nazianzus](#c-9a54c86e40cb5aa7) asks this on the reading that the hearers were Jews gathered from every nation, "if any one prefer so to understand it". The captivities in Egypt and Babylon had long since ended, and the Roman one had not yet come, which leaves the captivity under Antiochus. But for anyone who objects that this was neither ancient nor widespread, he offers what is "perhaps the best way": the nation was removed many times, some of the tribes were left behind, and probably some of their dispersed members were present. [Bede](#c-2d38a9cc188c8039) reasons in the same way to the captivity under Antiochus, without giving the second explanation.
 
-**Which captivity?** [Gregory of Nazianzus](#c-9a54c86e40cb5aa7) asks what dispersion had scattered these Jews. The captivities in Egypt and Babylon had ended with the Return, and the Roman one, punishment for "their audacity against our Saviour," had not yet come, so "It remains then to understand it of the captivity under Antiochus." For anyone who finds this too elaborate, since that captivity "was neither ancient nor widespread over the world," he offers what "perhaps" is the best way to take it: the nation was removed many times, as Esdras relates, and some of the tribes left behind among the nations would have been present and "shared the miracle." [Bede](#c-2d38a9cc188c8039) follows Gregory's first line of reasoning step by step and settles on Antiochus, without the alternative.
+**"Out of every nation under heaven."** [Theophylact](#c-5cd43a7f7ada3311) does not press "every": Scripture often says "all" where it means "many", as in "I will pour out of My Spirit upon all flesh", so the phrase stands for "of many tongues".
+
+**A sign of the Church.** For [Augustine](#c-bd73ecdb47f1de20), the sounding of the tongues of all nations, in which Jews come from different nations each recognised their own, betokened "that all tongues should believe"; he turns this against the Donatists, who would leave Christ only two, Latin and Punic. [Bede](#c-3ab671d3a9adea67), in his Retractions, sees in the uniting of the languages of those present, Jews and proselytes from different parts of the world, a foreshadowing of the Church, which by the gift of the same Spirit would have "one heart and soul" among the nations.
 '''

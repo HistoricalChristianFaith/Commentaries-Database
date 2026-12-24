@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "6035d58ce7fa8b3e"
 covering_hash = "bf859a3c20199fac"
 input_count = 5
 text = '''
-[Chrysostom](#c-8f4a732f3e8a014c) notes that Peter calls him simply "This Jesus": "observe how he does not call Him otherwise." [Cassiodorus](#c-7cff356886b24c6b) states the point plainly: "For God raised him again from the dead". [Theophylact](#c-5e2a08cede4e1d56) observes that Peter "points to the Father" once more, though he had done so already, because he knew this helped his hearers accept what was most necessary.
+The fullest treatment is by [Cyril of Alexandria](#c-b906ba3755154ca8), writing against Nestorius. He asks how the Son, who raises the dead and is himself "the Resurrection and the Life", can be said to have been raised by the Father. His answer is that the Word gave his own body to death for a little while and then, being himself the "Life-giving Right Hand and Power of God the Father", made it stronger than decay and death. So the Father is said to raise it, yet does so through the Son; and the Son, who promised to raise up "this Temple" in three days, does so "not without the Father in the Spirit", since the Godhead is one nature in three Persons. "This Jesus" therefore means the whole Emmanuel: even if one speaks of him who was visible and fixed to the wood, Cyril understands the Word incarnate, "One and the Same Son".
 
-[Cyril of Alexandria](#c-b906ba3755154ca8) reads the verse against dividing Christ: hearing "This Jesus God raised up", he says, we conceive of "Whole Emmanuel", the Word made man. The Son promises to raise his own temple, yet the Father is said to raise it, because the Son is "the Life-giving Right Hand and Power of the Father": the Father works the quickening through the Son, and the Son works it "not without the Father in the Spirit", the Godhead being one in operation. The body tasted death and "was quickened by the Divine power of the Word Personally united to it."
+[Chrysostom](#c-8f4a732f3e8a014c) attends to how Peter speaks. He calls Christ simply "This Jesus", and again "takes refuge with the Father", though what he had already said was enough, because he knows "what a great point this is". [Theophylact](#c-5e2a08cede4e1d56), who also notes this return to the Father, explains that it helped the listeners to accept "what was especially necessary".
 
-[Ambrose](#c-96dda0475e865b4c), in his treatise on Joseph, takes the scene to signify "the times of the apostles", when they "entered the tottering synagogues of the Jews" and preached the power of the Lord Jesus, as Peter does here; Peter says "both that he lives and that he is ruler of the whole earth", but the Jews did not believe and put the preachers in custody.
+[Cassiodorus](#c-7cff356886b24c6b) ties the raising to David's prophecy that Christ's flesh would never be subject to corruption. [Ambrose](#c-96dda0475e865b4c) finds Peter's words prefigured when Joseph's brothers tell Jacob that Joseph lives and rules all Egypt: so Peter declares that Christ lives and is ruler of the whole earth, opening "his granaries of spiritual grace". But the Jews, Ambrose adds, did not believe the apostles, and put them in custody.
 '''

@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "3d1a7c659ec4b5b6"
-covering_hash = "3d1a7c659ec4b5b6"
+covering_hash = "5068b7b1fae9d227"
 input_count = 5
 text = '''
-[Chrysostom](#c-c341bd9b1535fa65) reads "fear came upon every soul" as the fear of those who believed: they did not regard the apostles "like common men", nor look only at what was visible, and after Peter had "declared the promises, and the things to come, well might they be beside themselves with fear." The wonders then "bore witness to the words", in the order seen with Christ: "first there were signs, then teaching, then wonders; so was it now." In another passage of the same homily [Chrysostom](#c-184aed6e96d74cf8) extends the fear to "those, as well, who did not believe," struck by "so great a change all at once effected" and by the miracles.
+Whose fear was this, and what caused it? [Chrysostom](#c-c341bd9b1535fa65) first explains it as the fear of "those that believed": they did not despise the apostles "like common men," nor look only at what was visible, and their thoughts were "kindled into a glow." Peter had spoken at length of the promises and of things to come, so "well might they be beside themselves with fear," and the wonders bore witness to his words. Later in the same homily [Chrysostom](#c-184aed6e96d74cf8) extends the fear to those "who did not believe" as well, who were struck by "so great a change all at once effected" and also by the miracles.
 
-[Oecumenius](#c-01b7f2a4f7fe45c1) follows the first reading closely: the hearers did not despise those present, because Peter was "a great figure, flowing from above," and so "they were rightly afraid. For the works bore witness to the word," with the same sequence of signs, teaching and miracles as with Christ. [Theophylact](#c-07009eaaf0222572) gives it again, adding that they "did not disregard what was happening as something accidental": Peter, "filled with abundant grace," revealed the future and confirmed his words with miracles and signs.
+[Chrysostom](#c-c341bd9b1535fa65) also sees the pattern of Christ's own work repeated here: "first there were signs, then teaching, then wonders; so was it now." [Oecumenius](#c-01b7f2a4f7fe45c1) and [Theophylact](#c-07009eaaf0222572) follow him in this, and in tracing the fear to Peter's promises and disclosure of the future, confirmed by miracles. Theophylact adds that Peter was "filled with abundant grace," and that the people were afraid because they did not dismiss what was happening "as something accidental."
 
-[Cassiodorus](#c-68c4f5b271da646e) joins the two halves of the verse as cause and growth: because the apostles "frequently performed great miracles, the fear of the Lord and the number of the faithful people increased daily."
+[Cassiodorus](#c-68c4f5b271da646e) takes the fear as "the fear of the Lord," and as something that grew: while the converts continued devoutly in the doctrine they had embraced and the apostles frequently worked great miracles, it increased daily, together with the number of the faithful.
 '''

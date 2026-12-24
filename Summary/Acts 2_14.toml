@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "dd5e9a8ff24bea32"
 covering_hash = "dd5e9a8ff24bea32"
 input_count = 6
 text = '''
-The commentators see in Peter's rising a display of courage that only the Spirit could give. [Chrysostom](#c-b2b7fe555ce8eb64) leads, and [Oecumenius](#c-2c898d92e0c12288) and [Theophylact](#c-dd1bf9001eeb1a08) follow him closely. [Cassiodorus](#c-84c0e4f2d45f6115) simply restates that Peter, "standing up with the eleven apostles, spoke with a loud voice".
+[Chrysostom](#c-b2b7fe555ce8eb64), followed by [Oecumenius](#c-2c898d92e0c12288) and [Theophylact](#c-dd1bf9001eeb1a08), dwells on how changed Peter is: an unlettered man who could not bear a servant girl's question now speaks boldly before a hostile crowd. For Chrysostom and Oecumenius this boldness is itself a sign of the Resurrection.
 
-**"Lifted up his voice."** For [Chrysostom](#c-b2b7fe555ce8eb64) an unlettered man finding words among enemies and "bloodthirsty men" was as wonderful as the tongues. His very voice showed the apostles were not drunk, nor beside themselves like soothsayers, and he spoke with confidence so that the hearers "might perceive the grace of the Spirit." The man who could not bear a servant girl's questions now speaks boldly among people "all breathing murder", which Chrysostom calls "an unquestionable proof of the Resurrection"; "wherever the Holy Spirit is present, He makes men of gold out of men of clay." [Oecumenius](#c-2c898d92e0c12288) likewise calls this "a sign of the resurrection", and contrasts this openness with Peter's earlier concern over choosing the twelfth apostle. [Theophylact](#c-dd1bf9001eeb1a08) sums up: "There, one servant girl and great fear; here, a countless multitude and a voice full of great boldness."
+**"With the eleven."** Peter speaks for all the apostles, [Chrysostom](#c-b2b7fe555ce8eb64) explains: he was "the mouth of all," while the eleven stood by as witnesses to what he said. [Oecumenius](#c-2c898d92e0c12288) and [Theophylact](#c-dd1bf9001eeb1a08) say the same. Chrysostom alone adds that the others "ceded to him the office of speaking; for it was not necessary that all should speak," and sees in this their unanimity.
 
-**"With the eleven."** [Chrysostom](#c-b2b7fe555ce8eb64), [Oecumenius](#c-2c898d92e0c12288) and [Theophylact](#c-dd1bf9001eeb1a08) all take Peter to be the mouth of all, with the eleven standing by as witnesses; Chrysostom sees the apostles' unanimity in their leaving the speaking to him.
+**"Lifted up his voice."** All three take this to mean that he spoke with great confidence, so that the hearers might perceive the grace of the Spirit. For [Chrysostom](#c-b2b7fe555ce8eb64) the voice itself also shows that the apostles are not drunk, nor beside themselves like soothsayers, nor under compulsion; [Theophylact](#c-dd1bf9001eeb1a08) likewise says that it proves they are not drunk, and that they are not in a frenzy. Chrysostom then turns to his own hearers: if we too bring ourselves "into a state meet for the grace from above," all becomes easy. A man of fire who falls into straw takes no harm; it is the straw that suffers, and so it is with those who assail such a man.
 
-**"Ye men of Judaea."** In his next homily [Chrysostom](#c-8f15a333a308cba5) says Peter addresses the mockers while setting the others right; it was "divinely ordered" that some mocked, so that he would have "a starting-point for his defence." He notes that dwelling in Jerusalem was counted an honour. [Chrysostom](#c-24cf7903aa6c0a3f) takes "men of Judea" as those living in Judea, sets this boldness beside Peter's oaths of denial, and praises a speech that sharply corrects the mockers without flattering those who had marvelled, free of all appearance "both of adulation and of insolence."
+**"Ye men of Judaea."** [Chrysostom](#c-24cf7903aa6c0a3f) takes the phrase to mean those who lived in Judea. On "all ye that dwell at Jerusalem," [Chrysostom](#c-8f15a333a308cba5) remarks that they seem to have counted it high praise to dwell there too.
+
+**How Peter addresses the crowd.** [Chrysostom](#c-8f15a333a308cba5) says Peter directs his speech to the mockers, but while he seems to reason with them he is setting right the others, those described earlier as strangers. The mocking was "divinely ordered" to give him a starting point for a defence by which he might teach. Peter did not praise those who had heard "the wonderful works of God," [Chrysostom](#c-24cf7903aa6c0a3f) notes, but made them more earnest by his severity towards the others. However far the apostles come down to their hearers' level, he says, their language is free of all appearance of either flattery or insolence, "which is a difficult point to manage."
 '''

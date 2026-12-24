@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "df084b0a20c593b0"
-covering_hash = "7c38d8671bd3245e"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1d5f91a53a8bb6dc"
+covering_hash = "6c157cd010de099d"
+input_count = 11
 text = '''
-Peter says both that God delivered Jesus up and that his hearers killed him. [Chrysostom](#c-0b750e38bdd32b3e), followed closely by [Oecumenius](#c-2fcbadbd3d7cf3fe) and [Theophylact](#c-ccb0c1f8d6916a60), shows him holding the two together: the first phrase eases their guilt, the second keeps it.
+Peter says in one sentence that God's counsel delivered Jesus up and that his hearers killed him. [Chrysostom](#c-0b750e38bdd32b3e) holds the two together: "though it was predetermined, still they were murderers." The first half goes some way to relieve them of the crime, almost in Joseph's words to his brothers, "God sent me hither". The second keeps them from concluding that they had done well.
 
-**"The determinate counsel and foreknowledge of God."** For Chrysostom the phrase partly relieves them, much as Joseph told his brothers "God sent me hither"; in another passage [Chrysostom](#c-111e32086c97b769) adds that it shows "it was not because they had the power to do it," but "a wisdom and a Divine arrangement in the event." [Oecumenius](#c-2fcbadbd3d7cf3fe) finds in it that the suffering "was voluntary"; [Theophylact](#c-ccb0c1f8d6916a60) says Christ "Himself consented to it" and it was "determined from above." [Bede](#c-b5d7b86b5173ca47) notes that the Greek has "Foreknowledge of God handing him over," and explains it historically: the governor handed Jesus into their power to choose between him and the robber, and they freed the robber.
+**"The determinate counsel and foreknowledge of God."** For [Chrysostom](#c-111e32086c97b769), the phrase shows that they did not do this by their own power, and that there was "a wisdom and a Divine arrangement in the event". [Theophylact](#c-ccb0c1f8d6916a60) also denies that it was by their own power, and gives two reasons: Christ himself consented, and it was determined from above. [Oecumenius](#c-2fcbadbd3d7cf3fe) likewise finds here that the suffering was voluntary, and says that Peter, even while clearing them, does not wholly drop the charge.
 
-**"By wicked hands."** Yet the guilt stays: "though it was predetermined, still they were murderers" ([Chrysostom](#c-0b750e38bdd32b3e)). The "wicked hands" are Judas or the soldiers for Chrysostom and [Theophylact](#c-ccb0c1f8d6916a60), Judas and the soldiers for [Oecumenius](#c-2fcbadbd3d7cf3fe). Theophylact adds that Peter says this "unclearly, so as not to drive them to despair," and Oecumenius that he rebukes them gradually. [Cassiodorus](#c-84c0e4f2d45f6115) simply has Peter condemn "the wickedness of the Jews, who chose to crucify the Lord Christ."
+**"By wicked hands."** [Chrysostom](#c-0b750e38bdd32b3e) offers two readings: Peter hints at Judas, who gave Jesus over with a kiss, and shifts the evil onto him; or he means the soldiers. [Theophylact](#c-ccb0c1f8d6916a60) keeps both as alternatives, while [Oecumenius](#c-2fcbadbd3d7cf3fe) names Judas and the soldiers together. [Bede](#c-b5d7b86b5173ca47), noting that the Greek has a further word about handing over, explains it by the governor: he handed Jesus into their power on condition that they choose between him and the robber. They gave the robber life and, by their shouts, put Jesus to death through the soldiers' hands.
 
-**Rebuke before counsel.** [Gregory](#c-8ee0a85793446232) draws a pastoral rule: "Peter first overthrows, that he may afterwards build up," reproving before advising, so that hearers humbled by their cruelty would seek his teaching more eagerly.
+**How Peter accuses.** [Theophylact](#c-ccb0c1f8d6916a60) thinks he speaks unclearly at first of the crucifiers' lawlessness, so as not to drive them to despair. [Chrysostom](#c-058bad1ef9cd14c2) observes that Peter speaks of the sin only covertly and adds nothing about punishment, but says outright that they killed Jesus: once the slain man is proved just and dear to God, the guilty will condemn themselves. [Gregory](#c-8ee0a85793446232) says that Peter "first overthrows, that he may afterwards build up": he reproves them for what they had done before telling them what to do, since they would have despised the call to repent had they not first recognized their ruin.
 
-**A passible Christ.** [Athanasius](#c-4ec659cdf94bf863) answers Arians who could claim that the apostles, calling Christ a man "and passible," held with Arius: they began with his human traits to lead the Jews on to his Godhead. [Arator](#c-7a2d96b155299aea) turns to the meaning of the death: Christ "preferred to die in order that the world might not lose life," and "Innocent, he was hung from a tree, and the burden of the tree [of Adam] was removed."
+**A man who could suffer.** [Athanasius](#c-4ec659cdf94bf863) answers Arians who might claim Peter's words for their side. The apostles did not regard Christ as only a man; they began with his human characteristics because the Jews of that day expected a merely human Christ, and meant to lead them on to faith in his Godhead. [Arator](#c-7a2d96b155299aea) dwells on what the death achieved: Christ "preferred to die in order that the world might not lose life", and, innocent, was hung on a tree, and the burden of Adam's tree was removed.
 '''

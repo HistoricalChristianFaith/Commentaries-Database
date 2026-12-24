@@ -1,19 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "37a08effe3bbad6f"
-covering_hash = "17c50513e9a57f3c"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3be3932b5139a84c"
+covering_hash = "8b2727a6ac4bfacb"
+input_count = 12
 text = '''
-These commentaries read Peter's opening words both as a careful way into a hostile audience and as testimony to Christ's humanity, which [Tertullian](#c-a3db9e9d0dd4d1f6), [Athanasius](#c-4ec659cdf94bf863) and [Theophylact](#c-ab0804b5850d09bb) defend against heretical readings.
+Why does Peter call Jesus only "a man approved of God"? [Athanasius](#c-4ec659cdf94bf863) answers from the hearers: the Jews of that day expected the Christ to come as a mere man, so the apostles wisely began with his human characteristics. Once persuaded by visible facts and miracles that the Christ had come, their hearers could be led on to faith in his Godhead. That Peter thought him only a man is, he says, "out of the question", since Peter soon calls him "Prince of Life".
 
-**"Hear these words."** [Chrysostom](#c-dbf6c6a8a1f17c55), followed by [Oecumenius](#c-0bb4e645f7595c08) and [Theophylact](#c-ab0804b5850d09bb), says "Men of Israel" is not flattery but a softening after hard rebuke, recalling their ancestors before the offensive name of Jesus is spoken. Peter asks them only to hear: in Oecumenius's words, "he did not say "Be persuaded," but "listen.""
+**"A man."** [Theodoret](#c-0deccc369e38c634) likewise says that Peter was "measuring his words to their weakness", and compares Paul, who at Athens called Christ a man without denying that he is God. [Bede](#c-fe3ab22c595de4e4) notes that Peter does not first call him Son of God on his own authority, but a man approved, just and risen, so that his singular resurrection might testify to his eternal divinity. For [Tertullian](#c-a3db9e9d0dd4d1f6) the word is proof that Christ had real human flesh, derived from man and not spiritual. [Theophylact](#c-ab0804b5850d09bb) refers the name "man" to Christ's flesh, as "Power of God" and "Wisdom of God" refer to his divinity.
 
-**Beginning from lowly things.** Chrysostom notes how Peter "forbears to speak of the high matters, and begins with the very low": "of Nazareth" names a despised place, and the signs are ones "which God wrought by Him," not yet ones Jesus himself wrought. They were done openly, with the hearers as witnesses, "not in a corner" ([Theophylact](#c-ab0804b5850d09bb)); in another passage [Chrysostom](#c-2e1515341a057c4f) sums it up: "Setting out from facts notorious to those whom he was addressing, he then comes to things hidden." [Bede](#c-fe3ab22c595de4e4) sees the same teacher's order: Peter "does not first call Him the Son of God by his own authority, but a man approved," whose singular resurrection on the third day would then testify to his divinity. [Athanasius](#c-4ec659cdf94bf863) explains why: the Jews expected the Christ as a mere man, so the apostles began with "the human characteristics of the Saviour" to lead them on to faith in his Godhead.
+**"Ye men of Israel, hear."** [Chrysostom](#c-dbf6c6a8a1f17c55) finds no flattery here: having borne hard on his hearers, Peter relaxes a little and reminds them of their ancestor Israel. He begins with an introduction, because the name of Jesus would have given offence at the very outset. He says "Hear", not "Do as I bid you", since he is not at all exacting; and he leaves the high matters aside and starts from what is lowly, naming a town held in little esteem.
 
-**"A man approved of God."** For [Tertullian](#c-a3db9e9d0dd4d1f6) the phrase proves "that Christ had human flesh derived from man, and not spiritual." [Athanasius](#c-4ec659cdf94bf863) denies that it makes the apostles Arians, and in another discourse ([Athanasius](#c-f76e1cdc931a87f7)) reads "manifested" here as explaining the "made" at the end of the sermon: by the signs Jesus "was manifested to be not merely man, but God in a body." [Theophylact](#c-ab0804b5850d09bb) refers such names of humanity to the flesh, notes that the Samosatian heresy arose from misreading them, and links the "powers and wonders and signs" with Paul's "declared to be the Son of God with power."
+**"Miracles and wonders and signs."** [Chrysostom](#c-dbf6c6a8a1f17c55) observes that Peter does not yet say that Jesus himself worked them, but that God did so by him. [Athanasius](#c-f76e1cdc931a87f7), reading "manifested of God towards you", uses the verse to explain Peter's later words that God "made" Jesus Lord and Christ: they are said of him according to his manhood, not of the essence of the Word, and "made" has the sense of "manifested", for the signs showed him to be "not merely man, but God in a body and Lord also, the Christ". [Theophylact](#c-ab0804b5850d09bb) sees the same thought in Paul's phrase "declared to be the Son of God with power" (Romans 1:4): the deeds prove him truly the Father's Son.
 
-**The key.** [Tertullian](#c-0fe2edbc092b351a), in another work, takes this sermon as the key Peter "essayed": Peter was "the first to unbar, in Christ's baptism, the entrance to the heavenly kingdom."
+**"In the midst of you."** The works were done "not secretly", says [Chrysostom](#c-2e1515341a057c4f); Peter sets out from facts his hearers know well and then comes to things hidden. In the words of [Oecumenius](#c-0bb4e645f7595c08), God worked through Jesus "not secretly nor in a corner, but with you as witnesses".
+
+**What the speech does.** [Gregory](#c-8ee0a85793446232) takes it, with the charge of the crucifixion that follows, as a pattern for preaching: Peter first overthrows his hearers by reproving what they had done, so that they would anxiously seek, and not despise, the call to repent and be baptized. [Tertullian](#c-0fe2edbc092b351a) sees in these words Peter himself trying the key, the first to open, in Christ's baptism, the entrance to the heavenly kingdom.
 '''

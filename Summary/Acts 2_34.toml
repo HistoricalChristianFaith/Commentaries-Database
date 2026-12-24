@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "813a665f14d4203b"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "796e26dcd5f28a0a"
 covering_hash = "796e26dcd5f28a0a"
-input_count = 9
+input_count = 10
 text = '''
-Peter's point is that the psalm cannot be about David, who did not ascend, and so must be about his Lord. [Bede](#c-ef7865fa6bb231f5) draws the consequence for the whole sermon: David foretold "his Lord's ascension," so the earlier psalm words Peter cited also "pertain not to David, but to Christ's death and resurrection."
+[Chrysostom](#c-878016f474a93fad), followed by [Oecumenius](#c-418e4f31fb73a71d) and [Theophylact](#c-00b22ebec6e81169), hears Peter grow bolder here, given confidence by what he has already said. The argument is from David's own words: if David calls Jesus Lord, much more should Peter's hearers not refuse him.
 
-**Peter's new confidence.** [Chrysostom](#c-878016f474a93fad) notes that after mentioning the gift of the Spirit Peter "no longer speaks in lowly phrase" and speaks openly of the ascension: "Now if He be David's Lord, much more shall they not disdain Him." [Oecumenius](#c-418e4f31fb73a71d) and [Theophylact](#c-00b22ebec6e81169) follow him closely; Oecumenius adds that the psalm "shows him higher than David."
+**"For David is not ascended"**: [Bede](#c-ef7865fa6bb231f5) takes the psalm as David's prediction "not about himself, but about his Lord's ascension", and says the things Peter mentioned earlier are to be understood in the same way, of Christ's death and resurrection and not of David. [Hippolytus](#c-489a5fcd71cfb5f9), speaking of Pentecost and the kingdom of heaven, says that Christ "Himself first ascended to heaven and brought man as a gift to God."
 
-**"My Lord."** Chrysostom recalls Christ's own question in Matthew 22, and [Jerome](#c-f4f76d9a92f63e2d) reads the psalm through it: the Pharisees acknowledged Christ "simply as the son of David." For [Cassiodorus](#c-7cff356886b24c6b) the psalm proves "that he was the Lord." [Bede](#c-b0c892530498002d) observes that the first "Lord" renders the Tetragrammaton and the second a name shared with men; against Arians who would make the Son lesser, "the inferior name belongs to him to whom it is commanded to sit." In his Retractions [Bede](#c-b1aad8fbd0dc91e8) sees both natures in the psalm: human from David's loins, divine in the man received at the Father's right hand, so that "He is the son of David, in that He is the Lord of David"; the throne promised to David is not in earthly Jerusalem but in heaven.
+**"The LORD said unto my Lord"**: [Jerome](#c-f4f76d9a92f63e2d) finds the meaning of these words revealed in the Savior's own question, how David can call the Christ Lord if he is David's son. He put it to the Pharisees because they acknowledged Christ "simply as the son of David." [Bede](#c-b0c892530498002d) notes that the Hebrew has two different names: the first is properly used for God, the second is also given to kings and other men. Should the Arians use this to make the Son lesser than the Father, he answers that the lower name belongs to the one who is told to sit, whom Peter says God "made" Lord and Christ; and what was crucified was the flesh, not the divinity.
 
-**"Sit thou on my right hand."** For [Theophylact](#c-00b22ebec6e81169) the words show "the equal honor of the Father and the Son," since right and left cannot apply to an incorporeal essence. [Justin](#c-a664fff8927a81b8) reads the line as prophecy that the Father would bring the risen Christ to heaven and keep him there.
+**"Sit thou on my right hand"**: For [Theophylact](#c-00b22ebec6e81169) this shows the equal honor of the Father and the Son, since "right" and "left" cannot be conceived of an incorporeal essence. [Bede](#c-b1aad8fbd0dc91e8), in his Retractions, says that Peter uses this psalm to explain the oath he had drawn from another, that one from David's loins would be set on his throne: the throne is not in the earthly Jerusalem where David reigned, but at God's right hand in heaven. He sees both natures of the Redeemer asserted here, the human from David's line through the virgin, the divine because, ascending into heaven, "the man was received at the right hand of the Father."
+
+[Justin Martyr](#c-a664fff8927a81b8) reads the psalm as foretelling that the Father would bring the risen Christ to heaven and keep him there until he has subdued "His enemies the devils" and the number of those he foreknows as good and virtuous is complete. For their sake the consummation is still delayed.
 '''

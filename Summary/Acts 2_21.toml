@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "88cfc9c1b680135a"
-covering_hash = "ae263f29542e81f7"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "604b434a80a154fe"
+covering_hash = "1feef9e90b5c39e5"
+input_count = 7
 text = '''
-After the terrors of the previous verses, [Chrysostom](#c-ac3c32696c864cc5) says, Peter "again lets them take breath"; [Theophylact](#c-a563322523dc2ecb) likewise has him calm his hearers so they may "nourish good hopes." The commentaries then ask whose name this is, who may call, and how.
+After the terrors of the preceding verses, [Chrysostom](#c-ac3c32696c864cc5) hears Peter letting his listeners "take breath"; [Theophylact](#c-a563322523dc2ecb) says that, having frightened them, he calms them and lets them "nourish good hopes."
 
-**"The name of the Lord."** [Chrysostom](#c-ac3c32696c864cc5), citing Romans 10:13: "This is said concerning Christ, as Paul affirms, but Peter does not venture as yet to reveal this." [Oecumenius](#c-21d73dae22f5689d) and [Theophylact](#c-a563322523dc2ecb) make the same point, Oecumenius saying that Peter "postponed this" for want of an opening.
+**"Whosoever."** [Chrysostom](#c-45200acef17d2823) takes the word to cover priest, bond and free alike, since there is "no male nor female in Christ Jesus, no bond, no free": if in kings' palaces each is known by deeds, not birth, and in art by works, this holds much more in the Christian "school of wisdom." [Bede](#c-07f35ea9a3f6c02b) explains the verse by Peter's own later words: God is no respecter of persons, but in every nation accepts whoever fears Him and works righteousness.
 
-**"Whosoever."** For [Chrysostom](#c-45200acef17d2823) it means priest, bond or free alike, for in Christ there is "no bond, no free"; as in a king's palace, each appears according to his deeds. [Bede](#c-07f35ea9a3f6c02b) links it to Peter's later words that God "is not a respecter of persons."
+**What it is to "call."** Not just any calling will do, says [Chrysostom](#c-45200acef17d2823), citing "Not every one that saith unto Me, Lord, Lord": it must come with earnest inward affection, a life better than the common, and fitting confidence. [Theophylact](#c-a563322523dc2ecb) likewise requires sincerity and a good life. [Oecumenius](#c-c89d08498679ffef) also has in view the person who lives the best sort of life, but notes that Peter leaves this unsaid, keeping the promise light rather than burdensome, "because the request alone suffices for salvation."
 
-**"Shall call."** Not any calling counts: [Chrysostom](#c-45200acef17d2823) cites "Not every one that saith unto Me, Lord, Lord," and asks for earnest affection, "with a life more than commonly good, with the confidence which is meet," for "in the invocation is the salvation." [Theophylact](#c-a563322523dc2ecb) follows: "whoever calls with sincerity and with a good life."
+**"The name of the Lord."** [Chrysostom](#c-ac3c32696c864cc5) says that this is spoken of Christ, as Paul affirms, but that Peter does not yet venture to reveal it. [Theophylact](#c-a563322523dc2ecb) repeats the point, and [Oecumenius](#c-21d73dae22f5689d) says that Peter put it off because there was no opportunity for it here.
 
-**Mercy and punishment.** [Chrysostom](#c-7a6ab798d1041a02) marvels that salvation is offered even to the crucifiers: "Great is the mercy of God," and this goodness proves Christ God no less than the resurrection. Yet the same God punished Jerusalem, and he tells its horrors from Josephus against the Marcionites, who separate a good God from an evil one, and against those who deny hell: "There is therefore a hell, O man! and God is good."
+**Mercy and judgment.** [Chrysostom](#c-7a6ab798d1041a02) marvels that salvation is offered even after the Cross, and counts this call, no less than the resurrection and the miracles, as proof that Christ is God, since surpassing goodness is peculiarly God's own. But that goodness must not become an excuse for negligence: the same Christ who said "Every one who shall call on the name of the Lord, shall be saved" also brought about the fall of Jerusalem. Chrysostom turns this against the Marcionites, who separate a good God, Christ, from an evil God of the Old Testament, and against those who deny hell.
 '''

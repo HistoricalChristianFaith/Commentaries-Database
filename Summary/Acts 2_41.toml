@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "79aa8ff26db350cc"
-covering_hash = "79aa8ff26db350cc"
-input_count = 12
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "b017d74f0a9faf6c"
+covering_hash = "b017d74f0a9faf6c"
+input_count = 13
 text = '''
-[Chrysostom](#c-090b1b572bc48aea) and others dwell on how readily the hearers responded; [Leo](#c-92f05f7e4f0b2913) on who they were; [Bede](#c-46088a4e457a969f) and [Theophylact](#c-ad64b8be9b8e3527) on what the number signifies.
+[Leo the Great](#c-06e57c0a9c2c174b) sees in the three thousand the answer to Christ's prayer from the cross for his murderers. [Bede](#c-46088a4e457a969f) sees first fruits consecrated to the Lord, and [John Chrysostom](#c-090b1b572bc48aea) a prompt obedience, which he contrasts with the cold words spoken in his own day.
 
-**"Gladly received his word."** "They heard, and were forthwith baptized," says [Chrysostom](#c-090b1b572bc48aea), contrasting them with "those cold words which we do now" and our delays; elsewhere [Chrysostom](#c-eb493d8b12285c05) notes that they approved Peter's words "although fraught with terror." [Bede](#c-762e193765830c0d), following the Greek ("willingly accepting his word"), thinks it more clearly expressed that "not some" but "all who had assembled to hear" were baptized. [Clement of Alexandria](#c-cd2f8752eb13adec) reads the verse differently: those who received the word were baptized while others "kept themselves aloof," "proving that choice or refusal depends on ourselves." For [Irenaeus](#c-9bc95dd4760c7911), the apostles persuaded a multitude from the Scriptures because these "[already] possessed the fear of God." [Cassiodorus](#c-7cff356886b24c6b) records simply that they "made penance and were baptized."
+**"They that gladly received his word."** [Clement of Alexandria](#c-cd2f8752eb13adec) uses the verse to argue for free choice: those who received the word were baptized, those who would not obey "kept themselves aloof". To these, he says, prophecy speaks: "If ye be willing and hear me, ye shall eat the good things of the land", which proves that "choice or refusal depends on ourselves." [Bede](#c-762e193765830c0d) weighs a translation he counts truer to the Greek, "willingly accepting his word". It seems to him to express more clearly that not just some of Peter's hearers, but all who had assembled to hear, were baptized.
 
-**The crucifiers baptized.** [Leo](#c-92f05f7e4f0b2913) stresses that those who had shed the Saviour's blood were received into baptism, God changing "the evil of the wicked into the goodness of the believing." In another sermon [Leo](#c-06e57c0a9c2c174b) sees here the power of Christ's prayer from the cross, "Father, forgive them": many who had said "His blood be on us" were baptized, "ready now to die for Him." In a letter [Leo](#c-2e922429173aac93) cites Peter's baptizing on "the very day" of the Spirit's coming as apostolic authority for baptizing at Pentecost.
+**Baptized without delay.** [Chrysostom](#c-090b1b572bc48aea) says that they contrived no delays, though they had heard all the requirements. The words "Save yourselves from this generation" kept them from being sluggish, and they proved by their deeds that they welcomed the exhortation. They approved what was said, [Chrysostom](#c-eb493d8b12285c05) adds, although it was "fraught with terror". [Irenaeus](#c-9bc95dd4760c7911) points to their preparation: the apostles proved to them from the Scriptures that the crucified Jesus was the Christ, and the multitude they persuaded already "possessed the fear of God."
 
-**"About three thousand souls."** [Chrysostom](#c-8060e347e9f92434) asks whether this did not cheer the apostles "more than the miracle." [Bede](#c-46088a4e457a969f) finds the number "equal to the confession of the Holy Trinity," and sees the first fruits Moses ordered on the fiftieth day now offered as "not sheaves of wheat, but souls." [Theophylact](#c-ad64b8be9b8e3527) hears the fulfilment of Isaiah 66:8: "Shall a nation be brought forth in one moment?"
+**Mercy for the crucifiers.** For [Leo](#c-06e57c0a9c2c174b), the power of the prayer "Father, forgive them" turned many who had cried "His blood be on us" to penitence through Peter's preaching, so that they were now ready to die for the one whose crucifixion they had demanded. Their baptism shows, [Leo](#c-92f05f7e4f0b2913) says in another sermon, that grace is given "not according to men’s merits": what Christ undertook could not be reversed, but what his crucifiers did could be wiped out.
+
+**"The same day... about three thousand souls."** [Bede](#c-46088a4e457a969f) finds the number fitting: where the Church's baptism was first celebrated, God gathered souls to match the confession of the Trinity. Moses had commanded the offering of first fruits on the fiftieth day; now, with the Spirit's coming, souls and not sheaves are consecrated. [Theophylact](#c-ad64b8be9b8e3527) sees Isaiah 66:8 fulfilled, the prophecy that asks, "Shall a nation be brought forth in one moment?" and says of Zion that "she brought forth her sons". [Leo](#c-2e922429173aac93), in a letter, stresses the day itself, citing as apostolic authority Peter's example in baptizing the three thousand on the very day the Holy Ghost came.
+
+**From eleven to the whole world.** [Chrysostom](#c-d1fab06484ccbb6a) elsewhere sets the three thousand within the growth from eleven to a hundred and twenty, and on to five thousand and the whole world. The cause, he says, was that they "never forsook their gathering together", and he urges his hearers to imitate them.
 '''

@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "e74677a3cff42078"
-covering_hash = "3a5b17b6466b338b"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f356a3a1af497055"
+covering_hash = "bc1a5f6555ecf409"
+input_count = 9
 text = '''
-The commentaries read the wonders and signs either as the judgment that fell on Jerusalem or as signs given at Christ's coming and passion, and [Jerome](#c-3f017654343337f5) asks how a prophecy of the last days could already be fulfilled.
+Are these wonders threats or signs of salvation? [Chrysostom](#c-1376c459f2d3972d) finds something terrible in the verse and hears in it both the judgment to come and the taking of Jerusalem. [Bede](#c-ab29e71037e973f5) looks instead to the birth and death of Christ. [Theophylact](#c-67420e9919748941) names the judgment, the fall of Jerusalem and the events at the cross together.
 
-**Judgment and the taking of Jerusalem.** For [Chrysostom](#c-1376c459f2d3972d) Peter "speaks both of the judgment to come, and of the taking of Jerusalem," and "blood and fire, and vapor of smoke" describe the capture. The threat is added, [Chrysostom](#c-f7c78f6171cf8aaa) says, "since the good things were not sufficient to allure them"; though "this has never been fulfilled," he ties it to Vespasian's time, when, unlike in the former judgment, "the faithful did escape," and the order of the words is the order of events: "the inhabitants to be taken, and then the city to be razed and burnt." [Oecumenius](#c-21d73dae22f5689d) likewise refers the words to the coming judgment but "more appropriately and specifically" to Jerusalem's captivity, citing Josephus for portents before its fall. [Theophylact](#c-67420e9919748941) adds the events at the cross and the Roman war, "when smoke billowed from the burning of cities and villages."
+**Jerusalem and the judgment.** For [Chrysostom](#c-f7c78f6171cf8aaa) the order of the words matters, the worst coming first: blood is the taking of the inhabitants, then fire and smoke the burning of the city. [Oecumenius](#c-21d73dae22f5689d) also refers the words to the coming judgment, but thinks they speak "More appropriately and specifically" of Jerusalem and its captivity. He warns against sinning freely, since these things are preludes to a greater retribution. [Theophylact](#c-67420e9919748941) points to the blood the Romans shed in Judea and the smoke of burning cities and villages, a punishment for the audacity against Christ.
 
-**Signs at Christ's coming.** [Bede](#c-ab29e71037e973f5) finds the wonders in heaven in the new star at the Lord's birth and the sun darkened at the cross, and the signs on earth in the earthquake, the opened graves and the risen saints. [Bede](#c-f55cffab0198e422) also reads the triad as "The blood of the Lord's side, the fire of the Holy Spirit, the vapor of compunction and weeping," or else fire as the illumination of believers and smoke as the blindness of the Jews who did not believe, as when the Lord gave the law in fire and smoke. In his Retractions [Bede](#c-19af8d542a3f4cb8) takes the blood to include the bloody sweat in Gethsemane, a sign that "the whole world would be cleansed by the blood of the Lord," so that prayer would rise in every place, not only in Jerusalem. [Theophylact](#c-67420e9919748941) reports a hymn-writer for whom "blood signifies the incarnation, fire signifies the Divinity, the vapor of smoke signifies the Holy Spirit."
+**Who sent these punishments?** [Chrysostom](#c-7a6ab798d1041a02) answers that Christ himself brought them to pass, the same who promised salvation to all who call on the Lord's name. He uses this against the Marcionites, who separate a good God, Christ, from an evil God of the Old Testament, and against those who deny hell: Jerusalem's horrors are nothing beside those of the world to come.
 
-**Now or at the end?** [Jerome](#c-3f017654343337f5) gives two explanations: that the apostles "recorded that certain foretastes and first fruits of the wonders had been fulfilled"; or that, following the prophets, what the Jews expect carnally at the end they held fulfilled spiritually at the first coming, not abusing their hearers, "as the impious Porphyry slanders."
+**Heaven above, earth beneath.** [Bede](#c-ab29e71037e973f5) takes the wonders in heaven as the new star at the Lord's birth and the darkness at his crucifixion, and the signs on earth as the earthquake, split rocks, opened graves and risen saints at his death.
+
+**Blood, fire and smoke.** [Bede](#c-f55cffab0198e422) reads these as the blood from the Lord's side, the fire of the Holy Spirit, and the "vapor of compunction and weeping" that rises from the Spirit's ardor as smoke does from fire. Or the fire may be the enlightening of the faithful, and the smoke the blindness of the Jews who did not believe. [Bede](#c-19af8d542a3f4cb8) later adds the sweat that fell like drops of blood before the betrayal, a sign that the whole world would be cleansed by his blood, and that prayer would be offered in every place, not only in Jerusalem. [Theophylact](#c-67420e9919748941) reports another reading, from a composer of hymns: blood is the incarnation, fire the Divinity, and smoke the Holy Spirit who overshadowed the Virgin.
+
+**Fulfilled already?** [Jerome](#c-3f017654343337f5), writing on Joel's whole prophecy, notes that Peter explained it as fulfilled at the time of the Lord's passion, when the Spirit came at Pentecost, and finds it hard to fit this with the rest of Joel. He reports two answers. One is that what was promised for the last time has been fulfilled only in part, as "foretastes and first fruits of the wonders", until what is perfect comes. The other is that the apostles confirmed what was useful to their hearers, and not in conflict with the present, by testimonies from another time, declaring spiritually fulfilled in Christ's first coming what the Jews expected carnally at the end.
 '''

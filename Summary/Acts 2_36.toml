@@ -1,19 +1,27 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "5e0049ea1cda8561"
-covering_hash = "4935650ebd98501b"
-input_count = 21
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f41a305f8d498213"
+covering_hash = "f41a305f8d498213"
+input_count = 23
 text = '''
-Much of the commentary turns on "hath made." [Athanasius](#c-5275d019a55e9bd3) reports that the Arians cite it against the Son, and [Gregory of Nyssa](#c-851a424c890806ef) reports Eunomius taking it to mean "the pretemporal generation of the Son."
+Much of the comment here turns on one word: if God "made" Jesus Lord and Christ, is the Son a created being? [Athanasius](#c-5275d019a55e9bd3) answers Arians who cited the verse for this, and [Gregory of Nyssa](#c-0ecf2a07108d3bfa) answers Eunomius. Both deny that "made" speaks of the Son's essence, but each explains the word in his own way.
 
-**"That same Jesus, whom ye have crucified."** [Ambrose](#c-931b8f09e673c1f0) answers: "It was not the Godhead, but the flesh, that was crucified." [Chrysostom](#c-0d9e35a152725aee) agrees, adding that "Lord" and "Christ" "belong not to His Essence, but to His dignity." [Gregory](#c-bf9d1e2dbf5cb096) points to the word order: Peter did not say "Him Whom God made Lord, ye crucified," but "Whom ye crucified, Him God made Christ and Lord." [Bede](#c-a6c9aed051f21fa3) places the making in the Virgin's womb: "in humanity, he was made from time by the Father."
+**"Made" as shown, or as made Lord over us.** [Athanasius](#c-5275d019a55e9bd3) first takes "made" as "manifested": by his signs Jesus was shown to be "not merely man, but God in a body and Lord also, the Christ." For those who will not accept that sense, [Athanasius](#c-85aefc76c6f7fc15) offers another. The Son was always Lord, but became our Lord when he became man and redeemed us: "Nor did He then begin to be, but we began to have Him for our Lord." [Athanasius](#c-b1f4e86f6f1671af) adds a parallel, which he calls faint: when Isaac said he had "made" Jacob his brother's lord, he meant Jacob's authority, not his coming into being.
 
-**What "made" means.** [Athanasius](#c-5275d019a55e9bd3) reads it through Peter's opening words, "a man manifested of God," as "He manifested Him." He also takes it of Christ's lordship over us, won by the Cross: "Nor did He then begin to be, but we began to have Him for our Lord" ([Athanasius](#c-85aefc76c6f7fc15)). He compares Isaac's "I have made him thy lord," which spoke of Jacob's authority, not his essence ([Athanasius](#c-b1f4e86f6f1671af)). [Chrysostom](#c-059362299e7df99d), followed by [Oecumenius](#c-28fcc96cbfe27f0b) and [Theophylact](#c-3b5602a5586b07ed), glosses the word as "ordained" or "appointed," with no "communication of substance." Both [Chrysostom](#c-059362299e7df99d) and [Oecumenius](#c-28fcc96cbfe27f0b) note that Peter, after lofty claims, steps down to the humbler "hath made" instead of saying He sits at the right hand. [Gregory of Nyssa](#c-37e9f3a8192a1777) goes further: the humanity, exalted after the Passion, "became Lord instead of servant" through its union with the Godhead. By "making," he says, Peter means "making anew" ([Gregory](#c-0ecf2a07108d3bfa)); the flesh becomes Divine as a drop of vinegar becomes sea ([Gregory](#c-05d2bfeaad218efc)).
+**"Made" as the raising of the crucified manhood.** For [Gregory of Nyssa](#c-37e9f3a8192a1777), God needs no exalting, so it was the humanity that was exalted, after the Passion. United with the Word, it "became Lord instead of servant, Christ a King instead of a subject." [Gregory](#c-bf9d1e2dbf5cb096) argues from Peter's word order, first "Whom ye crucified," then "Him God made Christ and Lord," that Peter speaks of what came after the Passion, not of what was before the ages. Against the charge that this makes "two Christs," [Gregory](#c-05d2bfeaad218efc) replies that it teaches the union of the man with the Divinity.
 
-**"Christ," the Anointed.** [Tertullian](#c-d3d7b3122160babf) uses the title to tell the Son from the Father: Christ is "Jesus who was anointed by the Father, and not the Father." [Cyril of Jerusalem](#c-224e09de39b6cb2c) says the anointing was not figurative, like that of kings with oil: "as man in the form of a servant" he was anointed by the Spirit.
+**"Made" as made man.** [Ambrose](#c-51feebe5ea6b8c11), in his work on his brother's death, refers the word to Christ's bodily nature: being made man, he is unlike the Father "not in Godhead but in His body." [Bede](#c-a6c9aed051f21fa3) distinguishes the Son's eternal birth from the Father from his being made in time, in his humanity, when he became incarnate in the Virgin's womb.
 
-**"Let all the house of Israel know."** [Chrysostom](#c-059362299e7df99d) says Peter closes with "whom ye crucified" to fill his hearers with terror, since fear chastens more than benefits attract. [Athanasius](#c-ae800539f5e7c128) has Peter correcting Jews who expected the Christ as "a mere man" who would not suffer. [Irenaeus](#c-6bd9f9b7867fe71b) concludes that "the Christ whom God promised to send, He sent in Jesus, whom they crucified and God raised up," not a second Christ who "flew off on high."
+**"Made" as appointed.** [Chrysostom](#c-059362299e7df99d), followed by [Oecumenius](#c-28fcc96cbfe27f0b) and [Theophylact](#c-3b5602a5586b07ed), takes the word to mean ordained or appointed, not as a statement about being. In his homily on John, [Chrysostom](#c-0d9e35a152725aee) says that "Lord" and "Christ" name the Son's dignity, not his essence: the one his power, the other his having been anointed.
+
+**"Whom ye have crucified."** [Ambrose](#c-931b8f09e673c1f0) tells those who quote only the first half to read on: it was the flesh, not the Godhead, that was crucified, so it does not follow that the Son is created. [Chrysostom](#c-0d9e35a152725aee) argues that whoever refers all the words to the Godhead must make the Godhead capable of suffering. In his homily on Acts, [Chrysostom](#c-059362299e7df99d) notes the effect on the hearers: Peter ends here to expose their deed and strike them with fear, since people are "not so much attracted by benefits as they are chastened by fear."
+
+**"That same Jesus."** [Irenaeus](#c-6bd9f9b7867fe71b) uses Peter's sermon against the idea that one Christ suffered and rose while another "flew off on high": the Christ whom God promised, he sent in Jesus. [Tertullian](#c-d3d7b3122160babf) reads "Christ" as "Anointed," so Jesus must be the Son who was anointed, not the Father who anointed him.
+
+**What Israel is to know.** [Athanasius](#c-ae800539f5e7c128) says that Peter corrects his Jewish hearers on two points: they did not reckon that the Christ would suffer, and they supposed him a mere man. The resurrection shows that the prophecies meant Jesus. [Bede](#c-a6c9aed051f21fa3) finds Peter's proof that Jesus is Lord in David's psalm and in Joel's prophecy of the Spirit, fulfilled that very day.
+
+**"Both Lord and Christ."** [Bede](#c-7dcbacf3082a6e05) also explains the names. "Jesus" is the man's proper name, "Lord" a term of power, and "Christ" a title of king or priest, since both were anointed. As priest he cleanses us by the sacrifice of his passion and intercedes for us even now; as king he leads us, our adversaries defeated, to an immortal kingdom.
 '''
