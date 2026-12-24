@@ -1,19 +1,23 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "16bf1588f190b4d3"
+input_hash = "7f9e839bfa7301cd"
 covering_hash = "5265f10a5ed4f7c7"
-input_count = 17
+input_count = 19
 text = '''
-The expected answer is "no one", and several of these commentators ground it in the fact that every gift starts with God. [Aquinas](#c-b2f26a1a7d225a40) traces the wording to Job 41:2. [Tertullian](#c-602e61d706ed0805) reads it as part of the Isaiah quotation, so it is the Creator's word, and he asks why Marcion kept it.
+Paul's question expects the answer "no one". [Origen](#c-75fd1f029c92a673) gives the plainest reason: nobody has first bestowed anything on his Maker, since "even this very thing that he is, each one has received from his Creator." [Aquinas](#c-5d8e3b656bc8cb9e) argues that man can give God only what he has received from him, so God's wisdom is not helped by another's gift. [Thomas Aquinas](#c-b2f26a1a7d225a40) also traces the words to Job 41.
 
-**Nothing to give that was not received**: [Origen](#c-75fd1f029c92a673) says no one has given his Maker anything first, "since even this very thing that he is, each one has received from his Creator." [Aquinas](#c-5d8e3b656bc8cb9e) agrees: "man can give God only what he has received from God." [Ambrosiaster](#c-1b36e368c44525cd) says God "alone needs nothing; for all things are from Him." Against Hermogenes, [Tertullian](#c-7a5af83d7d0a4e1b) answers "Surely none!", because no material belonging to anyone else was there when God made the world. [Hilary](#c-2af28427a923121d) says God received his being from no one, so "no antecedent giver can claim service from Him."
+**A giver who owes nothing.** [Chrysostom](#c-8f218360651307ee), followed by [Theophylact](#c-339a3f6b67237100), says that God, the source of good things, does not give as one repaying what he has received. Chrysostom calls this a chief mark of riches, "to overflow abundantly, and yet need no aid." [Theodoret](#c-6838caf2d26ab6f9) matches this question to the "riches" of verse 33: God freely gave existence and then well-being, though in mercy he condescends to call each free gift a repayment.
 
-**God gives first, not as repayment**: [Chrysostom](#c-8f218360651307ee) says God gives "as always being Himself the first to do the benefits." [Theophylact](#c-339a3f6b67237100) likewise says God gives "not as one obligated to repay." [Theodoret](#c-6838caf2d26ab6f9) connects it with the "riches" of 11:33: God freely gave being and well-being, though in mercy he calls the gift a repayment. For [Augustine](#c-3e172bcbaef102ef), God became our debtor by promising, not by borrowing, so we cannot say "Give what Thou hast received," but we can say "Give what Thou hast promised."
+**Nothing before God.** [Tertullian](#c-7a5af83d7d0a4e1b), writing against Hermogenes, finds the verse in agreement with his argument that all things were made of nothing: no one gave to God first, because no power, material or nature belonging to another was present with him. For [Hilary](#c-2af28427a923121d), God received his being from no one, so "no antecedent giver can claim service from Him in return for a gift bestowed." He lacks nothing, and not even the subjection of the Son will complete him.
 
-**Grace and merit**: [Pelagius](#c-800dbdd6da791000), whom a council condemned, uses the verse against anyone who claims to have done something first and so "boasts that he has received what he deserved." [Augustine](#c-20a96ccca615e6f2) turns it against those who want to give God something of free will first, so that grace comes back to them as a reward. In another treatise [Augustine](#c-6c2c5602e82033cb) applies it to the beginning of faith: if that were ours, grace would be repaid to merit, which "Pelagius himself condemned, that he might not be condemned." [Prosper](#c-f4d786b1dc5a21e1) concludes that salvation "is gratuitous and is therefore the glory of God." For [Bonaventure](#c-e8708a762383fd9e), salvation is by special grace and damnation by common justice, so no one can complain.
+**Merit and grace.** [Augustine](#c-20a96ccca615e6f2) turns the verse on those who want to give God something of their free will first, so that grace may come back as a reward: even what they think they gave, they had received from him. [Augustine](#c-6c2c5602e82033cb) elsewhere applies it to the beginning of faith. If that came from ourselves and God only added the increase, grace would be given according to our merits. [Pelagius](#c-800dbdd6da791000), whom a council condemned, hears a rebuke to boasting here: who has done something beforehand, so as to boast of receiving what he deserved "instead of magnifying God's mercy"?
 
-**The Son and the Father**: [Ambrose](#c-a2eeedc60859667f) reads the verse of the Son. It does not deny that the Son received from the Father by nature, but it shows that neither is before the other. On another Greek reading, the one to whom nothing can be added is not unequal to the perfect Father.
+**Why one and not another?** [Bonaventure](#c-e8708a762383fd9e) answers with Paul's whole exclamation, this verse included, when asked why grace is given to one sinner rather than another: human talk must fall silent.
+
+**Can God be a debtor?** Only by promising, not by borrowing, says [Augustine](#c-3e172bcbaef102ef) in a sermon. Because of this verse we cannot tell him, "Give back what Thou hast received", but we may say, "Give what Thou hast promised."
+
+**The Father and the Son.** [Ambrose](#c-a2eeedc60859667f) argues that the verse speaks of the Son. The Son has indeed received from the Father, but by virtue of his nature, not as one who began to be after him, so neither is before the other. He also knows Greek manuscripts with a different verb, which he takes to mean that nothing can be added to the Son, who is therefore not unequal to the perfect Father. He allows that his opponents may refer the passage to the Father, but holds that this would not lessen the Son either.
 '''

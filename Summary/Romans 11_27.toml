@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "669d77bdbf5ac00c"
-covering_hash = "2e2c41cfc7dfd8c9"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c807d8d7d2021217"
+covering_hash = "c807d8d7d2021217"
+input_count = 11
 text = '''
-Most of these commentaries tie the forgiveness promised here to the new covenant or to baptism. [Chrysostom](#c-54b5112073a86a95) says it comes about "Not when they are circumcised, not when they sacrifice," but when they are forgiven. Since the Jews have never yet received remission by baptism, he concludes, "certainly it will come to pass." [Theophylact](#c-8e85dcbd3a97b71e) argues the same way: the remission comes "through baptism," and though the Jews are hardened now, "this will be fulfilled afterwards." [Theodoret](#c-a1728f31f55f2217) reasons that the law punishes transgressors and the Jews were always under its accusation, so the prophecy "points out the forgiveness which arises from baptism." [Aquinas](#c-9bf0ede841bc5575) says a new covenant is promised because the old could not remove sins (Hebrews 10:4); the new one remits sin "through the blood of Christ." [Pelagius](#c-a179094d590837c0) identifies it with the new covenant Jeremiah promised, which only those "whose sins have been wiped away" receive.
+[Chrysostom](#c-54b5112073a86a95) finds the point of the verse in its condition: God's covenant with Israel comes "not when they are circumcised, not when they sacrifice," but when they are forgiven. Since this was promised and they have never yet had remission of sins by baptism, he concludes that it will certainly come to pass. [Theophylact](#c-8e85dcbd3a97b71e) follows him: being hardened, they have not received that remission now, but the promise of it "will be fulfilled afterwards."
 
-[Ambrosiaster](#c-990d72e41b763791) applies the verse to the present: Christ "daily forgives the sins of those who turn to him" and does not condemn unbelievers at once, but waits for them. [Gennadius](#c-b5fb2288b158a901) says Israel's salvation will be "clear and indisputable" once its sins are forgiven. [Jerome](#c-68e7c06754790518) cites the verse within an Isaiah promise that he refers to the elect of Israel, those chosen in the Apostles.
+**Why not the Law?** [Theodoret](#c-a1728f31f55f2217) argues that the law punishes transgressors, and the Jews were always under that charge, so the forgiveness meant here must be that of baptism. [Aquinas](#c-9bf0ede841bc5575), in the 13th century, reads "my covenant" as the new one promised in Jeremiah: the old could not remove sins, but this one remits them through the blood of Christ. [Pelagius](#c-a179094d590837c0), whom a council condemned, also points to Jeremiah, and says that only those made new, their sins wiped away, will receive it.
 
-[Origen](#c-207b62e66f9a723f) makes a textual point: "when I shall have taken away their sins" is not in Isaiah or in the Hebrew, "yet it has been assumed on the Apostle's authority." He takes the covenant to be that the Lord would wash away the filth of Sion, so that impieties are turned away from Israel and its sins taken away.
+**"Unto them."** [Jerome](#c-68e7c06754790518) cites the passage to show that the promises about Zion and Jerusalem are made not to all the Jews generally, but to those of Israel "chosen in the Apostles and through the Apostles." [Theodoret](#c-a1728f31f55f2217), commenting on Romans, takes the "all Israel" of the verse before as believers, whether Jews by descent or Gentiles joined to Israel by faith. On the Psalms, [Theodoret](#c-0b404ea68e5113e9) applies the words to a salvation still to come to the Jews through Elijah, and warns against expecting a rebuilt Jerusalem and the worship of the Law: what is to be awaited is calling, faith in Christ and the life of the new covenant. [Hilary](#c-34182264222e2d02) uses them to explain how Christ's enemies are put under his feet: Israel, an enemy as regards the gospel but beloved for the fathers' sake, is reserved for that subjection.
+
+**"When I shall take away their sins."** [Origen](#c-207b62e66f9a723f) notes that these words are not in the passage of Isaiah Paul is quoting, nor in the Hebrew, but are accepted on the Apostle's authority. He explains the covenant by another prophecy, that the Lord will wash away the filth of Sion's sons and daughters and cleanse the blood from her midst "in the spirit of judgment and the spirit of burning": that their sins should be taken away in this way was God's covenant with them. [Ambrosiaster](#c-990d72e41b763791) sees the promise at work already, as long as there are believers: the Lord Jesus "daily forgives the sins of those who turn to him," and does not condemn unbelievers at once, but waits, knowing that they may come to know God.
 '''

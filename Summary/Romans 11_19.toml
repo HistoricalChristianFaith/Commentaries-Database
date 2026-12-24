@@ -1,13 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "a1111d6a0891a535"
-covering_hash = "d9eb6e9bab15eb75"
-input_count = 6
+input_hash = "427935a89890873e"
+covering_hash = "427935a89890873e"
+input_count = 14
 text = '''
-Romans 11:19 is read as a boast Paul puts in a Gentile's mouth so that he can answer it. [Ambrosiaster](#c-ff41daea11f79ca6) says Paul speaks "in the person of a believing Gentile" who thinks he may rejoice that the Jews' downfall made room for him. [Origen](#c-f6a38634aa95a4ab) hears it from people "more shamelessly insulting" the broken branches. [Aquinas](#c-c537adad1231ed94) spells out where the objection leads: no one accepts losing one thing except for something more precious, so "it would seem that the gentile nations are more valuable and acceptable to God than Judea."
+Paul here voices a Gentile who is pleased that Jewish branches fell to make room for him. [Ambrosiaster](#c-ff41daea11f79ca6) says Paul wants to suppress this arrogance, so that one may rejoice in salvation without insulting another's suffering. [Origen](#c-f6a38634aa95a4ab) hears people "more shamelessly insulting", whom Paul restrains with a reminder: those they insult once stood where they now stand, and they too can sin.
 
-[Ambrosiaster](#c-ff41daea11f79ca6) and [Theophylact](#c-37465a0581c036ea) deny that the branches were broken off for the Gentiles' sake. For Ambrosiaster, the Jews "made themselves rejected by despising God's gift", and so only gave the Gentiles an opportunity. Theophylact says the Gentiles were chosen "for the faith which the Gentiles displayed", not because God owed them the honour. [Chrysostom](#c-ee3fba74ddbcdef2) makes a different point: Paul raises the objection to show that his own earlier words about the Jews' fall were said to win them over. The Gentiles were not saved "because they had fallen, but the reverse", and "the providence in regard to the Gentiles was a main object". [Theodoret](#c-9538fe03774826ca) answers the boast in terms of the root: "Infidelity has rendered them aliens from the root", while faith joined the Gentile to it.
+**"That I might be graffed in":** Was the fall of the one for the sake of the other? [Ambrosiaster](#c-ff41daea11f79ca6) says God did not reject the Jews so that Gentiles might enter; they "made themselves rejected by despising God's gift", and so gave the Gentiles an opportunity for salvation. [Chrysostom](#c-ee3fba74ddbcdef2) says that Paul, by way of this objection, now sets out the opposite of his earlier position, showing that what he said before did not belong directly to his subject but was meant to draw people to him. The Gentiles were not saved because the Jews had fallen; God's care for the Gentiles was "a main object", even though Paul seems to put it in another form. [Theophylact](#c-37465a0581c036ea) says the Gentiles were chosen for the faith they displayed, not because the Jews sinned. The branches fell by their own unbelief, "not because God owed you that honor".
+
+**The objection at its strongest:** [Aquinas](#c-c537adad1231ed94) spells out the Gentile's reasoning before Paul excludes it. God permitted the Jews to fall from faith so that Gentiles might enter; but no one accepts a loss except for something more precious, "just as a physician allows a foot to remain sore in order to heal the eye". So it would seem that the Gentiles are more acceptable to God than Judea.
+
+**Broken off by choice, not nature:** [Origen](#c-f6a38634aa95a4ab) turns the image against the schools of Valentinus and Basilides, who held that some souls are by nature always saved and others always lost. Here good branches are broken off for their own unbelief, and wild ones are grafted in. All rational beings share one nature, he says, and free choice makes each a good olive or a wild one.
+
+**What the branches were broken from:** [Origen](#c-f6a38634aa95a4ab) knows no holy root but Christ, since it was in him that the broken branches did not believe. [Augustine](#c-3f3c8e4fc0e66334) names Abraham, Isaac and Jacob as the roots. [Theodoret](#c-582fa8937f78face), commenting on Ezekiel, reports Paul as saying that believing Gentiles are grafted into "the pious root of the Jews" and unbelieving Jews broken off from it. His reason is that the nations received the knowledge of God through Jews who had believed, and learned of Christ from the prophetic books kept among the Jews.
+
+**Pride and humility:** In a sermon, [Augustine](#c-3f3c8e4fc0e66334) says the natural branches were cut off for pride and the wild olive grafted in for humility, like that of the woman who asked only for crumbs and of the centurion. His hearers must hold humility fast so as not to be cut off themselves. He also carries the image beyond Jews and Gentiles. [Augustine](#c-9b9eb6efb1b7b5de) elsewhere speaks of heretics as branches once grafted from the wild olive and now broken off by pride, to be gathered because God can graft them back. Against Faustus, [Augustine](#c-1b72731257d2b036) tells the Manichaeans that by refusing this root they remain in the bitterness of the wild olive, and calls them to be grafted in.
 '''

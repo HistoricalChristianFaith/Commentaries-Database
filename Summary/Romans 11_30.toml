@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "978e3d03710dc457"
-covering_hash = "978e3d03710dc457"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c698e1516f2f944f"
+covering_hash = "c698e1516f2f944f"
+input_count = 9
 text = '''
-The commentators read this verse as the first half of a parallel: the Gentiles were once unbelieving and have now found mercy. [Origen](#c-95952db0569ebbe9) and [Aquinas](#c-a284b071bbfd5e04) say Israel's unbelief gave the occasion for it.
+Paul reminds the Gentiles of their own past unbelief, and several commentators find in it a reason to hope for Israel. [Origen](#c-95952db0569ebbe9) draws the parallel: God did not "utterly abandon" the Gentiles when they did not believe, and so those of Israel who have now not believed "will not be left forever in their unbelief", but will obtain mercy once the fullness of the Gentiles has come in. [Aquinas](#c-a284b071bbfd5e04) likewise takes the verse as beginning Paul's reason for the future salvation of the Jews: the two peoples are saved in a similar way.
 
-**Mercy occasioned by Israel's unbelief.** [Origen](#c-95952db0569ebbe9) says God did not abandon the Gentiles in their unbelief: "the occasion of mercy being conferred upon you was the unbelief of the people of Israel." For him this is why Israel will not be left in unbelief forever. [Aquinas](#c-a284b071bbfd5e04) likewise reads the verse as Paul's reason for the Jews' future salvation, calling their unbelief "the occasion of your salvation." [Theodoret](#c-3179f4cde727018a) recalls how long the Gentiles lived in sin, yet the merciful Lord overlooked it and, "when these (the Jews) would not believe, called you in their room."
+**"In times past have not believed"**: [Chrysostom](#c-897456fffce03c97) reads the verse as a history of two callings. The Gentiles were called first; when they would not come, the Jews were elected; when the Jews would not believe, the Gentiles were brought over. [Theophylact](#c-a866b0e345451709) tells the same sequence, adding that the Jews then "received the law" and that it was Christ whom they later did not obey. Chrysostom sees a difference in the last turn: the Gentiles have not been "so saved as to be put away again, as the Jews were", but so as to draw the Jews over through jealousy while they themselves abide.
 
-**Not by merit.** [Ambrosiaster](#c-f5eb9182fd8d7504) says Paul brings up the Gentiles' rebellion so that they will not insult the unbelieving Jews: "now you have received mercy, not through your own merit, but to their blame." [Pelagius](#c-99029f3346ee6264) also stresses "not because you have deserved it." [Cyril](#c-f3e1104dc7e76e5d) takes the verse to show that Jews and Gentiles were guilty of the same thing and cleansed "by one and the same grace."
+**"Through their unbelief"**: [Origen](#c-95952db0569ebbe9) and [Aquinas](#c-a284b071bbfd5e04) both call Israel's unbelief the "occasion" of the mercy or salvation that came to the Gentiles. [Ambrose](#c-4a9096a877a8e064) sets the exchange among the divine mysteries at which Paul marvels. The remnant of blinded Israel, he says, was saved according to the election of grace after the fullness of the Gentiles had come in, and so "the fault of Israel profited the Gentiles, and the faith of the Gentiles set the Israelite people free."
 
-**An alternation.** [Chrysostom](#c-897456fffce03c97) reads "in times past" as a history of turns. The Gentiles were called first and would not come, so the Jews were chosen. When the Jews in turn would not believe, the Gentiles were brought in. Paul ends the story with mercy, not with rejection. [Theophylact](#c-a866b0e345451709) follows him: because the Gentiles would not obey, the Jews "were chosen and received the law," and when the Jews did not obey Christ, the Gentiles were chosen and shown mercy.
+**"Obtained mercy"**: For [Ambrosiaster](#c-f5eb9182fd8d7504), Paul recalls the Gentiles' unbelief so that they will not boastfully insult the Jews, since they received mercy "not through your own merit, but to their blame", that is, to the blame of the Jews. He then asks why the Jews, who had lived by God's law and been given the promise, should not receive it too when converted. [Pelagius](#c-99029f3346ee6264), whom a council condemned, also says that the Gentiles had not deserved this mercy. [Cyril of Alexandria](#c-f3e1104dc7e76e5d) puts both peoples on one footing: guilty of the same thing, and cleansed by "one and the same grace". [Theodoret](#c-3179f4cde727018a) stresses willingness: God overlooked the Gentiles' long ungodliness and blessed "such as were willing to receive it", so it would not be inconsistent for him to accept the Jews also, "whenever willing to believe".
 '''

@@ -1,17 +1,23 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "68da1c30a77827cd"
-covering_hash = "b1238e514a4c12b6"
-input_count = 12
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c8abf2b87bafe0cf"
+covering_hash = "2856f9ddb65e4ecd"
+input_count = 15
 text = '''
-Romans 11:18 is read as a check on Gentile believers tempted to gloat over the unbelieving Jews. [Augustine](#c-73e62f527bdc0cf7) describes Paul putting down the nations who were "lifting up themselves" against the Jews who crucified Christ.
+Paul forbids Gentile believers to exult over the Jews. [Ambrosiaster](#c-ca2747af2b910d9d) takes this as a warning not to rejoice in their unbelief, since God is displeased when anyone exults in another's misfortunes. Nor were they cast off for the Gentiles' sake: they did not believe, and so gave occasion for the Gentiles to be preached to. [Origen](#c-f6a38634aa95a4ab) grounds the warning in grace: "we have nothing that we have not received", so why boast as though we had not received it?
 
-**"Boast not against the branches."** [Ambrosiaster](#c-ca2747af2b910d9d) reads it as "do not rejoice in their unbelief", since God is displeased when anyone exults in another's misfortune (citing Proverbs). The Jews were not cast off for the Gentiles' sake. [Pelagius](#c-04aaac8429f81791), whom a council condemned, gives the same warning against rejoicing in their fall. [Origen](#c-f6a38634aa95a4ab) forbids insulting the broken branches. [Aquinas](#c-d57c6eb8330056b7) grants that the Gentiles' new standing may seem a reason to boast, but forbids it. [Chrysostom](#c-eee0bfc8ec2bc6a9) finds a double edge. Paul seems to comfort the Jew but shows his dishonour: "it is into their place that ye have been set, and their goods that ye enjoy." In this way the same words rebuke the Gentile and provoke the Jew to faith. [Theophylact](#c-b5548c802176ffbe) follows him: Paul praises the Jews only in appearance and spurs them to zeal.
+**"The root thee."** [Ambrosiaster](#c-ca2747af2b910d9d) says that to exalt yourself over those into whose root you were grafted is to insult the race that received you, and that you will not stand "if you destroy that by which you stand." [Aquinas](#c-a3caf907a3ebadc3) explains that Judea did not receive salvation from the Gentiles, but the reverse: "salvation is from the Jews", and all nations were to be blessed in Abraham. In his work on Ezekiel, [Theodoret](#c-582fa8937f78face) says how this came about: the apostles were Jews, and the nations believed by learning of Christ from the prophetic books kept among the Jews.
 
-**"The root thee."** [Origen](#c-f6a38634aa95a4ab) adds: "we have nothing that we have not received." [Theodoret](#c-c5c231bdce608d4c) says "thou needest it, not it thee"; [Pelagius](#c-04aaac8429f81791), "you do not supply them with life, but they supply you." [Ambrosiaster](#c-ca2747af2b910d9d) warns that to insult the race that received you is to undermine yourself: "nor will you stand if you destroy that by which you stand." [Aquinas](#c-a3caf907a3ebadc3) explains that Judea did not receive salvation from the Gentiles, for "salvation is from the Jews" and all nations are blessed in Abraham. [Augustine](#c-b6e64a57662d999b) draws a Christological point: because the trunk bears the graft, the Lord is still King of the Jews, and "the wild olive cannot take away the name of the olive tree."
+**Who the root is.** For [Theodoret](#c-c5c231bdce608d4c) it is Abraham; [Augustine](#c-73e62f527bdc0cf7) places it in the patriarchs, and [Aquinas](#c-d57c6eb8330056b7) in the patriarchs and prophets. [Origen](#c-f6a38634aa95a4ab) knows that some name Abraham, Seth or another of the fathers, but says he knows "no other root that is holy" than Christ, in whom those who stand by faith stand.
 
-**Applications.** [Jerome](#c-16b03ec8322b5e88) says that whenever he sees synagogues he remembers that "we ought not to exult over the olive tree whose branches were broken, but to fear". [Augustine](#c-09c7e6f16b5e5719) uses the verse to warn Christ's virgins not to despise the married fathers and mothers of God's people.
+**"The branches."** [Theodoret](#c-c5c231bdce608d4c) understands the disbelieving Jews, the branches broken off. [Aquinas](#c-a3caf907a3ebadc3) has the warning cover insults to Jews "who stand upright or have been cut off".
+
+**A word aimed at the Jews too.** [Chrysostom](#c-eee0bfc8ec2bc6a9), followed by [Theophylact](#c-b5548c802176ffbe), thinks the comfort given the Jews here is only apparent: being borne by the root does nothing for branches already cut off. Paul is really rousing them by showing that others now hold what was theirs. Chrysostom adds that the wording itself implies that what was done deserved boasting of, "even if it was not right to boast".
+
+**A graft against nature.** [Augustine](#c-73e62f527bdc0cf7) observes that a graft normally bears its own fruit, not the root's. That the wild olive should bear olives and not wild berries is the work of God's omnipotence, and to this he ties the command not to boast.
+
+**Applied.** [Augustine](#c-b6e64a57662d999b), preaching on Pilate's inscription, argues that because the trunk bears the wild olive, Christ remains King of the Jews even while He rules all the Gentiles. In [Augustine](#c-09c7e6f16b5e5719)'s book on virginity, the same warning teaches consecrated virgins not to despise the fathers and mothers of the People of God, who served the Christ to come even by begetting children, although continence is preferred to marriage. [Jerome](#c-16b03ec8322b5e88) says that the sight of synagogues always reminds him not to exult but to fear a like fall, though he goes on to call them "tombs in the desert."
 '''
