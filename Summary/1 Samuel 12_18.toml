@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "be103183b429f5f1"
 covering_hash = "be103183b429f5f1"
 input_count = 3
 text = '''
-The storm sent at Samuel's call is taken as proof that God hears the prayers of the just, and as a figure of the conversion of hearts. [Clement](#c-0b9afb4f434c77bd) uses it to show that the God "who sendeth His rain on the just and on the unjust" is the one God, and that Scripture "is full of instances of God, in reference to the prayers of the just, hearing and performing each one of their petitions."
+[Clement](#c-0b9afb4f434c77bd) takes the storm as evidence of who governs the weather: the one God, acting "by the subject powers", is he who sends rain "on the just and on the unjust". It is also, for him, one of Scripture's many instances of God hearing the prayers of the just and performing what they ask.
 
-[Origen](#c-c1be430ae6321c3e) makes it spiritual: when one "adorned by the Spirit" prays, God gives "thunders and rain that waters the Soul," so that the one formerly in vice fears the Lord and reveres the minister whose prayers are heard.
+[Origen](#c-c1be430ae6321c3e) holds that what Samuel did through prayer can still be done spiritually by anyone who truly depends on God and "has become worthy to be heard". He links the wheat harvest with Jesus' words about fields "white already unto harvest". In this harvest, when someone adorned by the Spirit prays, God gives thunders and a rain "that waters the Soul". The aim is that a person formerly in vice may deeply fear the Lord, and also the minister of God's gift, whose claim to reverence is attested by the hearing of his prayers.
 
-[Gregory](#c-48be0a8d9bf52c6f), applying it to his own time, sees preachers crying to God for the people; God's voice stirs sinners to know their wickedness, and His rain is "the infusion of heavenly grace." The harvest setting marks a miracle, for "The transformation of the heart is indeed no less a miracle than the disturbance of the air." That the people "feared the Lord and Samuel" shows the order of conversion: the converted submit to God, and "for God's sake" to men.
+[Gregory](#c-48be0a8d9bf52c6f) applies the scene to preachers, whose cry to God is their devoted petition for the salvation of the elect. The thunder is God stirring sinners' hearts to recognize their wickedness; the rain is heavenly grace, which helps them not only to abandon evil but to do the good they desire. Such a change of heart, he says, is no less a miracle than a storm out of season, and to shake "an insensible mind with an inward thunder" is a greater one than thunder in the clouds. He also finds the right order of conversion in the order of the words: after thunder and rain comes fear of "the Lord and Samuel", because the converted mind is so subject to God that for God's sake it submits to men as well.
 '''

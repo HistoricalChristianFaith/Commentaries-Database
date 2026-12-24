@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "0c2412b1f13f1b1d"
-covering_hash = "0c2412b1f13f1b1d"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "7cd4636706a81064"
+covering_hash = "7cd4636706a81064"
+input_count = 7
 text = '''
-Samuel's refusal to stop praying for the people who had rejected him is read as an example of love for those one leads, even when they are enemies, with one caution about what such prayer can do. [Gregory](#c-09a26c05f3880387) observes that under the Law, which said "You shall love your neighbor, and you shall hate your enemy," it would not have been sin to stop praying for those who rejected him; Samuel, "raised to the summit of charity," loved his enemies, "Instructed indeed by the commandment of the old Law, but illuminated by the splendors of the new grace." If enemies could be loved then, how much more now, when the Gospel commands it. In a homily on the Lord's word "If Moses and Samuel stood before me," [Gregory](#c-2aa883853f4d6c83) says these two are singled out because they alone "are read to have prayed even for their enemies," and concludes that "the power of true prayer is the loftiness of charity," so prayer for enemies must come from love, not mere precept. [Bede](#c-a7074bd8312ef586) calls it a "remarkable example of fraternal love": expelled from leadership, Samuel counts it a sin not to raise those who rejected him "equally by praying and admonishing." [Bonaventure](#c-55ba436fad637719) gives it as an instance of the gift of piety, which "consists in the abundance of interior compassion."
+Samuel makes this promise to a people who have just set him aside for a king, and [Gregory](#c-09a26c05f3880387) and [Bede](#c-a7074bd8312ef586) both see in it his love for those who rejected him. Gregory also explains what makes the way "good" and "right", while [Chrysostom](#c-2ecfc0400bc26d18) asks what such prayers can do for people who do nothing themselves.
 
-**The ruler's affection, and its limits.** [Chrysostom](#c-3fa827650fd516ba) ranks Samuel with Moses, David and, far beyond them, Paul as leaders marked by affection for their flock: "Samuel too was very affectionate." Elsewhere [Chrysostom](#c-2ecfc0400bc26d18) presses a hard question: Samuel never ceased praying, yet the Israelites perished. Prayers "profit even greatly," but only "when we also do something."
+**Why ceasing would be a sin.** [Gregory](#c-09a26c05f3880387) observes that by the precept of the Law, which he cites as "You shall love your neighbor, and you shall hate your enemy", Samuel would not have sinned by leaving off prayer for those who had rejected him. That he calls it a sin shows him already living by "evangelical perfection", embracing his very enemies. How much more, Gregory argues, must we love ours, now that the Gospel commands it. [Bede](#c-a7074bd8312ef586) holds Samuel up for imitation as a "remarkable example of fraternal love": though expelled from leadership, he counts it a sin not to strive to raise those who rejected him to eternal joys, "equally by praying and admonishing."
 
-**"The good and the right way."** [Gregory](#c-09a26c05f3880387) notes that Samuel set out to teach as well as pray, and distinguishes the two words: the way is good by which one strives toward the heavenly homeland, right by which one arrives easily; Israel's road from Egypt was good, but in its wandering not right.
+**The affection behind the prayer.** [Chrysostom](#c-3fa827650fd516ba) takes the words as a sign of Samuel's warm affection for the people, and sets him beside Moses and David, though he says Paul burned for his subjects "in a far greater degree". [Bonaventure](#c-55ba436fad637719) finds here the gift of piety, which is exercised in "the abundance of interior compassion": the people had sinned and feared that Samuel would not want to pray for them.
+
+**The power and limits of such prayer.** In a homily, [Gregory](#c-2aa883853f4d6c83) uses the verse to explain why God singles out Moses and Samuel when he says that even their pleading would not turn him toward his people. These two alone in the Old Testament, he says, are read to have prayed even for their enemies, and the power of true prayer is "the loftiness of charity." So whoever prays for an enemy, but not out of charity, asks nothing for him. [Chrysostom](#c-2ecfc0400bc26d18) points out that the Israelites perished despite Samuel's promise. Prayers do profit greatly, he answers, "but it is when we also do something": they assist a person who is also working, and the idle receive no great benefit.
+
+**"The good and the right way".** For [Gregory](#c-09a26c05f3880387), a way is good if it leads toward the heavenly homeland, and right if one arrives easily. Israel's road from Egypt was good, since it led to the promised land, but not right while they wandered in the wilderness. The way is both, he says, when we are converted to the religious life and serve God with fervor. [Gregory](#c-eb39ae79ff9c89b2) then lets Samuel's next words define it: to fear God, and to serve him in truth and with the whole heart. To serve him in truth, he explains, is to carry out his precepts for the sake of heavenly reward alone.
 '''
