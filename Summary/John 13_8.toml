@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "04ca87617ce2e7c1"
+covering_hash = "971ccf86f4869385"
+input_count = 29
+text = '''
+Two questions run through these commentaries: whether Peter's refusal was devotion or a fault, and what washing it is without which he has "no part" with Christ. [Cyril of Alexandria](#c-98cade527f45c36a) hears two things in Jesus' answer. Peter will have no part with him if he refuses this lesson of humility; and, more generally, no one shares in Christ's life unless through his grace the defilement of sin and error is washed away.
+
+**Peter's refusal.** [Chrysostom](#c-f2f83f18a8dfddb3) finds reverence in both the refusal and the consent that follows, since both came "from a fervent mind". [Severian](#c-390859cc40be0c4f) says Peter had the right feelings but did not understand the full meaning of the incarnation. [Origen](#c-3be4416ea6fdfde3) is more critical: though Peter seemed well intentioned, his words accuse Jesus of acting without a reason, and accuse the disciples who had offered their feet. [Aquinas](#c-d8f71e927f436d8a), citing Origen on that last point, calls Peter's zeal disordered. It also refused something beneficial and seemed disrespectful in opposing Christ's plans.
+
+**The threat.** [Chrysostom](#c-81cc89677e805bc9), followed by [Theophylact](#c-92cdf50e2ebc64bb), explains why Jesus warns Peter instead of saying that he is teaching humility: Peter would have promised humility in order to avoid the washing. So Jesus names what would move him most, separation from himself.
+
+**"If I wash thee not."** [Origen](#c-0b7c77fdb49eedf2) takes this as said to all believers: if only we offer our feet, Christ is ready to wash the feet of our soul with the grace of the Holy Spirit and the word of doctrine. [Augustine](#c-7123cfd1e0af85f3) notes that Jesus says "thee" though he means only the feet, as we say "You are trampling on me" when only our foot is trodden on. For [Bonaventure](#c-3d03765fd8c131f5), the "part" is eternal fellowship with God. [Aquinas](#c-d8f71e927f436d8a) distinguishes what the act signifies from the act itself. Spiritual cleanness is needed to share the eternal inheritance; the footwashing in itself was not necessary for salvation, but became so on the supposition that Christ commanded it.
+
+**Is this baptism?** [Ambrose](#c-3a16768f467c11f5) holds that Peter was clean but had sin by succession from the first man; his feet were washed to remove hereditary sins, while our own sins are remitted through baptism. [Ambrose](#c-2d8fe9257fa0b7f3) elsewhere uses the verse against those who would wash feet only as for a guest and not in the baptismal rite: it shows, he says, that the washing is also sanctification. [Theodore of Mopsuestia](#c-e945c3164be7f6e5) says that Peter took these words to mean the footwashing stood in place of baptism, and that Jesus then corrected him; its purpose was to teach love and mutual help. For [Optatus](#c-55514cfd39b19e54), had Peter kept silent, Christ would have given only an example of humility; the refusal led to his declaration about baptism.
+
+**Giving way.** [Cassian](#c-e57a2dafae259050) makes Peter the model for dropping a rash resolve: by abandoning his "never" he gained "an immortal partnership with Christ", whereas Herod, clinging to his oath, became a murderer. [Basil](#c-79a8e46f8b5b3f46) tells monks to accept service from a superior as Peter did once he learned the danger, because resisting "under the pretext of humility" is really pride. [Basil](#c-2d55ea2233ddbe28) also brings up the warning when asked whether keeping only some of the commandments is useless: Peter heard it for one fault, despite his many good deeds, and even though the occasion was "a proof of his reverence and devotion".
+'''

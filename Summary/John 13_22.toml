@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "b9a8d6346a67418f"
+covering_hash = "b9a8d6346a67418f"
+input_count = 13
+text = '''
+The disciples' look at one another raises a question: if eleven of them were innocent, why were they in doubt? [Chrysostom](#c-45b7eb411fbf639c), followed by [Theophylact](#c-b7fc801660b19f77), answers that each found no evil in himself, yet held Christ's word to be more trustworthy than his own thoughts. [Augustine](#c-417dec3e50998255) looks instead at their doubt about one another.
+
+**Why the innocent feared.** [Jerome](#c-10c72776c83ec897), commenting on the question "Is it I, Lord?" in Matthew, says that they trusted their master more than themselves and feared their own frailty. [Aquinas](#c-43bc85c7dcaf0217) traces the tension to love and faith: from love each assumed that he would not deny Christ, but from faith each was certain that Christ could not speak falsely. Since human affections can change until they will the opposite of what they willed before, they were "more uncertain of themselves than of the truth spoken by Christ." [Origen](#c-66966afd214643c4), as Aquinas quotes him elsewhere, had already pointed to this changeableness of minds not yet matured.
+
+**"Looked one on another."** For [Augustine](#c-417dec3e50998255), the disciples loved their Master with reverence but were still affected by human weakness in their feelings towards each other. Each knew his own conscience but not his neighbor's, and so was sure of himself and uncertain of the rest. [Cyril of Alexandria](#c-8065b756dc6d9db7) finds both fears in the glance, a "twofold alarm": each was weighed down with fear as he reviewed the state of his own soul, and all suffered under the suspicion that rested on them in common.
+
+**"One of you."** [Chrysostom](#c-45b7eb411fbf639c) observes that naming one man would have cut short their fear, while "one of you" troubled them all. [Leo](#c-cd27bec351776249) sees in the unnamed warning a mercy to Judas, who was met with "mild and silent warnings" so that he might more easily be set right by repentance. While the guiltless trembled for themselves, Judas abused that patience and thought his boldness hid him.
+
+**From doubt to inquiry.** [Bonaventure](#c-66d8109c7ffa4b32) says that doubt led the disciples to ask, and he defends them from the charge of curiosity: they did not want to know a neighbor's fault, but each, as he cites Chrysostom for saying, feared for himself, and tormented by that fear they wanted to be assured. They asked secretly, through John, because they knew that the Lord would not say it openly, and because they themselves did not wish to shame the traitor so openly.
+'''

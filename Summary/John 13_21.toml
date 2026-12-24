@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "04922e61b498cf8d"
+covering_hash = "04922e61b498cf8d"
+input_count = 13
+text = '''
+Two questions occupy these commentaries: how and why Jesus, who already knew of the betrayal, was "troubled in spirit", and why he says only "one of you" without giving a name. The trouble is explained as grief by [Theophylact](#c-1c1a43f1dbd3bd61), as indignation at Judas by [Cyril of Alexandria](#c-d804a2224dded54b), and as a sorrow willingly taken on for the sake of the weak by [Augustine](#c-77efa65cb2e4c46f).
+
+**Why he was troubled.** [Chrysostom](#c-51bd92c8d16cd7d8), followed by [Theophylact](#c-1c1a43f1dbd3bd61), ties it to the preceding words: Jesus reflects that the traitor has lost both the apostles' endurance in labors and the kindness of those who would receive them. [Cyril of Alexandria](#c-d804a2224dded54b) hears indignation instead. "Trouble" is a human word for the Godhead's hatred of evil, which is beyond comparison with our passions, though it seems to have produced "a slight shuddering" in the flesh. [Theodore of Mopsuestia](#c-02394dcd1d06a935) also speaks of anger at Judas's betrayal, and adds that "in spirit" is said because Jesus foreknew the future through the Spirit at work in him. [Origen](#c-e3f0739c5cda599b), as quoted by Aquinas, understands the phrase of the human part in Jesus, suffering under the excess of the spiritual: if every saint lives, acts and suffers in the spirit, this is all the more true of him.
+
+**Troubled by his own will.** [Augustine](#c-77efa65cb2e4c46f) rules out surprise, since Jesus had already spoken of the traitor. The cause was pity for Judas or the nearness of his own death, but either way he was troubled "not through any infirmity of mind, but in the fullness of power", taking on our weakness so that Christians troubled at death may not despair. [Bonaventure](#c-0d53239904505163) takes "in spirit" to mean "in will": Christ's lower powers were subject to his will and troubled voluntarily, and so without disorder. Jesus had always known of his death, but now it was imminent, and he willed to be troubled then to show that he was truly man. [Aquinas](#c-7ec821e42be44292) calls the trouble sadness, arising from a judgment of reason. It shows a real human nature, against Apollinaris, and, since Jesus loved Judas, it teaches superiors that, if they sometimes have to pass a harsh judgment, they should do it "with a sad heart". Augustine and Aquinas both count this verse against the Stoic claim about the untroubled sage.
+
+**A sign for the Church.** In a second sermon [Augustine](#c-31110829a7d25e6a) adds that Jesus prefigured the disturbance the Church suffers when urgent reasons compel it to separate some false brethren before the harvest. What troubles his members then is charity, not spite, for fear that wheat be uprooted with the tares.
+
+**"One of you."** [Augustine](#c-31110829a7d25e6a) explains: "in number, not in merit". Judas shared the disciples' sacramental communion but not their heart, and he applies to him what John writes of those who went out, that they "were not of us" (1 John 2:19). [Aquinas](#c-7ec821e42be44292) says the same, and draws the lesson that no society is so holy as to be without sinners, nor should a group be thought bad because one member is, though it could be if several are. [Theophylact](#c-1c1a43f1dbd3bd61) reports that some took the phrase to mean one who has fallen away from your number.
+
+**Why no name is given.** [Jerome](#c-9ba2598de98ab27b), on the same saying in Matthew, answers that Judas, seeing his secret plans known, was given room to repent, while open conviction might have made him more shameless. [Leo](#c-cd27bec351776249) likewise sees "mild and silent warnings" to a man still not refused a share in the Sacraments: "Christ betrays thee to none save thyself". For [Chrysostom](#c-51bd92c8d16cd7d8), the silence brings fear on all the disciples; for [Cyril](#c-d804a2224dded54b), the reproof, though aimed at one, urges each of them to guard his own soul against the devil's snares.
+'''

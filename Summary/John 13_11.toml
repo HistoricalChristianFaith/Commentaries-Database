@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ed304d3270ddf9e7"
+covering_hash = "a479e115bd75482e"
+input_count = 8
+text = '''
+The verse is the Evangelist's own explanation of Christ's words "but not all", and [Augustine](#c-e8fc14e0f56d4b9e) thinks it leaves nothing to ask: "Can anything be clearer?" Others consider why John mentions Christ's knowledge, what made Judas unclean, and why Christ washed the feet of a man he knew would betray him.
+
+**"He knew who should betray him"**: [Bonaventure](#c-8dc350dab8ddbc71) says the Evangelist points out this knowledge "lest anyone believe that Christ as a man could be deceived", and recalls that John 6 already said Jesus knew his betrayer from the beginning.
+
+**Why Judas was not clean**: [Thomas Aquinas](#c-9e9db0d0cd2234fd) names two things that in general cleanse a person, compassion for the poor and love for God, and finds Judas without either: he stole the alms of the poor, and the devil had already put it into his heart to betray Christ. For [Theophylact](#c-2b0e4bf3da5e6008), Christ here exposes the betrayer as having an impure mind, one who still needs "washing from wickedness and a change of his intention". [Origen](#c-4d5ea5feacbe4e5f) contrasts him with the eleven: already clean, they became cleaner when Jesus washed their feet, while Judas, already unclean, became filthier when Satan entered him after the morsel.
+
+**Washing the betrayer's feet**: [Cyril of Alexandria](#c-8691cfff63e0d87a) stresses that Christ, though he knew Judas was even then devising the betrayal, honoured him equally with the rest, "not letting loose His anger till He had tried every kind of remonstrance". Cyril sees here a mark of the divine nature: God knows what is to come, yet punishes no one prematurely, but only after long forbearance, when the guilty do not profit by it and remain in the evil they have chosen. The kindness also left Judas's conduct without excuse, so that his apostasy might be seen as the fruit of his own wickedness. [Ephrem](#c-c0b203759e66b25e) sets the Lord's gentleness in washing his betrayer's feet against the return he received: Judas "expressed his gratitude for the cleansing with the nails of the cross".
+'''

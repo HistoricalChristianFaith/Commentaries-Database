@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "45006d99c8b09dd3"
+covering_hash = "45006d99c8b09dd3"
+input_count = 10
+text = '''
+[Origen](#c-13350deb2a714cb2) draws the two halves of the verse into one: whoever receives anyone Jesus sends receives the Father who sent Jesus. [Aquinas](#c-c34c0e7ec00c98be) reports a second reading from Origen, which keeps the halves distinct: whoever physically receives those Christ sends receives Christ, and whoever receives Christ spiritually, into the soul, receives the Father. Some of the other commentators here explain how the saying fits what Jesus has just said and done; some ask whether the parallel sets the Son as far below the Father as a messenger is below the Son.
+
+**Why he says it here.** [Chrysostom](#c-c56c84ccd4311e4b), followed by [Theophylact](#c-fca2620a2a5bf291), hears comfort for disciples about to suffer. It comes in two ways: from Christ himself, if they keep in mind what he did, and from others, since he opens people's houses to them. [Cyril of Alexandria](#c-c54e8ab577e46267) hears instead a mildly worded threat to the traitor. In his opinion Jesus perhaps means his hearers to infer the converse: the traitor's impiety is a transgression "not only against the Son, but also against even the Father Himself." [Aquinas](#c-c34c0e7ec00c98be) ties it to the foot-washing: the disciples ought to be served because Christ counts service to those he sends as done to himself, and through him it reaches the Father.
+
+**"Whomsoever I send."** [Origen](#c-33a2e71880bf4473) calls anyone the Savior sends to minister to another's salvation an apostle, but only to those to whom he is sent. [Jerome](#c-0de91a423c4e717d), on the parallel saying in Matthew, sees a promise that softens the hard condition of preachers sent out without money: each believer who receives them may think he has received Christ. In a letter [Jerome](#c-082e0a633ac705bd) grants bishops this honour, but tells them to be content with it and to know that they are "fathers and not lords."
+
+**Is the Son less than the Father?** [Augustine](#c-96e4b2549061b621) answers Arians who measured equal distances between messenger and Son, and Son and Father. Their scheme leaves them no place for the Holy Spirit, he argues, and "I and my Father are one" removes any distance between Father and Son. He allows that the first clause might refer to Christ's human nature and the second to his divinity, but holds that the point is not unity of nature but "the authority of the Sender in Him who is sent." [Aquinas](#c-c34c0e7ec00c98be) gives the two-natures reading as Augustine's reply to Arius, then offers the reading from authority as an alternative, in which Christ is the bridge between God and humankind.
+
+**How far the honour goes.** [Bonaventure](#c-eaa940863a94f3c7) finds great merit in honouring Christ's servants, but asks whether they should then be adored, as he holds Christ's image should be. No: honour paid to the image has Christ himself as its object, while a messenger is honoured on the sender's account, and so receives dulia, not latria. Nor is the parallel exact: Son and Father are conformed by nature, messenger and Christ by grace.
+'''
