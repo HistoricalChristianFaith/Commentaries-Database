@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "68d9e4d5dbe13556"
+covering_hash = "68d9e4d5dbe13556"
+input_count = 9
+text = '''
+[Chrysostom](#c-cc0de0cd450998a5) takes the verse to say what the disciples have learned from Christ's own words: that nothing in him is alien to the Father, and that whatever he teaches is the Father's teaching. He knows a different reading, "Now I know", and rejects it, "for how would the Son be ignorant of the things of the Father?" [Bede](#c-ff60d114c29db943), as Aquinas quotes him, says much the same.
+
+**"Whatsoever thou hast given me."** What does it mean for the Son to be given things? [Augustine](#c-93b56b6fed46a539) answers from his begetting: to know that all he has is of the Father is to know that he himself is of the Father, who "gave all things at the very time when He begat Him who was to have all things." [Theophylact](#c-12471cb092158134) adds that they were given "not as a gift, as to some creature"; they belong to him as a Son with authority over what is the Father's. [Aquinas](#c-56b1a91619dce7c1) refers the giving to the Son "in his human nature". [Cyril](#c-7deea22280cc59dd) says that possessing all things befits God and receiving befits us his creatures, but that Christ here bore witness before his believers "to what was fitting to the servant, and prompted to obedience." [Athanasius](#c-fe793312ec61ecff), who cites the words as "All things whatsoever Thou hast given Me, I have given them", looks to our benefit: Christ receives God's gifts so that man, united to him, may partake of them, and what we receive through him is spoken of as if given to him.
+
+**"Now they have known."** For [Bonaventure](#c-946778a73a8758a3), because the disciples know that all the Son has is from the Father, they have known the Father by knowing him. [Aquinas](#c-56b1a91619dce7c1) says that by this knowledge "the Father receives glory in their minds." [Augustine](#c-93b56b6fed46a539) thinks the disciples were not yet what Christ here describes in the past tense, since the chief of them denied him three times before they received the Spirit; he was declaring beforehand what they would be once they had received it.
+'''

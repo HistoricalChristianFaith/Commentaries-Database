@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3bf22bb261fd6c40"
+covering_hash = "3bf22bb261fd6c40"
+input_count = 12
+text = '''
+Two questions run through these commentaries: in what sense Christ "kept" the disciples, if he now hands them to the Father, and how Judas could be lost from among those given to him. [Cyril](#c-427bd551c1e2b7a2) answers the second from Judas's free will; [Augustine](#c-1d9053d63d0c5f55) says he was called son of perdition "as foreordained to perdition".
+
+**"I kept them in thy name"**: [Chrysostom](#c-0be2e3d4761c92c9) warns that, taken in their simple sense, these would be "the words of a mere man parting from them forever"; Christ is speaking to the thoughts of disciples who felt safer in his presence. [Theophylact](#c-ad682708847e63ff) likewise explains the wording by the hearers' weakness, and adds a ground of hope: the Father who kept them while Christ was there will keep them again. [Augustine](#c-1d9053d63d0c5f55) rules out any taking of turns: the Son kept them as man by his bodily presence, while Father and Son together were always keeping them by spiritual power.
+
+**By which power?** For [Cyril](#c-427bd551c1e2b7a2), keeping them in the Father's name means keeping them by divine power, not by the flesh of itself, so the verse shows the Son equal to the Father and still able to protect them when absent in body. [Bonaventure](#c-9551fd9612f07d82) grants that Christ as God keeps them inwardly with the Father, but says he does not speak of that here: he means the keeping he gave by example, exhortation and instruction, which would end with his bodily presence.
+
+**"None of them is lost"**: [Hilary](#c-9628026f7fa1535e) reads the prayer as the key to Christ's sorrow before the Passion, which was for the apostles and not for himself. He sees it answered when they escaped at the arrest, and in Peter, whose faith "does not fail: it cowered, but repentance followed immediately". As for those who did fall away, [Chrysostom](#c-f798dea0073ebe2f) takes Christ's promise elsewhere to lose nothing as meaning "For My part, I will not lose": he neither instigates nor abandons them, but if they start away of themselves he does not draw them by necessity. [Bonaventure](#c-e9d22f7dc8236c70) offers this kind of answer too, beside another which [Aquinas](#c-b7ecf07d3f7aa95f) also gives: Judas was given to Christ according to present justice, not by eternal election, and none given in that second way perishes.
+
+**"The son of perdition"**: [Cyril](#c-427bd551c1e2b7a2) finds it inconceivable that a divine decree trapped Judas, since he would then have been guiltless. He had the same grace as the rest, but salvation needs both help from above and a will that works with it. [Augustine](#c-a5c7dec524fe1f3d) elsewhere uses the phrase of those who do not persevere: their righteousness was not feigned, yet they were never among the children predestined by God. [Aquinas](#c-271b677ec0e26c8e) says Judas is so called "as though foreknown and foreordained to eternal perdition", but with a limit: God ordains a person to punishment, not to guilt, and even punishment "is not for its own sake".
+
+**"That the scripture might be fulfilled"**: [Chrysostom](#c-74dee5ef0ca898ff) denies that Judas perished in order to fulfil Scripture; it is Scripture's manner to put what agrees with it as though it were the cause. [Cyril](#c-427bd551c1e2b7a2) adds that the prophecy was meant rather to avert the crime, since Judas, knowing it, could have chosen otherwise. [Augustine](#c-1d9053d63d0c5f55) and [Aquinas](#c-271b677ec0e26c8e) point to Psalm 109; [Theophylact](#c-ad682708847e63ff) names Psalm 69 as well, and the prophets.
+'''

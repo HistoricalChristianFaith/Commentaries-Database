@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d82b7b7094e7358c"
+covering_hash = "d82b7b7094e7358c"
+input_count = 16
+text = '''
+God was already known before Christ came, so what name did he make known? [Tertullian](#c-0ff26b69c11f3901), on the Lord's Prayer, answers that it was "God the Father", a name published to no one before; even Moses had heard a different one. [Augustine](#c-2070b4b7611363fd) distinguishes three ways of knowing God: as maker of the world he was known to all nations; as the one not to be worshipped alongside false gods, in Judah alone; as Father of this Christ, to nobody until now. [Aquinas](#c-4d359046d86d0943) gives the same three.
+
+**"Thy name":** [Hilary](#c-47ce33d16fc0b2d8) turns the verse on those who say the Son was made out of nothing. Christ does not say that God created him, but calls him Father, so the revelation is "not of the Father manifested as God, but of God manifested as the Father." [Cyril](#c-686667c93893989d) offers two readings. "Name" may stand for "glory": the Son showed the Father's glory in himself and his works, as an image shows its model. Or it is the name "Father", in some sort greater than "God", since "God" signifies majesty but "Father" shows that he begat. For [Theodoret](#c-0b2955cbafeb8c3d), Christ gave the Father no glory he had lacked, but laid bare the glory he had.
+
+**"Unto the men":** [Chrysostom](#c-6431b19507d98dea), followed by [Theophylact](#c-18c57e5c74bdce20), says the name had been known only to Jews, and not to all of them, and that Christ now speaks of the Gentiles. Both add that he made God known as Father, not only as Creator, by words and by deeds. [Augustine](#c-2070b4b7611363fd) considers whether the whole future Church is meant, but finds it more credible that these are the disciples then listening. Since Christ had not yet spoken to them openly of the Father, he takes "have manifested" as a past tense for a future that was certain.
+
+**"Thine they were, and thou gavest them me":** [Chrysostom](#c-6431b19507d98dea) refuses to take this in a human manner, as if the Father lost them or the Son had lacked them; it means that the Father too willed that they should believe on the Son. For [Augustine](#c-2070b4b7611363fd), they always belonged to the Son as God, and he received them as man. [Cyril](#c-686667c93893989d) thinks more widely of all creatures, who are God's even when astray: the Son, always King by nature, was appointed King as a man. [Bonaventure](#c-5dd29241298981aa) explains that they were the Father's by eternal election and were given to Christ to be taught.
+
+**"They have kept thy word":** [Chrysostom](#c-cc0de0cd450998a5) says they did so by believing in Christ and giving no heed to the Jews. [Theophylact](#c-18c57e5c74bdce20) adds that whoever believes in Christ keeps the Scripture, which proclaims him; or else that the word is what Christ himself told them, since all of it was the Father's. [Bede](#c-ff60d114c29db943), as Aquinas quotes him, first takes the Word to be Christ, whom they will never forget, then gives belief in him as an alternative. [Aquinas](#c-4d359046d86d0943) himself says that they kept it in their hearts by faith and in their actions by fulfilling it. But [Augustine](#c-93b56b6fed46a539) asks how this could be so when the chief of them was to deny Christ three times. He answers that Christ was declaring beforehand what they would be once they had received the Holy Spirit.
+'''
