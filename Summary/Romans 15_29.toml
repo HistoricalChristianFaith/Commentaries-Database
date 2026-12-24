@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "cba7a873d9de9053"
 covering_hash = "cba7a873d9de9053"
 input_count = 9
 text = '''
-Readings of "the fulness of the blessing" run from a spiritual gift ([Clement of Alexandria](#c-a033836ec535a932)) to the Romans' good works ([Chrysostom](#c-fb67fa7108849c37)) to Paul's dangers at Jerusalem ([Theodoret](#c-ace7a5205c08aade)); [Origen](#c-4800fc289d544680) also asks how Paul could be sure of it.
+These commentaries differ over what "the fulness of the blessing" is, and over whether Paul will bring it to the Romans or find it among them. [Aquinas](#c-2525bf251c809cd9) takes it as the fruit of the visit: Christ will give the Romans his blessing "more abundantly" through Paul's coming, as Laban told Jacob that God had blessed him because of Jacob. For [Chrysostom](#c-fb67fa7108849c37), Paul means that he will find them rich in good deeds.
 
-**How Paul knows.** [Origen](#c-4800fc289d544680) calls it a great gift "which he promises only through the Holy Spirit and the grace of prophecy", since knowing the future is above man; the abundance shows both the grace of the one coming and the merits of those who receive him. [Ambrosiaster](#c-b0e1e566445d2da5) grounds the promise in "God's arrangement and grace", and [Aquinas](#c-2525bf251c809cd9) in "my confidence in God's grace". [Chrysostom](#c-be93274df61059cc), in a homily on Acts, draws the opposite lesson from the planned visit: it shows that Paul "did not foresee everything".
+**A blessing Paul brings.** [Clement of Alexandria](#c-a033836ec535a932) understands a spiritual gift, the "gnostic communication" of the mystery once sealed and now made known to the nations, which Paul wants to impart in person; yet only a few are shown what the mystery contains. [Ambrosiaster](#c-b0e1e566445d2da5) identifies the blessing with "the power of signs", by which, he says, "they have been confirmed". [Theodoret](#c-ace7a5205c08aade) instead refers it to the dangers Paul underwent at Jerusalem for the gospel's sake, pointing to what follows in the letter.
 
-**A spiritual gift.** For [Clement of Alexandria](#c-a033836ec535a932) the blessing is "the spiritual gift, and the gnostic communication" Paul wants to impart in person; for [Ambrosiaster](#c-b0e1e566445d2da5) it is "the power of signs, by which they have been confirmed"; for [Aquinas](#c-2525bf251c809cd9), "Christ will give his blessing more abundantly to you in my coming". [Pelagius](#c-7a026942cef23c23) makes it conditional: if the Romans behave well, Paul will come full of good teaching, "for the teacher is incited to teach to the extent that the student shows progress".
+**A blessing Paul will find.** [Chrysostom](#c-fb67fa7108849c37) notes that Paul often calls alms a "blessing", but because he adds "of the Gospel" here, he must mean "not of money only, but of all other things". Paul expects to find the Romans fresh in every good deed, and this praise in advance is his way of advising them. [Theophylact](#c-bf0659bbccba2c9e) likewise has Paul finding them well-skilled in all the Gospel's praiseworthy blessings, while allowing that "blessing" may also be understood as almsgiving, so that Paul would find them perfect in that and in love for mankind; the praise is given beforehand so that, put to shame by it, they will strive to live up to it.
 
-**Their good works.** In his homily on Romans, [Chrysostom](#c-fb67fa7108849c37) notes that "blessing" commonly means alms (2 Cor 9:5), but because Paul adds "of the Gospel" he takes it of all good deeds: "I shall find you with the honor and freshness of all good deeds about you". Praising them beforehand is "a very striking mode of advice". [Theophylact](#c-bf0659bbccba2c9e) follows him, putting the praiseworthy deeds first and almsgiving as a second reading, and says the praise was meant to shame them into living up to it.
+**The part of the hearers.** [Origen](#c-4800fc289d544680) sees in the abundant blessing both "the grace of him who comes" and the merits of those who receive him. [Pelagius](#c-7a026942cef23c23), whom a council condemned, makes it conditional: Paul will be full of good teaching for the Romans if they behave well, since a teacher is stirred to teach as far as the student progresses.
 
-**Dangers at Jerusalem.** [Theodoret](#c-ace7a5205c08aade) alone takes it as "the dangers for the gospel's sake which he underwent at Jerusalem", pointing to the verses that follow.
+**"I am sure."** [Origen](#c-4800fc289d544680) holds that such knowledge of the future is above man, so Paul can promise this only through the Holy Spirit and the grace of prophecy. [Aquinas](#c-2525bf251c809cd9) grounds the certainty in Paul's confidence in God's grace. [Chrysostom](#c-be93274df61059cc), preaching on Acts, cites the verse among Paul's travel plans and remarks that even so great a man "did not foresee everything".
 '''

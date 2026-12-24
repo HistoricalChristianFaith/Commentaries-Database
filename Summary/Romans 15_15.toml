@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "7db0fa73f0596d04"
-covering_hash = "f5f7c84fc927c0b7"
-input_count = 9
+input_hash = "69c8ef0a3506539d"
+covering_hash = "69c8ef0a3506539d"
+input_count = 10
 text = '''
-[Chrysostom](#c-550626f392fbf433), [Theophylact](#c-38a4fbe2da2a1ff4) and [Aquinas](#c-462831dbcb88271c) read this verse as Paul excusing the sharpness of his letter; [Origen](#c-cd579d76879d1c63) reads the boldness as his daring to write down deep mysteries at all.
+Why does Paul call his own letter bold, and then soften the word? [Chrysostom](#c-550626f392fbf433) sees a teacher's tact: having made "a deep cut" earlier in the letter, Paul now turns to kindness, as he does in all his letters, but here even more, because the Romans were of higher rank and their "fastidious spirit" needed gentle remedies as well as sharp ones. [Origen](#c-cd579d76879d1c63) thinks instead of the mysteries the letter touches: Paul knew far more than he wrote, and counted it boldness to commit even some of it to writing.
 
-**"The more boldly... in some sort"**: For [Chrysostom](#c-550626f392fbf433), Paul "gave a deep cut in the former part" and now uses kindliness, as in his other letters, and "this very confession of his having been bold were enough to unstring their vehemency"; the Romans' rank called for "laxatives also." [Theophylact](#c-38a4fbe2da2a1ff4) likewise says the respected and arrogant Romans are humbled by the word, then soothed by "in part" (briefly) and by "as if by way of reminder." [Theodoret](#c-a699ebb6a99a841f) sees in it "the modesty of his own mind." [Aquinas](#c-462831dbcb88271c) gives three senses of "in some sort": the letter seems bold only to a part of the Romans (others needed sharp rebuke), or it is bold only on some points, or the phrase means the part of the Church that is with Paul. [Pelagius](#c-c32de054449331be) has Paul write with confidence because he knew them "sensible people, ready to accept a reasonable argument." [Origen](#c-cd579d76879d1c63) takes "in part" otherwise: Paul revealed some hidden things while veiling much, and knew "far more things" than he wrote, so no expositor should be blamed for not explaining everything, nor boast of knowing all.
+**"More boldly."** [Aquinas](#c-462831dbcb88271c) takes the boldness to be Paul's attack on the Romans' errors without fear of their displeasure. It could look like presumption, but is excused by the state of his readers, some of whom needed a sharp rebuke, by his intention, and by his apostolic authority. [Pelagius](#c-c32de054449331be), whom a council condemned, explains it by Paul's confidence that they were sensible people, ready to accept a reasonable argument.
 
-**"As putting you in mind"**: [Theodore of Mopsuestia](#c-ebd1166e7c8153d7) says Paul brings nothing new, "just reminding them of things they have already learned." [Origen](#c-cd579d76879d1c63) infers that Paul had already discussed these mysteries by word and now writes lest they be forgotten. [Chrysostom](#c-550626f392fbf433) and [Aquinas](#c-462831dbcb88271c) stress that Paul writes not as a master to the ignorant: Chrysostom has him speak "as brethren and friends of equal rank."
+**"In some sort."** [Chrysostom](#c-550626f392fbf433) takes this as "gently"; [Theophylact](#c-38a4fbe2da2a1ff4) as "somewhat and briefly". [Origen](#c-cd579d76879d1c63) reads "in part": Paul disclosed some of the hidden things and veiled much again, so no one should be angry at an interpreter who cannot make them fully clear, or boast of knowing everything. [Aquinas](#c-462831dbcb88271c) offers several senses, among them that the letter seems bold only to part of its readers, or that it rebukes them only on some points.
 
-**"Because of the grace"**: [Chrysostom](#c-550626f392fbf433) hears Paul saying he did not snatch the honor, but God enjoined it by grace, not desert, so they should not be exasperated. [Ambrosiaster](#c-711d707de5b8c521) says Paul did not write rashly, since authority given by grace lets him write to all the Gentiles. [Aquinas](#c-462831dbcb88271c) names it the grace of the apostolate, given "not by men" ([Aquinas](#c-1f7e3a066c66239a)), and [Pelagius](#c-c32de054449331be) says Paul wrote "to discharge the task he had received," not for praise.
+**"As putting you in mind."** For [Chrysostom](#c-550626f392fbf433), Paul leaves the master's seat and speaks to them as brethren and equals. [Theodore of Mopsuestia](#c-ebd1166e7c8153d7) takes the words to mean that Paul is teaching nothing new, only recalling what they have already learned. [Origen](#c-cd579d76879d1c63) infers that Paul had often discussed these matters by speech, and wrote a little so that they would not be forgotten.
+
+**"Because of the grace that is given to me."** [Chrysostom](#c-550626f392fbf433), followed by [Theophylact](#c-16962f090d00ba7c), hears Paul say that he did not seize this honor: God commanded it, by grace and not because he deserved it. So the Romans should not resent him. For [Ambrosiaster](#c-711d707de5b8c521), the grace gives Paul authority to write to all the Gentiles, so his daring is not rashness. [Theodoret](#c-a699ebb6a99a841f) finds both modesty, in Paul's saying that he made bold to teach them, and a display of the grace, since he writes in subservience to it.
 '''

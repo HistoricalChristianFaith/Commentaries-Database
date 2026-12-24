@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "4de6d243cab5a705"
 covering_hash = "4de6d243cab5a705"
 input_count = 9
 text = '''
-Paul says he can come now because his work in these regions is done, and, in [Theophylact](#c-eb3d4648d76200f5)'s words, he is "hastening to fulfill" a desire of many years. The comments explain both halves of the verse: what "no more place" means, and why he adds the long desire.
+Paul gives two reasons for coming to Rome, says [Theodoret](#c-72dbe5b9bb0c6758): the gospel had now been preached to the rest, and he loved the Romans. Once the hindrances ceased, his longing "excited him to the journey", and that affection had begun long before he actually came.
 
-**"No more place in these parts."** [Origen](#c-78fd77808d71d4af), placing Paul at Corinth in Achaia, takes it to mean "that no place remains to him empty of the preaching of Christ"; the desire to see Rome, carried for many years, had been deferred until that was done. [Theodoret](#c-72dbe5b9bb0c6758) likewise speaks of "no nation remaining among which the doctrines of the gospel had not been heard," and [Pelagius](#c-f7351cc7ef680a1b), whom a council condemned, says that where everyone has heard, Paul "has no reason for laying a foundation." [Ambrosiaster](#c-314bf9e3629e10e2) says he is "now free to come to Rome," adding that meanwhile the letter corrects Romans "led into the Law," while those not yet taught would be better grounded by his presence. [Aquinas](#c-06cd1e8ab9b8a9b6) glosses it as no "need to remain in these countries, in which the faith was established by me."
+**"No more place in these parts"**: [Origen](#c-78fd77808d71d4af), who takes Paul to be writing from Corinth in Achaia, explains that no place there remains "empty of the preaching of Christ". Paul had preached only where Christ had not been preached before, and he put off his desire to see Rome until he had filled every such place. [Pelagius](#c-f7351cc7ef680a1b), whom a council condemned, puts it in terms of laying a foundation: where all the people have already heard the gospel, Paul has no reason to lay one. [Ambrosiaster](#c-314bf9e3629e10e2) names a different task that had held Paul back, refuting "the wicked arguments of the false apostles"; having preached throughout the surrounding regions, he is now free to come.
 
-**Not idleness or glory.** [Chrysostom](#c-ccc00f646d80cc71) sees in the phrase proof "that it was not from any coveting of glory from them, that he both wrote and was also coming." Lest it sound as if he came only for lack of work, [Chrysostom](#c-f08d8086e455b9eb) says, Paul "again touches on the point of love": "the reason why I desire to come, is not because I am disengaged." [Theophylact](#c-eb3d4648d76200f5) follows him on both points. [Theodoret](#c-72dbe5b9bb0c6758) makes Paul's love the second of "two reasons for his coming to them," and [Pelagius](#c-f7351cc7ef680a1b) draws a moral: "Observe from this that there are some desires which are good!" In a homily on Acts, [Chrysostom](#c-be93274df61059cc) quotes the long-unfulfilled desire with 15:22 as showing "the order of God's Providence."
+**"A great desire these many years"**: [Chrysostom](#c-f08d8086e455b9eb), followed by [Theophylact](#c-eb3d4648d76200f5), hears Paul guarding against a slight: the Romans might think he was coming only because he had nothing left to do, so he adds his desire of many years. In Chrysostom's paraphrase, he comes to "give birth to that desire wherewith I am travailing so long". [Chrysostom](#c-ccc00f646d80cc71) also finds here, as Theophylact does, that Paul was not seeking glory from them. [Aquinas](#c-06cd1e8ab9b8a9b6) ties the desire to Romans 1:11, where Paul longs to see them in order to impart "some spiritual grace". [Pelagius](#c-f7351cc7ef680a1b) draws a general lesson: "there are some desires which are good!"
+
+**A desire long hindered**: preaching on Acts, [Chrysostom](#c-be93274df61059cc) quotes Paul's words about being hindered and about this desire as a place to mark "the order of God's Providence". He adds that Paul "fed them with hopes" of seeing him on his way to Spain, and remarks that even Paul "did not foresee everything".
 '''

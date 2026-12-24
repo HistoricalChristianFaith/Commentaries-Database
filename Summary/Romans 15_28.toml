@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "3a1d168371ce7e36"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8ddcd47cbea15461"
 covering_hash = "8ddcd47cbea15461"
-input_count = 5
+input_count = 6
 text = '''
-The commentators dwell on "sealed", "fruit" and Spain. [Chrysostom](#c-e6a7cf66621fa345), followed by [Theophylact](#c-08ddb29f015b45af), takes sealing as laying the gift up "as it were in the royal treasuries, as in a place secure from robbers and danger." [Theodoret](#c-981a4daf5e7f2c7d) refers "to them" to the Macedonians and Achaians: Paul offers their gifts "to the right hand of God through the hands of the saints", which keeps them safe. [Origen](#c-4800fc289d544680) reads the seal morally, as the seal "by which the image of God is expressed": the work is done with no alien thought, not for human praise, given in simplicity and cheerfully, for "God loves a cheerful giver."
+The questions raised here are what it means for Paul to have "sealed" the collection for Jerusalem as "fruit", and why he speaks of going on to Spain. [Aquinas](#c-8da399f11b3751e4) gives most of his space to a difficulty: if Paul never reached Spain, did he say something false?
 
-[Chrysostom](#c-e6a7cf66621fa345) notes that Paul says "fruit", not alms, to show that the givers gain by it, and [Theophylact](#c-08ddb29f015b45af) likewise takes "fruit" to show that almsgivers "receive great profit from it". For [Aquinas](#c-8da399f11b3751e4) the fruit is "the alms of the gentiles, which is a fruit of their conversion".
+**"Sealed to them this fruit"**: [Chrysostom](#c-e6a7cf66621fa345), followed by [Theophylact](#c-08ddb29f015b45af), takes the sealing as a safe deposit, as if the gift were laid up in "the royal treasuries". [Theodoret](#c-981a4daf5e7f2c7d) understands "them" as the Macedonians and Achaians who gave: Paul offers what they sent to God's right hand "through the hands of the saints", and God's right hand will keep the gifts safe and uninjured. [Origen](#c-4800fc289d544680) asks instead what the seal is, and thinks it is the one "by which the image of God is expressed": the work is done with no alien thought mixed in, without seeking human praise, and the giver gives in simplicity of heart and not out of sadness.
 
-On Spain, [Chrysostom](#c-e6a7cf66621fa345) hears Paul's eagerness and warmth toward the Romans, and [Theophylact](#c-08ddb29f015b45af) has him show that the journey is necessary and that he will pass through Rome "not out of contempt for them." [Aquinas](#c-8da399f11b3751e4) raises the difficulty that there is no record of Paul in Spain. Some say he went during his two years in Rome, but since this is uncertain he prefers to say that Paul spoke of his intention, under the condition "if the Lord wills". He cites Pope Gelasius for the same answer: Paul meant it truly, but was prevented by a divine plan he could not know, since "not all things are revealed to the prophets".
+**Why "fruit"**: For [Chrysostom](#c-e6a7cf66621fa345), again followed by [Theophylact](#c-08ddb29f015b45af), Paul says "fruit" rather than alms to show that the givers themselves gain by it. [Aquinas](#c-8da399f11b3751e4) calls the alms a fruit of the Gentiles' conversion.
+
+**"I will come by you into Spain"**: [Chrysostom](#c-e6a7cf66621fa345) hears in the renewed mention of Spain Paul's eagerness and warmth towards the Romans. [Theophylact](#c-08ddb29f015b45af) says it shows that the journey there is necessary, and that if Paul passes through Rome on the way, it is "not out of contempt for them".
+
+**Did Paul speak falsely?** [Aquinas](#c-8da399f11b3751e4) finds no record that Paul was ever in Spain. He reports that some place the journey within Paul's two years at Rome, but since this is uncertain he prefers another answer: Paul truly intended to go, and his words express that intention, not a future event he was sure of, which he could foretell only under the condition James mentions, "if the Lord wills". He cites Pope Gelasius for the same solution: Paul was prevented by God's plan, which he could not know as a man, for even to prophets not everything is revealed. [Chrysostom](#c-be93274df61059cc), in a homily on Acts, does not take up that question, but after quoting Paul's hopes of seeing Rome on the way to Spain he remarks that even Paul, with a soul so great, "did not foresee everything".
 '''

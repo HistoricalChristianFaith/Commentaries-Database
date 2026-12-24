@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "4cdf7952ffc59ac6"
-covering_hash = "4cdf7952ffc59ac6"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "add486a99f6f0314"
+covering_hash = "add486a99f6f0314"
+input_count = 8
 text = '''
-Paul's request leads [Origen](#c-17edc5342846b289) and [Ambrosiaster](#c-700667cb22201cca) to ask why an apostle needs others' prayers; [Chrysostom](#c-2e0f31efc23f6b3f) dwells on the naming of Christ and the Spirit, and Origen on the word "strive together".
+Why should an apostle need the prayers of the Romans? [Origen](#c-17edc5342846b289) answers that even what Paul knew would certainly happen, his coming to Rome with Christ's blessing, still required prayer. And if Paul, with his apostolic merits, begs for it, no one should think it beneath him to ask for the prayers of the Church, even from people who seem inferior in merit. [Theophylact](#c-c5aeea6bb60f0d86) sees in the request "the greatest humility."
 
-**Why Paul asks.** [Origen](#c-17edc5342846b289) argues that even what Paul knew by prophecy (15:29) needed prayer to be fulfilled, so no one should think it beneath him to ask the Church's prayers, even from those who seem inferior in merits. [Ambrosiaster](#c-700667cb22201cca) says Paul asks "not because he himself deserves it less, but he follows the order that the Church should pray for its leader", and that the prayers of many united cannot fail. [Aquinas](#c-0d15d8665df302d4), citing the Gloss, gives the same order and adds a third reason: when many pray, many give thanks (2 Cor 1:11). [Pelagius](#c-b96ffab4272ecf65) points to Peter, freed from prison by the brethren's prayers after James was killed. [Theophylact](#c-c5aeea6bb60f0d86) sees in the request "the greatest humility". [Theodoret](#c-2fba600dc861e5cf) praises Paul for going on to Jerusalem though he foresaw the bonds awaiting him (Acts 20:23; 21:13), and says that, seeing "the madness of the Jews", he asks for prayer about both unbelievers and believers.
+**"Strive together with me."** [Origen](#c-17edc5342846b289) notes that the Greek says more than the "help me" of his translators: prayer is a contest, fought against the spiritual powers of wickedness. They work to keep a person from praying without anger, and, harder still to escape, they drag the mind off into empty thoughts. The struggle is to keep it fixed steadily on God.
 
-**"For the Lord Jesus Christ's sake, and for the love of the Spirit".** [Chrysostom](#c-2e0f31efc23f6b3f) notes that the Father is not named, so that when only the Father is named the Son and Spirit are not slighted; "the love of the Spirit" means "as Christ loved the world, and as the Father doth, so doth the Spirit also." [Theophylact](#c-c5aeea6bb60f0d86) follows him, and adds that Paul puts forward Christ and the Spirit as mediators. [Aquinas](#c-0d15d8665df302d4) finds three motives: divine charity ("brethren"), reverence for Christ, whose minister Paul was, and the Spirit's charity poured into our hearts (Rom 5:5). [Origen](#c-17edc5342846b289) calls them "strong and religious oaths".
+**The prayers of many.** [Ambrosiaster](#c-700667cb22201cca) says Paul asks not because he deserves less, but because it is the right order for the Church to pray for its leader; insignificant people become great when they gather with one mind. [Aquinas](#c-0d15d8665df302d4), citing the Gloss, makes the same points, and adds that when many pray, many also give thanks. [Pelagius](#c-b96ffab4272ecf65), whom a council condemned, points to Peter, freed from prison by the prayers of brethren who prayed less for his good than for their own, so that his teaching could strengthen them.
 
-**"Strive together".** [Origen](#c-17edc5342846b289) prefers the Greek *synagōnisasthai* to the Latin "help me": prayer is a contest against the principalities and powers (Eph 6:12), who try to bring anger into it and the empty thoughts that drag the mind away from God. "And therefore great is the contest of prayer."
+**Christ and the Spirit.** [Chrysostom](#c-2e0f31efc23f6b3f), followed by [Theophylact](#c-c5aeea6bb60f0d86), observes that Paul appeals here to Christ and the Spirit without naming the Father, so that where he names the Father alone, no one may slight the Son or the Spirit. [Theodoret](#c-cceae7af425dd3e8), in a letter, argues from the order of the names: Paul would not have put Christ before the Holy Spirit had he known Christ to be anyone other than the Son.
+
+**"The love of the Spirit."** For [Chrysostom](#c-2e0f31efc23f6b3f), and [Theophylact](#c-c5aeea6bb60f0d86) after him, this is the Spirit's own love: the Spirit loves the world as the Father and Christ do. [Aquinas](#c-0d15d8665df302d4) takes it as the charity that the Spirit "pours forth in our hearts."
 '''
