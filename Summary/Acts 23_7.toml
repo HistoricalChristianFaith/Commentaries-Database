@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ba3c2488eed4b573"
+covering_hash = "ba3c2488eed4b573"
+input_count = 3
+text = '''
+The division in the council was what Paul intended, according to [Chrysostom](#c-5b718fd4212fa2a6): by calling himself a Pharisee, and by what he said next, "he wished to divide the multitude, which had an evil unanimity against him." Chrysostom says that Paul speaks here "simply as man," and that he does not have supernatural aid on every occasion alike. Yet he tells no falsehood, being a Pharisee by descent from his ancestors; and he names the resurrection as the matter in question because his accusers would not say why they had arraigned him.
+
+[Gregory the Dialogist](#c-48aaecfb3ff332de) also takes the division as Paul's aim, and draws a pastoral lesson from it. Whoever brings the wicked together in peace "supplies strength to iniquity," because they press harder on the good when they persecute them with one mind. So Paul, violently persecuted by both parties, set out to divide them, and the resurrection, which the Sadducees denied and the Pharisees believed in accordance with Scripture, broke the unanimity of his persecutors. He then "escaped unhurt from the divided crowd," which had savagely assailed him when it was united.
+
+[Cassiodorus](#c-ef023c9d06451a62), retelling the scene briefly, notes that Paul made his declaration knowing that Pharisees and Sadducees, whose beliefs diverged, were both present; the dispute soon followed, "and the assembly was scattered."
+'''

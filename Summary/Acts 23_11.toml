@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "36306ce68e78bca8"
-covering_hash = "36306ce68e78bca8"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8805d26c29e40533"
+covering_hash = "b81323e1606a4483"
+input_count = 7
 text = '''
-[Chrysostom](#c-9532aed584ea01af) and [Theophylact](#c-579e5e2f73d6e5a8) read the Lord's night visit as consolation given in the middle of danger, and [Chrysostom](#c-46ea533afc237535) adds that the promise did not make Paul idle.
+[Chrysostom](#c-9532aed584ea01af) hears "strong consolation" in the Lord's words: Christ first praises Paul for his witness in Jerusalem, then frees him from fear about the uncertain journey to Rome. Paul will not go there alone, and will have the same boldness of speech. The promise shows not only that he will be saved, but that he will be saved for "great crowns in the great city."
 
-**"Be of good cheer"**: [Origen](#c-c3306c7f34e9ceec) sets the words beside God's word to Israel, "do not fear to go down into Egypt": as Israel was told not to fear the contests figured by Egypt, so when Paul "was sweating out a most glorious contest for the word" in Jerusalem, "the Lord stood by him and said the same things which are now said to Israel." [Cassiodorus](#c-ffc27f92e073ceb0) paraphrases the charge as "Be constant, Paul."
+**Why the Lord came only now.** [Chrysostom](#c-9532aed584ea01af) asks why Christ did not appear before the danger. He answers that God always comforts us in afflictions, where he is more longed for and where he trains us even amid the dangers; besides, Paul had been at ease while free from bonds, but now great perils awaited him. [Theophylact](#c-579e5e2f73d6e5a8) likewise says that the Lord appears as "a comforter in afflictions" and strengthens us through them too.
 
-**Why the Lord appears now**: [Chrysostom](#c-9532aed584ea01af) calls it "strong consolation": Christ first praises Paul's witness in Jerusalem, then does not leave him afraid about the journey to Rome, showing that he would be saved for "great crowns in the great city." He appears only after the danger "because it is evermore in the afflictions that God comforts us," when He is more wished-for and trains us through the dangers. [Theophylact](#c-579e5e2f73d6e5a8) follows him: the Lord is "a comforter in afflictions" and did not appear before Paul fell into danger.
+**A promise that did not make Paul idle.** Even after appearing to him, [Chrysostom](#c-46ea533afc237535) notes, Christ lets Paul be saved by human means, a point [Theophylact](#c-579e5e2f73d6e5a8) also makes. Paul did not wonder whether he had been deceived; he believed, yet did not neglect what was in his own power. [Chrysostom](#c-c3e8cf34504b58e0) explains Paul's later appeal to Caesar in the same way: it came from strong belief in this promise, not unbelief, since rushing into dangers on the strength of it would have been "a tempting of God."
 
-**Promise and human means**: Even after the vision, [Chrysostom](#c-46ea533afc237535) notes, Christ lets Paul be saved by human means. Paul did not ask whether Christ had deceived him but believed, "yet, because he believed, he did not therefore sleep," and used what human wisdom put in his power. [Theophylact](#c-579e5e2f73d6e5a8) likewise says the Lord "deigns to save his life by human means."
+**"Be of good cheer."** [Theodoret](#c-bc04799bb0eb2cf3) sets these words beside Christ's own fear, when he sweated drops of blood and an angel strengthened him. The two seem opposed, he says, yet are not contrary, for the same Christ is by nature God and man: "as God He strengthens them that need consolation; as man He receives consolation through an angel." He uses this to argue that the union did not make the two natures one. [Origen](#c-c3306c7f34e9ceec) hears in the words what God told Israel, not to fear going down into Egypt. Egypt is a figure of the powers of this world's darkness, and God goes down with his servant into the contest.
 
-**"Bear witness also at Rome"**: [Athanasius](#c-7c6454109e7d3c20), in his Defence of His Flight, points out that Paul, who had once been let down in a basket and fled, did not defer the journey when told "Ye must bear witness at Rome," but, like Peter, departed rejoicing; his earlier flight was not cowardice.
+**"So must thou bear witness also at Rome."** [Athanasius](#c-7c6454109e7d3c20) applies the command to Peter as well as Paul. Both had once hidden or fled, but when told to bear witness at Rome they did not put off the journey and "departed rejoicing," Paul glorying in the time of his death.
 '''

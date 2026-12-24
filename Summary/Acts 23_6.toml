@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "4c7e0f16868e2433"
-covering_hash = "4c7e0f16868e2433"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "344237f1ed2d579a"
+covering_hash = "344237f1ed2d579a"
 input_count = 9
 text = '''
-The commentators ask why Paul cries out that he is a Pharisee, and whether doing so was honest. Several read it as a deliberate move to break up a crowd united against him; [Tertullian](#c-625f8e012072501e) instead reads it as a confession of faith, "referring, of course, to the nation's hope," made so that Paul, looking like a transgressor of the law, would not be thought to side with the Sadducees on the resurrection.
+Paul's cry is read here both as a move to split a council united against him and as a true statement of who he was and why he stood accused. [Chrysostom](#c-5b718fd4212fa2a6) holds the two together: Paul "wished to divide the multitude, which had an evil unanimity against him", yet spoke no falsehood, "for he was a Pharisee by descent from his ancestors".
 
-**Dividing the united.** [Chrysostom](#c-5b718fd4212fa2a6), followed by [Oecumenius](#c-b641a0f9d14cdead), says Paul here speaks "simply as man," without supernatural aid on every occasion, because "he wished to divide the multitude, which had an evil unanimity against him." [Theophylact](#c-e9b03f9bb9893f4f) also says he speaks "in a human manner" but adds that "everywhere he is rich in grace." [Gregory](#c-48aaecfb3ff332de) uses the scene in his Pastoral Rule as an example of dividing the wicked who are united against the good: the Sadducees denied the resurrection that the Pharisees believed, and Paul "escaped unhurt from the divided crowd." [Bede](#c-402361c9e82d8b41) makes the same point, saying that the persecutors "united, would surround him, but divided, would release him," and compares the Red Sea, which freed Israel once it was divided.
+**Dividing the persecutors.** [Gregory](#c-48aaecfb3ff332de) draws a rule for pastors from it: whoever brings the wicked together in peace gives strength to wickedness, since they press harder on the good when they persecute them with one mind. So Paul set his attackers at odds over the resurrection, and escaped unhurt. [Bede](#c-402361c9e82d8b41) reasons similarly and adds a figure: the Red Sea, which had shut Israel in while it was solid, freed them from Egypt when it was divided.
 
-**Not a lie.** Chrysostom, Oecumenius and Theophylact all insist that Paul did not speak falsely, since he was a Pharisee by descent from his ancestors. Bede links "son of a Pharisee" to Paul's training at the feet of Gamaliel, "who is read to be a Pharisee." [Theodoret](#c-88df288e4cf94401) groups the claim with Paul calling himself a Roman: a fair stratagem "in a fight," not fear of death.
+**"I am a Pharisee."** [Bede](#c-402361c9e82d8b41) connects the claim with Paul's earlier boast of having learned the law and the prophets at the feet of Gamaliel, a Pharisee. [Theodoret](#c-0706a76a8321ca5d), arguing that no one should leave life unbidden, sets it beside Paul's flight from a city and his calling himself at another time a Roman: he used these names "not because he was afraid of death, but acting quite fairly in fight".
 
-**"Of the hope and resurrection."** Chrysostom notes that Paul names the charge himself because his accusers would not; in his recapitulation [Chrysostom](#c-d8ae93c8096e51c1) adds that the phrase keeps Paul from seeming "to pay court" to the Pharisees. Theophylact also says Paul had to state the charge because the Jews would not. [Cassiodorus](#c-ef023c9d06451a62) simply paraphrases: the hope of the resurrection was one "which they themselves believed in."
+**"Of the hope and resurrection of the dead."** [Tertullian](#c-625f8e012072501e) takes this as a confession of faith, referring to the nation's hope. Since Paul appeared to be a transgressor of the law, he did not want to be thought close to the Sadducees on "the most important article of the faith", the resurrection. For [Chrysostom](#c-5b718fd4212fa2a6), followed by [Theophylact](#c-e9b03f9bb9893f4f), Paul had to name the charge himself because his accusers would not. In his recapitulation, [Chrysostom](#c-d8ae93c8096e51c1) says that he added these words so as not to seem to be courting favor by calling himself a Pharisee.
+
+**Human speech and grace.** [Chrysostom](#c-5b718fd4212fa2a6) says that Paul speaks here "simply as man", and does not enjoy supernatural aid on all occasions alike. [Theophylact](#c-e9b03f9bb9893f4f) also says he speaks in a human manner, but adds that "everywhere he is rich in grace".
 '''

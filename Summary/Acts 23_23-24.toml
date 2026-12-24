@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on these verses (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "03192cdd65d96a31"
+covering_hash = "03192cdd65d96a31"
+input_count = 2
+text = '''
+[Chrysostom](#c-be9fac21ec173479) sees in Paul's removal to Caesarea both human prudence and a larger purpose. Paul is "saved by man's forethought": Paul himself lets no one, not even the centurion who takes his nephew to the tribune, learn of the plot, and the tribune also does well to bid the young man keep it secret, giving the centurions their orders "only at the time when the thing was to be done." And Paul is sent to Caesarea so that "there too he might discourse in a greater theatre and before a more splendid audience." This also takes an excuse away from the Jews, who can no longer say that they would have believed if they had seen Paul and heard him teaching.
+
+In a further comment on the passage, [Chrysostom](#c-dc09d2c3b13adb5c) considers what the tribune does for Paul. He rescues him not only from the rush made upon him but from much other violence, and "becomes a minister to him," so that Paul "is carried off safe with so large a force." The malice of Paul's enemies thus comes to nothing: they delivered him up to be killed and condemned, yet "he is both saved, and held innocent." Chrysostom compares this with Christ, whom Pilate, also an outsider, held innocent.
+'''

@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "c12f32eb91311798"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "94ee12f162208520"
 covering_hash = "94ee12f162208520"
-input_count = 4
+input_count = 5
 text = '''
-[Chrysostom](#c-5484702921498648) says the tribune feared Paul would be pulled in pieces "now that he has said that he is a Roman," which shows that Paul "had a right to profess himself a Roman." He adds that Paul's escape from such dangers was itself enough to prove his innocence. In another passage, [Chrysostom](#c-64e1d5bacf93a6dd) says the tribune acts "with greater confidence" because he has heard the Pharisees acquit Paul. [Theophylact](#c-e3559ca0049df876) also links the commander's fear to Paul having said he was a Roman, and adds his own guess that the soldiers snatch Paul away "as their own property." [Cassiodorus](#c-ffc27f92e073ceb0) paraphrases the verse, saying the danger was being torn apart "by the Sadducees."
+[Chrysostom](#c-5484702921498648), followed by [Theophylact](#c-e3559ca0049df876), explains the captain's fear by Paul's having said that he was a Roman, and adds that the danger was real. For Chrysostom the fear also shows that Paul had a right to claim to be a Roman: otherwise the tribune would not have been afraid now. [Cassiodorus](#c-ffc27f92e073ceb0), retelling the scene, says it was the Sadducees who, the tribune feared, would pull Paul in pieces.
+
+**"To take him by force."** [Chrysostom](#c-64e1d5bacf93a6dd) notes that the tribune had also heard the Pharisees acquit Paul, and so carried him off "with greater confidence." [Theophylact](#c-e3559ca0049df876) offers his own guess about the soldiers: they snatched Paul away, "I think, as their own property."
+
+**Paul's escape.** [Chrysostom](#c-5484702921498648) finds sufficient proof of Paul's innocence in his being saved when on the point of being pulled in pieces, and in his escaping all the dangers around him. [Gregory](#c-48aaecfb3ff332de) looks to the dissension itself. He is warning that whoever brings the wicked together in peace strengthens them against the good, whom they then persecute with one mind. Paul, he says, set out to divide persecutors who were violently united against him, and so "escaped unhurt from the divided crowd," which had savagely assailed him when it was united.
 '''

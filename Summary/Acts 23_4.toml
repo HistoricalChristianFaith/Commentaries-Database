@@ -1,19 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "781999bf7220efde"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2475ca777150ee1a"
 covering_hash = "2475ca777150ee1a"
-input_count = 7
+input_count = 8
 text = '''
-The bystanders' rebuke matters to the commentators mostly for the answer it provokes, which they read differently: [Cyprian](#c-5973631215ca7f7e) sees reverence for the priestly name, [Chrysostom](#c-66af857c8ede511d) gentleness, and [Augustine](#c-d8adb23ac8d8f02b), in a letter, sarcasm.
+The bystanders' challenge raises two questions here: whether Paul had really reviled the high priest, and what his answer to them shows. [Cyprian](#c-5973631215ca7f7e) takes that answer as a lesson in honouring the priesthood; [Chrysostom](#c-869b964f43495ffd) and [Augustine](#c-d8adb23ac8d8f02b) differ over whether Paul truly did not know whom he had rebuked.
 
-**Honoring even an empty priesthood.** [Cyprian](#c-5973631215ca7f7e) uses the exchange against those who revile bishops: the priests of Jerusalem had become "sacrilegious, and impious, and bloody" after the Lord's crucifixion, yet Paul, asked "Revilest thou God's priest?", still respected "the name itself, however empty, and the shadow, as it were, of the priest." In another letter [Cyprian](#c-f7e7bcb362204f99) adds that Paul "spoke nothing reproachfully against the priest, when he might have lifted up himself boldly against those who had crucified the Lord," and in a third [Cyprian](#c-6126c248a8fa8d3b) presents his reply as obedience to the precepts that honor God's priests.
+**"Revilest thou"**: [Chrysostom](#c-66af857c8ede511d) notes that Ananias himself "dares not say a word: only those about him could not bear Paul's boldness." He denies that Paul's words were abuse, "unless one would call Christ's words abusive" when Christ compared the scribes and Pharisees to whited walls. [Augustine](#c-c0d626639c7f4498) says the words sound like an insult only to those who do not understand them. To those who do, they are a prophecy, and Paul's quick, mild reply to the bystanders shows how calmly he had spoken.
 
-**Gentleness and humility.** [Chrysostom](#c-66af857c8ede511d) notes that Ananias himself was silenced: "only those about him could not bear Paul's boldness." Paul answers these men "with what gentleness," and "even confesses him to be still ruler." [Augustine](#c-c0d626639c7f4498) likewise says that Paul "wonderfully preserved" humility here, and that answering "so quickly and so mildly" showed he had not spoken in anger.
+**"God's high priest"**: [Cyprian](#c-5973631215ca7f7e), writing against people who heap abuse on priests, sets this question beside the one put to Christ when he was struck, "Answerest thou the high priest so?" Christ said nothing reproachful against the high priest but asserted his own innocence. Paul, though these priests no longer kept anything of the priestly honour and authority once the Lord had been crucified, still respected "the name itself, however empty." In another letter [Cyprian](#c-6126c248a8fa8d3b) draws the lesson from Christ's own conduct: by the way he treated false priests, he taught that true ones are to be fully honoured.
 
-**Sarcasm.** In a letter [Augustine](#c-d8adb23ac8d8f02b) reads the reply otherwise: rebuked by "them that stood near," Paul "took pains sarcastically to indicate what his words meant," so that the discerning would understand that the hypocrisy of the Jewish priesthood was to be thrown down by Christ's coming.
-
-[Cassiodorus](#c-ef023c9d06451a62) simply paraphrases: "they accused him of wishing to revile the high priest."
+**Did Paul know?** [Chrysostom](#c-869b964f43495ffd) is "fully persuaded" that he did not: he had returned after a long interval, was not in constant contact with the Jews, and saw the high priest among many others. Paul answers as he does, Chrysostom says, neither from fear nor because Ananias did not deserve the name he was called, but from obedience to the law. [Augustine](#c-d8adb23ac8d8f02b), in a letter, thinks it certain that a man brought up in that nation and trained there in the law did know. He takes the reply as sarcasm, meant to let the discerning see that the "whited wall," the hypocrisy of the Jewish priesthood, was to be thrown down by Christ's coming. In his work on the Sermon on the Mount, [Augustine](#c-c0d626639c7f4498) finds a truth in it for those who understood, as if Paul said, "I know another High Priest, for whose name I bear such things," one whom it is not lawful to revile, yet whom his hearers do revile, since it is only that name that they hate in Paul.
 '''

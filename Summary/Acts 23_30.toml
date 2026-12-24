@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f148035a1ae2a2a2"
+covering_hash = "f148035a1ae2a2a2"
+input_count = 3
+text = '''
+If the tribune had found nothing against Paul, why send his accusers on to Felix? [Chrysostom](#c-a26de18a33f3d5b0) answers that it was so "that the enquiry might be more strict" and Paul "the more entirely cleared"; the governor's tribunal, [Chrysostom](#c-dc09d2c3b13adb5c) says, is where such things are examined more strictly. In the Jews' lying in wait he sees a further proof of Paul's innocence: they had found nothing to charge him with before the council, and when they should have felt fear and shame for their first attempt on his life, they tried again to kill him, which made his cause "all the more clear."
+
+[Chrysostom](#c-dc09d2c3b13adb5c), followed by [Theophylact](#c-e7c5444e9dca8f57), reads the whole letter as a defense of Paul and an accusation of the Jews, and compares Paul, found innocent by outsiders, with Christ before Pilate. Chrysostom adds that their malice came to the opposite of what they intended: they had delivered Paul up to be killed and condemned, and he is "both saved, and held innocent."
+'''
