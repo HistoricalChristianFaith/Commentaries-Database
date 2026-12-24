@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c504275bda6d5162"
+covering_hash = "c504275bda6d5162"
+input_count = 6
+text = '''
+Three of these commentators ask why the crowd divided over Jesus, and answer differently. [Cyril of Alexandria](#c-4a6056ec1b69031e) blames ignorance: some supposed him to be the Prophet, others the Christ, because they did not know Christ or understand the Scriptures accurately. Had they believed that Jesus is himself the Prophet of whom the Law spoke, they would have dropped the dispute. [Bonaventure](#c-b88ef0f178886c4d) blames malice: Christ "himself was not the cause, but their malice was."
+
+**"Because of him."** [Aquinas](#c-ee0ed9a8d3c8a182) takes "him" to be Christ, and gives as the reason for the dissension that when the truth is made known, it often "causes dissensions and uneasiness in the hearts of the wicked." He hears Christ represented in Jeremiah's lament at being born "a man of strife and dissension" (Jer 15:10), and recalls the Lord's own saying that he came to send not peace but the sword (Mt 10:34).
+
+**The people and their rulers.** [Chrysostom](#c-61f7149a8be9d542), as Aquinas quotes him, takes the Evangelist to be showing that the disputing people "had no concern for, and no anxiety to learn, the truth." [Theophylact](#c-15f9010a2e2a2805) notes that the split was among the people, not the rulers, who were of one mind in refusing to accept Jesus as the Christ.
+
+**What came of it.** [Bonaventure](#c-b88ef0f178886c4d) adds that some wished to seize Jesus as an evildoer and others to release him as a good man, and that this contention frustrated the Pharisees' scheme, since the officers did not lay hands on him, although some wished to.
+'''

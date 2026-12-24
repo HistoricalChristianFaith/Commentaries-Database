@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "5e85a90d8e0c9118"
+covering_hash = "5e85a90d8e0c9118"
+input_count = 13
+text = '''
+Two questions run through these commentaries: what held Jesus' enemies back, and what "his hour" means. [Augustine](#c-48e9839596e21dd9) answers both from Christ's own will. No one laid hands on him "because He was not willing", and the hour is not one in which he would be forced to die, "but that in which He would deign to be put to death". [Bonaventure](#c-1baa0e86ebc56dd5) and [Aquinas](#c-6aea00da04286aee) both quote him on the meaning of the hour.
+
+**"They sought to take him"**: [Chrysostom](#c-2d4012a76160803b) says it was the priests who sought him, not the multitude, who "had no desire of rule". [Bonaventure](#c-1baa0e86ebc56dd5) follows him: certain leaders, shown to be liars and unable to resist Jesus' word, turned to force. [Aquinas](#c-6aea00da04286aee) instead speaks of the ill-willed among the people, angered at being told that they did not know God.
+
+**"No man laid hands on him"**: [Chrysostom](#c-6a5cba12cc9d263d), followed by [Theophylact](#c-f499a7b8edb8b552), says they were invisibly restrained. Chrysostom asks why the Evangelist does not say so outright, and answers that he speaks "more humanly" so that Christ might be believed to be man also. [Theodore](#c-a42bd194ca7e9fbc) concludes that Jesus could not be arrested unless he wished it. [Aquinas](#c-6aea00da04286aee) draws a general lesson: the will to injure comes from the person, but the power to do it is from God, as when Satan could torment Job only as far as God permitted.
+
+**The fitting time**: For [Irenaeus](#c-37870faeac43faee), the hour was foreknown by the Father, and the Son accomplishes everything in its due order. [Chrysostom](#c-42cb6f375a6eb903), explaining Christ's own similar saying, "Mine hour is not yet come", says that the Maker of seasons is not subject to them, but does each thing at its proper season to avoid confusion. [Theophylact](#c-f499a7b8edb8b552) says of this verse too that Christ is not subject to time but acts at the fitting time, and sees in the word "hour" the Savior's wisdom and providence.
+
+**Not fate**: [Augustine](#c-48e9839596e21dd9) warns those who hear fate in these words that not even their own lives are ruled by it, much less their Maker's. On the cross Christ waited until the prophecies were fulfilled, then "departed by power". [Cyril](#c-cc22f70631e437d7) takes the hour here as the time of the Passion, which Christ would not have suffered at all without willing it. He then argues at length against the belief that hours govern human affairs: it would make reason, law and praise pointless, and it cannot explain why one person feasts and another dies in the same hour. [Aquinas](#c-6aea00da04286aee) adds that the heavenly bodies do not determine the times of the soul in its intellect and reason, still less Christ's hour, which is fixed by "the entire Trinity".
+
+**Flight and danger**: [Athanasius](#c-6e4e965ffaad3625), defending flight, finds here the just cause for which Christ withdrew, and assigns the same cause to the saints. As God he had no time, but as man he shows that a time is appointed to everyone, not by chance but by the Creator according to the Father's will. [Ambrose](#c-e899859e70764482) infers from Christ's escape that a person is taken only when the Lord wills, even if in plain sight of those who seek him. [Augustine](#c-0603fc2005597f30) elsewhere sets two things side by side: Christ showed divine power by teaching openly unharmed, yet at other times he hid, teaching people not to tempt God when they have a means of escape.
+'''

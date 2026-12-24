@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "7865a17459c88ad9"
+covering_hash = "d88a5687023ef462"
+input_count = 9
+text = '''
+These commentaries weigh two groups in the crowd: those who call Jesus the Christ, and those who object that the Christ does not come from Galilee. They differ most over the objectors. [Chrysostom](#c-88880f894ed268a6) hears malice in the question, while [Aquinas](#c-8194746d1fb5d5ef) explains it by ignorance of where Jesus was born.
+
+**"This is the Christ."** [Bonaventure](#c-88ace6294c9d4c69) calls these speakers "more enlightened" and divinely inspired, and sets beside them Peter's confession, "You are the Christ, the Son of the living God." [Aquinas](#c-8194746d1fb5d5ef) also compares them to Peter: they had "drawn closer to that spiritual drink" and quenched more of their unbelief. [Theophylact](#c-20c27c7563335409) thinks less of them. He places them among the "unlearned and undiscerning," and says they did not understand that the Christ and the Prophet (7:40) are one and the same person. [Cyril of Alexandria](#c-2890593ee756d5fb) finds the same mistake among the people, and in the Pharisees who questioned the Baptist. Yet he says the people were ready to believe, and were scattered among different opinions because their rulers gave them no lead.
+
+**A question asked in malice.** For [Chrysostom](#c-88880f894ed268a6), followed by [Theophylact](#c-d593fdd69df52497), the objectors are unlike Nathanael, who asked whether anything good could come out of Nazareth and was praised by the Lord. He spoke from exact knowledge; they spoke with malicious intent. Even if they did not know that Jesus was born in Bethlehem, both ask, how could they not know that He was of David's line? Chrysostom adds that sincere inquirers would have come and asked Jesus to explain the difficulty. He gave them no answer, since they would have opposed Him even if they had been told.
+
+**A question asked in ignorance.** [Alcuin](#c-c1684775309f7771) says they knew the prophecies and His upbringing at Nazareth, but not His birthplace, nor that the prophecies were fulfilled in Him; he still counts them as "dried up in their unbelief." [Cyril](#c-761cb1d0d5b1a900) credits the Jews with "no careless search": they rightly learned from Scripture to expect a son of David from Bethlehem, but went astray merely because Jesus had been brought up at Nazareth. Writing against Nestorius, [Cyril](#c-e24611d8e3bba70b) sets this objection beside the earlier saying that no one will know where the Christ is from (7:27). In their confusion they confess both His divine being without beginning and His birth in the flesh, not understanding that the Word, being God, came forth as man from David's line.
+
+**Does Scripture rule out Galilee?** [Aquinas](#c-8194746d1fb5d5ef) grants that Scripture does not say the Christ would be born there. But he argues that it foretold He would "first start out from there," citing the great light seen by the people in darkness (Isaiah 9), and even that He would come from Nazareth, citing the Hebrew of Isaiah 11:1 as "A Nazarene will rise up from his roots."
+'''

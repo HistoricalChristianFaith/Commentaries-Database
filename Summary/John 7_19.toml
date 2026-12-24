@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "89e22f98703a2494"
+covering_hash = "89e22f98703a2494"
+input_count = 9
+text = '''
+The verse seems to break from what came before, but [Chrysostom](#c-8bdf4225ff4be38d), followed by [Theophylact](#c-fc3794cf7b91db44), explains it as Jesus' answer to the charge that he broke the Sabbath. The law says "Thou shalt not kill"; his accusers seek to kill him, and yet call him the transgressor. Chrysostom adds that even if Jesus' act had been a transgression, it was done to save a man, so those who "transgress in the greatest matters" have no right to judge him.
+
+**"None of you keepeth the law."** [Chrysostom](#c-8bdf4225ff4be38d) takes "none" to mean that all of them sought to kill him. [Cyril of Alexandria](#c-44824738e126211e) hears a wider charge: the whole nation had made the law of Moses of no account. He also contrasts the two sides: Jesus is condemned for healing the paralytic, while they break the law "with a view to murder, which is worse than all transgression." [Bonaventure](#c-f94a9e3d7ca19ddd) finds the breach already in the heart, whose hidden malice Jesus reveals, and notes that they were bound to the law by their own promise (Exodus 24).
+
+**"Why go ye about to kill me?"** [Bonaventure](#c-5b2f2e4b6a95b40c) takes the "why" to mean "without cause," since the law also forbids killing the innocent and just (Exodus 23). [Aquinas](#c-8e73f753479fbb10) first reads the question as an argument from their own conduct: even granting that Jesus breaks the law, they do the same, so their motive in seeking his death is not devotion to the law but hatred. He then offers the reading that the wish to kill is itself the breach.
+
+**Christ in the law.** [Augustine](#c-15227754c11075d9) makes their failure to do the law the very reason they seek his death: "if ye did do the law, ye would recognize Christ in its very letters," and would not kill him when present. [Aquinas](#c-8e73f753479fbb10) gives this as a further explanation, following Augustine, and supports it with John 5:46, where Jesus says that Moses wrote about him.
+
+**Why he names Moses.** [Cyril](#c-44824738e126211e) says that Christ, though himself the Lawgiver, for the present attributes the law as it were to the Father alone, to shame into silence hearers who did not yet acknowledge that he is God by nature and admired rather the glory of Moses. [Theophylact](#c-c41d540a590dcaa8) also calls Christ the author of the law, but says that he speaks of Moses as its giver to yield to their weakness and insensibility, since they could not have calmly heard that it came from him, the Master of Moses.
+'''

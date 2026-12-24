@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "36a9ebbcfcd61999"
+covering_hash = "36a9ebbcfcd61999"
+input_count = 7
+text = '''
+The Pharisees have just asked whether any ruler has believed in Jesus. For [Chrysostom](#c-8e76d786f140598e), John calls Nicodemus "one of them" to show that even rulers did believe: they did not yet show "fitting boldness", but "were becoming attached to Christ". [Theophylact](#c-845677131df738fb) says that John notes both this and the coming by night to expose the Pharisees' lie, since Nicodemus is a ruler and yet believed.
+
+**"He that came to Jesus by night"**: [Aquinas](#c-17ccfc4bc326fd50) finds two things about Nicodemus here. That he came shows his faith, "for to come to Christ is the same as to believe in him"; that he came at night shows his faith was imperfect, since perfect belief would not have been fearful. He counts Nicodemus among the rulers of John 12:42, who believed but did not admit it, so as not to be expelled from the synagogue. [Augustine](#c-2a8848108fcf9cd6) calls him not unbelieving but timid: he came by night to the light "because he wished to be enlightened and feared to be known".
+
+**Why he speaks up**: [Augustine](#c-2a8848108fcf9cd6) says Nicodemus believed that, if only they would give Jesus a patient hearing, they would perhaps become like the officers who were sent to seize him but preferred to believe. [Cyril of Alexandria](#c-82e3b83c7319e2e4) sees a man stung: marvelling at Jesus along with the crowd, Nicodemus feels himself included when the crowd is called cursed. He returns the insult, though not openly: by judging before a hearing, it is they who despise the Law and so fall under its curse. His indignation shows that he agrees with those who believe, but he still hides his own faith under dissimulation "like a darksome cloak". Cyril calls this a grievous sickness, and draws the lesson that "we ought to believe fearlessly, glorying rather than ashamed". [Chrysostom](#c-8e76d786f140598e) notes how cautious the rebuke is: Nicodemus does not accuse them of wanting to kill Jesus, but speaks more mildly, to hinder their violence.
+'''

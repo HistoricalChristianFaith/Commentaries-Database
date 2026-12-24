@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1441f2c63da79a92"
+covering_hash = "1441f2c63da79a92"
+input_count = 9
+text = '''
+[Chrysostom](#c-aeeb3e29af7013e6), followed by [Theophylact](#c-e56d57fe78bce9c1), points out that the rulers' retort does not answer Nicodemus. He had not said that Jesus was a prophet, only that He should not be put to death unjudged. They ought to have defended their own conduct; instead they insult him, and "Search, and look" means "go and learn", as if to a man who did not know the Scriptures. [Theodore of Mopsuestia](#c-79ac07fe1c6bac7d) notes that Nicodemus made no reply, "either out of weakness or fear of the doctors."
+
+**"Art thou also of Galilee?"** [Augustine](#c-2a8848108fcf9cd6) takes this to mean "one seduced as it were by the Galilean", and [Aquinas](#c-5e575ea5801b9b72) explains that anyone who followed Christ was called a Galilean in derision. [Cyril of Alexandria](#c-69b28b65833811e8) hears a different taunt: why does a home-born Jew, versed in the Law, pretend to know nothing of the Galileans, and share the ignorance of those who know nothing of Jewish matters?
+
+**"Out of Galilee ariseth no prophet."** [Augustine](#c-2a8848108fcf9cd6) replies that "the Lord of the prophets arose thence." [Aquinas](#c-5e575ea5801b9b72) grants that the Old Testament does not explicitly promise a prophet from Galilee, but finds the Lord of the prophets foretold from there in Isaiah 11:1, where he reads the "flower" as "a Nazarene." [Cyril](#c-69b28b65833811e8) argues instead from descent. Being brought up in Galilee does not remove Jesus from the race of Israel, and the Jews had themselves claimed to know His father and mother. Cyril takes God's promise to Moses of a prophet "from among their brethren" as spoken of Christ, and the phrase as meaning from Israel; so those who mocked the crowd's ignorance prove no wiser than the crowd.
+
+**Ignorance or malice?** [Alcuin](#c-ccab1197282bedd9) says they knew where Jesus had lived but never thought to ask where He was born. [Chrysostom](#c-88880f894ed268a6), in another homily, blames malice: Nathanael raised a like objection about Nazareth as "a lover of the truth", but these men spoke only to overturn the opinion that Jesus was the Christ, and so He revealed nothing to them. [Bonaventure](#c-49ecae89e43cad9b) asks why the Lord let His birthplace stay hidden, if He willed that all should believe, and gives three reasons: a judgment on those who had despised Him at His birth in Herod's time; His own will to be hidden from the wicked, so that by suffering at their hands He might redeem the good; and the fulfillment of the Scripture that "he shall be called a Nazarene."
+'''
