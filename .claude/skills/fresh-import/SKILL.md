@@ -557,7 +557,7 @@ in your review, an abort, or a code not explained here:** read `reference/audit-
 - **GAP** lines must all be intended skips; a gap inside a verse section is lost text: re-import
   it (in source order) or report it.
 - **XREF OPENINGS:** read every line: each excerpt must make sense to a reader of THAT verse
-  (rule 8). **XREF CONTEXT?** marks a first sentence pointing back to the host book ("said
+  (rule 8). An excerpt that explains the host verse's words usually has to start at its lemma. **XREF CONTEXT?** marks a first sentence pointing back to the host book ("said
   above", "the same thing", "this place", "something of the kind", "what follows", "he says"):
   start the excerpt later or drop it.
 - **LEMMA VERSES UNFILED:** verses the lemma quotes that no file of this work in the book covers.
