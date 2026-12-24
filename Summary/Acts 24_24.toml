@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "99a38c9aa37e4a14"
+covering_hash = "99a38c9aa37e4a14"
+input_count = 4
+text = '''
+Why is Drusilla at this hearing, and what does her being "a Jewess" explain? To [Chrysostom](#c-92a606fcedecdb33), her presence seems a mark of great honor to Paul: Felix would not have brought his wife to listen "but that he thought great things of him." He thinks that she too longed for it. [Cassiodorus](#c-7648e17612f2bc11) goes further, saying that Felix had Paul brought at Drusilla's own request.
+
+[Oecumenius](#c-020f1795448d211a), in an excerpt his catena gives to Ammonius, finds in the marriage one source of Felix's knowledge of the faith: he had been instructed about Christ from the Old Testament, and he continually heard of these matters from his Jewish wife. The excerpt adds that the union was "contrary to the law," a Jewess married to a Greek, though perhaps she had gone over to her husband's Greek ways on marrying him. [Theophylact](#c-4e805cee4a61fdee) gives the same two possibilities, and says that she told Felix of her faith because she wished to convert him.
+
+On what Paul said when he was heard "concerning the faith in Christ," [Chrysostom](#c-92a606fcedecdb33) points out that he speaks at once "not only about faith, nor about remission of sins, but also about practical points of duty." Felix's response shows his "hardness of heart": after hearing such things, he still hoped for money from the man who preached the contrary.
+'''

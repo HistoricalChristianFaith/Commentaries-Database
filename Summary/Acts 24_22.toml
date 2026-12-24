@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "47e031eaed27f59b"
 covering_hash = "47e031eaed27f59b"
 input_count = 5
 text = '''
-These commentaries ask why Felix, "having more perfect knowledge of that way," still put the case off. [Cassiodorus](#c-d15e5f6c834b8dc1) simply records that Felix "put off their hearing until the tribune Lysias should be present."
+[Chrysostom](#c-d47c93617b5bd162) takes the wait for Lysias as a pretext: Felix put the accusers off on purpose, "not because he wanted to learn, but as wishing to get rid of the Jews." On their account he did not like to let Paul go, yet to punish him would have been too barefaced. [Theophylact](#c-9c8703a9cb4544bb) also says that Felix was not seeking to investigate but to be rid of the Jews, and adds that he meant to give Paul relief, not wanting to punish him for their sake.
 
-**He deferred them.** [Chrysostom](#c-d47c93617b5bd162) treats the delay as a pretext: "he put them off on purpose: not because he wanted to learn, but as wishing to get rid of the Jews." Felix would not free Paul because of the Jews, yet punishing him would have been too barefaced. Elsewhere [Chrysostom](#c-82b35f0ad686a30c) makes it a pattern: governors try to keep off "the annoyance of the Jews" and are often compelled to act against justice, so Felix deferred "not from ignorance... but knowing it." [Theophylact](#c-9c8703a9cb4544bb) follows Chrysostom but adds a kinder motive: the delay was meant "to get rid of the Jews and give relief to Paul."
+**Justice put off.** In his recapitulation [Chrysostom](#c-82b35f0ad686a30c) draws a general lesson: governors try to keep the annoyance of the Jews away from themselves, "and are often compelled to act contrary to justice, and seek pretexts for deferring." Felix deferred the cause not from ignorance, but knowing it.
 
-**Knowledge of that way.** [Oecumenius](#c-020f1795448d211a) says Felix "knew of the faith, having been thoroughly instructed from the Old Testament concerning Christ," and did not release Paul out of favour to the Jews "or perhaps because of bribery." Theophylact gives the same two motives, people-pleasing or hope of money, and adds a source for Felix's knowledge: his Jewish wife, "from whom he often heard about these matters."
+**"More perfect knowledge of that way."** [Oecumenius](#c-020f1795448d211a), in an excerpt his catena gives to Ammonius, explains that Felix had been thoroughly instructed about Christ from the Old Testament, and continually heard of these matters from his Jewish wife. He still did not release Paul, as a favor to the Jews or perhaps because of bribery. [Theophylact](#c-9c8703a9cb4544bb) gives the same sources for his knowledge and the same motives, putting the second as a hope: "perhaps he also thought to obtain money from Paul."
 '''

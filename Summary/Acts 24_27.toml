@@ -1,13 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "625fe251a18e8d82"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8bde49eaf55cb05f"
 covering_hash = "625fe251a18e8d82"
-input_count = 4
+input_count = 3
 text = '''
-[Chrysostom](#c-92a606fcedecdb33) takes it with the hoped-for bribe of the previous verse: by leaving Paul bound "willing to show the Jews a pleasure", Felix showed "he not only coveted money, but also glory", though he adds that after governing so long it was "but natural" that he wished to please them. In another passage [Chrysostom](#c-1335be6f97238f4b) is sharper: succeeded in office, Felix "ought to have put an end to the business: but he leaves him, by way of gratifying them." [Cassiodorus](#c-7648e17612f2bc11) simply restates that Felix left Paul in bonds "to please the Jews".
+[Chrysostom](#c-92a606fcedecdb33) reads Paul's continued imprisonment as evidence about Felix. Even after conversing with Paul, Felix left him bound to please the Jews, "so that he not only coveted money, but also glory." It also shows that the bribe he hoped for never came: "he would have loosed him, had he received it." Chrysostom adds that it was "but natural" for Felix to do the Jews this favour, since he had been governor there so long. In another passage [Chrysostom](#c-1335be6f97238f4b) says what Felix should have done: with a successor arriving, "he ought to have put an end to the business," but he left Paul a prisoner to gratify them.
 
-[Bede](#c-5695db31845398fc) asks what the "two years" measure: "the two years of Paul's stay in Caesarea, not Felix's procuratorship," since Felix had already judged the nation many years. He adds, from "the histories", that Paul was sent to Rome in Nero's second year and that Claudius had made Felix procurator of Samaria, Galilee and the region across the Jordan.
+[Bede](#c-5695db31845398fc) explains the "two years": they measure Paul's stay in Caesarea, not Felix's time in office. He points out that Felix has already been called a judge of that nation for many years. He also appeals to the histories, which say that Claudius Caesar sent Felix as procurator, and that Paul was sent to Rome in the second year of Nero.
 '''

@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "757792bfa4fd9b99"
 covering_hash = "757792bfa4fd9b99"
 input_count = 5
 text = '''
-Paul's appeal to "this one voice" draws two kinds of comment: on his restraint as a defendant, and on why the resurrection was the real issue. In [Chrysostom](#c-cdbcca6070fa796f)'s reading, the cry in the council also shows the accusers' violence, yet Paul only clears himself: "do you observe how he keeps his tongue from evil-speaking," seeking not to incriminate them except as his defence required. Chrysostom compares Christ's "I have not a devil." In another passage [Chrysostom](#c-2fefb3a1aa988cf0) notes that Paul says nothing of the conspiracy, the violent detention or the ambush: "he is silent, and only defends himself, though he had very much to say."
+[Chrysostom](#c-a8c978e1b48f7709) finds in Paul's one cry the real cause of the quarrel: his accusers had been "sore troubled from the first, because he preached the Resurrection." Once that was proved, he explains, what concerns Christ was easily brought in, "that He was risen." [Theophylact](#c-c4ce8917dadb1dda), speaking as Paul, makes this the very reason they were offended at first: after preaching the resurrection it was easy to add that Christ rose from the dead.
 
-**Touching the resurrection of the dead.** [Chrysostom](#c-a8c978e1b48f7709) explains why Paul names this charge: "it was on this account they were sore troubled from the first, because he preached the Resurrection," and once that was proved, the claim that Christ had risen could easily follow. [Theophylact](#c-c4ce8917dadb1dda) follows him closely: "after this preaching it was easy to add also what pertains to Christ — that He rose from the dead." [Cassiodorus](#c-d15e5f6c834b8dc1) paraphrases the cry and stresses common ground: Paul was being judged over "the resurrection of the dead, which ye too believe in."
+**An open defence.** [Chrysostom](#c-2fefb3a1aa988cf0) calls Paul's words "justification in superabundance", because he does not flee his accusers but is "ready to give account to all." Elsewhere [Chrysostom](#c-a8c978e1b48f7709) notes that Paul names the council because the examination had not taken place in private: the very people who bring the charge are witnesses that he speaks the truth.
+
+**What Paul leaves unsaid.** Though in danger and with "very much to say", [Chrysostom](#c-2fefb3a1aa988cf0) observes, Paul is silent about how they had conspired against him, held him by force and lain in wait for him. In another passage [Chrysostom](#c-cdbcca6070fa796f) praises this moderation: Paul seeks only to clear himself, not to incriminate them, except so far as his defence might oblige him. He compares Christ's reply, "I have not a devil, but I honor My Father: but ye do dishonor Me."
+
+**A belief the people share.** [Cassiodorus](#c-d15e5f6c834b8dc1), retelling the speech, has Paul recall what he had cried to the people while held by centurions: that he stood to be judged over the resurrection of the dead, "which ye too believe in". Paul then challenges his accusers, since they are present, to say if they remember anything else he had done that led to disorder in the city.
 '''

@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "578bef0f91902160"
-covering_hash = "578bef0f91902160"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "5c25b22e6975c47d"
+covering_hash = "5c25b22e6975c47d"
+input_count = 6
 text = '''
-[Chrysostom](#c-544c7f664e9ef5ba) reads the charge of sedition, the name "Nazarenes" and "we have found" each as an attempt to damage Paul, and he, [Theophylact](#c-fb60d3dc2dc39641) and [Bede](#c-aa639547dcd45617) each take "Nazarenes" as a name of reproach.
+[Chrysostom](#c-544c7f664e9ef5ba) goes through the charge as a calumny built to make the judge want to punish: Paul is presented as a revolutionary, "the man that turned the world upside down", whom Felix now has the chance to coerce. Chrysostom answers that it is the accusers themselves who have done this, and that if Paul really had stirred up sedition among the Jews, they would have hailed him as the nation's "benefactor and saviour".
 
-**"A mover of sedition"**: [Chrysostom](#c-544c7f664e9ef5ba) says that "as a revolutionary and seditious person he wishes to deliver him up", though it might be answered that it was the accusers themselves who did this, and that he means to "put up the judge to a desire of punishing". His Catena excerpt puts it briefly: Tertullus "wants to hand Paul over as a revolutionary and a rebel" ([Chrysostom](#c-935888cd03611c1e)). [Cassiodorus](#c-1f40a492f1913867) gives the charge as Paul having "wanted to cause disorder among peaceful Jews around the world with new preachings".
+**"We have found this man."** [Chrysostom](#c-544c7f664e9ef5ba) hears malice even in the word "found": it suggests that Paul had always been giving them the slip and was caught with difficulty, "though he had been seven days in the Temple!"
 
-**"We have found this man"**: [Chrysostom](#c-544c7f664e9ef5ba) hears malice in "found", "as if he had been always giving them the slip", "though he had been seven days in the Temple!" In another comment he links the sedition charge to the next verse: lest it be said Paul did this elsewhere, Tertullus adds that he profaned the Temple here too ([Chrysostom](#c-1a95aeed29d506b0)).
+**"A mover of sedition."** [Cassiodorus](#c-1f40a492f1913867) takes the charge to be that Paul wanted to cause disorder among peaceful Jews around the world "with new preachings"; he says that Tertullus made it maliciously, overconfident in human eloquence. [Chrysostom](#c-1a95aeed29d506b0) notes the question it invites, whether Paul had done this only elsewhere. The speech meets it with the next charge, that he tried to profane the Temple too, but leaves untold how.
 
-**"The sect of the Nazarenes"**: [Chrysostom](#c-544c7f664e9ef5ba) says "they thought this likely to tell as a reproach", "for Nazareth was a mean place". [Theophylact](#c-fb60d3dc2dc39641) likewise: "To be numbered among the Nazarenes was a matter of disgrace", Nazareth being "an insignificant city"; he adds that Tertullus calls them heretics as though such a sect existed among the Jews, and that Tertullus, a Greek, was for that reason the one delivering the oration. [Bede](#c-aa639547dcd45617) agrees that "at that time Christians were called Nazarenes as a reproach", and distinguishes a later Jewish heresy of that name which believed in Christ but, wishing to be both Jews and Christians, were "neither Jews nor Christians."
+**"The sect of the Nazarenes."** [Chrysostom](#c-544c7f664e9ef5ba), followed by [Theophylact](#c-fb60d3dc2dc39641), explains the name as a slur meant to damage Paul, because Nazareth was a place of no account. Theophylact adds that Tertullus speaks as though the Nazarenes were a heretical sect among the Jews. [Bede](#c-aa639547dcd45617) says that Christians in general were then called Nazarenes as a reproach, and distinguishes them from a later heresy of that name among the Jews. Its members, he says, believe in Christ, the Son of God, born of the virgin Mary, who suffered and rose again, "in whom we also believe"; but since they wish to be both Jews and Christians, "they are neither Jews nor Christians."
 
-**Luke's précis**: [Lewis](#c-f0c9e4720a8d766d), in the 20th century, finds the eighty-four Greek words "impossibly short for a Greek advocate on a full-dress occasion". After the compliments, the charges are "a ludicrously inadequate abstract": Luke could not keep up and did not say so.
+**The brevity of the speech.** [Lewis](#c-f0c9e4720a8d766d), in the 20th century, looks at the reporting rather than the charge. He guesses that Luke, "though an excellent narrator", was no good as a reporter: he began by trying to get the whole speech down verbatim, kept some of the opening compliments, and had to represent all the rest by a "ludicrously inadequate abstract".
 '''

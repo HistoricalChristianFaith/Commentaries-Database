@@ -1,11 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "ba5e6ac4d5b74ad2"
-covering_hash = "e8ca06f67b8d0376"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "dbd18eb867cfe63e"
+covering_hash = "5c0cdcd4bb8dce27"
+input_count = 3
 text = '''
-[Chrysostom](#c-82bc9492fe31032b) reads Tertullus's transition as courtly calculation: "that I be not further tedious" shows that Felix does find him tedious, and Tertullus asks not for a hearing of the matter but for the judge's clemency. "Probably it is to pay court, that he thus lays out his speech." In another homily comment he notes that "as having much to say, he passes by the rest" ([Chrysostom](#c-544c7f664e9ef5ba)), and in the Catena that Tertullus "hastens as if he has many things to say" ([Chrysostom](#c-935888cd03611c1e)). [Lewis](#c-f0c9e4720a8d766d), in the 20th century, treats these courtesies as part of an exordium Luke tried to record verbatim: forty of the speech's eighty-odd words are "preliminary compliments to the bench", after which Luke manages only "a ludicrously inadequate abstract" of the rest.
+[Chrysostom](#c-544c7f664e9ef5ba) hears in this verse the tactics of an accuser. Tertullus passes over the rest "as having much to say", and goes straight to the charge that Paul is a seditious man, wishing to have him handed over as a revolutionary. In a second comment [Chrysostom](#c-82bc9492fe31032b) takes the words about not being "further tedious" as a sign that Felix does find him tedious. He also notices how the request is framed: Tertullus does not say, Hear the matter, but "hear us of thy clemency." The speech is laid out in this way, he thinks, probably to pay court to the governor.
+
+[Lewis](#c-f0c9e4720a8d766d), in the 20th century, looks instead at the speech as a whole and at how Luke recorded it. By his count it has eighty-four words in Greek, impossibly few for an advocate on such an occasion, yet forty of them go to "preliminary compliments to the bench", which a summary that short should have left out. His guess is that Luke, "an excellent narrator" but "no good as a reporter", began by trying to get the whole speech down verbatim, caught some of its opening, and was soon defeated, so that the rest is only an inadequate abstract. Because Luke does not say so, he seems to attribute to Tertullus a performance that "would have spelled professional ruin."
 '''

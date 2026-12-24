@@ -1,19 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "8ac33ca6dc25af7c"
-covering_hash = "8ac33ca6dc25af7c"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "e2cd723fdaeb2be3"
+covering_hash = "e2cd723fdaeb2be3"
+input_count = 6
 text = '''
-[Chrysostom](#c-2825ecd688690137), in several comments, reads both Tertullus's temple charge and his account of the arrest as slanted pleading; [Cassiodorus](#c-1f40a492f1913867) and [Bede](#c-095fc12caea14e76) add a summary of the claim and a note on the text.
+[Chrysostom](#c-1a95aeed29d506b0) reads the verse as a prosecutor's speech and points to what it leaves out. Someone might object that Paul's alleged seditions happened elsewhere; the charge about the temple answers that he offended "among us also". The speaker says that Paul "attempted" to profane it, "but the how, he leaves untold."
 
-**"Gone about to profane the temple"**: [Chrysostom](#c-1a95aeed29d506b0) sees the charge as Tertullus's answer to the objection that Paul's sedition happened elsewhere: "among us also he has profaned the Temple". Yet he says only "attempted", and "the how, he leaves untold." His Catena excerpt makes the same point: Tertullus "does not say how" ([Chrysostom](#c-5058cc6f1a5c81ac)).
+**"Would have judged according to our law"**: [Chrysostom](#c-64b82fe7fa748cd2) answers this with irony. The accusers "insult even the Law", as if it were like the Law "to beat, to kill, to lie in wait!" [Chrysostom](#c-2825ecd688690137) also notes how the speech is slanted: it exaggerates what the tribune did and "extenuates the part of the accusers themselves." As he explains their plea, it is a hardship for them to come before a foreign tribunal; the wrongs were done against them, so the trial should have been theirs, and they would not have troubled Felix had the tribune not compelled them. [Cassiodorus](#c-1f40a492f1913867), retelling the speech as a malicious attack by an overconfident orator, has him say that the Jews had arrested Paul and wanted "immediately to punish that great crime according to their law".
 
-**"Whom we took"**: In the homily [Chrysostom](#c-2825ecd688690137) notes how Tertullus "extenuates the part of the accusers themselves": he makes it a hardship for them to come to foreign tribunals, blames the tribune for compelling them, and implies that "with us the tribunal ought to have been." The Catena gives the same reading, adding that it was not right for Lysias to take Paul away ([Chrysostom](#c-5058cc6f1a5c81ac)). [Cassiodorus](#c-1f40a492f1913867) reports the accusers' claim that they "wanted immediately to punish that great crime according to their law".
+**The wording of the text**: [Bede](#c-095fc12caea14e76) notes that the copies differ here. The shorter wording he comments on goes from "Whom we also apprehended" straight to Felix's being able to learn the facts by judging. Some codices, he says, have several more verses, which he gives as they read in Greek: the wish to judge Paul "according to our law", and Lysias taking him away by force.
 
-**"According to our law"**: [Chrysostom](#c-64b82fe7fa748cd2) answers with irony: "See how they insult even the Law; it was so like the Law, forsooth, to beat, to kill, to lie in wait!"
-
-**The text and the report**: [Bede](#c-095fc12caea14e76) notes that some Latin codices here have several verses found in the Greek, in which Lysias the tribune "took him by force from our hands, ordering his accusers to come before you". [Lewis](#c-f0c9e4720a8d766d), in the 20th century, holds that everything after Tertullus's compliments, these charges included, is "a ludicrously inadequate abstract" of a longer speech that Luke could not record.
+**A shortened speech**: [Lewis](#c-f0c9e4720a8d766d), in the 20th century, thinks that the speech as recorded is "impossibly short" for such an occasion. His guess is that Luke tried to take it down verbatim, managed some of the opening compliments, and was then defeated, so that all the rest is "a ludicrously inadequate abstract."
 '''

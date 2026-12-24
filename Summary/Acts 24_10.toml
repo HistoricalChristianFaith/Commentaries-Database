@@ -1,11 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "a1a2a374cacccfbd"
 covering_hash = "a1a2a374cacccfbd"
 input_count = 3
 text = '''
-[Chrysostom](#c-5a6b4f868f3c7a6e), whose text reads "a just judge," denies that Paul is flattering Felix: "This is not the language of flattery, his testifying to the judge's justice." The adulation was rather in Tertullus's "By thee we enjoy great quietness," while "What Paul sought was justice." In another passage, [Chrysostom](#c-ec11cb40b5a1d97a) draws two further points: by saying he had known the judge for many years, Paul shows that "he is no stranger or alien or revolutionary person"; and he adds "just" so that Felix "might not look to the chief priest, nor to the people, nor the accuser." He also notes that Paul "did not let himself be carried away into abuse, although there was strong provocation." [Cassiodorus](#c-d15e5f6c834b8dc1) says only that Paul answered "after first saying things that might win him the goodwill of the judge."
+[Chrysostom](#c-5a6b4f868f3c7a6e), whose text of the verse has Paul call Felix "a just judge", denies that this is flattery. The adulation, he says, was rather in the accusing orator's words, "By thee we enjoy great quietness", whereas "What Paul sought was justice." [Cassiodorus](#c-d15e5f6c834b8dc1) describes the opening by its purpose: Paul begins with "things that might win him the goodwill of the judge", and only then answers the charges.
+
+[Chrysostom](#c-ec11cb40b5a1d97a) also finds a defence in the words themselves. Since Paul has known the judge for many years, he is "no stranger or alien or revolutionary person". And he does well to add "just", so that Felix might not look to the chief priest, the people or the accuser. Chrysostom points as well to Paul's restraint: he was not carried away into abuse, "although there was strong provocation."
 '''
