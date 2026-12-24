@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "8406e11a8ba9860b"
 covering_hash = "8406e11a8ba9860b"
 input_count = 5
 text = '''
-The verse is used in two ways: as part of Paul's account of his conversion ([Cassian](#c-fb45e35b84c0be70)), and, through its proverb "it is hard for thee to kick against the pricks," as a warning to others who resist Christ ([Ignatius](#c-5580bda5578a59ee)).
+The fullest treatment here is [Cassian](#c-fb45e35b84c0be70)'s, who finds in the voice and the light together proof that Jesus is God. [Chrysostom](#c-b5ea9486e8de3890) considers what the words do in Paul's defence before Agrippa, while two early texts turn the saying about the pricks into a warning for people of their own time.
 
-**Paul's account.** [Chrysostom](#c-b5ea9486e8de3890) counts the saying among the things Paul cites as proof before Agrippa, "that he heard Him saying to him" these words. [Cassiodorus](#c-08edaf2def0031a2) briefly notes that Paul recounted what he heard on the way to Damascus. [Cassian](#c-fb45e35b84c0be70) dwells on the scene: lying prostrate before "the splendour of that divine light which he was unable to endure," Paul heard "Saul, Saul, why persecutest thou Me?" Cassian imagines the heretic he is refuting in Paul's place, hesitating over whether the speaker is "Christ or God," whereas Paul made no delay but at once replied, "What shall I do, Lord?"
+**"Saul, Saul, why persecutest thou me?"** [Cassian](#c-fb45e35b84c0be70) argues against a heretic who would separate the flesh of Christ from his divinity. Paul lay prostrate before a splendour he could not endure, and the one who spoke out of it named himself as Jesus of Nazareth. Cassian therefore challenges his opponent to show how much in the vision is flesh and how much is God, for he himself cannot part them: "In the voice we hear Jesus, in the majesty we see God." He then imagines the heretic struck down by the same light and hearing the same question, which he says that man's sin well deserves, and still asking for time to consider whether the speaker is Christ or God. Paul did not deliberate so. It was enough for him to have been taught "by inexpressible arguments" that the one he "had ignorantly fancied to be a man, was God", and as soon as he heard the name of Jesus he asked what he should do.
 
-**Kicking against the pricks.** [Ignatius](#c-5580bda5578a59ee) answers those who will not believe the Gospel unless they find it "in the archives": his archives are Jesus Christ, His cross, death and resurrection, and "it is hard to disbelieve Christ; it is hard to reject the preaching of the apostles." The [Apostolic Constitutions](#c-84802be24e296401) apply the proverb to lower clergy who seize the functions of their superiors, "not knowing that "it is hard for them to kick against the pricks;"" such men fight not against the bishops but "against the universal Bishop and the High Priest of the Father, Jesus Christ our Lord."
+**Paul's defence.** For [Chrysostom](#c-b5ea9486e8de3890), Paul's account of his persecuting helps his proof, and he includes in it the words he heard about kicking against the pricks. It also shows God's mercy: though he was being persecuted, he appeared, and he not only did Paul this benefit but sent him to teach others.
+
+**"It is hard for thee to kick against the pricks."** [Ignatius](#c-5580bda5578a59ee) applies the saying to those who will not believe the Gospel unless they find it in the archives. His own archives are Jesus Christ, his cross, death and resurrection, and the faith that bears on them; and beside the saying he sets two like it: "it is hard to disbelieve Christ; it is hard to reject the preaching of the apostles." The [Apostolic Constitutions](#c-84802be24e296401) apply it to church order, against subordinate clergy who seize the functions of their superiors, as when a deacon offers the sacrifice or a presbyter ordains. Such people, it says, fight not against the bishops but against "the universal Bishop", Jesus Christ.
 '''

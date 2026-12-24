@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "dc5fb85f4ef4004b"
-covering_hash = "61ce18f3511a591b"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "17a6c2478b5666be"
+covering_hash = "2954917e4805ac0d"
+input_count = 5
 text = '''
-[Chrysostom](#c-be8b2481adf6582b) reads the verse as a piece of Paul's defence: he does not describe his own life but "lays the whole stress on his sect, as he would not have chosen that sect, if he had been a man of evil disposition and bad character." Anticipating the reply that a man may be evil in an admirable sect, [Chrysostom](#c-4b11bf65a52de575) has Paul call all to witness "touching my life and conversation."
+Paul's appeal to his Pharisee past is read here as part of his defense: [Chrysostom](#c-be8b2481adf6582b) hears him answering the charges of sedition, heresy and profaning the temple by making his own accusers witnesses to his way of life. On the Pharisees themselves, [Bede](#c-12f8ce64c8724024) speaks of a good sect, while [Theophylact](#c-803ab2de1906acc9) calls them heretics.
 
-The word "sect" draws a different comment. [Bede](#c-12f8ce64c8724024) notes that the Greek has "heresy," which proves that the term was then used even of a good sect, though "now among us" it has only a bad sense. [Theophylact](#c-803ab2de1906acc9) takes the word more sharply: "It is remarkable that the Pharisees too were heretics," for though they studied the Scriptures better than the other Jewish sects, they did not understand them truly. Diligence, he concludes, can examine a matter with subtlety and still miss its essence, and a person may be "deceived by his own mind."
+**"If they would testify."** [Theophylact](#c-274ca318b2be035c) explains Paul's statement that the Jews have long known about him as a charge against them: they know the truth but do not want to testify to it, and so "willfully lie and sin against him."
+
+**The sect as evidence of character.** [Chrysostom](#c-be8b2481adf6582b) notes that Paul does not say what kind of life he led, but leaves that to the conscience of the Jews who knew him, and puts the whole stress on his sect, since he would not have chosen it had he been a man of bad character. In another passage [Chrysostom](#c-4b11bf65a52de575) raises the objection that the sect might be admirable and Paul himself still evil; Paul's answer is to call all to witness to his "life and conversation."
+
+**Was it a good sect?** [Bede](#c-12f8ce64c8724024) observes that the Greek word for "sect" here is "heresy," and concludes that among the Greeks of that time even a good sect could be called by this term, though in his own day it usually has only a bad sense. [Theophylact](#c-803ab2de1906acc9), by contrast, finds it remarkable that the Pharisees "too were heretics," although they studied and understood the Scriptures better than all the other Jewish sects. They understood better, he says, "but not truly." He draws a general lesson: diligence can investigate a matter with subtlety and still not fully comprehend its essence, and a person may even be "deceived by his own mind."
 '''

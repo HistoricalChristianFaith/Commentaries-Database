@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "784d2d8468edcf71"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d82aa23aac4618fb"
 covering_hash = "d82aa23aac4618fb"
-input_count = 5
+input_count = 6
 text = '''
-These commentaries read the verse as Paul's reason for turning from Festus to Agrippa. [Chrysostom](#c-a594ddac7eb7d222) says Paul shows that the king "knows all perfectly," while "all but saying to the Jews, And ye indeed ought to have known these things." [Oecumenius](#c-e709d75098730bbc) likewise says Paul here explains why he turned his speech to the king, and [Theophylact](#c-8da11a53b7cf4366) takes the verse "as proof that Agrippa knew everything," with Paul almost saying "to the rest of those present": "You too ought to have known this."
+What was "not done in a corner", says [Chrysostom](#c-7e280538a9868d19), is the Cross and the Resurrection: Paul means "that the doctrine was come to every part of the world." [Oecumenius](#c-e709d75098730bbc) and [Theophylact](#c-8da11a53b7cf4366) follow him in this.
 
-What was "not done in a corner" is, for [Chrysostom](#c-7e280538a9868d19), the Cross and the Resurrection: "the doctrine was come to every part of the world." [Oecumenius](#c-e709d75098730bbc) refers the phrase to "the cross and the resurrection of Christ," the doctrine having spread through the inhabited world, and [Theophylact](#c-8da11a53b7cf4366) to the cross and resurrection, whose teaching "had spread throughout the whole world." [Cassiodorus](#c-9615f4092e66a622) puts it more plainly: Agrippa must know, for "things that had happened publicly had been able to come to his knowledge."
+**"The king knoweth of these things."** [Chrysostom](#c-a594ddac7eb7d222) hears Paul explaining to Festus why he has turned from him to address the king: Agrippa "knows all perfectly." For [Theophylact](#c-8da11a53b7cf4366), the spread of the teaching is Paul's proof that Agrippa knew. [Cassiodorus](#c-9615f4092e66a622) paraphrases the argument more modestly: the king too must know, since things that had happened publicly "had been able to come to his knowledge."
+
+**A word to the other hearers.** [Chrysostom](#c-a594ddac7eb7d222) also finds an unspoken reproach in "this thing was not done in a corner": Paul is "all but saying to the Jews, And ye indeed ought to have known these things." [Theophylact](#c-8da11a53b7cf4366) has the same near-spoken reproach, but directs it to "the rest of those present."
 '''

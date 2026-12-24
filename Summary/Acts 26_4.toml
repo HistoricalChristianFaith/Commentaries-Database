@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c7a9664d9571880a"
+covering_hash = "19a66c001fdcfbbd"
+input_count = 3
+text = '''
+[Chrysostom](#c-be8b2481adf6582b) hears in these words Paul's answer to the charges of sedition, heresy and profaning the temple: such things are not in keeping with his ways, and "my accusers themselves are witnesses" to that. Paul does not say what kind of life he led, but "leaves it to their own conscience" and puts the whole weight on his sect, which he would not have chosen had he been a man of bad character. In the same homily [Chrysostom](#c-4b11bf65a52de575) has Paul ask how someone so well attested by all in his youth could have become seditious. He also raises an objection: the sect may be admirable and Paul still evil. Paul's reply is to call everyone to witness about his "life and conversation" as well.
+
+[Theophylact](#c-274ca318b2be035c) turns from Paul's record to the guilt of those who know it. That all the Jews know means, he says, that they "know the truth, but do not want to testify to it", and that they willfully lie and sin against him.
+'''
