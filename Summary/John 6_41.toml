@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "9595be7f33a08b98"
+covering_hash = "9595be7f33a08b98"
+input_count = 8
+text = '''
+[Chrysostom](#c-3faf909a19950169) looks for the real cause of the murmuring behind the stated one. The crowd seemed indignant that Jesus said he "came down from heaven," but "in truth it was not this that caused their indignation, but the thought that they should not enjoy a material table." Had the saying itself troubled them, they would have asked how he came down. [Aquinas](#c-9fce5bdc3d733c9b) cites him for this, adding that they did not understand or desire a spiritual bread. [Theophylact](#c-9db824141c70b18e) also has them meek while they hoped for ordinary bread and murmuring "in despair" once they learned it was spiritual, but he counts the saying as an offence too: they saw his mother, yet heard him say he came down from heaven.
+
+**"Murmured"**: In another homily [Chrysostom](#c-4895ae236417c7e0) explains why they did not contradict him openly: the miracle of the loaves was recent, and they still reverenced him. Yet if he was the Prophet, as they had said, they ought to have listened to him. [Cyril of Alexandria](#c-c92381d87f7cb50e) says they should have judged from his miracles whether he was lying or truthful in calling himself bread from heaven; instead they were angry "without any enquiry." He sees in this the murmuring of their ancestors in the wilderness, who were destroyed by serpents, and warns that unbelief always ends in ruin.
+
+**"The bread which came down from heaven"**: For [Augustine](#c-15fed93d7246282a), this bread needs "the hunger of the inner man," a hunger for the righteousness God gives. The murmurers did not understand it because they were satisfied with a righteousness of their own, as if they fulfilled the law by their own strength. To believe in Christ, he says, "is to eat the living bread." In a sermon [Augustine](#c-02c2d07cd8187a8b) says that the manna prefigured this bread, and that the Lord of angels became man so that man might eat the angels' bread: without his flesh, "we should not eat the Bread of the Altar."
+
+**Why teach people who would murmur?** [Bonaventure](#c-fdcaed3a055e749b) asks why Christ gave this teaching when he knew it would not profit them, given his own warning about pearls before swine. Drawing on Augustine's principle that teaching which benefits the good should not be withheld because the wicked are scandalized, he answers that Christ, though speaking to the wicked, was instructing the good, both those present and later readers.
+'''

@@ -1,0 +1,24 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "25f7bd64ec63fbba"
+covering_hash = "5de1cdbf009c72d0"
+input_count = 14
+text = '''
+Jesus has the crowd sit down before any food is set before them. For [Chrysostom](#c-38abdd833aaa6d54), he orders it "as though the table were prepared and ready" to show that things that are not are to him as though they were. The disciples, who had just confessed the difficulty, now obey without asking why, beginning to believe even before they see the miracle. [Theophylact](#c-5913a4d78596e36d) briefly says the same of the table and of the disciples' new readiness. [Cyril of Alexandria](#c-cd81125e4fc8c492) hears a gentle correction in the command: Christ does not rebuke their little faith bitterly but leads them by deeds, as if to say, "Make the men sit down, that ye may see them filled with the nothing that lies before you and marvel."
+
+**"Sit down."** [Alcuin](#c-7d0468c511abab4c) explains that this means lying down, by ancient custom. [Aquinas](#c-da3d7702e8234366) also notes the custom of reclining at meals, and adds a mystical sense: the rest needed for the perfection of wisdom. The disciples arrange the people, he says, because the knowledge of the truth has come to us through them.
+
+**"Much grass."** [Theodore of Mopsuestia](#c-93a71c5a1db15ddf) takes it as a sign of a pleasant place and good weather, since Passover was near. Others find a further meaning:
+- [Cyril](#c-cd81125e4fc8c492), who also notes that the place was fit for sitting, sees the joy with which Christ feeds those who come to him, as in the psalm of the shepherd.
+- [Hilary](#c-174c6a4055d8d290) sees each person's good works, spread beneath him as he sits "upheld by the law".
+- [Jerome](#c-0142f37925917750), commenting on Matthew's account, sees the flesh and the world's pleasures, to be trodden down like withered grass.
+- [Augustine](#c-a13a1647573f9d46) sees a people who understood carnally and "rested in the carnal", for "all flesh is grass".
+- [Aquinas](#c-da3d7702e8234366) allows two senses: the Old Testament teachings given to a people resting in things of the flesh, or the person who gains true wisdom, which requires first abandoning those things.
+
+**"About five thousand."** [Bonaventure](#c-862bcde572b4164e) thinks John says "about" because perhaps someone was lacking or in excess. [Augustine](#c-a13a1647573f9d46) takes the number as the people under the law, set out in the five books of Moses. [Hilary](#c-174c6a4055d8d290) matches it to the five thousand of Israel who believed in Acts. For [Bede](#c-5858488afe01f207), as quoted by Aquinas, five refers to the senses and a thousand to perfection: those who strive to govern their senses perfectly are called "men".
+
+**Why only the men are counted.** [Cyril](#c-cd81125e4fc8c492), [Theophylact](#c-5913a4d78596e36d) and [Aquinas](#c-da3d7702e8234366) say John follows the custom of the law (Cyril adds "I suppose"), since Moses numbered the males from twenty years up. Cyril finds a riddle in it as well: Christ's food is given more fittingly and specially to those who act as men, that is, "in good", and not to those without a good habit of life or infantile in understanding. Aquinas's reason is that "only men can be completely instructed", for which he cites Paul's wisdom spoken to the mature and the solid food that is for the mature. [Jerome](#c-7d65d1aeac897ca4), on Matthew, also points to the book of Numbers. He calls the women and children "unworthy of being numbered", and the men who ate those who "had grown to the perfect man".
+'''
