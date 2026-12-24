@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "773e3ca95ccae58f"
-covering_hash = "d53357ebf533b504"
-input_count = 6
+generated = "2026-12-23"
+model = "claude-opus-5-6"
+input_hash = "5f695ebd242afab3"
+covering_hash = "82abd29afc633433"
+input_count = 8
 text = '''
-Comment on this verse gathers around three phrases: "this ministry and apostleship", the mention of Judas's fall, and "his own place", which [Oecumenius](#c-f90a1fdcb54445f8) and [Theophylact](#c-e1bed7ca0659e804) each read two ways.
+The main question here is what "his own place" means, and whose place it is. [Theophylact](#c-e1bed7ca0659e804) gives two answers: it is the apostle's office, which had become Matthias's own, or it is the bad place Judas made for himself. [Oecumenius](#c-f90a1fdcb54445f8) also offers two, the gallows or an office. [Augustine](#c-4a631fb5b6a46546) takes the words of Judas.
 
-**"This ministry and apostleship"**: [Chrysostom](#c-e95cb8d667160c28) notes that the ministry is specified "For there was besides another ministry", and [Oecumenius](#c-f90a1fdcb54445f8) says the same ("for there were also others"). In another comment [Oecumenius](#c-269ffa9428c4d266) observes that calling the office an inheritance shows "the whole of God's love and choice" and recalls how God allotted the Levites.
+**The place of Judas.** [Oecumenius](#c-f90a1fdcb54445f8) first explains the place as the gallows, for which Judas "prepared himself by his betrayal." In his second sense, [Theophylact](#c-e1bed7ca0659e804) says that places are not good or bad for us by nature; we prepare our own by our deeds. Since "place" can also mean an office or standing, Judas, carried away by avarice, lost his place among the apostles and "took the place of a traitor." [Augustine](#c-4a631fb5b6a46546) sees divine providence at work: Judas chose by his own evil will to be evil, and God, in ordering that evil, did not make it. Judas "did what he would, and suffered what he would not"; in the first his sin is shown, in the second God's order is praised.
 
-**"From which Judas by transgression fell"**: For [Chrysostom](#c-f22bc5a908fb87ce) the apostles do well to name Judas's sin, since it shows they ask for a witness "not increasing the number, but not suffering it to be diminished."
+**The place of Matthias.** In the first sense [Theophylact](#c-e1bed7ca0659e804) gives, Judas was already a stranger to the apostle's place before he fell from it, from the time he fell sick with love of money and betrayal. In the same way it became Matthias's own before he occupied it, from the time he made himself worthy of it. [Oecumenius](#c-f90a1fdcb54445f8) has a brief alternative that seems to point the same way, though it does not name the man meant, apparently Matthias: because Judas was cast out, "he might have his own place, receiving the office that belonged to him."
 
-**"His own place"**: [Augustine](#c-4a631fb5b6a46546) reads it of Judas, sent there "By the operation of course of Divine Providence": God did not make him evil, but he chose by an evil will to be a sinner, so "he did what he would, and suffered what he would not", his sin exposed and God's order praised. [Oecumenius](#c-f90a1fdcb54445f8) offers two readings: the place is "the gallows" Judas prepared by his betrayal, or, Judas being cast out, the chosen man receives "the office that belonged to him." [Theophylact](#c-e1bed7ca0659e804) develops both. The place became Matthias's own once he made himself worthy of it, just as Judas was already alienated from it by avarice before he fell; or Judas went to a bad place of his own making, because "places are not good or bad for us by nature, but by our own deeds we prepare a place for ourselves." Since "place" can mean an office, as of a bishop or presbyter, Judas, having lost his place among the apostles, took the place of a traitor.
+**"This ministry and apostleship."** [Chrysostom](#c-e95cb8d667160c28), followed by [Oecumenius](#c-f90a1fdcb54445f8), explains that "this" ministry is specified because there was another besides it. The part in it is called an inheritance, [Oecumenius](#c-269ffa9428c4d266) adds, to show that it is wholly of God's love and choice, and to recall how the Levites were allotted of old.
+
+**Why Judas is mentioned.** [Chrysostom](#c-f22bc5a908fb87ce) says they do well to name his sin in the prayer: it shows that they are asking for a witness, "not increasing the number, but not suffering it to be diminished." [Bede](#c-a9154ee11afdcae3) finds a higher sense in the gap and its filling: the Church's loss from false brethren remains for the most part unrepaired, but the number of the apostles is restored when, at the end of the world, the Jewish people are, as is believed, reconciled to the Church.
 '''

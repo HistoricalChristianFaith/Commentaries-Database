@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "c8122e9cc42efff2"
-covering_hash = "75e2ad0de3ec6bd6"
+generated = "2026-12-23"
+model = "claude-opus-5-6"
+input_hash = "f22d327f8e258280"
+covering_hash = "f22d327f8e258280"
 input_count = 10
 text = '''
-Peter opens the matter of Judas's replacement, and the commentaries attend to why he does it, why he ascribes the psalm to the Holy Spirit, and how he speaks of Judas. [Irenaeus](#c-a4dc90c48351e97b) reads the speech as Peter's wish to fill up the twelve with a substitute "chosen by God," according to the words spoken by David.
+Peter opens the choice of a new apostle by appealing to a psalm. [Chrysostom](#c-873cb244f2118b9e) hears comfort in this: what had happened had caused the disciples "no small consternation", and Peter shows "that no strange thing had happened, but what had already been foretold." [Irenaeus](#c-a4dc90c48351e97b) and [Eusebius](#c-9008188bc3a0d857) look to what the prophecy still required: another must take Judas's place, so that the number of the twelve is filled up.
 
-**Peter's initiative**: [Chrysostom](#c-4994c0e43c315c0b) calls him "the first who ordained a teacher," free of vainglory though he had the same power to ordain as all of them together, and asking for one out of the hundred and twenty as the one Christ told to "strengthen thy brethren." In another passage [Chrysostom](#c-873cb244f2118b9e) asks why Peter did not ask Christ for a replacement, and answers that choosing in his absence as in his presence was the greatest proof Christ was still with them; Peter acts "with the common consent; nothing imperiously," and "Men and brethren" shows a Church with no distinction, "neither male nor female."
+**"The Holy Ghost by the mouth of David"**: [Origen](#c-f8aaa7a9ef457fc0) sees a difficulty. The words of the psalm are clearly the Saviour's, so why does Peter say the Holy Ghost spoke them? "Perhaps", he answers, because the Spirit uses personification in the prophets: when He introduces Christ, "it is not Christ Who speaks, but the Holy Ghost speaks as Christ." [Eusebius](#c-9008188bc3a0d857) argues from the prophecy's fulfilment in the choice of Matthias that the speaker in the psalm "can only be our Saviour", who made known beforehand, through the Holy Spirit's record, the prayer He would send up to the Father at His Passion. [Chrysostom](#c-873cb244f2118b9e), followed by [Oecumenius](#c-1f0eec002d743012) and [Theophylact](#c-6a35755125ad6ef3), notes that Peter names not simply David but the Spirit speaking through him.
 
-**"The Holy Ghost by the mouth of David"**: For [Chrysostom](#c-873cb244f2118b9e), Peter consoles them with prophecy, showing that nothing strange had happened, and "He does not say, David, but the Spirit through him"; [Oecumenius](#c-1f0eec002d743012) and [Theophylact](#c-97d14bd077ae9ea2) follow him in ascribing the words to the Spirit. [Origen](#c-f8aaa7a9ef457fc0) faces a difficulty: the psalm's words are clearly the Saviour's, so how is the Spirit the speaker? He suggests, tentatively, that "The Holy Ghost employs personification in the prophets," speaking as God, as Christ, or as any people. [Eusebius](#c-9008188bc3a0d857) argues from Peter: he is "a sufficient witness" that the psalm concerns Judas, so its speaker "can only be our Saviour," foretelling his prayer at the Passion through the Holy Spirit. [Epiphanius](#c-ab24c0b149641e89) says briefly that the apostles bring David's words to fulfillment.
+**"Guide to them that took Jesus"**: [Chrysostom](#c-873cb244f2118b9e), again followed by [Oecumenius](#c-1f0eec002d743012) and [Theophylact](#c-6a35755125ad6ef3), admires Peter's restraint: he does not insult Judas but simply states what happened. Chrysostom adds that Peter does not even say "who betrayed Him", but "does what he can to transfer the guilt to others", and is not severe even on them.
 
-**"Which was guide to them that took Jesus"**: [Chrysostom](#c-873cb244f2118b9e) admires that Peter names Judas without scorn, does not even say "who betrayed Him," and shifts the guilt to others; [Oecumenius](#c-1f0eec002d743012) likewise notes he "simply indicates what happened," and [Theophylact](#c-55e7b522147fbf27) that he "simply states what happened."
+**How Peter leads**: [Chrysostom](#c-873cb244f2118b9e) says he acts "with the common consent; nothing imperiously." [Chrysostom](#c-4994c0e43c315c0b) also holds that Peter had "the same power to ordain as they all collectively", yet did not say that those who remained were sufficient; he was free of vainglory, and prelacy then was a matter not of dignity but of "provident care for the governed."
 
-**The number**: [Bede](#c-a9154ee11afdcae3) says Peter "feared to remain in the number eleven," the number of sin that transgresses the Decalogue, and restored twelve, three times four, for preaching the Trinity to the fourfold world. In a higher sense, the Church's loss from false brethren is repaired when the Jews are reconciled at the end of the world.
+**Why twelve**: For [Bede](#c-a9154ee11afdcae3), Peter feared to remain at eleven, a number that signifies sin because it goes beyond the Decalogue. Twelve, three times four, suits those who were to preach the Trinity to the "fourfold world". In a higher sense, he says, the loss the Church suffers from false brethren goes for the most part unrepaired until the end of the world, when the Jewish people are believed to be reconciled to the Church and the number of the apostles is, as it were, restored.
 '''

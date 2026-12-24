@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "234bce931ba36681"
+generated = "2026-12-23"
+model = "claude-opus-5-6"
+input_hash = "f591be76c627f33d"
 covering_hash = "f591be76c627f33d"
-input_count = 10
+input_count = 11
 text = '''
-The commentaries on this verse explain why the apostles left the mountain, what "a sabbath day's journey" implies, and what the Mount of Olives signifies. [Chrysostom](#c-338b186ebb0f7cc4), followed by [Theophylact](#c-9ad380a480ef3217), says they returned only once the angels had pointed them to the second coming; they "would never have torn themselves away from the place" otherwise, in Theophylact's words.
+[Chrysostom](#c-338b186ebb0f7cc4), followed by [Theophylact](#c-9ad380a480ef3217), explains the disciples' return by what they had just heard: they could not have borne it had the angels not pointed them to Christ's second coming. Other comments ask why Luke measures the road, how long it was, and what the Mount of Olives and the Sabbath journey signify.
 
-**"A sabbath day's journey"**: [Chrysostom](#c-338b186ebb0f7cc4) infers that the ascension happened on a sabbath, or Luke would not have specified the distance; [Theophylact](#c-9ad380a480ef3217) repeats this, and [Oecumenius](#c-ad78786eb9d8cdbb), citing Chrysostom, adds that the note shows they walked no farther than the law allowed. In another homily [Chrysostom](#c-ad866985b855be26) sees mercy in the short distance: no long road to alarm disciples "yet trembling and fearful." On the length itself, [Oecumenius](#c-8246e464dbf7b2d8), citing Origen, gives a mile of two thousand cubits, the distance the tabernacle and ark stood before the camp; [Theophylact](#c-9ad380a480ef3217) also cites Origen and Josephus, and [Bede](#c-aa97f09379d87f1d) says about a mile. [Erasmus](#c-1a907586d415c023), in the Reformation era, puts it at "nearly two miles."
+**"Then returned they"**: [Oecumenius](#c-ad78786eb9d8cdbb) hears in the angels' "Why do you stand?" an admonition to go to Jerusalem, as the Lord had commanded. [Chrysostom](#c-ad866985b855be26) adds that the way was short, and so no cause of alarm to people "yet trembling and fearful."
 
-**The Mount of Olives**: [Eusebius](#c-74a0d2214a9282f3), reading Zechariah and Ezekiel, says the mount "over against Jerusalem" took the place of the fallen city and its worship: the glory of the Lord moved there, and figuratively it is the Church, "a city set on a hill," east of the old city and near the Sun of Righteousness. [Arator](#c-11374e2696a467a4) links the olive to light, peace and the chrism named from Christ, and [Bede](#c-3ae516db87391dd0) calls it the "mount of blessing," fitting for one promising the Spirit "whose anointing teaches us about everything."
+**Was it a Sabbath?** It seems so to [Chrysostom](#c-338b186ebb0f7cc4), and to [Theophylact](#c-9ad380a480ef3217) after him, since Luke would not otherwise have given the distance in this way. [Oecumenius](#c-ad78786eb9d8cdbb) reports this as Chrysostom's view and draws a reason from it: Luke notes the distance so that the disciples might not seem to have walked further than the law allowed on the Sabbath.
 
-**Allegory of the return**: [Bede](#c-aa97f09379d87f1d) reads the sabbath journey as the way into "the city of eternal peace" for whoever contemplates the ascension and receives the Spirit, while whoever neglects to work for salvation in this age of six days will be shut out of blessed Jerusalem.
+**How far?** [Oecumenius](#c-8246e464dbf7b2d8) makes it one mile, citing Origen for two thousand cubits. The tent and the ark, he says, kept this distance from the camp, so those who worshipped there could walk it on the Sabbath. [Theophylact](#c-9ad380a480ef3217) gives the same explanation and also one mile, and cites Josephus for eight stadia between the mount and the city. [Bede](#c-aa97f09379d87f1d) says about a mile, but [Erasmus](#c-1a907586d415c023), in the 16th century, "nearly two miles."
+
+**"The mount called Olivet"**: [Eusebius](#c-74a0d2214a9282f3) dwells on the mount's position, opposite Jerusalem and to the east. The Lord's glory moved there when it left the city, and in his own day believers from all parts of the world gather to worship there. Figuratively it is the Church, raised up in place of fallen Jerusalem and receiving the divine light. For [Arator](#c-11374e2696a467a4) the olive makes it "a place of light and peace," and he links Christ's choice of it to the chrism, named from Christ, which cleanses inwardly those anointed. [Bede](#c-3ae516db87391dd0) also speaks of peace and light, and finds the mount fitting for the promise of the Spirit, "whose anointing teaches us about everything."
+
+**The Sabbath journey as allegory**: for [Bede](#c-aa97f09379d87f1d), whoever is worthy to contemplate inwardly the glory of the ascending Lord, and to be enriched with the promise of the Spirit, enters "the city of eternal peace" by a Sabbath journey. Whoever has ceased from perverse work here will rest there; whoever has neglected to work for salvation in this age, as if through six days, will be shut out.
 '''

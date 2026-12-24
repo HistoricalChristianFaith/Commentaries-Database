@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-23"
+model = "claude-opus-5-6"
 input_hash = "27f886e870f15580"
-covering_hash = "27f886e870f15580"
+covering_hash = "b1d4c53a635309fe"
 input_count = 12
 text = '''
-These commentaries ask who put the two forward, why only two, and what their names mean. [Chrysostom](#c-3cf69267caf855a2) stresses that the assembly appointed them, not Peter, who had only introduced the proposal as foretold by prophecy, "so that he acted as expositor, not as preceptor." [Cassiodorus](#c-3a371a56757df9e0) summarizes the sequel: the two were placed in the middle, a prayer was said, and lots were cast.
+The questions raised here are why only two men were put forward, who they were, and what Joseph's several names mean. [Chrysostom](#c-a543b5dd747a2de3) and [Arator](#c-d992d01b1509c8c4) also find a lesson in the pairing: the man people honour may stand lower before God.
 
-**Why two.** [Chrysostom](#c-a543b5dd747a2de3) says it was so "the feeling of disappointment might not reach further, extending to many"; [Oecumenius](#c-86569c0883e78203) gives the same reason, adding that they hastened to fill the Twelve "for fear that the teacher's choice be as if harmed." [Theophylact](#c-6bc6177042c66db6) says it was so "no great disorder would arise." He suggests both were perhaps of the Seventy or especially devout believers; [Bede](#c-5634ba01b6e38bb3) cites Clement of Alexandria that both "were from the number of the seventy disciples."
+**"They appointed two":** [Chrysostom](#c-3cf69267caf855a2) stresses that Peter did not appoint the men himself. He introduced the proposal, and showed that even this came from ancient prophecy and not from him, acting "as expositor, not as preceptor." Why not put forward many? So that disappointment would not spread to many, [Chrysostom](#c-a543b5dd747a2de3) answers, and [Oecumenius](#c-86569c0883e78203) reasons much the same way. [Theophylact](#c-6bc6177042c66db6) says it was to avoid great disorder, and adds that the matter concerned only a few.
 
-**Joseph's names.** [Chrysostom](#c-3cf69267caf855a2) thinks the double name distinguished him from others of the same name, as among the apostles, or arose "from a change of life." [Theophylact](#c-6bc6177042c66db6) adds that the surname may have come from his occupation; [Oecumenius](#c-8882de60795cf304) calls them "names of distinction or of zeal." [Jerome](#c-ebff0da5bf34b2e9) interprets Justus as "sparing, or himself lifted up," which [Bede](#c-5634ba01b6e38bb3) cites if it is Hebrew; if Latin, the name suggests his virtue was known even to Romans. In his commentary [Bede](#c-f136b2737b64767f) renders Barsabbas "son of rest."
+**Who they were:** [Theophylact](#c-6bc6177042c66db6) thinks they were perhaps from the Seventy, or else from other believers, but more fervent and devout than the rest. [Bede](#c-5634ba01b6e38bb3) cites Clement of Alexandria's report that both belonged to the seventy disciples. [Eusebius](#c-ba61b0fafb055687) identifies this Justus with the man in a story told by [Papias](#c-eacb34608dc95abb): he drank deadly poison and, by the Lord's grace, was unharmed.
 
-**The just and the little one.** [Chrysostom](#c-a543b5dd747a2de3) notes that Matthias is named last to show that "frequently he that is honourable among men, is inferior before God." [Arator](#c-d992d01b1509c8c4) draws the same lesson from Matthias's name, "God's small one": "He who was just according to the praise of humankind is surpassed by the merit of a small one." [Bede](#c-f136b2737b64767f), citing Arator, says the same.
+**"Surnamed Justus":** [Chrysostom](#c-3cf69267caf855a2) suggests that both names are given perhaps because others shared the same name, though the surname may have come from a change of life, and very likely of moral character too. [Theophylact](#c-6bc6177042c66db6) also allows for a change in way of life, or a surname taken from his occupation. [Bede](#c-5634ba01b6e38bb3) weighs two origins. If the name is Latin, it seems the man was so virtuous that even Romans who could have known him named him for justice; if Hebrew, it can mean "sparing" or "he himself uplifted," as [Jerome](#c-ebff0da5bf34b2e9) teaches.
 
-**Justus's later story.** [Eusebius](#c-ba61b0fafb055687) reports, without comment, a tale [Papias](#c-eacb34608dc95abb) relates of this Justus: "he drank a deadly poison, and yet, by the grace of the Lord, suffered no harm."
+**The just man and the little one:** [Chrysostom](#c-a543b5dd747a2de3) sees a purpose in Matthias being named last: it shows that one honoured among men is frequently "inferior before God." [Arator](#c-d992d01b1509c8c4) draws the contrast from the names. Matthias is said to mean "God's small one" in Hebrew, and God, by calling him, confirms him as humble; the one who was just by human praise "is surpassed by the merit of a small one." [Bede](#c-f136b2737b64767f) quotes Arator on this, and interprets Barsabbas as "son of rest."
 '''
