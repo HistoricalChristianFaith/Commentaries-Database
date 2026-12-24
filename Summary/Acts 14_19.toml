@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "35402bd65316c06a"
 covering_hash = "35402bd65316c06a"
 input_count = 6
 text = '''
-[Chrysostom](#c-db8eb38d804841f8) and [Theophylact](#c-6eca8099e0c3c531) dwell on the reversal at Lystra, where the people who had honoured the apostles were persuaded to stone Paul; Chrysostom also draws from it a lesson about bearing injury.
+[Chrysostom](#c-8d5859ecf4c78d33) dwells on the reversal: Paul is stoned in the very city that had just revered him and Barnabas as gods. [Chrysostom](#c-4fde8f235bd196dd) also turns the scene into a lesson for anyone who is insulted: Paul did not hate those who stoned him, but went back into their city to do them good.
 
-**The Jews from Antioch and Iconium.** [Chrysostom](#c-8d5859ecf4c78d33) calls them "children of the devil", pursuing the preaching beyond their own cities to end it, as earnestly as the apostles worked to establish it. In another passage [Chrysostom](#c-db8eb38d804841f8) exclaims "O that Jewish madness!" at their daring to stone Paul among a people who had so honoured the apostles, and says they dragged him out for fear of the others. [Theophylact](#c-6eca8099e0c3c531) follows him: the Jews "infiltrated" the people, persuaded them, dragged Paul out from fear, and aimed only to undermine the preaching. [Cassiodorus](#c-4ddfb9866d8626c6) calls them "utterly wicked Jews" who came while the citizens surrounded the apostles with great devotion.
+**"Certain Jews from Antioch and Iconium."** [Chrysostom](#c-8d5859ecf4c78d33) stresses that these opponents acted beyond their own cities, as eager to end the preaching as the apostles were to establish it. [Chrysostom](#c-db8eb38d804841f8) also marvels at their boldness in coming among a people who had so honored the apostles. [Theophylact](#c-6eca8099e0c3c531) follows him, and says that they persuaded the people themselves to stone Paul; both say that fear lay behind dragging him out of the city.
 
-**"Persuaded the people."** [Chrysostom](#c-8d5859ecf4c78d33) notes that only part of the multitude can have revered them, and that the ill-treatment in the very city that honoured them profited the onlookers, lest any think Paul more than a man.
+**Honored, then stoned.** [Chrysostom](#c-8d5859ecf4c78d33) explains that the crowd could be persuaded because probably not all of them had shared in the reverence. He adds that the ill treatment "also profited the beholders", and applies Paul's words about not wanting anyone to think of him above what they see him to be.
 
-**Stoned without cause.** [Chrysostom](#c-4fde8f235bd196dd) turns the verse into moral counsel: Paul, who had done no injury but brought men from error to God, did not hate those who stoned him and returned to benefit them; "there is a wounding with words, even worse than stones", and whoever endures insult meekly has also been stoned and has preached a lesson of gentleness.
+**Stoned with words.** Whoever endures a harsh insult, says [Chrysostom](#c-4fde8f235bd196dd), has been stoned too, for words can wound worse than stones. To the objection "I have done him no injury," he answers that neither had Paul, who was announcing a Kingdom and bringing people to God. The response he urges is to keep silent, and bless if one can; that is itself to have preached the word, by "a lesson of gentleness".
 
-**The Greek text.** [Bede](#c-b8bd5bf61bc1d6c6) notes that in Greek the verse begins, "While they were staying and teaching, some Jews came from Antioch and Iconium."
+**When it happened.** [Bede](#c-b8bd5bf61bc1d6c6) notes that the Greek opens the account with "While they were staying and teaching". [Cassiodorus](#c-4ddfb9866d8626c6) quotes the verse with a similar opening, and pictures the attackers arriving while the citizens still surrounded Paul and Barnabas with great devotion.
 '''

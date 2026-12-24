@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "388ea9f0a61f5a3b"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "b9bed6cc54465079"
 covering_hash = "b9bed6cc54465079"
-input_count = 7
+input_count = 12
 text = '''
-The commentators explain why each apostle got his name and what the naming shows about pagan religion. For [Eusebius](#c-b37d0790bc50c35a), taking one for Mercury and the other for Jupiter was itself "a demonstration that the deeds done were miraculous."
+Some of these commentaries ask why the crowd chose these two names; others ask how people come to take men for gods at all. [Chrysostom](#c-e0971fa0de6f1c63) separates two causes: the miracles made the Lycaonians think Paul and Barnabas gods, but the notion that Paul was Hermes (Mercury) "was a consequence of his speech." He uses this against anyone who calls Paul an unskilled speaker.
 
-**Barnabas, Jupiter.** [Bede](#c-609f31ca7528355c) says Barnabas was so called "because he seemed to be the chief among them", since they thought Jupiter "the father of gods and king of men." [Chrysostom](#c-eac9a2c205c451ba) supposes that Barnabas "was a man of dignified appearance also," and calls this immoderate zeal "a new sort of trial," which showed the apostles' virtue, "how on all occasions they ascribe all to God."
+**Jupiter and Mercury.** [Bede](#c-609f31ca7528355c) says Barnabas was called Jupiter because he seemed the chief of the two, Jupiter being thought father of gods and king of men. [Chrysostom](#c-eac9a2c205c451ba) supposes that Barnabas also had a dignified appearance. Paul was called Mercury, [Bede](#c-2f17bd9443533155) explains, because that god was believed to give mortals eloquence; his Greek name, Hermes, means "interpreter."
 
-**Paul, Mercurius.** In his treatise on the priesthood [Chrysostom](#c-e0971fa0de6f1c63) separates the two judgments: the crowd thought them gods because of the miracles, but "the notion that he was Hermes did not arise from this, but was a consequence of his speech." [Bede](#c-2f17bd9443533155) explains that they believed Mercury "to grant eloquence and speech to mortals," derives his name from running "between ears and tongues," and notes that Hermes "means interpreter."
+**Making gods out of men.** [Ammonius](#c-387147a28adeb3d8) recalls ancient stories in which Jove was a man who declared himself a god, as many Roman and Macedonian kings did; the Lycaonians were misled in the same way. Only in Jesus, he adds, were God and man together; Paul and Barnabas were only men, working miracles through the Holy Spirit. [Chrysostom](#c-0f1ea6a74e7713f4) sees the devil trying to bring ungodliness in through the very men by whom the Lord was purging it out. He traces the Greek gods to men honoured for victories, cities built and other benefits, and says God let the saints suffer so that people would know they were human and that grace worked the miracles. [Theophylact](#c-2c03b8dc99678213) finds here an answer for those who ask where idol-worship came from, and takes the devil's effort back to "You shall be as gods" (Genesis 3:5).
 
-**Making gods of men.** [Ammonius](#c-387147a28adeb3d8) recalls from ancient stories that Jove, "even though he was a man, made himself a god," as Roman and Macedonian kings styled themselves gods, and concludes that the Lycaonians "were misled in regard to Barnabas and Paul." [Theophylact](#c-2c03b8dc99678213) likewise sees here "how it was customary among the Greeks to make gods out of men," the origin of idol-worship, and traces it to the devil's first promise, "You shall be as gods," which he has pursued ever since, "everywhere striving to introduce polytheism."
+**What the mistake shows.** For [Eusebius](#c-b37d0790bc50c35a), the crowd's astonishment was, to their own minds, proof that the deeds were truly miraculous, and such deeds won a ready hearing for the preaching about Christ. [Chrysostom](#c-eac9a2c205c451ba) contrasts the "simplicity of the Gentiles," who honoured the apostles as gods, with the Jews who persecuted them. Yet he also calls the honour a new sort of trial, "from immoderate zeal," which showed the apostles' virtue in ascribing all to God.
+
+**The apostles' response.** They said nothing at first, [Chrysostom](#c-c9088807715793db) notes, because the people spoke in their own tongue and their purpose was not yet plain. [Augustine](#c-00c91f27a5004702) asks whether they refused sacrifice because they abhorred being compared to devils. No, he answers, but "because they shuddered at divine honour being paid to men"; holy men, like the holy angels, want God alone to be worshipped.
 '''

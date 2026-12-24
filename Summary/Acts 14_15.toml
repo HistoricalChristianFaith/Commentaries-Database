@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "67cb7e08bf43d688"
-covering_hash = "ec9308ab9267926f"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "20191630d134dfed"
+covering_hash = "a2fbfcfb5e70aa38"
 input_count = 10
 text = '''
-The apostles' words are read as a refusal of divine honour that also turns the crowd toward the Creator, a refusal [Chrysostom](#c-4b692c0e7e951e40) calls typical of them, "clean from the lust of glory".
+[Chrysostom](#c-fa47bda2ca1b4098) hears in this cry the grief of the apostles that they should be thought gods and so "introduce idolatry, the very thing which they came to destroy". [Augustine](#c-00c91f27a5004702) asks whether they refused sacrifice because they abhorred being compared to devils, and answers no: "they shuddered at divine honour being paid to men."
 
-**"Men of like passions with you."** [Chrysostom](#c-fa47bda2ca1b4098) says this phrase "overthrew the evil" at the outset: "They said not simply, "Men," but "As ye."" [Ammonius](#c-387147a28adeb3d8) paraphrases: "We are what we look like, not gods but human"; only in Jesus were God and man joined, while these were men working miracles through the Holy Spirit. [Cassiodorus](#c-d55a4a696009f612) has them say that the Lord Christ worked the miracle by his power. [Ambrosiaster](#c-3d3a7fa0207719ab) sets the cry beside Joseph's refusal of honour due to God, and [Augustine](#c-00c91f27a5004702) points to these words as proof of their motive, "it is no guess of ours": they wished God alone to be worshipped and sacrificed to; in another work [Augustine](#c-6303c1e84b094949) has them "persuading them that they were not gods". [Chrysostom](#c-4b692c0e7e951e40) puts the words alongside Peter's "Why gaze ye on us" and the disclaimers of Joseph and Daniel.
+**"Men of like passions with you."** [Chrysostom](#c-fa47bda2ca1b4098) notes that they said not simply "Men" but "As ye", and so overthrew the evil at the very outset. Elsewhere [Chrysostom](#c-4b692c0e7e951e40) sees here men clean of the love of glory, who repudiate it even when it is offered, as Peter, Joseph and Daniel did. [Ammonius](#c-387147a28adeb3d8) draws a line between them and Christ: of Jesus alone was it true that he was "God and man at the same time", while these were only men who performed miracles through the Holy Spirit. In the retelling of [Cassiodorus](#c-d55a4a696009f612), they affirm that they are mortals and that the Lord Christ, who made heaven and earth, did these things by his power.
 
-**"Turn from these vanities."** [Chrysostom](#c-78522b9d1ed09fd1) glosses: "We are men indeed, they say, but greater than these: for these are dead things", and notes their rebuke is moderated and full of wonder. [Theophylact](#c-5903cb17d0d4cb4b) follows him ("we are above the idols, because they are dead") and adds that the Greeks commonly made gods of men, as Zeus and Roman and Macedonian kings, so the ancient accounts of such deifications are credible.
+**"Turn from these vanities unto the living God."** [Chrysostom](#c-fa47bda2ca1b4098) explains that they add this so as not to seem to honor the gods. They speak of heaven, earth and sea and nowhere of things invisible, because they had learnt to study what is profitable for the hearers more than what is worthy of God. In a paraphrase by [Chrysostom](#c-78522b9d1ed09fd1), followed by [Theophylact](#c-5903cb17d0d4cb4b), the apostles are men, yet above the idols, which are dead.
 
-**"The living God, which made heaven."** [Chrysostom](#c-fa47bda2ca1b4098) observes that they "nowhere mention things invisible", saying what profits the hearers rather than what is worthy of God; [Chrysostom](#c-78522b9d1ed09fd1) adds that they not only subvert the false but teach the true. [Irenaeus](#c-38f21c8cc20591e2) quotes the verse as Paul preaching to Gentiles the God who made heaven, earth and sea, after the lame man was healed "in the name of our Lord Jesus Christ".
+**Men made into gods.** [Ammonius](#c-387147a28adeb3d8), followed by [Theophylact](#c-5903cb17d0d4cb4b), sets the crowd's mistake beside the old accounts, which he thinks should be believed, that some people were misled into calling men gods: Zeus was a man who said he was a god, and many Roman and Macedonian kings bore divine titles. [Theophylact](#c-5903cb17d0d4cb4b) adds Simon the sorcerer, whom the Samaritans called the great power of God.
+
+**Worship for God alone.** [Augustine](#c-6303c1e84b094949) uses the scene against Faustus to show why Christians offer no sacrifice to a martyr, a holy soul or an angel: holy beings themselves refuse what they know is due to God alone, as the angel of the Apocalypse also did. [Ambrosiaster](#c-3d3a7fa0207719ab) says the apostles followed the example of Joseph, who had his bones carried out of Egypt so that the crowd there would not give him the honor due to the Creator.
 '''

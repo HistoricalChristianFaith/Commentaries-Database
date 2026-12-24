@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "24449783079795d1"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "0d62aac81508a0e3"
 covering_hash = "0d62aac81508a0e3"
-input_count = 4
+input_count = 5
 text = '''
-[Chrysostom](#c-3dd577011cd7fd35) asks why the apostles did not leave Iconium and answers that "they were not driven away, only attacked"; [Theophylact](#c-11764336bace6415) likewise says they stayed in the synagogue because they "were only being disputed with."
+Why did the apostles not leave once the Gentiles had been stirred up against them? [Chrysostom](#c-3dd577011cd7fd35) answers that they "were not driven away, only attacked"; [Theophylact](#c-11764336bace6415) gives a similar reason why they did not leave the synagogue: they were not being driven out, but "only being disputed with". [Chrysostom](#c-3dd577011cd7fd35) then considers where their boldness came from. He first links it to what the verse describes, but corrects himself: its cause was "their own hearty good-will", and that is why they work no signs for a long while. The conversion of the hearers, on the other hand, was the effect of the signs, "though their boldness also contributed somewhat". [Theophylact](#c-2c64933959f56822) follows him, tracing the boldness to the apostles' "devotion to the work of preaching" and the hearers' belief to the miracles, with the same allowance for the boldness.
 
-On the source of their boldness, [Chrysostom](#c-3dd577011cd7fd35) says it came from "their own hearty good-will", which is why for a long while they work no signs, while the hearers' conversion was the effect of the signs, "though their boldness also contributed somewhat." [Theophylact](#c-2c64933959f56822) follows him closely: the boldness came from "the apostles' devotion to the work of preaching", and the hearers believed because of the miracles.
+[Chrysostom](#c-2190e3dcf09235c9) also remarks of the writer of Acts that "on all occasions he refers all to God": here it is the Lord who "gave testimony unto the word of His grace". No one should think that to say he "gave testimony" lowers the Lord's majesty, he adds, for it is also said of him that he "witnessed" before Pontius Pilate (1 Timothy 6:13).
 
-In another passage [Chrysostom](#c-2190e3dcf09235c9) notes how Luke "on all occasions" refers everything to God. He warns that "gave testimony" takes nothing from the Lord's divine majesty, citing Christ "Who witnessed... before Pontius Pilate", and says the signs and wonders are spoken of with respect to the apostles' own nation.
+[Cassiodorus](#c-b38a04c95e3c6d3c), retelling the events at Iconium, does not mention the long stay or the signs. He says instead that the uproar stirred up against Paul and Barnabas "was immediately calmed with the help of the Lord", before telling how the people took sides.
 '''

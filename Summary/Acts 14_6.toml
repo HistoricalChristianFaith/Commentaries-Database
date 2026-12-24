@@ -1,17 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "e5005e19759186a4"
 covering_hash = "e5005e19759186a4"
 input_count = 7
 text = '''
-[Ammonius](#c-2fc11ffbb1b727f4), [Theophylact](#c-2923d66ce3bcde63) and [Rabanus Maurus](#c-0ece4806b379ece3) defend the apostles' flight, as does an excerpt that [Oecumenius](#c-dbbc78ccc7d548ca)'s catena gives to Cyril on the Twelve Minor Prophets; [Chrysostom](#c-6440c35320815717) and that excerpt also see the persecution spreading the preaching.
+Most of the comments here turn on the apostles' flight: whether it was fitting for saints to run from danger, and what came of it. [Ammonius](#c-2fc11ffbb1b727f4) finds it "not odd that the saints flee from those intending to attack them", and adds that they do not on that account appear to be fleeing "the martyr's battle".
 
-**Was the flight lawful?** [Ammonius](#c-2fc11ffbb1b727f4) says "it is not odd that the saints flee from those intending to attack them", nor does that mean they flee "the martyr's battle." [Theophylact](#c-2923d66ce3bcde63) says the same in nearly the same words, adding that they judged it better to avoid a battle they regarded as "not permitted to them." [Oecumenius](#c-dbbc78ccc7d548ca), in the excerpt his catena gives to Cyril, draws a rule from it: "we ought not to throw ourselves into danger, but if necessary, to flee for the time being", since the leaders of the church did so. [Rabanus Maurus](#c-0ece4806b379ece3) gives the motive: the flight came less from fear than from "their love of the word of God."
+**"And fled"**: [Theophylact](#c-2923d66ce3bcde63) likewise sees nothing strange in it, but gives a reason of his own: the saints think it better to avoid a battle that they regarded, "according to the testimony cited", as not permitted to them. [Oecumenius](#c-dbbc78ccc7d548ca), in an excerpt his catena gives to Cyril, draws a rule from the example of these "leaders of the church": we ought not to throw ourselves into danger, but, if necessary, should "flee for the time being". [Chrysostom](#c-9398338b1ad6d444) notes that they did not wait for the attack, but saw that it was intended and left, "on no occasion kindling their wrath". [Rabanus Maurus](#c-0ece4806b379ece3) looks to the motive, saying that the flight was not more from fear than from love of the word of God.
 
-**Persecution widening the mission.** [Chrysostom](#c-9398338b1ad6d444) notes that the apostles saw the plan to attack them and left without kindling their enemies' wrath, going "into the country, not into the cities only." In another passage [Chrysostom](#c-6440c35320815717) says the persecutors, "as if they purposely wished to extend the preaching", sent them out again, so that persecution works "great good" and makes "the persecuted illustrious." The same Cyril excerpt in [Oecumenius](#c-dbbc78ccc7d548ca) likewise says the church's leaders fled as if deliberately wishing to extend the proclamation "through persecutions."
-
-[Cassiodorus](#c-d55a4a696009f612) paraphrases: the apostles fled to Lystra, Derbe and other regions of Lycaonia, "and all the people there were converted to the Christian religion."
+**The preaching spreads**: For [Chrysostom](#c-6440c35320815717), it is as if the persecutors themselves had wished to extend the preaching when they "once more sent them out"; persecutions, he says, work great good, defeat the persecutors and make the persecuted illustrious. The excerpt in [Oecumenius](#c-dbbc78ccc7d548ca) puts the seeming purpose on the other side: the church's leaders fled as if deliberately wishing to extend the proclamation, and to increase it "rather through persecutions". [Chrysostom](#c-9398338b1ad6d444) also observes that they went "into the country, not into the cities only". [Cassiodorus](#c-d55a4a696009f612), retelling the story, says that all the people in the places they fled to were converted.
 '''

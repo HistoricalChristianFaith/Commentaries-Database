@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "c2a82452da1dfd83"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "32d59afbadf8c344"
 covering_hash = "a9866d0f8b6a274b"
-input_count = 5
+input_count = 6
 text = '''
-[Irenaeus](#c-38f21c8cc20591e2) quotes the verse as part of Paul's preaching of the living God to the Gentiles at Lystra. The others ask what this witness was and what it implies for those who ignored it.
+The verse says that God, though he let the nations go their own ways, still gave them evidence of himself. [Theophylact](#c-2990598f041c7349) explains how the two fit together: God did not force free will, but let all people walk by their own judgment, while "in every generation" he did works from which they, "as rational beings, could come to know the Creator."
 
-**The rains as witnesses.** [Chrysostom](#c-78522b9d1ed09fd1) notes that Paul "names as witnesses even the years"; [Theophylact](#c-2990598f041c7349) likewise says "the apostle calls even the annual rains witnesses of Him", and explains that in every generation God did works by which people, "as rational beings, could come to know the Creator", while not forcing free will but letting them walk by their own judgment.
+**Rain and seasons as witnesses.** [Theophylact](#c-2990598f041c7349) notes that the apostle calls even the yearly rains witnesses of God. [Chrysostom](#c-78522b9d1ed09fd1) remarks that the apostles teach the crowd "saying nothing about things invisible", and that even the years are named as witnesses. Elsewhere in the same homily, [Chrysostom](#c-4d39a3c807845f14) hears the Scriptures behind the words: David speaks of the abundance of corn, wine and oil, and Jeremiah mentions first Creation, then Providence shown by the rains.
 
-**"In that he did good."** For [Chrysostom](#c-4d39a3c807845f14) the phrase is a covert accusation: enjoying such benefits, the Gentiles had not acknowledged God "even as their feeder", and so deserved punishment rather than being simply let alone. He traces Paul's order, creation and then providence shown by the rains, to David and Jeremiah, and reads "food and gladness" as large liberality, not a stinted sufficiency.
+**"Filling our hearts with food and gladness."** For [Chrysostom](#c-4d39a3c807845f14) this means generous giving: food "not merely for a frugal sufficiency, nor stinted by the need."
 
-**A witness among the Greeks.** [Cosmas](#c-1690e73b3e19cb70) echoes the verse, "He has not left them without a witness to Himself", and gives an instance: Alexander the Macedonian, having seen the high priest's figure in a dream, honoured him at Jerusalem and offered sacrifices to God.
+**A hidden accusation.** [Chrysostom](#c-4d39a3c807845f14) also finds a charge "covertly" put in the words "he did good": people who enjoyed such great benefits and did not acknowledge God, "not even as their feeder", ought to be punished. [Tertullian](#c-bc9f602991366b3c), without quoting the verse, argues that not even those ignorant of the Lord are exempt from penalty, since God is set openly before men and can be understood from "His heavenly benefits". His main concern is what follows: how much more dangerous it is to despise God once he is known, by going back to what one has understood to be wrong and already shunned.
+
+**Witness beyond nature.** [Cosmas](#c-1690e73b3e19cb70) finds such a token of God's goodness in the history of the Greeks. As he tells it, Alexander the Macedonian embraced the Jewish High Priest because a man dressed in that style had told him in a dream to go and conquer; he then offered sacrifices to God and gave gifts to the Temple. [Lewis](#c-87f0fd04a0deb1e5), in the 20th century, does not cite the verse but lists three things God did: he left people conscience, which some tried hard to obey though none "ever quite succeeded"; he sent "good dreams", the stories in heathen religions of a god who dies and comes to life again and by his death has somehow given new life to men; and he chose the Jews and spent centuries teaching them that there is only one God, who cares about right conduct.
 '''

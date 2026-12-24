@@ -1,15 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "03c679da687c0adb"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "718668dd7b8193ed"
 covering_hash = "718668dd7b8193ed"
-input_count = 5
+input_count = 10
 text = '''
-The sacrifice prepared at the gates is read as evidence of the miracle, as a work of the devil, and for its pagan ritual. [Eusebius](#c-b37d0790bc50c35a) says men "suddenly brought to them sacrifices and libations, as if they had been Gods," and that this astonishment was "a demonstration that the deeds done were miraculous." [Cassiodorus](#c-d55a4a696009f612) retells that the crowd hastened to offer "sacrifices of cattle in their ancestral manner."
+In the sacrifice prepared at Lystra, [Chrysostom](#c-0f1ea6a74e7713f4) sees idolatry trying to return through the very men sent to end it, while [Augustine](#c-6303c1e84b094949) takes the apostles' refusal as showing that sacrifice belongs to God alone. [Chrysostom](#c-0f1ea6a74e7713f4) sees "the malice of the Devil" in it: through the same persons by whom the Lord was purging ungodliness from the world, the enemy tried to bring it back, persuading the people once again "to take men for gods."
 
-**The devil's attempt.** [Chrysostom](#c-0f1ea6a74e7713f4) notes that the people "led forth bulls, after crowning them with garlands," and sees in it "the malice of the Devil," who used the very men through whom God purged ungodliness to bring it back, "persuading them to take men for gods," as the Greek gods had once been men honored for their victories and benefits. For this reason God let the saints be banished, scourged and fall sick, so that all would see they were men and that grace worked the miracles; had they "endured nothing which belongs to human nature," they would have been deified all the more.
+**Men taken for gods.** For [Chrysostom](#c-0f1ea6a74e7713f4) this is the root of idolatry: the Grecian gods were men whom the multitude honoured with temples and altars for victories, the building of cities and other benefits. So that this should not happen to the saints, he says, God let them be scourged, banished and fall ill, to show that they were men and that grace alone worked their miracles. [Ammonius](#c-387147a28adeb3d8) likewise says that Jove was a man, but one who made himself a god, as many Roman and Macedonian kings did; people were misled then, and so were these about Barnabas and Paul.
 
-**Bulls and garlands.** [Bede](#c-1c5b6a1dc3729308), in his commentary, gives the bulls for sacrifice and the garlands either "to decorate the face of the temple according to the custom of the Gentiles" or to be placed on those they would sacrifice to as gods. In his Retractions [Bede](#c-79be971a80d2b57e) cites Pliny for the custom that sacrificers to their gods "would place garlands on both the victims and themselves."
+**"Oxen and garlands."** [Bede](#c-1c5b6a1dc3729308) explains that the bulls were for sacrifice, and the garlands either to decorate the face of the temple or to place on those who were to receive sacrifice as gods. In his Retractions, [Bede](#c-79be971a80d2b57e) cites Pliny for a Gentile custom of putting garlands on both the victims and the sacrificers themselves.
+
+**"Would have done sacrifice."** [Augustine](#c-6303c1e84b094949) counts sacrifice as part of the worship due only to God, which is why Christians offer it to no martyr, holy soul or angel; holy beings themselves refuse it, as Paul and Barnabas did. They refused, [Augustine](#c-00c91f27a5004702) says elsewhere, not because they abhorred being compared to devils, but "because they shuddered at divine honour being paid to men." [Cyril of Alexandria](#c-1ec1da74e5efbd2c) calls what was being done "a kind of blasphemy," and so explains why they tore their garments; but in this, he says, they were still following unwritten Jewish custom, one since disparaged as not from the law and useless.
+
+**Why the apostles had not yet objected.** In his homily on Acts, [Chrysostom](#c-c9088807715793db) answers that the crowd's purpose "was not yet manifest, for they spake in their own tongue."
+
+**What the offering shows.** [Eusebius](#c-b37d0790bc50c35a) uses the episode as evidence for the apostles' miracles: people were won first by deeds, not words, and the astonishment that brought out sacrifices was, to their minds, proof that the deeds were miraculous.
 '''

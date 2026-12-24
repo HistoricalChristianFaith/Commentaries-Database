@@ -1,19 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "68d24a3f823655c8"
 covering_hash = "68d24a3f823655c8"
 input_count = 6
 text = '''
-These commentaries read Paul's rising and return to Lystra as a sign of divine power in weakness, of apostolic zeal, and of a pattern for meeting injury with kindness. [Cassiodorus](#c-4ddfb9866d8626c6) simply notes that Paul, with his disciples, re-entered "safe and sound and with unconquered confidence the city from which he had been expelled," then left for Derbe.
+Most of the comment here is on Paul going back into the city that had just stoned him. [Chrysostom](#c-8dc8887f60b0e7f4), followed by [Theophylact](#c-2563cebd3e050227), sees in it Paul's burning zeal, and proof that if he did withdraw on other occasions, it was because he had sown the word (in Theophylact, because he had to sow it) and because it was not right to inflame wrath.
 
-**"He rose up"**: For [Chrysostom](#c-8dc8887f60b0e7f4) the scene fulfils "My strength is made perfect in weakness" (2 Cor 12:9), and he judges it "Greater this than the raising of the lame man!"
+**"He rose up."** [Chrysostom](#c-8dc8887f60b0e7f4) finds fulfilled here the saying "My grace is sufficient for thee, for My strength is made perfect in weakness", and calls this a greater thing than the raising of the lame man. [Cassiodorus](#c-4ddfb9866d8626c6), retelling the story, has Paul enter with his disciples, "safe and sound and with unconquered confidence".
 
-**"And came into the city"**: [Chrysostom](#c-8dc8887f60b0e7f4) sees here how "fervent" Paul is: his return proves that when he withdrew elsewhere, it was because he had sown the word and it was not right to inflame their wrath. [Theophylact](#c-2563cebd3e050227) follows him closely, speaking of "Paul's fiery zeal." In another passage [Chrysostom](#c-90a672244b91597b) gives a pastoral reason: they went in and discoursed so that "the spirits of the disciples might not be downcast" at seeing men once taken for gods so treated.
+**"Came into the city."** [Chrysostom](#c-90a672244b91597b) also gives a pastoral reason: the disciples might have been downcast that men "accounted gods" had suffered such treatment, so the apostles came in and spoke with them. In another passage of the same homily, [Chrysostom](#c-4fde8f235bd196dd) makes the return a pattern for anyone who is insulted. Paul did not hate those who stoned him, but went back "to be a benefactor to those who had done him such wrongs". Whoever endures harsh insult and wrong has "been stoned" too, and to keep silent, and bless if one can, is itself to have preached the word by "a lesson of gentleness".
 
-**A lesson in meekness**: [Chrysostom](#c-4fde8f235bd196dd) applies the verse to his hearers. Paul did not hate his stoners but "entered again into their city, to be a benefactor to those who had done him such wrongs." Words can wound worse than stones; whoever bears insult and answers with silence and blessing has likewise been stoned and "hast preached the word."
-
-**"The next day he departed... to Derbe"**: [Chrysostom](#c-5d2f70227c2039aa) reads the departure as prudence: Paul gives way to his enemies "while their passions are roused," returning once they have ceased, a sign, he says, that they managed all they did not by "(supernatural) grace" but "by their own diligence."
+**"The next day he departed."** [Chrysostom](#c-5d2f70227c2039aa) reads the move to Derbe, and the later return to Lystra, Iconium and Antioch, as deliberate: Paul gives way while passions are roused and comes back when they have cooled. From this Chrysostom concludes that "it was not by (supernatural) grace that they managed all that they did, but by their own diligence".
 '''

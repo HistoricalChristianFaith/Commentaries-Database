@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "5494e824f092b33c"
+covering_hash = "5494e824f092b33c"
+input_count = 4
+text = '''
+Paul speaks "with a loud voice", says [Chrysostom](#c-4b0718613e0d8577), followed by [Theophylact](#c-cc313167bca8210a), so that the people would believe; and the man's leaping proves that the cure was complete. Chrysostom also notes the order of this healing. Others were first healed in body and only then "taken in hand for cure of their souls", but this man was "already predisposed in purpose of mind", and his lameness had not hindered his earnest listening. It seems to Chrysostom that Paul "saw into his soul".
+
+[Bede](#c-39dc9919e7020b6d) is concerned with the wording of the command. He reports that the Greek copy has Paul say, "I say to you in the name of the Lord Jesus Christ, stand upright on your feet", and he supplies the longer reading so that the variety of manuscripts will not leave his reader ignorant "of what is true". [Cassiodorus](#c-d55a4a696009f612), retelling the story, also has Paul give the order "in the name of Jesus Christ", and adds that it was "in front of everyone". He goes on to tell how, when the crowd took them for gods, Barnabas and Paul insisted that they were mortals and that it was Christ who did these things "by his power".
+'''
