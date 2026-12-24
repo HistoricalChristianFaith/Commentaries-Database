@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-20"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "24c6bba8a9e2a892"
 covering_hash = "24c6bba8a9e2a892"
 input_count = 8
 text = '''
-Paul's citation of Isaiah is read as scriptural proof for the heart's belief of the verse before ([Theodoret](#c-48ac2898fc80d4be)), as a word on shame ([Origen](#c-796baac652c1525b)), and as a promise to everyone without distinction ([Cyril of Alexandria](#c-d4faa4ecaae3b041)).
+What shame is the believer spared? [Ambrosiaster](#c-799db1419cfb3551) looks to the day of judgment, [Aquinas](#c-85370d876dd2a860) to the loss of salvation, and [Pelagius](#c-f773df1e2d52ce81), whom a council condemned, to reproach over a believer's past. [Origen](#c-796baac652c1525b) turns the promise into a test of whether one believes at all.
 
-**Proof for faith.** [Chrysostom](#c-293858e6535b8dfa), followed by [Theophylact](#c-bcf1086a59f5ea14), sees Paul producing witnesses: "Every one that believeth" points to faith, as "whosoever shall call upon" in verse 13 points to confession. [Theodoret](#c-48ac2898fc80d4be) likewise has Paul suit this testimony "to the heart" and the next one "to the tongue". [Aquinas](#c-85370d876dd2a860), naming Isaiah as the source, reads "whosoever believes in him with living faith" and glosses "shall not be confounded" as not "lacking salvation"; he notes that his own text of Isaiah reads "will not be in haste".
+**"Shall not be ashamed."** For [Ambrosiaster](#c-799db1419cfb3551), when all false doctrines are brought to confusion at the judgment, those who believe in Christ will rejoice to see it revealed to all that what they believed is true, "and what was thought foolish is wise." [Aquinas](#c-85370d876dd2a860) takes the promise to be for one who believes "with living faith": such a person will not be confounded "as lacking salvation." He notes that his own text of Isaiah reads differently: "he who believes will not be in haste." [Pelagius](#c-f773df1e2d52ce81) draws a rule of conduct: since Scripture says believers cannot be put to shame, do not shame them "on account of their former actions."
 
-**"Shall not be ashamed."** [Origen](#c-796baac652c1525b) reasons from it that, since the sinner is put to shame as Adam was when he hid, "whoever still incurs the blush of sin does not appear to believe." [Ambrosiaster](#c-799db1419cfb3551) places the promise at the judgment, when false doctrines are confounded and believers once "considered disgraceful and foolish" are seen "alone as glorious and wise". [Pelagius](#c-f773df1e2d52ce81), whom a council condemned, draws a pastoral rule: "Do not put believers to shame, therefore, on account of their former actions."
+**Sin and shame.** [Origen](#c-796baac652c1525b) reasons from the verse in reverse. Everyone who sins is put to shame, as Adam sinned, was ashamed and hid himself; so if no believer is put to shame, "whoever still incurs the blush of sin does not appear to believe."
 
-**"Whosoever."** Pelagius says the promise "applies not only to the Jews but to everyone"; [Cyril of Alexandria](#c-d4faa4ecaae3b041) says "Israel ought not to suppose that salvation by faith is a blessing peculiar to it." [Theophylact](#c-bcf1086a59f5ea14) concludes that now "everyone, whether Jew or Gentile, can be accepted by God."
+**A witness to faith.** [Chrysostom](#c-293858e6535b8dfa), followed by [Theophylact](#c-bcf1086a59f5ea14), pairs this verse with "whosoever shall call" (10:13): the first is Paul's testimony for faith, the second for confession. [Theodoret](#c-48ac2898fc80d4be) likewise suits the one to the heart and the other to the tongue.
+
+**"Whosoever."** [Theodoret](#c-48ac2898fc80d4be) says Paul explains this word by what follows, that there is no difference between Jew and Greek. [Chrysostom](#c-293858e6535b8dfa) sees Paul's purpose here as both to proclaim that grace is universal and, against the boasting of the Jews, "to lay their boasting low." [Cyril](#c-d4faa4ecaae3b041) concludes that Israel should not suppose salvation by faith to be a blessing peculiar to it, and gives a reason: God saves everyone without distinction "because all things belong to him."
 '''

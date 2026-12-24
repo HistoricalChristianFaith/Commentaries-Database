@@ -1,19 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "f4f7e06c3b11cc3a"
-covering_hash = "b2352ae8e2358f77"
-input_count = 12
+input_hash = "184b20fa0cc1b592"
+covering_hash = "184b20fa0cc1b592"
+input_count = 13
 text = '''
-[Chrysostom](#c-a91cf83dd7511e28), [Theophylact](#c-f38d15e39604dcc0), [Theodoret](#c-061b3a46e74e396b) and [Ambrosiaster](#c-1b0ec6d6ab91ca51) read the verse as Paul closing another excuse: perhaps the Jews never heard. Chrysostom, followed by Theophylact, answers that the whole world heard, so how could those not hear among whom the apostles lived and from whose land they came? "Sure if the ends of the world heard, much more must you." Theodoret adds that the preachers went to the Jews first (Matt 10:6; Acts 13). Ambrosiaster notes that Paul applies to the evangelists what the Psalmist said of creation: the report reached even where no preacher came, as news of Egypt reached Rahab, so no Jew is excused; [Ambrosiaster](#c-7368be203d9f233f) elsewhere puts it, "they heard, but did not wish to believe."
+[Chrysostom](#c-a91cf83dd7511e28), followed by [Theophylact](#c-f38d15e39604dcc0), hears Paul answering an objection: what if preachers were sent, but the Jews did not hear? The whole world has heard, so those among whom the heralds spent so long, and from whom they came, must have heard too. [Theodoret](#c-061b3a46e74e396b) adds that the preachers brought their message to the Jews first, as the Lord had commanded.
 
-**Prophecy or present fact?** [Theodore of Mopsuestia](#c-18bda2392f230233) says Paul used the psalm not as prophecy but as a statement of "what was actually going on at the time." [Aquinas](#c-927d2d9923e968a3) sets out two views: Augustine's, that the past tense speaks of a certain future, since parts of Africa were still unevangelized; and Chrysostom's, that it was fulfilled in the apostles' day. Each is right in its way, he says, but "Chrysostom's explanation is more in keeping with the Apostle's intention," since a future hearing would not remove the excuse. [Pelagius](#c-9e7c0f8115b805a7), whom a council condemned, takes the psalm allegorically of "the cries of the prophets."
+**"Have they not heard?"** For [Ambrosiaster](#c-7368be203d9f233f), they heard "but did not wish to believe", their hearts blinded by hatred. [Aquinas](#c-927d2d9923e968a3) says Paul is showing that their ignorance was "somehow voluntary", and so not entirely excusable.
 
-**"Sound" and "words."** [Origen](#c-cced97d77a88717a) distinguishes the two: the sound of simple preaching went to "all the earth," the untrained; the words, which carry the reasons of faith, reached "the ends of the world," the learned and perfect, as Paul preached Christ crucified to some and spoke "wisdom among the perfect."
+**"Their sound"** The words come from a psalm. [Ambrosiaster](#c-1b0ec6d6ab91ca51) says that the Psalmist spoke them of creation and Paul applies them to the evangelists; where no preacher was present, the report still arrived, as news of the mighty deeds in Egypt had reached the nations. [Pelagius](#c-9e7c0f8115b805a7), whom a council condemned, says instead that Paul wants the passage taken allegorically, of "the cries of the prophets". [Origen](#c-cced97d77a88717a) offers a distinction between "sound" and "words": the "earth" means the untrained, who receive the simple announcement of faith, which is sufficient for them; the "ends of the world" means the more learned, who receive words and reason, and can search the Scriptures and so recognize the truth of what the apostles announced.
 
-**Those who never heard.** [Aquinas](#c-927d2d9923e968a3) holds that they are excused from the sin of unbelief but not from other sins, and that God would send a preacher to one who did what was in his power, as Peter was sent to Cornelius.
+**Already fulfilled?** [Theodore](#c-18bda2392f230233) says Paul meant this not as prophecy but as a statement of what was happening at the time. [Aquinas](#c-927d2d9923e968a3) reports a disagreement: Augustine took the past tense as foretelling something still to come, since parts of Africa in his own day had not heard the gospel, while Chrysostom held it fulfilled in the apostles' time. Aquinas finds each right in his own way: the preaching had reached all nations, but the Church was not yet built up in all of them. He thinks Chrysostom's view closer to Paul's intention, because a future hearing would not remove the excuse for present unbelief.
 
-**Applications.** [Tertullian](#c-c6b46fc0b5364a71) finds the apostles foretold in the psalm and lists the nations, Britons and Moors among them, who have believed in no one but the Christ already come. [Gregory of Nazianzus](#c-5f0d423b2679e02b) applies the words to Basil, "as S. Paul says of the Apostles, borrowing the words from David." [Hippolytus](#c-8042ca95c23918f1) reports a Naassene heretic who reads it as all things subjected to the Son of Man, matching it with the poet's lines on Mercury guiding the souls of the dead.
+**Those who have not heard** [Aquinas](#c-927d2d9923e968a3) grants that the report had not reached every individual. Those it has not reached are excused from the sin of unbelief, but not from original sin or the sins of an evil life. If any did what was in their power, God in his mercy would send a preacher, as he sent Peter to Cornelius; yet even their turning to God comes from God moving their hearts.
+
+**Other uses** [Tertullian](#c-d586277932002048) uses the psalm to argue that the Christ has already come: it points to the apostles, Christ's preachers, and he lists the many nations that have believed, among them the Britons in places "inaccessible to the Romans, but subjugated to Christ". [Gregory of Nazianzus](#c-5f0d423b2679e02b), noting that Paul says this of the apostles, dares to say it of Basil, whose utterance also "went out into all lands".
 '''
