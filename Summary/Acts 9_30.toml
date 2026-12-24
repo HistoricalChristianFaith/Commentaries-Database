@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "16c6d1d786ddad5b"
-covering_hash = "cbe59f3eb67a0dac"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "7e4740629193d90c"
+covering_hash = "7e4740629193d90c"
+input_count = 8
 text = '''
-These commentaries explain why the brethren sent Paul away and what that shows about providence and human prudence. In the Treatise on the Priesthood [Chrysostom](#c-08455a1832310ae2) asks "why was he sent to Tarsus?" and answers that he was "so mighty and victorious in the word" that his defeated adversaries "were provoked to seek his life"; he had not yet worked miracles, and "conquered by dint of argument only."
+[Chrysostom](#c-102c530483d04dd8), followed by [Theophylact](#c-bd3b2834492bbcd0), explains that the brethren feared Paul would meet Stephen's fate, and sent him away both to preach and to be safer in his own country. Theophylact adds why Paul was in special danger: the Jews already knew the other apostles, their fury against them had weakened with time, and they knew how often those apostles found protection and what respect the people had for them.
 
-**Why Tarsus.** In his homily on Acts [Chrysostom](#c-102c530483d04dd8) says the brethren feared "lest the issue should be the same as in the case of Stephen", and sent him "at the same time to preach, and likely to be more in safety, as being in his own country." [Theophylact](#c-bd3b2834492bbcd0) follows him, adding that the Jews "did not rage against others as they did against him", since the fury against the other apostles had weakened over time and they enjoyed respect among the people. [Cassiodorus](#c-3caf0f22283f1a32) calls the apostles' decision "a holy arrangement."
+**Human care and providence.** [Chrysostom](#c-102c530483d04dd8) stresses that not everything is done by miraculous grace. God leaves his servants to manage many things "by their own wisdom and in a human way", which removes the excuse of the idle: if it was so with Paul, much more with them. In another passage of the homily, [Chrysostom](#c-a1ee45319c186466) notes that at Damascus and here alike it is others who provide Paul's escape. Yet the departure is also ordered by Providence, so that he might preach at Tarsus too. [Cassiodorus](#c-3caf0f22283f1a32) credits the decision to the apostles, acting "by a holy arrangement".
 
-**Providence and prudence.** [Chrysostom](#c-a1ee45319c186466) suggests that from Caesarea Paul "did not continue his journey by land, but sailed the rest of it", and that the departure, the plots and his coming to Jerusalem were all "Providentially ordered", so that he might preach there too and "the story about him might no longer be disbelieved." Yet [Chrysostom](#c-102c530483d04dd8) also stresses "how far it is from being the case that everything is done by (miraculous) grace": God leaves much to human wisdom "so to cut off the excuse of idle people: for if it was so in the case of Paul, much more in theirs."
+**Why he had to leave.** For [Chrysostom](#c-08455a1832310ae2), writing on the priesthood, being sent to Tarsus shows the power of Paul's speech: he had not yet begun to work miracles, and his opponents sought his life because they could not bear defeat in argument. To the newly baptized, [Chrysostom](#c-5225c7f668bfafb1) presents the flight as a sign of how much Paul had changed: the persecutor who raged "like a lion" is now "a gentle lamb", sent away so that the Jews' madness might not tear him apart.
 
-**The places.** [Bede](#c-e2b884b72e3c9afb) notes only the geography: "Tarsus is a city of Cilicia, and Caesarea Philippi is also a city of Syria."
+**The journey and its date.** [Chrysostom](#c-a1ee45319c186466) supposes that Paul sailed the last part of the way, while [Bede](#c-e2b884b72e3c9afb) takes the Caesarea meant here to be Caesarea Philippi, in Syria. [Jerome](#c-21a6003507b0a043), reconciling Luke with Galatians, offers two sequences: either Paul withdrew from Jerusalem because of the plots and went to Arabia or Damascus, returning after three years to see Peter; or Arabia and three years at Damascus came before this visit to Jerusalem. Bede dates the visit three years after Paul's conversion. Since Paul was then still unknown by face to the churches of Judea, Bede rejects the claim, drawn from apocryphal books, that he had been ordained apostle to the Gentiles with Barnabas in the second year after the Lord's passion.
 '''

@@ -1,13 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "df9cb2eebde1d497"
-covering_hash = "b6ac3417dc3ca69e"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1cd816f1dc7c8ba8"
+covering_hash = "e0c77c56039f1f28"
+input_count = 9
 text = '''
-[Chrysostom](#c-2401a0020e7beb61) points out that Luke does not simply say Tabitha died, but that she died "having been in a state of weakness", and he remarks on the calm of the scene: "Not a word of wailing there, nor of mourning." Washing her and laying her in an upper chamber, they "did all (that was right) for the dead body." [Oecumenius](#c-43add86b0f8c4f6c), following Chrysostom, puts it the same way ("they did all the things that are done for the dead"), as does [Theophylact](#c-1c88db5f2b85e0bb): "they did everything that was proper to do for the deceased." [Cassiodorus](#c-4a79b36f860cc0e2) records only that Dorcas "was deprived of life".
+Preaching on Acts, [Chrysostom](#c-2401a0020e7beb61) asks what the conduct of Tabitha's friends shows. [Cyprian](#c-fc1f8979b71b67ba), and [Chrysostom](#c-ac557c7a83fa8016) in a homily on Genesis, take her death as the setting in which almsgiving proves stronger than death. [Bede](#c-d43f7fa504884f44) reads her sickness and death as a figure of the saints' falls into sin.
 
-[Bede](#c-d43f7fa504884f44) reads the verse allegorically, carrying on from his reading of her name. Her sickness and death show how "when the saints, through the frailty of mortal nature, commit some wrong, they fall, as it were, into sudden infirmity in the days of their good works." When such people turn at once to tears, call on the help of the saints and recall the good deeds they had broken off, they hope to recover their virtue, and they do what the story goes on to tell. In a second note [Bede](#c-284af2c52f3f88df) applies this to the washing and the laying out, and to what is told of Peter's summoning and the showing of Dorcas's alms.
+**"She was sick, and died."** [Chrysostom](#c-2401a0020e7beb61) notes that Luke does not simply say she died, but that she had first been ill, and yet Peter was not called until she was dead. [Chrysostom](#c-ae330841da794664) gives the reason: the disciples did not think it proper to trouble the Apostles about such matters and take them away from preaching. That, he says, is why the text mentions that the place was near: they asked this as something outside Peter's regular work.
+
+**"Whom when they had washed."** [Chrysostom](#c-2401a0020e7beb61) remarks that there is "Not a word of wailing there, nor of mourning"; they did all that was right for the dead body. [Oecumenius](#c-43add86b0f8c4f6c), in an excerpt his catena gives to Chrysostom, and [Theophylact](#c-1c88db5f2b85e0bb) keep only this last point, that the customary duties to the dead were done.
+
+**Almsgiving and death.** For [Cyprian](#c-fc1f8979b71b67ba), Tabitha's death and raising prove that almsgiving delivers souls "not only from the second, but from the first death": she who had helped widows to live deserved to be recalled to life by their petition. [Chrysostom](#c-ac557c7a83fa8016) answers the objection that all die by pointing to her: the widows she clothed "made death run away from her", or rather, he corrects himself, not they but the Master, because of the care shown to them. [Chrysostom](#c-65360cf343d3c2d2) elsewhere argues from her to those who rescue souls: if the tears of those she helped brought her back before the day of resurrection, those whom you saved will stand around you at the judgment and snatch you from Gehenna.
+
+**A figure of the sinner.** For [Bede](#c-d43f7fa504884f44), when saints commit some wrong through the frailty of mortal nature, they fall as if into sudden infirmity in the days of their good works; but when they turn at once to tears, they ascend with hope of recovering their virtue, invoking the saints' help. [Bede](#c-78bfb579d42329b5) also contrasts her with Eutychus, whom Paul raised. She, who sickened before dying, stands for those who sin through infirmity; he, who fell, for those who sin through negligence, whose resurrection is more laborious. So she is washed and laid in an upper chamber, while he is mourned below; she sits up immediately on seeing Peter, while he rises only in the morning.
 '''

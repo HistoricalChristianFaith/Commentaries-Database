@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "0b8852b653973b40"
-covering_hash = "b6434e586ce7f0b6"
-input_count = 10
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d77cb917aaa34d24"
+covering_hash = "85b4db43f97e859d"
+input_count = 13
 text = '''
-Comment falls on two halves of the verse: Saul's question, which for [Augustine](#c-44834afb7090fe19) and [Chrysostom](#c-f91087c05e6e10ca) shows the persecutor already turned, and the Lord's answer, which defers his instruction to the city.
+Two things in the verse draw comment: the question Saul asks, and the Lord's answer, which sends him into the city without yet saying what he must do. [Augustine](#c-44834afb7090fe19) finds in the question the moment Saul's heart gave way, while [Gregory the Dialogist](#c-0e624d8b4f40b9ac) and [John Cassian](#c-c76124ae468cd477) each explain why the answer was held back.
 
-**"Lord, what wilt thou have me to do?"** For [Augustine](#c-44834afb7090fe19) this is where Saul fell in heart: the man "going to bind the Christians" now asks Christ's bidding. [Chrysostom](#c-f91087c05e6e10ca) says that once blinded, Saul saw the proofs of Christ's sovereignty and kindness, and he asked in such a way that no one could call him a hypocrite. In the Psalm 118 exposition [Ambrose](#c-290e8979b544b168) asks, "Did he not, then, see him whose command he was awaiting?", and answers that Paul saw with the eyes of spirit and mind. Elsewhere [Ambrose](#c-54b03cb4dcf9c00c) uses the image of a sick man: having learned who the physician was, Saul asks for the remedy, for "The physician threatens so that he may correct, frightens so that he may cure."
+**"Lord, what wilt thou have me to do?"** [Augustine](#c-44834afb7090fe19) says that Saul did not fall "in heart" when he dropped on his face, but when he spoke these words: a moment before he was going to bind Christians, and now he asks for Christ's bidding. [Chrysostom](#c-f91087c05e6e10ca) hears Saul acknowledging Christ's sovereignty, and thinks no one can call it hypocrisy in a man who had been "even eager for blood." Elsewhere [Chrysostom](#c-49918ae3aefa5c88) makes Saul an example of how obedience to God turns a "graceless soul" into one full of grace.
 
-**Why the answer is delayed.** [Gregory](#c-0e624d8b4f40b9ac), followed by [Bede](#c-d01d990e0feb9046), says the words of building up were held back after Saul's pride was thrown down, so that he who had fallen utterly from his error might rise "the more firmly built in good." [Chrysostom](#c-3e19bb8bec8a9e27) reads it gently: Christ "does not immediately add all, but first softens his mind," and "it shall be told thee" gives him hope, hinting that he will see again.
+[Ambrose](#c-54b03cb4dcf9c00c) pictures a sick man and his physician: Saul first asks who the physician is, to learn whether he can be healed by him, and then asks for the remedy. In another work [Ambrose](#c-290e8979b544b168) argues that Saul, though he had lost his sight, must have seen the one "whose command he was awaiting," and seen him with other eyes, those Paul points to when he speaks of praying with the spirit and also with the mind.
 
-**"It shall be told thee."** Two writers take the sending to a man as a lesson. [Cassian](#c-c76124ae468cd477) says Christ could have taught Paul himself but sent him to Ananias, an older man, so that no one would take it as an example of self-sufficiency and refuse the instruction of the Elders. [Augustine](#c-b8161d54e76c2829), writing against those who would wait for revelation from heaven rather than hear the gospel from men, notes that Paul, though struck down by God's voice, "was yet sent to a man to receive the sacraments". [Tertullian](#c-05cf826b78805b71) names what he was to be told: to be baptized, "the only thing lacking to him".
+**Why he is not told at once.** For [Gregory](#c-0e624d8b4f40b9ac), Saul hears first what he had done wrong, not what he should do. His pride had been thrown down, but the words that would build him up were kept back, so that he might lie overthrown for long and rise the more firmly built in good, as he had fallen utterly from his former error. [Bede](#c-d01d990e0feb9046) repeats this last point. [Chrysostom](#c-3e19bb8bec8a9e27) says that Christ "first softens his mind," and that the promise "It shall be told thee" gives Saul good hopes, hinting that he will also recover his sight.
+
+**Sent to a man.** [Cassian](#c-c76124ae468cd477) says that Christ could have shown Paul the way of perfection himself, but sent him to Ananias, an older man, so that no one would take Paul's case as an excuse for self-sufficiency and claim to need God's teaching alone, without the elders. [Augustine](#c-b8161d54e76c2829) uses the same sending against the proud hope of hearing the gospel from Christ's own lips rather than from men: even Paul, admonished by a voice from heaven, was sent to a man to receive the sacraments and be admitted into the Church. God could have done everything through angels, he adds, but love would have no way of "pouring soul into soul" if people never learned from one another.
+
+**"What thou must do."** [Tertullian](#c-05cf826b78805b71) takes this to mean one thing, to be baptized. That was all Paul lacked, since he had already sufficiently learned and believed that Jesus was "the Lord, the Son of God."
 '''

@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "82bf9a82643b9ddd"
-covering_hash = "6662187aacee493d"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6f7e414898226d4b"
+covering_hash = "6278c66e2ddb059d"
+input_count = 14
 text = '''
-Commentators on this verse explain why Saul saw nothing when his eyes were opened, and [Chrysostom](#c-f91087c05e6e10ca) dwells on the irony of his being led into Damascus.
+Much of the comment here asks why Saul lost his sight and what he gained by it. [Augustine](#c-0b979d05a49b1109) says he was blinded "in the body only, that he might be enlightened in heart."
 
-**"He saw no man"** [Ephrem](#c-b3453780ad01efff) and [Augustine](#c-0b979d05a49b1109) read the blindness as the closing of outer eyes so that inner ones might open: "the outward eyes of Paul were closed, that by the closing of those that were outward, there might come to pass the opening of those that were inward" (Ephrem); he was blinded "in the body only, that he might be enlightened in heart" (Augustine). [Bede](#c-d84c9e1a69ce7b56) says he "could not see well again unless he was first properly blinded," shutting out his own confounding wisdom to commit himself to faith. [Chrysostom](#c-51787a34a08ab565) finds it the more wonderful that he saw nothing with his eyes open, "which was just his case in respect of the Law, until the Name of Jesus was put on him." [Theophylact](#c-b042e246e5fa92f7) gives a natural cause: "an excess of light ordinarily acts painfully, since the eyes too have a limit."
+**Why he was blinded.** [Ambrose](#c-54b03cb4dcf9c00c) answers that Saul had not acknowledged Christ: had he known "the arbiter of light, he would not have lost the light of his eyes." When he did acknowledge him, he received his sight back, and with it "a light that he had not had", so that he saw Christ. [Theophylact](#c-b042e246e5fa92f7) gives a physical cause: the eyes have a limit, and an excess of light hurts them. [Ephrem](#c-b3453780ad01efff) also says that nature cannot stand before what transcends it unless a further power is added; grace gave that power to Moses, whose face shone, but it was not given to Paul.
 
-**A sign for doubters** [Ephrem](#c-b3453780ad01efff) compares the blindness to Moses' shining face: God set on Moses, in love, "an excelling sign of splendour," but on Saul, as a persecutor, "the hateful sign of blindness," so that those who crucified Christ would believe Paul had heard his words. In another passage [Ephrem](#c-1763b564034dbb4f) says it would shame those who claimed the disciples had bribed Paul: his eyes "had given up their light and because of this his lips proclaimed the truth." [Oecumenius](#c-3a15f25a77a7f6ed) notes that Paul alone was blinded, so the suffering would be seen not as an accident but "of divine providence."
+**Eyes closed, ears opened.** For [Ephrem](#c-b3453780ad01efff), it was fitting that Saul should hear and not see. Christ, now in heaven, was being persecuted in others, which a voice could tell him but sight could not show. His outward eyes were closed so that the inward ones might open.
 
-**"They led him by the hand"** [Chrysostom](#c-f91087c05e6e10ca) sees the irony: "bound he was brought in, though not with bonds upon him," and "they drew him, who had expected to draw the others." In the same homily [Chrysostom](#c-7a093c17aecc3f7b) likens him to the devil's spoils carried out of a captured city, and marvels that "the enemies and foes themselves brought him in, in the sight of all."
+**"When his eyes were opened, he saw no man."** [Chrysostom](#c-51787a34a08ab565) finds it more wonderful that Saul did not see though his eyes were open, and says this was just his condition in respect of the Law until the Name of Jesus was put on him. [Bede](#c-d84c9e1a69ce7b56) says he could not see well again unless he was first blinded, shut out his own "confounding wisdom", and committed himself to faith in all things. [Arator](#c-b42da87677c75922) looks to his mission: pulled from the shadows of the law, he will bring light into all lands, carrying darkness in his body so that he may purge the world's.
+
+**A sign to others.** [Oecumenius](#c-3a15f25a77a7f6ed) notes that Paul alone was blinded, so that it might be thought the work of providence and not an accident. [Ephrem](#c-1763b564034dbb4f) sees an answer to slanderers who might say the disciples had bribed him: his lost sight showed what had driven him to speak the truth. [Theodoret](#c-a1d272db9139be44) compares a king of Iberia, whom the Lord "made a prey of" as he did of Paul: darkness fell on him alone while hunting, and lifted when he implored the help of the God of the captive woman who had healed his queen.
+
+**"They led him by the hand."** [Chrysostom](#c-7a093c17aecc3f7b) pictures Saul as spoils taken from the devil, as from a captured city, and marvels that "the enemies and foes themselves brought him in, in the sight of all!" He came in bound, [Chrysostom](#c-f91087c05e6e10ca) adds, "though not with bonds upon him", drawn by others when he had expected to draw them. [Cassiodorus](#c-6409d4f9dd7dd789) says that the journey Saul made to bring Christ's preachers back bound proved rather to be his own release from bonds: he became blind and entered Damascus led by others' hands.
 '''

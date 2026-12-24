@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "a39c89ea236dd4d3"
-covering_hash = "a39c89ea236dd4d3"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "be34ced8fc39de6c"
+covering_hash = "be34ced8fc39de6c"
+input_count = 7
 text = '''
-The question these commentaries raise about Ananias's reply is whether it shows doubt. [Chrysostom](#c-a0f470d4a4b847b7) and [Theophylact](#c-00a1bbc3235e660b) read it as fear, as does [Oecumenius](#c-7478c02afac8b773) in an excerpt his catena gives to Ammonius.
+Ananias's reply to the Lord is read by [Chrysostom](#c-a5c47bb7567c6297) as fear, not unbelief: he did not imagine "that Christ was deceived", but at the name of Paul he was so frightened that "he did not even attend to what was said". [Oecumenius](#c-7478c02afac8b773), in an excerpt his catena gives to Ammonius, likewise says that Ananias spoke "fearing and trembling", not disbelieving.
 
-**Fear, not unbelief.** [Chrysostom](#c-a0f470d4a4b847b7) compares Ananias to Moses: "the words betokened that he was afraid, and shrunk from the task, not that he did not believe." Still, he asks "God speaketh, and thou hesitatest?" and explains that the disciples "did not yet well know the power of Christ." In another passage, [Chrysostom](#c-a5c47bb7567c6297) denies that Ananias thought "Christ was deceived": "affrighted and trembling, he did not even attend to what was said, at hearing the name of Paul." He voices Ananias's fear: "why dost Thou cast me into the mouth of the lion?" The Ammonius excerpt in [Oecumenius](#c-7478c02afac8b773) says the same: Ananias spoke "not as one disbelieving the reports, nor thinking that Christ had been deceived, God forbid! but fearing and trembling."
+**What Ananias meant.** [Chrysostom](#c-a0f470d4a4b847b7) says Ananias was not telling Christ something he thought Christ did not know, but asking how, "such being the case", these things could be. Ananias was afraid, as Moses was, and shrank from the task, though not from disbelief; Chrysostom explains the hesitation by saying that the disciples "did not yet well know the power of Christ." Elsewhere [Chrysostom](#c-a5c47bb7567c6297) puts the fear into Ananias's own mouth: "why dost Thou cast me into the mouth of the lion?" In another comment in his catena, [Oecumenius](#c-eef8ce9b2198b3f5) has Ananias glad to hear that Paul was blind, and all but saying, "let him remain blind; why do you order me to open his eyes?"
 
-**What the fear shows.** For [Chrysostom](#c-a5c47bb7567c6297), believers being so terrified of Paul "is a most mighty proof of the power of God," and Ananias's obedience is "greater after the fear." [Theophylact](#c-00a1bbc3235e660b) takes the fear as evidence that Ananias was not well known. He was so terrified by Paul's name alone that "He did not even pay attention to what was said next": that Saul was praying and blind, and that Ananias was being sent "to do him a kindness and save him."
+**What the fear shows.** For [Chrysostom](#c-a5c47bb7567c6297), such terror among believers shows Paul's energetic character and is "a most mighty proof of the power of God"; Ananias's obedience was the greater for coming after it. [Theophylact](#c-00a1bbc3235e660b) takes the fear as evidence that Ananias was not among the well-known disciples. Such a man could be sent, he explains, because Paul was to be taught the faith by Christ Himself: Ananias baptized and healed him, "but did not teach him anything."
 
-**Remembering the past.** [Cassiodorus](#c-6409d4f9dd7dd789) simply paraphrases the objection: "remembering the past," Ananias replied that Paul was "a persecutor of the Church" who had authority from the chiefs to bind the faithful.
+**"How much evil he hath done".** [Cassiodorus](#c-6409d4f9dd7dd789) says Ananias was "remembering the past", and that divine mercy answered that the man he had known as full of "criminal iniquity" had been made a vessel of election. In the excerpt given to Ammonius, [Oecumenius](#c-7478c02afac8b773) has the Lord, "who searches the hearts", show by His testimony about Paul that wickedness "is not natural to him." [Chrysostom](#c-5225c7f668bfafb1), in his baptismal instructions, says Paul persecuted the Church in ignorance, believing that his zeal was avenging the law. God does not disregard a well-disposed soul led astray in this way, he says, but fails in nothing that pertains to our salvation, "if we make ourselves worthy" to receive His grace, as Paul did.
 '''

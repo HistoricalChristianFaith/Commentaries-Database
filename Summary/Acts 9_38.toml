@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "51a0d8e9ee6c008f"
-covering_hash = "d03a9aef0c37ace6"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ef502185f0366c21"
+covering_hash = "d80a86316f0d3d83"
+input_count = 7
 text = '''
-The verse raises a question: why did the disciples at Joppa wait until Tabitha was dead before sending for Peter? [Chrysostom](#c-ae330841da794664) answers that they were so right-minded that "they did not think it proper to trouble (σκύλλειν) the Disciples about such matters, and to take them away from the preaching." This is why Luke notes that Lydda was near: they were asking something outside Peter's regular course. They asked him not to delay because "she was a disciple." [Oecumenius](#c-dae5d5f9e53db927), following Chrysostom, gives the same answer, "considering it unworthy to disturb the disciples for such matters and to distract them from the preaching", and so does [Theophylact](#c-d2e21cc84ceaa371): "This is precisely why Luke says that it was nearby."
+[Chrysostom](#c-ae330841da794664) asks why the disciples at Joppa sent for Peter only once Tabitha was dead, and finds the answer in their regard for his preaching. He and [Theophylact](#c-d2e21cc84ceaa371) also notice how Peter was called: through two messengers, at whose word he came.
 
-Chrysostom also looks at how Peter was summoned. In another passage [Chrysostom](#c-2401a0020e7beb61) observes that they send for him through others, and that Peter "did not think it a piece of disrespect, to be summoned by two men". [Theophylact](#c-d2e21cc84ceaa371) draws the same lesson from both sides: "Notice the simplicity of the others and the complete absence of arrogance in Peter."
+**Why they waited until she had died.** [Chrysostom](#c-ae330841da794664) says they were so "right-minded" that they thought it improper to trouble the disciples about such matters and take them away from the preaching. That is why the text mentions that Lydda was near: they were asking for something outside Peter's regular course. As for the plea that he not delay, Chrysostom gives the reason: "for she was a disciple." [Oecumenius](#c-dae5d5f9e53db927), in an excerpt his catena gives to Chrysostom, has the same explanation in brief, and [Theophylact](#c-d2e21cc84ceaa371) also repeats the point about the preaching and the nearness of the place.
 
-[Cassiodorus](#c-4a79b36f860cc0e2) states the purpose of the summons: "Peter was sent for so that he should come there and show the wonderful works of God."
+**"They sent unto him two men."** [Chrysostom](#c-2401a0020e7beb61) observes that they call Peter through others, and that he comes without thinking it disrespectful to be summoned by two men. He adds at once that affliction "is a great thing, and rivets our souls together." [Theophylact](#c-d2e21cc84ceaa371) sees here both the "simplicity" of those who asked for healing through messengers instead of going themselves, and "the complete absence of arrogance in Peter."
+
+**What the summons led to.** [Cassiodorus](#c-4a79b36f860cc0e2) says Peter was sent for so that he should come and "show the wonderful works of God." [Cyprian](#c-fc1f8979b71b67ba), retelling the story to prove that almsgiving delivers from death, says that Peter, once summoned, came in haste "with apostolic humanity."
+
+**The absent teacher.** [Bede](#c-78bfb579d42329b5) contrasts Tabitha, who died "with the teacher absent," with Eutychus, who died while Paul was present and teaching. He takes her as a figure of those who sin through infirmity, and Eutychus of those who sin through negligence, whose resurrection is the more laborious.
 '''

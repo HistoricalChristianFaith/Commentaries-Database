@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "35cb3a1cf6e891bf"
 covering_hash = "35cb3a1cf6e891bf"
 input_count = 7
 text = '''
-These commentaries ask why Luke records the churches' peace at this point, what kind of peace it was, and what the Greek words of the verse reveal. [Cassiodorus](#c-3caf0f22283f1a32) says simply that Judea and Samaria "had peace and grew in the splendor of the Lord."
+Two questions stand out in these commentaries: why Luke mentions the churches' peace just before Peter's journey, and what kind of peace and growth it was. [Chrysostom](#c-3ad54dbf140c6f48) takes up both, and [Bede](#c-aa44fd5e4521a320) draws from the verse a lesson about the Church as a whole.
 
-**Why the peace is mentioned here.** [Chrysostom](#c-3ad54dbf140c6f48) says Luke is about to tell of Peter leaving Jerusalem, "therefore that you may not impute this to fear, he first says this": Peter stayed while there was persecution and left only when the Church was secure, not thinking that peace made his presence needless. [Oecumenius](#c-91200ee4c243a1ff) gives the same reason, that "when the height of the persecution was on, the apostles stayed in Jerusalem; but when there was peace, they preached also to the other places", and [Theophylact](#c-06abba973b66ded2) repeats it. [Chrysostom](#c-3ad54dbf140c6f48) also links the peace to Paul: "Paul departed, and there was peace", since the Jews respected the other apostles but "were more savage against him." Even so, he adds, "such was the peace as also to need exhortation."
+**Why Luke says this here.** [Chrysostom](#c-3ad54dbf140c6f48) explains that Luke is about to tell of Peter leaving Jerusalem, and speaks of the peace first so that no one will put the departure down to fear. Peter stayed in the city while there was persecution and left only when the churches were everywhere secure. [Theophylact](#c-06abba973b66ded2) gives the same reason but speaks of the apostles together: they remained in Jerusalem at the height of the hostility, and went out to preach elsewhere when peace came. [Oecumenius](#c-91200ee4c243a1ff) likewise speaks of the apostles, though in his wording Luke is guarding against the thought that Peter's going was "a cause for alarm."
 
-**What the peace was.** In another passage [Chrysostom](#c-2a7f25acc0804a51) calls it "peace with itself, that peace which is peace indeed: for the war from without would have done them no harm", and says the Spirit consoled them "both by the miracles and by the works, and independently of these in the person of each individual."
+**"Then had the churches rest."** [Chrysostom](#c-3ad54dbf140c6f48) connects the sudden calm with Paul's departure, since Paul was despised and treated more savagely than those whom the multitude admired. Yet he denies that peace made things lax: it was a peace that still needed exhortation, and Peter did not think it made his presence unnecessary. Later in the homily [Chrysostom](#c-2a7f25acc0804a51) describes the Church's peace as peace "with itself," which is "peace indeed"; war from without, he says, would have done them no harm.
 
-**"Throughout all" and "comfort."** [Bede](#c-aa44fd5e4521a320) notes that the Greek for "throughout all" is καθ' ὅλης, and draws from it that "the Church is called Catholic because it is spread throughout the whole world and abides in one peace." On the comfort of the Holy Ghost, [Bede](#c-1bbf8eaa059965e5) observes that the Greek is παρακλήσει, so that "the Holy Spirit is called the Paraclete because, enlightening the hearts of the faithful, He multiplies the Church throughout the whole world and fills it with His grace."
+**"Throughout all."** [Bede](#c-aa44fd5e4521a320) points to the Greek phrase behind these words, καθ' ὅλης, and notes from it that the Church is called Catholic "because it is spread throughout the whole world and abides in one peace."
+
+**"The comfort of the Holy Ghost."** [Chrysostom](#c-2a7f25acc0804a51) says the Spirit consoled them by the miracles and by the works, and, apart from these, in each person individually. [Bede](#c-1bbf8eaa059965e5), noting that the Greek has "multiplied" where his Latin has "filled," turns to the Greek word for "consolation," παρακλήσει. From it he explains the Spirit's name, Paraclete: by enlightening the hearts of the faithful, the Spirit multiplies the Church throughout the world and fills it with grace.
 '''

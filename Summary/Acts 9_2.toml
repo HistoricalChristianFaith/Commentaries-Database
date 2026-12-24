@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "b110c053b50e86fd"
-covering_hash = "da788515bb56470e"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6bfae6afec6ce1fa"
+covering_hash = "6bfae6afec6ce1fa"
+input_count = 12
 text = '''
-[Chrysostom](#c-aab1735a5f179b61) reads the request for letters as a sign of Saul's ardor and, with [Theophylact](#c-0a2a12423eea3198), of his care to act lawfully; [Oecumenius](#c-d454f6905ffa79e5) and Theophylact explain what "this way" means; [Cassiodorus](#c-6409d4f9dd7dd789) sees an irony in the bonds he planned.
+[Chrysostom](#c-aab1735a5f179b61) reads Saul's request as the work of real, if ruthless, zeal: he goes "even to strange cities," while the other Jews, wanting only to enjoy honor, "would not have cared even for those in Jerusalem." The commentaries also ask why he chose Damascus, why the believers were called "this way," and what his errand shows about the grace that stopped him.
 
-**Letters to Damascus.** [Chrysostom](#c-aab1735a5f179b61) asks why Damascus: it was a great royal city, and Saul feared it would be won first. He went "not to the governor, but to the priest," strictly by the Law, and wanted the prisoners brought to Jerusalem because there he could act with more authority; sparing neither men nor women ("Oh, the ruthlessness!"), he prevailed where others had not, "by reason of his ardent mind." [Theophylact](#c-0a2a12423eea3198) gives the same reasons for Damascus and the high priest, and in another passage [Theophylact](#c-4455b648da068a2f), like [Oecumenius](#c-d454f6905ffa79e5), repeats the point about greater authority in Jerusalem. In a further passage [Chrysostom](#c-ad4fbcc41ecc35d0) notes that the letters let the Damascus believers know he had not come converted.
+**"Letters to Damascus."** [Chrysostom](#c-aab1735a5f179b61), followed by [Theophylact](#c-0a2a12423eea3198), says Saul chose Damascus because it was a great city and he feared losing it, as Theophylact explains, to the Christian preaching. Both add that he applied to the high priest rather than the governor in order to proceed according to the Law. [Pseudo-Clement](#c-40676349d96de307) gives another reason: in his story, secret word comes from Gamaliel that a persecutor, called only "that enemy," has a commission from Caiaphas and is hastening to Damascus chiefly because he believes Peter has fled there. For [Chrysostom](#c-ad4fbcc41ecc35d0) the letters also served as evidence: from them those at Damascus knew that he had not left Jerusalem already converted.
 
-**"Any of this way."** For [Chrysostom](#c-aab1735a5f179b61) the believers were so called "probably because of their taking the direct way that leads to heaven." [Oecumenius](#c-d454f6905ffa79e5) takes the Way as faith in Christ, through which alone we enter the kingdom, but "in a truer sense" as "the civic conduct according to Christ," citing Isaiah 63:17; perhaps, too, it was a mocking name, since a worthless man was called "a man of the way." [Theophylact](#c-4455b648da068a2f) offers both options: the believers' own name for the faith by which we ascend to heaven, or Paul's term of contempt.
+**"Of this way."** [Chrysostom](#c-aab1735a5f179b61) thinks the believers were probably so called for taking "the direct way that leads to heaven." [Oecumenius](#c-d454f6905ffa79e5) says the faith is rightly called the Way, since through it alone we enter the kingdom, but that in a truer sense the word here means conduct according to Christ. He adds that the name was perhaps also meant as mockery. [Theophylact](#c-4455b648da068a2f) leaves two possibilities open: perhaps believers used it of themselves, because their faith alone leads up to heaven, or perhaps Paul used it in contempt, since a dishonorable person was commonly said to have "gone astray from the way." [Tertullian](#c-1d8f1fa066963685) notes in passing that "the Way" is a name for the Christian "Discipline."
 
-**Bound unto Jerusalem.** [Cassiodorus](#c-6409d4f9dd7dd789) observes that the journey meant to bring Christ's preachers bound "proved without a doubt rather to be his own release from bonds." In his Psalms exposition [Cassiodorus](#c-65fbe34f69a47d1a) draws a moral: the merciful Lord often stops us from carrying out evil, as Saul was checked and "not permitted to attain great success," which could have earned him eternal punishment.
+**"Bound unto Jerusalem."** Saul did not seek to punish his captives in Damascus, [Oecumenius](#c-d454f6905ffa79e5) explains, because he wished to act with greater authority in Jerusalem. [Cassiodorus](#c-6409d4f9dd7dd789) sees a reversal: the journey to bind others proved to be Saul's "own release from bonds," because on it the Lord called to him.
+
+**Zeal, guilt and grace.** [Chrysostom](#c-5225c7f668bfafb1), in his baptismal instructions, says Saul was a well-disposed soul led astray through ignorance, believing that his zeal avenged the law, and so "deserved to be judged worthy of kindness from above"; the first people he then wished to lead to piety were those to whom he was carrying the letters. [Augustine](#c-ffd63f37fc99d6d9) finds no such merit: Saul went out willing "great evils," so God did not reward a good will but changed an evil one. [Cassiodorus](#c-65fbe34f69a47d1a), commenting on a psalm, takes Saul's mission as an example of God mercifully preventing evil deeds so that remorse may follow, since great success could have brought him eternal punishment.
 '''

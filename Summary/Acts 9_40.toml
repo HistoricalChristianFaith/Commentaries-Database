@@ -1,19 +1,23 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "2b4fbe9704cac073"
-covering_hash = "2b4fbe9704cac073"
-input_count = 11
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "982ed37f97cb294f"
+covering_hash = "982ed37f97cb294f"
+input_count = 14
 text = '''
-Readers of 9:40, from [Cyprian](#c-fc1f8979b71b67ba) to [Theophylact](#c-85bbaadec7b3291d), dwell on why Peter cleared the room, how he prayed, the order in which Tabitha revived, and what won her return to life.
+[Cyprian](#c-fc1f8979b71b67ba) reads the raising of Tabitha as proof of what almsgiving can do, while [Chrysostom](#c-6ce53e4797c31880), preaching on Acts, looks closely at how Peter goes about it. [Arator](#c-dc7779e25eb12d31) and [Bede](#c-093746dfe092366d) also find in it the rising of a soul.
 
-**"Put them all forth"**: [Chrysostom](#c-8a81c18e5ac43fac) asks why Peter sends them out: "That he may not be confused nor disturbed by their weeping," and bids the reader "Observe the intentness of his prayer." [Oecumenius](#c-504b2cbe4cc8e6fd), who marks his debt to Chrysostom, and [Theophylact](#c-85bbaadec7b3291d) give the same reason, Theophylact adding that Peter would otherwise "lose his peace of spirit." In another homily [Chrysostom](#c-53b6ef6db27f87a7) ties the dismissal to the widows' "hot tears."
+**"Put them all forth."** [Chrysostom](#c-8a81c18e5ac43fac) explains that Peter did not want to be confused or disturbed by the weeping. [Chrysostom](#c-9e65eb489d7bc71b) also says that the miracle "was not for display", and that Peter sent them out for this reason, imitating his Master.
 
-**"Kneeled down, and prayed"**: [Chrysostom](#c-6ce53e4797c31880) notes that the apostles "did not perform all their miracles with the same ease": the man who healed by his shadow must now do much first, and this was profitable for the apostles themselves. [Oecumenius](#c-504b2cbe4cc8e6fd) puts it as "not always did the miracles follow immediately upon his prayer." For [Cyprian](#c-fc1f8979b71b67ba), Peter knelt as "fit advocate for the widows and poor," carrying their prayers to the Lord and commanding her to rise "in the name of Jesus Christ," as [Cassiodorus](#c-4a79b36f860cc0e2) also has it; Christ kept his promise that what is asked in his name is given. [Chrysostom](#c-ac557c7a83fa8016) likewise sees "the power of the apostle, or rather of the Master working in him."
+**"Kneeled down, and prayed."** Why does Peter, who healed many by his shadow, have to do so much first? [Chrysostom](#c-6ce53e4797c31880) answers that the apostles did not work all their miracles with the same ease, and that this was profitable for them, since God took thought for their own salvation as well as that of others. In some cases, he adds, the faith of those who asked also cooperated. [Cyprian](#c-fc1f8979b71b67ba) sees Peter as the "fit advocate for the widows and poor", bringing their prayers to the Lord. Christ, who had promised to give whatever was asked in his name, did not fail to help him.
 
-**"She opened her eyes... she sat up"**: This is Peter's first raising of the dead, and [Chrysostom](#c-6ce53e4797c31880) sees him wake her "as it were... out of sleep," by stages. [Bede](#c-093746dfe092366d) reads the stages of a soul's rising: "she first opens the eyes of the mind," then at Peter's voice sits up and lives by the teaching of those who helped her. [Arator](#c-dc7779e25eb12d31) allegorizes too: a soul once "burdened previously in the bosom of the dark law" now "stands up in the church's presence," by the grace given to "those reborn in the font."
+**The power of mercy.** For [Cyprian](#c-fc1f8979b71b67ba) the event shows that almsgiving delivers souls "not only from the second, but from the first death". [Chrysostom](#c-ac557c7a83fa8016) says that the widows repaid food and clothing with life, then corrects himself: "or rather not they, but our loving Master, because of the care shown to them." In another work [Chrysostom](#c-65360cf343d3c2d2) argues from this to those who help a soul: if the widows' tears brought Tabitha back, the people you have saved will stand around you on the day of judgment and snatch you from Gehenna.
 
-**Mercy repaid**: [Cyprian](#c-fc1f8979b71b67ba) exclaims, "so effectual were the merits of mercy," since she who kept the widows alive was recalled by their petition. [Chrysostom](#c-65360cf343d3c2d2) urges that if the tears of those she helped brought her back "before the day of resurrection," those his hearers save will stand around them at the judgment; and in another homily [Chrysostom](#c-ac557c7a83fa8016) says that the widows repaid garments and food with life, "or rather not they, but our loving Master."
+**"She opened her eyes ... she sat up."** [Chrysostom](#c-6ce53e4797c31880) notes that this is the first dead person Peter raises, and that he wakes her as if from sleep, by stages: she opens her eyes, sits up on seeing him, then receives strength from his hand. [Bede](#c-093746dfe092366d) takes the order morally: the one who rises first opens the eyes of the mind, then sits up at Peter's voice, recovering the light she had lost and living by the teaching of those who helped her. Comparing her with Eutychus, whom Paul raised, [Bede](#c-78bfb579d42329b5) makes Tabitha, who sat up at once, a figure of those who sin through infirmity, and Eutychus, who revived only in the morning, of those who sin through negligence, whose resurrection is more laborious.
+
+**The soul under the law.** [Arator](#c-dc7779e25eb12d31) offers an allegory: a life once burdened "in the bosom of the dark law" turns to Peter's voice and stands up in the church's presence. This salvation the law had not promised, for it is grace that gives eternal life "to those reborn in the font".
+
+**Whose power?** [Tertullian](#c-fd96f7b03318c922), speaking of the apostles generally, says that they raised the dead, "which God alone (can do)". He uses this to argue that if they ever did pardon a crime whose pardon belongs to God, they did so by power and not in the exercise of discipline.
 '''

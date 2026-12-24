@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "cdd3f823d4ab8c29"
-covering_hash = "a67a86e08beec975"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "404de7bb09a1e431"
+covering_hash = "fb910bbc4f8ad79e"
+input_count = 10
 text = '''
-[Chrysostom](#c-dd90d916a031fe4d) and [Oecumenius](#c-2db2e9f11083fdf3) ask why Barnabas could vouch for Paul, and [Bede](#c-3a23e4a0d9b88c0b) asks how this meeting with the apostles fits Galatians.
+Two questions draw most of the comment here: why Barnabas stood by Saul when the disciples were afraid of him, and how this meeting with the apostles fits Paul's own account in Galatians, where he says that he went first to Arabia, came to Jerusalem only after three years, and saw no apostle but Peter and James. [Jerome](#c-21a6003507b0a043) admits that the order of events "does not seem to agree with itself", and offers two ways to resolve it.
 
-**Barnabas.** [Chrysostom](#c-dd90d916a031fe4d) links Barnabas's kindness to his name, "Son of Consolation", which made him "easy of access" to Paul. Barnabas had probably heard all about Paul at Damascus, "whence he was not afraid but the others were." In another passage [Chrysostom](#c-368785a14dfe2b76) suggests that "Barnabas was of old a friend of his". [Oecumenius](#c-2db2e9f11083fdf3) repeats this view and also ties it to the name "son of consolation". [Theophylact](#c-f981cbfbe99b7442) offers the friendship only as a possibility. [Bede](#c-a4c4af451937f127) identifies him as the Cypriot Levite who brought the price of his field to the apostles.
+**"But Barnabas took him."** [Chrysostom](#c-dd90d916a031fe4d) sees the kindness of a man called "Son of Consolation", and thinks it likely that Barnabas was unafraid because he had already heard all about Saul at Damascus. [Chrysostom](#c-368785a14dfe2b76) also says that Barnabas seems to him to have been an old friend of Saul; [Theophylact](#c-f981cbfbe99b7442) allows that "perhaps" he was. [Bede](#c-a4c4af451937f127) identifies him as the Levite from Cyprus who had laid the price of his field at the apostles' feet.
 
-**Paul's silence and his deeds.** [Chrysostom](#c-368785a14dfe2b76) points out that Paul says nothing of all this himself and would not have told it unless compelled. He also says Paul's later acts confirmed the report: [Chrysostom](#c-f064f17b6780a781) writes that "by his acts he made good what was spoken of him." [Theophylact](#c-f981cbfbe99b7442) sees humility in Paul going to the disciples rather than the apostles, so that Barnabas has to bring him and tell "of what boldness Paul had." In the paraphrase of [Cassiodorus](#c-3caf0f22283f1a32), it is Paul himself who "told them all that had happened to him".
+**"Brought him to the apostles."** For [Theophylact](#c-f981cbfbe99b7442), Paul's humility shows in his going to the disciples, as if he were only one of them, and not to the apostles; it is Barnabas who leads him further. He suggests that the apostles were perhaps Peter and James. [Bede](#c-3a23e4a0d9b88c0b) says that Galatians itself shows who they were: this is the visit after three years, when Paul stayed fifteen days with Peter and saw James.
 
-**Which apostles.** [Chrysostom](#c-cbaa88910b0194ef) raises the apparent clash with Paul's words "none of the Apostles saw I" and offers several ways to reconcile them, since "the Historian for conciseness, often omits incidents, and condenses the times." [Bede](#c-3a23e4a0d9b88c0b) answers from Galatians: Paul saw Peter, stayed fifteen days and saw no other apostle except James. [Theophylact](#c-f981cbfbe99b7442) likewise suggests "Perhaps to Peter and James".
+**Squaring Luke with Galatians.** [Jerome](#c-21a6003507b0a043) first proposes that Paul came to Jerusalem to escape persecution, as he would to any other city, and not to learn from the apostles; he then withdrew at once, and returned three years later to see Peter. Or else Arabia and three years at Damascus came before this visit, and Luke left Arabia out, perhaps because Paul had accomplished nothing there worthy of his apostleship; if so, Jerome says, it was not sloth, but God's command that he keep silent. [Chrysostom](#c-cbaa88910b0194ef) likewise leaves several solutions open: Paul may mean only that he did not go up in order to refer himself to the apostles; or the plot at Damascus came after his return from Arabia; or Galatians passes over this visit. Luke, he adds, often omits incidents and condenses the times. [Oecumenius](#c-2db2e9f11083fdf3) gives much of this discussion in an excerpt his catena assigns to Chrysostom.
+
+**"And declared unto them."** [Chrysostom](#c-368785a14dfe2b76) points out that Paul says nothing of all this himself, and would not have brought it forward to the others unless compelled. [Cassiodorus](#c-3caf0f22283f1a32), by contrast, has Paul, once Barnabas had brought him in, tell the apostles all that had happened to him "by a gift of the Lord", and then, joined to them "in the most loving fellowship", preach Christ together with them. [Chrysostom](#c-f064f17b6780a781) adds that Paul's bold speech in Jerusalem bore out the report: "by his acts he made good what was spoken of him."
 '''

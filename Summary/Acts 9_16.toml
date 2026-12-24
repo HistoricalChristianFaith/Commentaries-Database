@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "ce51cb1b0dd94571"
-covering_hash = "5324671a6b6e1a9a"
+covering_hash = "a342cc49d1b3e966"
 input_count = 5
 text = '''
-These comments mostly read the promise of suffering as the Lord's reply to Ananias's fear. [Chrysostom](#c-3d3a4cf066277be4) gives the objection Ananias leaves unspoken: "let him continue blind," for why should Ananias open his eyes, "that he may bind (men) again?" The answer is that Paul will use his sight "not against you, but for you." Far from doing harm, he "will suffer many things." The words are also said to put Ananias "to the blush": "If he, that was so frantic, shall suffer all things, and thou not willing even to baptize him!" What Chrysostom finds wonderful is that Paul "shall first know" how much he must suffer and only then take the field against the perils.
+[Chrysostom](#c-3d3a4cf066277be4) hears in this verse an answer to Ananias, who was reluctant to go to Saul: it reassures him and also puts him to shame. [Orosius](#c-eda1ca7f5bed9ffd) looks instead at what the suffering meant for Paul himself.
 
-[Oecumenius](#c-eef8ce9b2198b3f5) and [Theophylact](#c-be07d871c76b179a) follow this line, having Ananias rejoice that Paul was blind. In Oecumenius the Lord answers, "Not only will he do no harm, but he will also endure many things on my behalf." Theophylact's version is "Not only will he do nothing terrible, but he will also endure much for My sake."
+**An answer to Ananias.** [Chrysostom](#c-3d3a4cf066277be4), followed by [Theophylact](#c-be07d871c76b179a), draws out the rebuke: if the man who raged so is to suffer all things, will Ananias not even baptize him? Both also voice the objection they suppose behind Ananias's words: Saul is better left blind, for with his eyes opened he may bind people again. The Lord replies that Saul will not only do no harm but will suffer much. [Oecumenius](#c-eef8ce9b2198b3f5) gives a shorter form of this exchange, without the rebuke. [Bede](#c-13af642ab4c89265) takes the verse to mean that Saul should no longer be feared as a persecutor but "embraced as a brother", ready to endure, together with the saints, the very adversities he had inflicted on them.
 
-[Bede](#c-13af642ab4c89265) draws a similar comfort: Paul should "be embraced as a brother," ready to endure "the adversities which he had inflicted upon the saints, together with the saints." [Orosius](#c-eda1ca7f5bed9ffd) sets the suffering within the whole course of Paul's life. Saved in the place where he had persecuted Christ, Paul would suffer for Christ "right up to his own death" but be glorified in the resurrection, so that in the end "mercy is exalted over judgment."
+**"I will shew him."** [Chrysostom](#c-3d3a4cf066277be4) finds it wonderful that Paul will first know how much he is to suffer, and only then "take the field against the perils."
+
+**Suffering and mercy.** For [Orosius](#c-eda1ca7f5bed9ffd), Paul was saved in the very place where he had bound Christ by persecuting him, yet he would be afflicted for Christ right up to his death, and then glorified in the resurrection. Orosius sees here mercy and truth going together before God: if a person who laments offers in time the willing sacrifice of "an afflicted spirit and a contrite heart", truth arises in mercy, and in the end mercy is exalted over judgment.
 '''

@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "3561f280362c991c"
-covering_hash = "208707d3e33e7a2d"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "551fccfa5554abd3"
+covering_hash = "1e5b1513cb266edf"
+input_count = 8
 text = '''
-These commentaries ask how Peter spoke the healing word and why he did not first ask for Aeneas's faith. [Chrysostom](#c-1e91c753170c7b30) notes that "before discourse, before exhortations" Peter says to the man, "Jesus Christ maketh thee whole," and he believed and was made whole. "Observe how unassuming he is: for he said not, "In the Name,"" but narrates the miracle itself "and speaks as its Evangelist." [Cassiodorus](#c-4a79b36f860cc0e2) records only that "he was immediately cured."
+[Ambrose](#c-c3510eed28604272) and [Theodore of Mopsuestia](#c-eb49d8b80b1db359) take Peter's words to Aeneas as pointing to Christ as the source of the healing. [Chrysostom](#c-e57977c842e07794) asks why Peter heals the man without first asking for his faith, and [Bede](#c-f24bf3fbd1309cd9) finds a spiritual lesson in the made bed.
 
-**Why no faith was asked.** In another passage [Chrysostom](#c-e57977c842e07794) asks, "And why did he not wait for the man's faith, and ask if he wished to be healed?" First, the miracle served "for exhortation to many"; then, the apostles "had given no proofs of their power" there, so faith could not reasonably be required, as with the lame man of chapter 3: "As therefore Christ in the beginning of His miracles did not demand faith, so neither did these." In Jerusalem, where many miracles had been done, faith came first; "here this is the first that occurs." He adds that "some were wrought for the purpose of drawing others (to faith); some for the comfort of them that believed," and that Peter "does well to give a proof of the miracle", since the apostles gave strength along with health. [Oecumenius](#c-00178df5d3d49585) and [Theophylact](#c-1b549e8a8c8e6fab) both follow this argument closely: the signs of apostolic power had not yet appeared there, and like Christ at the start of his miracles, the apostles did not demand faith.
+**"Jesus Christ maketh thee whole."** [Chrysostom](#c-1e91c753170c7b30) finds Peter "unassuming": he does not say "In the Name," but tells of the miracle like "its Evangelist," and the man believes the word and is healed. [Ambrose](#c-c3510eed28604272) gives Peter's words as "In the Name of Jesus of Nazareth, rise and walk." "Rise" is a command, he says, but its authority lay in the Name, not in its own might. [Theodore of Mopsuestia](#c-eb49d8b80b1db359) holds that the saying to Aeneas revealed to him and to those present who the cause of the healing was. He compares it with "In the name of Jesus Christ of Nazareth rise up and walk", which reveals the cause in the same way and which he takes as a request to Christ. So too, he says, the priest's "in the name of" at baptism asks Father, Son and Holy Spirit to grant the second birth. In another homily, [Chrysostom](#c-992fe8b5bf33c2d6) cites the saying to show that an apostle's word is a treasure beyond a king's, since it restored nature "to its ancient condition."
 
-**"Arise, and make thy bed."** [Bede](#c-f24bf3fbd1309cd9) reads the command spiritually: whoever perceives the foundation of faith in his heart "should not only shake off the torpor in which they previously lay fatigued, but also prepare good works in which they can rest."
+**Why Peter does not ask for faith.** [Chrysostom](#c-e57977c842e07794), followed by [Theophylact](#c-1b549e8a8c8e6fab), answers that the miracle served to exhort many, and that the apostles had not yet shown their power there, so faith could not reasonably be required. Christ did not demand it either when he began his miracles. In Jerusalem, Chrysostom adds, faith was shown first because many miracles had already been done there; Theophylact puts it the other way, that faith had spread there earlier and for this reason many miracles were performed.
+
+**"Make thy bed."** For [Chrysostom](#c-e57977c842e07794) this proves the miracle, since the apostles gave strength along with health. [Bede](#c-f24bf3fbd1309cd9) reads it spiritually: whoever perceives the foundation of faith in the heart should not only shake off their former torpor but also "prepare good works in which they can rest."
 '''

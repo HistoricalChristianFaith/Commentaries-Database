@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "9a50f5658784a1f6"
-covering_hash = "0e36b12ebfb16412"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "57b7daaafbc1ce26"
+covering_hash = "573c763b02654767"
+input_count = 8
 text = '''
-Why does the Lord tell Ananias that Saul has seen him "in a vision"? [Chrysostom](#c-3fd8e0cb242bb16e) gives two reasons. The vision shows Ananias to Paul beforehand, "in order that Paul may believe him that shall come to him." And it was a vision "because he was blind." In this homily Chrysostom also notes that the Lord says nothing to Ananias about what He has done to Saul, "teaching us not to speak of our achievements," and that Ananias was too afraid to be struck by the wonder of it. In another passage of the same homily, [Chrysostom](#c-f77beb4ec3390c78) says the Lord did not tell Ananias to instruct Saul: if Ananias was not persuaded even when told that Saul prayed and had seen him laying on hands, he would have been much less persuaded by an order to catechize him. The vision is given "So that he shall not disbelieve thee."
+Saul's vision of Ananias is read here first as a preparation: [Chrysostom](#c-3fd8e0cb242bb16e) says it was given beforehand so that Paul would believe the man who was to come to him. [Bede](#c-6bf658c29a5d243b) sees in it a sign of something larger, that the blinded Saul spent his three days of waiting exploring "heavenly secrets."
 
-[Oecumenius](#c-a12ecb132a85f9e3) and [Theophylact](#c-4a1862da7993a83a) keep only the second reason: Saul saw Ananias in a vision because, being blind, he could not see "bodily" (Oecumenius) or "in reality" (Theophylact).
+**"In a vision."** [Chrysostom](#c-3fd8e0cb242bb16e) explains that Saul saw Ananias in this way because he was blind; [Oecumenius](#c-a12ecb132a85f9e3) and [Theophylact](#c-4a1862da7993a83a) give the same reason. [Bede](#c-6bf658c29a5d243b) reasons from the vision that Saul was "by no means idle or torpid" in those days. He thinks it credible, "unless I am mistaken," that Saul was then taught the mystery of the gospel, which he tells the Galatians he received from no man but through a revelation of Jesus Christ.
 
-[Bede](#c-6bf658c29a5d243b) adds a note on the text: the Greek reads "in a vision" (ἐν ὁράματι), a word he says Juvencus the priest also used in his gospel poem.
+**Why Ananias is told of it.** For [Chrysostom](#c-f77beb4ec3390c78) the Lord's words assure Ananias that Saul will not disbelieve him. Yet even this did not persuade him, so he would have been still less persuaded had he been told to converse with Saul and catechize him. [Theophylact](#c-00a1bbc3235e660b) says that Ananias, struck with terror at Saul's name, did not even pay attention to what followed: that Saul was praying, had seen a vision and was blind, and that he himself was being sent to do him a kindness.
+
+**"A man named Ananias."** Why not someone greater? [Oecumenius](#c-c246b3e30b069a76), who counts Ananias among the seventy, answers that Saul was to be led not by men but by Christ himself, so Ananias only baptized him and taught him nothing. [Theophylact](#c-00a1bbc3235e660b) likewise says that Ananias baptized and healed Paul but did not teach him, since Christ was to be his instructor.
+
+**Which dreams should be told.** [Oecumenius](#c-c246b3e30b069a76) also draws a rule: dreams that are of public benefit and contribute to piety, those with the presence of the Lord or of angels, ought to be told, while some private dreams ought not to be spoken. Here the benefit was private to Saul, but because a strange healing took place that invites to piety, it was right to speak of it for the good of all.
 '''

@@ -1,19 +1,23 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "05756e1f5fc2a4bf"
-covering_hash = "9c70ff8a7ca87d25"
-input_count = 13
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ffd95f73c5cbd074"
+covering_hash = "3a2678051a3416e2"
+input_count = 16
 text = '''
-[Chrysostom](#c-56c4cf290be3cf98), [Augustine](#c-0603fc2005597f30) and [Athanasius](#c-f952c859f53ec9bf) use the escape over the wall to ask whether a saint may flee. Other inputs turn to the means of escape, to who the disciples were, and, in [Arator](#c-2faaefe398208853) and [Bede](#c-d605b3c09425337f), to the basket itself.
+Was it right for an apostle to flee? [Augustine](#c-0603fc2005597f30) answers that Paul went over the wall neither from despair of God's protection nor from loss of faith: when escape was possible, not to escape "would have been tempting God." [Chrysostom](#c-56c4cf290be3cf98) says it "was no cowardice: he preserved himself for the preaching."
 
-**Flight without cowardice.** [Chrysostom](#c-56c4cf290be3cf98) insists "this was no cowardice: he preserved himself for the preaching", since a coward would not have gone straight on to Jerusalem. [Augustine](#c-0603fc2005597f30) says Paul escaped not from want of faith, "but because not to escape, when this escape was possible, would have been tempting God". Christ himself set the example when he fled to Egypt as an infant. [Athanasius](#c-f952c859f53ec9bf) defends his own flight from the Arians by pointing to Paul, who did not "return and give himself up", and to Peter, Moses and David. [Hugh of Saint-Cher](#c-199d7a17e125789e) compares Paul to a soldier who leaves a narrow space for open ground "in order to slay the more."
+**Flight without cowardice.** [Augustine](#c-0603fc2005597f30) sets Paul beside Christ, who was carried to Egypt as an infant and went up to the feast secretly, though he had power over his own life. [Athanasius](#c-f952c859f53ec9bf), defending his own refusal to give himself up after an escape, points out that Paul, once safe, did not go back and surrender; whoever blames Athanasius must blame Paul too. For [Chrysostom](#c-56c4cf290be3cf98), a coward would not have gone on to Jerusalem and begun teaching at once. Paul thought it no great thing to die for the Gospel unless he did so "to great advantage," and while his work among men was incomplete he was willing to forgo even the sight of Christ he longed for. [Hugh of Saint-Cher](#c-199d7a17e125789e), in the 13th century, compares him to a soldier shut up in a narrow space who makes for open ground "in order to slay the more."
 
-**Human means, not miracle.** [Chrysostom](#c-a98c8e8a8a483cfb), followed by [Theophylact](#c-fdaea294c96cb376), notes that Paul is delivered "not by (miraculous) grace, but by man's wisdom", so that his virtue shines even without miracles. Chrysostom adds that it was done by night to avoid suspicion, and that Paul then went where rage against him was greater. [Oecumenius](#c-90c7d1fc34685cb4) says Paul "did not refuse to use human means when the occasion demanded." In another passage [Chrysostom](#c-365492f9caaf6425) observes that Luke "does not tell the story ambitiously". He leaves out the king's garrison that Paul mentions in 2 Corinthians.
+**A rescue without miracle.** [Chrysostom](#c-a98c8e8a8a483cfb), followed by [Theophylact](#c-fdaea294c96cb376), notes that Paul is saved by human wisdom, so that we may see how a man's virtue shines even without miracles. [Chrysostom](#c-56c4cf290be3cf98) adds that Christ leaves many things to human wisdom to show that his disciples were men, not "mere motionless logs."
 
-**Whose disciples?** [Chrysostom](#c-7f749636de72b160) takes them as Paul's own, "for he had disciples immediately". [Oecumenius](#c-90c7d1fc34685cb4) agrees that he "was already gaining disciples". [Bede](#c-9c4d7c0f65227109) disagrees: the Greek has no "his", so they are disciples of Christ, because Paul has not yet been described as making any disciples. [Cassiodorus](#c-3caf0f22283f1a32) adds that he was let down "by a rope".
+**"The disciples."** Whose were they? [Chrysostom](#c-7f749636de72b160) takes them as Paul's own, "for he had disciples immediately"; he thinks it likely that Paul had chosen to stay until he learned of the plot, and only then let them act. [Oecumenius](#c-90c7d1fc34685cb4), in an excerpt his catena gives to Clement, also sees Paul already gaining disciples. [Bede](#c-9c4d7c0f65227109) disagrees: the Greek has no "his," and Paul has so far been read of only as confounding the Jews, not as making disciples, so these are disciples of Christ. [Chrysostom](#c-365492f9caaf6425) remarks that they sent him out alone to secure his safety by flight, but he "did just the contrary" and leaped among those who were mad against him.
 
-**The basket.** [Arator](#c-2faaefe398208853) reads the basket woven of bulrushes and palms as "an allegory of the church". The bulrush stands for the waters of baptism and the palm for the crowns of martyrdom, and Paul, a vessel, escapes safely inside the Vessel, Christ. For [Bede](#c-d605b3c09425337f), rush and palm signify "the conjunction of faith and hope". The wall of Damascus is the adversity of the world and King Aretas is the devil, so anyone hemmed in by adversity should escape by the basket of virtues.
+**"In a basket."** [Arator](#c-2faaefe398208853) sees an allegory of the church in a basket woven of bulrush and palm: the bulrush stands for the waters of baptism, the palm for the crowns of martyrdom. [Bede](#c-d605b3c09425337f) finds faith in the green rush and the hope of eternal life in the palm. The wall is the world's adversity, and whoever is surrounded by it should quickly take to "the basket of virtues."
+
+**The persecutor changed.** To [Chrysostom](#c-5225c7f668bfafb1), instructing on baptism, the scene shows how great the change was: the man who had been binding and imprisoning believers is now himself, for Christ's sake, let down in a basket to escape a plot.
+
+**When it happened.** [Jerome](#c-21a6003507b0a043) offers two ways to fit the escape with Galatians, where Paul goes to Arabia and reaches Jerusalem after three years. Either he fled to Jerusalem simply to escape persecution, soon left for Arabia or Damascus, and returned after three years to see Peter; or Arabia and the three years came before the plot and the escape, and Luke passed over Arabia, perhaps because Paul had accomplished nothing there worthy of his apostleship; if so, Jerome adds, it was not sloth, but God had commanded him to keep silent.
 '''

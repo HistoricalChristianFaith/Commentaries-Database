@@ -1,11 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "92a19bac3bbff0fa"
-covering_hash = "d1ac87bda7221a55"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2ac8ba95c7b05101"
+covering_hash = "2ac8ba95c7b05101"
+input_count = 10
 text = '''
-[Chrysostom](#c-aab1735a5f179b61) reads "yet breathing out" as Luke's stress on Saul's zeal: he was "not yet sated with the murder of Stephen," yet it was in the very midst of this zeal that he was drawn to Christ. He sees fulfilled Christ's word that those who kill the disciples will think they offer worship to God, and sets Saul apart from the other Jews, who cared only for honor; his going even to foreign cities proves his zeal was real. [Theophylact](#c-0a2a12423eea3198) follows him closely, though he calls it "impure zeal." [Bede](#c-5143c7209faaf653) parses the two words: Saul afflicted those present with murders and deterred the absent with threats. [Augustine](#c-ffd63f37fc99d6d9), arguing against the Pelagians, uses the verse to show that no good will earned Saul's conversion: breathing out slaughter, he willed "great evils," and his will was stirred up from above.
+[Chrysostom](#c-aab1735a5f179b61) hears in the word "yet" a man not sated with the murder of Stephen or the scattering of the Church, and says Luke mentions Saul's zeal to show that "in the very midst of his zeal he is drawn." What that rage says about Saul, and about why God turned him, is where these commentaries differ most.
+
+**"Threatenings and slaughter":** [Bede](#c-5143c7209faaf653) explains the two words by two groups of victims: Saul afflicted those present with murders and deterred the absent with threats. [Augustine](#c-0b979d05a49b1109), preaching, pictures him thirsting for blood, and asks where Christ was, who had crowned Stephen. He was in heaven, about to overcome the persecutor with a word.
+
+**Zeal, not honor:** [Chrysostom](#c-aab1735a5f179b61), followed by [Theophylact](#c-0a2a12423eea3198), sees Christ's saying fulfilled here, that those who kill his disciples will think they serve God. Both set Saul apart from the other Jews, who cared only for honor, while he went even to other cities. Theophylact still calls the zeal "impure."
+
+**"Went unto the high priest":** For [Chrysostom](#c-aab1735a5f179b61) and [Theophylact](#c-0a2a12423eea3198), Saul goes to the priest and not the governor because he wants to act lawfully. Both also say he chose Damascus because it was a great city and he feared to see it won first; Theophylact spells out that it "might be carried away by the Christian preaching." [Pseudo-Clement](#c-40676349d96de307) tells a story with another motive: "that enemy," whom the passage does not name, is commissioned by Caiaphas to arrest all who believed in Jesus, and hurries to Damascus chiefly because he believes Peter has fled there.
+
+**Why he was stopped:** [Chrysostom](#c-ad4fbcc41ecc35d0) compares Christ to a physician who brings help when the fever is at its height, since then Saul would be most humbled and would condemn himself. [Cassiodorus](#c-65fbe34f69a47d1a) says God often does not allow us to carry out evil, so that remorse may bring us to repent; great success could have brought Saul eternal punishment. In his notes on Acts, [Cassiodorus](#c-6409d4f9dd7dd789) observes that the errand to bind others proved to be Saul's own release from bonds.
+
+**Was there any good in his will?** [Chrysostom](#c-5225c7f668bfafb1), instructing on baptism, says Saul acted in ignorance, believing that his zeal was avenging the law. God does not abandon a "well-disposed soul led astray through ignorance," if we make ourselves worthy to receive his grace. [Augustine](#c-ffd63f37fc99d6d9), writing against the Pelagians, uses the same Saul to argue the contrary: while "breathing out slaughter" he willed only great evils, so no merit of a good will earned his calling. The will itself was "stirred up from above." He appeals to the Lord's command to pray for persecutors, which asks that an evil will be changed into a good one, and believes the saints whom Saul was persecuting did not pray for him in vain.
 '''

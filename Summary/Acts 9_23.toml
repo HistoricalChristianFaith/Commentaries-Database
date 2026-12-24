@@ -1,11 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "4b98403885519d3c"
-covering_hash = "edca81b17b8d8b0d"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "b1e3f5cbc748bcca"
+covering_hash = "b1e3f5cbc748bcca"
+input_count = 8
 text = '''
-[Chrysostom](#c-57588ec5d37e212a), followed closely by [Theophylact](#c-5786e5a9ca80be04), reads the plot as the Jews falling back on their old "valid argument" of murder. They no longer look for false accusers and false witnesses but act by themselves: "For as they see the affair on the increase, they do not even use the form of a trial." [Jerome](#c-21a6003507b0a043) asks what the "many days" were. They are the three years that included Paul's stay in Arabia, which Luke passed over. Perhaps Paul did nothing there worthy of his apostleship. That was not sloth but God's command that he keep silent, as the Holy Spirit later forbade him to speak in Asia. [Cassiodorus](#c-3caf0f22283f1a32) simply says that "after several days, a plot was hatched among the Jews against him too."
+Two questions get the most attention here: why Paul's opponents turned to murder, and how long the "many days" were. [Chrysostom](#c-57588ec5d37e212a), followed by [Theophylact](#c-5786e5a9ca80be04), notes that they no longer look for false witnesses but set about the killing themselves; seeing the movement grow, they drop even the form of a trial.
+
+**"Took counsel to kill him"**: In his treatise on the priesthood, [Chrysostom](#c-08455a1832310ae2) speaks together of Paul's disputes with the Jews of Damascus and with the Grecians, and of his being sent to Tarsus, and traces the attempts on his life to his power in argument. Paul had not yet begun to work miracles, so neither wonders nor public opinion can explain his victories; his adversaries, "unable to brook their defeat, were provoked to seek his life." Preaching on baptism, [Chrysostom](#c-5225c7f668bfafb1) uses the plot to show how greatly Paul had changed: the man who raged like a lion, binding and imprisoning believers, is now "a gentle lamb" who must himself escape plots for the sake of Christ.
+
+**"Many days"**: [Jerome](#c-21a6003507b0a043) asks how Luke's account fits with Galatians, where Paul goes to Arabia, returns to Damascus, and comes to Jerusalem only after three years. He offers two solutions. In the first, Paul fled the persecution at Damascus to Jerusalem, as he would to any other city and not to learn from the apostles; he left at once because of plots, went to Arabia or Damascus, and returned to Jerusalem three years later to see Peter. In the second, Paul preached briefly at Damascus, went to Arabia, then came back and spent three years at Damascus, and these are Luke's "many days." Luke passed over Arabia, Jerome suggests, because perhaps Paul had accomplished nothing there worthy of his apostleship; if so, this was not sloth, but God's command that he keep silent.
+
+**Why Paul was still there**: [Chrysostom](#c-7f749636de72b160) thinks it likely that Paul for a while did not choose to leave, though many, perhaps, begged him to. Only when he learned of the plot did he let his disciples act.
 '''

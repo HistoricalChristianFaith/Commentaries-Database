@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "c88ca698c5b3c36f"
-covering_hash = "c88ca698c5b3c36f"
-input_count = 10
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "537e272b45e87f0f"
+covering_hash = "537e272b45e87f0f"
+input_count = 13
 text = '''
-Much of the comment here asks what the scales falling from Saul's eyes meant. Some dwell simply on the healing: [Cyril of Jerusalem](#c-3f8d7f80f9e8d21f) credits "the Spirit's mighty working" with turning his blindness "into newness of sight", and [Ambrose](#c-54b03cb4dcf9c00c) says Christ not only drove out the blindness but gave him "a light that he had not had", so that he saw Christ, whom he had not seen before. [Cassiodorus](#c-3caf0f22283f1a32) tells it plainly: Ananias cleansed his eyes by laying on his hand, the scales fell, and Paul was baptized in the name of Christ. [Tertullian](#c-3bcff0f5157eb78a) meets the objection that Paul "too was, in fact, `speedily' baptized": his host had at once recognized him as "an appointed vessel of election", so the haste was warranted.
+Several of these commentaries find more in Paul's cure than restored eyesight. [Chrysostom](#c-8caa01f3a9418c24) says that "a double blindness is removed," and [Ambrose](#c-54b03cb4dcf9c00c) that Paul also received a light he had not had before, so that he saw Christ. There are also the questions of what the scales were for, and why he was baptized so promptly.
 
-**Why scales?** [Chrysostom](#c-55a0445b5111e187) says God kept Saul blind until Ananias came to deepen his dejection, and the scales were given so "that he might not imagine the blindness to be (only) fancy"; what befell him was itself his teaching. [Oecumenius](#c-a70b902e74b01ab0) sees in them "the sharpness of the blindness, and the undeniability of the healing", and [Theophylact](#c-9cb64c788509750e) makes the same point: the inflammation was severe and the healing is beyond doubt.
+**"As it had been scales."** [Chrysostom](#c-55a0445b5111e187) says the scales were there so that Paul might not imagine his blindness to be mere fancy. For [Oecumenius](#c-a70b902e74b01ab0) their fall shows how sharp the blindness was and that the healing could not be denied; [Theophylact](#c-9cb64c788509750e) likewise says it shows that the healing is beyond doubt, and that the inflammation was severe. [Bede](#c-2ccfd67f144230e4) reads them figuratively. The dragon's body is said to be covered with scales, and the Jews are called serpents and a "brood of vipers"; so those who followed their unbelief had covered the eyes of their heart as if with a serpent's skin. When the scales fell under Ananias's hand, Paul's face showed that he "had already received true light in his mind."
 
-**A blindness toward the Law.** In another passage [Chrysostom](#c-51787a34a08ab565) reports that some take the scales as a sign of his blindness, and adds: "This was more wonderful, that, with his eyes open, he did not see", which was just his case with the Law until the Name of Jesus was put on him. Elsewhere [Chrysostom](#c-8caa01f3a9418c24) says simply that "a double blindness is removed."
+**Why he was blind, and how he saw.** [Ambrose](#c-54b03cb4dcf9c00c) holds that Paul was blinded because he had not acknowledged Christ, and received his sight back when he did. He pictures Christ as a physician who "threatens so that he may correct, frightens so that he may cure." [Chrysostom](#c-51787a34a08ab565) asks why Paul's eyes were not blinded entirely, and answers that it was more wonderful for him not to see with his eyes open: this was "just his case in respect of the Law, until the Name of Jesus was put on him." [Cyril of Jerusalem](#c-3f8d7f80f9e8d21f) credits the recovery to the Holy Spirit, who changed the blindness of his eyes "into newness of sight" and set His seal on his soul, making the former persecutor an ambassador.
 
-**The serpent's skin.** [Bede](#c-2ccfd67f144230e4) reads the scales allegorically: the dragon's body is said to be covered with scales, and since the Jews are called serpents, those who followed their perfidy had covered the eyes of their heart "as if with the skin of a serpent." When the scales fell under Ananias's hand, it showed in Paul's face that he had already received true light in his mind.
+**"And was baptized."** [Tertullian](#c-05cf826b78805b71) takes baptism to be what the Lord meant in telling Paul that he would be shown in Damascus what to do. It was "the only thing lacking to him," since he had already sufficiently learnt and believed that the Nazarene was the Lord, the Son of God. [Tertullian](#c-3bcff0f5157eb78a) elsewhere explains why the baptism was speedy: his host speedily recognized him as "an appointed vessel of election."
+
+**An example of change.** In his instructions on baptism, [Chrysostom](#c-5225c7f668bfafb1) points to Paul as one who did not delay, but "straightway he was baptized and washed of all his former sins." He takes this as proof that Paul had persecuted in ignorance, and teaches that God does not disregard a well-disposed soul led astray in that way, if we make ourselves worthy to receive His grace. [Chrysostom](#c-427040d0d299fd3b) also compares the Spirit's grace to a fire falling among thornbushes: it destroyed the thorns of Paul's sins and tempered him to the hardness of steel. Baptized and illumined, Paul became great, and he became much greater with time, as God's gifts flowed into him after he had contributed his own zeal and ardor.
 '''

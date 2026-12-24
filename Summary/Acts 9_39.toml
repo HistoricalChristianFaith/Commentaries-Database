@@ -1,19 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "8d5d678953c3c6a5"
-covering_hash = "8d5d678953c3c6a5"
-input_count = 13
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "9e37ba90b0d46eee"
+covering_hash = "9e37ba90b0d46eee"
+input_count = 14
 text = '''
-Comment on this verse centres on the weeping widows and the garments they show Peter. [Cyprian](#c-fc1f8979b71b67ba) and [Bede](#c-9962ecc09531cb21) read them as a plea made through Dorcas's own deeds, and [Chrysostom](#c-6513bfd49d92818c) as a lesson about almsgiving.
+For [Cyprian](#c-fc1f8979b71b67ba), the garments are themselves the widows' plea: they were "praying for the deceased not by their words, but by her own deeds." Peter felt that what was asked in such a way might be obtained, since Christ Himself "was clothed in the clothing of the widows." From this Cyprian concludes that almsgiving delivers souls not only from the second death but from the first. [Bede](#c-9962ecc09531cb21) makes the same two points, about the plea and about almsgiving.
 
-**"Shewing the coats and garments"**: [Cyprian](#c-fc1f8979b71b67ba) says the widows were "praying for the deceased not by their words, but by her own deeds", and Peter knew such a request would be granted, since Christ "Himself was clothed in the clothing of the widows." [Bede](#c-9962ecc09531cb21) makes the same point, adding that "almsgiving delivers not only from the second, but also from the first death." In a homily on Genesis, [Chrysostom](#c-ac557c7a83fa8016) sees the widows "repaying their benefactress at the right time" and drawing the apostle to great pity. In the Homilies on Acts [Chrysostom](#c-6513bfd49d92818c) notes that "They do not beseech, but leave it to him to give her life", and calls the scene "a cheering inducement to alms". For [Cassiodorus](#c-4a79b36f860cc0e2) the poor were begging "that the mother of the poor be given back to them."
+**The widows' repayment.** [Chrysostom](#c-ac557c7a83fa8016) says the widows repaid their benefactress "at the right time" and with more than she gave: she provided clothing and food, and they brought her back to life. He then corrects himself: "or rather not they, but our loving Master, because of the care shown to them." Elsewhere [Chrysostom](#c-65360cf343d3c2d2) argues from the lesser to the greater: if the tears of those she clothed brought Tabitha back, those whose souls you have saved will stand around you on the day of judgment and snatch you from Gehenna.
 
-**Memorials and tears**: Chrysostom sets the scene against monuments and buildings of lifeless matter. In another Genesis homily [Chrysostom](#c-53b6ef6db27f87a7) calls the widows "living buildings giving forth voices"; whoever wants to be remembered should imitate Dorcas's bounty instead of spending on lifeless matter. In the Homilies on Acts [Chrysostom](#c-b59237f3361aafff) urges: "set widows to stand around him" and have them pray, since weeping widows rescue "from that which is to come." Against the Jews, [Chrysostom](#c-65360cf343d3c2d2) argues that if the tears of those Tabitha helped brought her back, those you saved will stand around you at the judgment. [Ambrose](#c-02e560789526cd94) applies the widows' tears to the mourners of his brother Satyrus: "by your tears the protection of the apostles is obtained".
+**A living memorial.** To anyone who longs to be remembered, [Chrysostom](#c-53b6ef6db27f87a7) offers these widows as "living buildings giving forth voices," better than spending on lifeless matter. In another homily [Chrysostom](#c-b59237f3361aafff) applies the scene to alms given on behalf of the dead: instead of a monument, set widows around the dead man, tell them his name and have them pray for him. Such widows can rescue, "not indeed from the present death, but from that which is to come."
 
-**"While she was with them"**: [Chrysostom](#c-da208ca35b32437b) finds "Great humility! Not as we do": she worked alongside the widows. [Oecumenius](#c-f7a10ab310658765), following him, says she ate with them "as one among many", and [Theophylact](#c-4b5e3a5d4066713e) also sees in the phrase "her great humility".
+**"While she was with them."** [Chrysostom](#c-da208ca35b32437b) hears great humility in these words: Dorcas made the garments and worked in the widows' company, "Not as we do." [Theophylact](#c-4b5e3a5d4066713e) follows him, adding that she treated everyone as one of them.
 
-**An allegory**: [Bede](#c-65732999e49b4968) reads the widows as "the pious thoughts of the penitent soul", who must humbly intercede for the sinning soul.
+**Tears in mourning.** [Ambrose](#c-02e560789526cd94), grieving for his brother, tells those who weep with him that the widows' weeping is recorded for a purpose: such tears obtain the apostles' protection and move Christ to mercy. His brother has not been raised bodily, but Ambrose trusts that Christ has delivered his soul and given him rest.
+
+**The sinner's soul.** [Bede](#c-65732999e49b4968) also reads the scene allegorically: the widows are "the pious thoughts of the penitent soul," which had for a time abandoned their former strength and must now humbly intercede for the soul that sinned. Comparing Tabitha with Eutychus, whom Paul raised, [Bede](#c-78bfb579d42329b5) takes her as a figure of those who sin through infirmity, and him of those who sin through negligence, whose resurrection is more laborious. Peter goes up to her, while Paul goes down to him.
 '''
