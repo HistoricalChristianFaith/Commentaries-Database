@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "8f456e767402b186"
-covering_hash = "8f456e767402b186"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "fc002d4982eb8c8f"
+covering_hash = "fc002d4982eb8c8f"
+input_count = 6
 text = '''
-The evil spirit on Saul and David's playing are read as a story of music quieting a demon, as a moral lesson, and as a figure of Christ. [Gregory of Nyssa](#c-6da2ff51358f27a0) retells how "the holy David quieted the disturbance of the passion by means of his psaltery." Elsewhere [Gregory](#c-bec3b03ca1f1b249) makes David signify Christ: the lyre is a human instrument, but its song "is the Word which has been made manifest to us through the one who was made flesh," whose work is to destroy the derangement that comes from demons.
+Saul's evil spirit and David's playing are read here in two ways: as a figure of Christ, by [Gregory of Nyssa](#c-bec3b03ca1f1b249) and [Bede](#c-30af4f980a8a20e2), and as a warning about the state of one's own soul, by [Chrysostom](#c-fa8b7e127f473cd9).
 
-[Chrysostom](#c-fa8b7e127f473cd9) draws a warning from Saul: when the Spirit has gone, the unclean one comes, "this is plain from Saul." So "We have need then of the harp of David, that we may charm our souls with the divine songs," both these and those of good actions; whoever listens to the charm while warring against the charmer by deeds, as Saul did, turns the remedy into judgment.
+**"The evil spirit from the LORD."** [Bede](#c-30af4f980a8a20e2) sees in Saul the Jews, in whose hearts "the spirit of envy was kindled" against the Son of God when he shone with miracles in the flesh. It was from the Lord in that he gave them over to the desires of their hearts because of their earlier sins. Saul sitting in his house is their sitting peacefully in their kingdom and homeland, so confident in its splendors that they did not fear to plot their Savior's death. [Theodoret](#c-7da5fd378fcb2827), retelling the story itself, calls Saul "a slave to envy" and says that David was feasting with him when he wanted to strike.
 
-Bede reads the verse of Christ and the Jews. The evil spirit from the Lord is the envy kindled against the Son of God in their hearts, the Lord giving them over to the desires of their hearts for their preceding sins; Saul sitting in his house is their sitting peacefully in their kingdom, confident enough to plot their Savior's death; and David's playing is Christ who, "by the example of his meekness and patience, tried to recall them to the mildness of spirit and sobriety, as if by the sweetness of a lyre" ([Bede](#c-30af4f980a8a20e2)). In another passage he adds that the harp "can specifically and figuratively represent the cross of the Lord" ([Bede](#c-3d13b1888320e3e3)). Where Gregory makes the lyre Christ's human instrument and its song the Word, Bede makes it his meekness, or his cross.
+**"David played with his hand."** For [Gregory of Nyssa](#c-bec3b03ca1f1b249), David signifies Christ: the lyre is "a human instrument", and its song is the Word made manifest through the one who was made flesh, whose work is to destroy the derangement that comes from demons. [Bede](#c-30af4f980a8a20e2) hears in the lyre the meekness and patience by which Christ, opposed and blasphemed, tried to recall his opponents to mildness. In [Bede](#c-3d13b1888320e3e3)'s comment on David's escape, the harp can also represent the cross.
+
+**The javelin.** [Gregory](#c-bec3b03ca1f1b249) takes the spear, wood fitted with iron, as the cross and its nails. It strikes the wall, which he understands as the body, and not David, because "the deity does not experience the cross and the nails." For [Bede](#c-3d13b1888320e3e3), the spear in the wall can be the nails, or the lance that opened Christ's side.
+
+**The harp for our own souls.** [Chrysostom](#c-fa8b7e127f473cd9) takes Saul as proof that when the Spirit leaves, "the unclean one cometh"; even if the demon does not choke us as it did him, it strangles us by wicked works. We therefore need David's harp, both the divine songs and the song of good deeds. To listen while warring with the charmer by our actions, as Saul did, turns the remedy into judgment and makes the madness fiercer.
 '''

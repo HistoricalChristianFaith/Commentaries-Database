@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "c13418b559619b97"
 covering_hash = "c13418b559619b97"
 input_count = 4
 text = '''
-Saul, on his way to seize David, is himself seized by the Spirit and prophesies. [Origen](#c-ff25f6906f2d5f0c), in his Commentary on John, puts him with his messengers: "fortuitous circumstance" made them prophesy, their seeking David being "the cause of their prophecy, such as it was." In his fragments on Kingdoms, [Origen](#c-ef853a5cdf56e275) stresses God's protection of the two pursued, Samuel and David, against a powerful Saul: "the grace of God makes Saul prophesy not only whatever was against him, but also the things on David's behalf."
+How can Saul prophesy while he is hunting David? [Augustine](#c-ed45fa970e5068d4) answers that a gift of the Spirit is not the same as a changed heart. He is willing to believe that the messengers, who had prophesied earlier, were innocent, since they had only been sent and perhaps did not mean to obey; but Saul, he suggests by his questions, came under no one's orders and with ill intent. Yet the Spirit leaped on him too, making him "a kind of instrument to be touched by the Spirit, not one to be cleansed by the Spirit." Like Caiaphas, who prophesied while persecuting Christ, Saul had prophecy without charity, and Augustine applies Paul's words: without charity the man himself, not his gift, is "nothing."
 
-[Augustine](#c-ed45fa970e5068d4) contrasts Saul with the messengers he thought innocent: Saul came of his own ill will, yet prophesied. He had the gift but not charity: "He has become a kind of instrument to be touched by the Spirit, not one to be cleansed by the Spirit." Pairing him with Caiaphas, Augustine applies 1 Corinthians 13: without charity the gifts serve only to condemn.
+[Origen](#c-ff25f6906f2d5f0c) also sets Saul beside Caiaphas, but to show that circumstance is sometimes the cause of prophesying: for Saul and his messengers alike, it is as if the very search for David became the cause of their prophecy, "such as it was." In a fragment on this passage [Origen](#c-ef853a5cdf56e275) looks instead to God's grace. Saul had a multitude to help him, while Samuel and David were pursued alone, and grace made him prophesy not only whatever was against him but also "the things on David's behalf."
 
-[Bede](#c-bda706aead502bed) makes Saul the Jewish persecutor of the Church, who recites the inspired prophets without understanding them: "he prophesied insanely, and indeed still prophesies today," "giving sound without sense."
+[Bede](#c-bda706aead502bed) reads Saul as a figure of the Jewish persecutor of the Church, who recognizes that the prophets spoke by the Holy Spirit, and recites and loves their words, but does not understand them rightly, and so rages against the one "by whom or about whom the words were spoken." Such prophecy, which Bede calls insane, still goes on in his own day, he says, and extends even to telling the glory of the beauty hoped for in heaven, "giving sound without sense."
 '''

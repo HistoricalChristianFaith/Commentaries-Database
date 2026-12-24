@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "07b07f83f30c065b"
-covering_hash = "72969d4eeadc1447"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a2be724df05937b2"
+covering_hash = "a2be724df05937b2"
+input_count = 5
 text = '''
-The messengers find only an image in the bed. [Gregory of Nyssa](#c-945d994e97a71ea2) sees the empty tomb: "Those seeking the Lord saw the tomb in which he was buried empty of the body of the one they were seeking," and the image signifies the resurrection.
+What the messengers found in the bed is explained in two ways here: [Jerome](#c-e8edb5814ad79dde) and [Theodoret](#c-7da5fd378fcb2827) explain the trick itself, Jerome by asking what the object was and Theodoret by retelling how it was done, while [Gregory of Nyssa](#c-945d994e97a71ea2) and [Bede](#c-660bbd1145e1100c) see in the scene a figure of Christ's burial and resurrection.
 
-[Jerome](#c-e8edb5814ad79dde), quoting this scene, explains the word: in place of "cenotaphs," the Hebrew has Theraphim, which Aquila renders "shapes" or "figurations"; the goat's hair was a goatskin pillow with the head covered, made to look like a person in bed.
+**The image and the goats' hair.** [Jerome](#c-e8edb5814ad79dde) says that instead of "cenotaphs" the Hebrew has "Theraphim", which Aquila renders "shapes" or "figurations". He also corrects "our codices", which speak of goat's livers: it was a small pillow of goat's skin which, with the head covered, made it seem that a person lay there. [Theodoret](#c-7da5fd378fcb2827), in whose text Michal takes "cenotaphs", says that she used garments to shape "the likeness of a sick man" and showed it to the guards from a distance, by night; when day came, the deed was plain to them and to Saul.
 
-[Bede](#c-660bbd1145e1100c) reads the persecutors' discovery against them: when they confronted the Church, "nothing met the impious except the stone of stumbling and the rock of offense," since they took Christ for a leper struck by God, though, as Isaiah adds, "He was wounded for our iniquities."
+**A figure of the resurrection.** For [Gregory](#c-945d994e97a71ea2), those who sought the Lord found the tomb empty of his body, with only the burial sheets in it; so he thinks the image on the bed signifies the Lord's resurrection, through which our death is truly averted by expiatory sacrifice. [Bede](#c-660bbd1145e1100c) turns to the messengers. They are those sent by the leaders of the Jews to inquire into what was believed about Jesus, wanting it said that he still lay "in the bed of earth", so that faith in him might be uprooted. When the persecutors confronted the Church, they met only "the stone of stumbling", as Christ is to those who do not believe the word: they thought him like a leper, struck by God, but he was, as the prophet adds, "wounded for our iniquities".
+
+**The deception.** [Chrysostom](#c-6dfc93219b439676) uses the episode to argue that deceit may be needed in peace as well as in war, even within a family: Michal could not have rescued her husband except by deceiving her father.
 '''
