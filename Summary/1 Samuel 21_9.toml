@@ -1,13 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "ff26549cda0b7cf4"
-covering_hash = "ff26549cda0b7cf4"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "cae2cfdda10f2d4c"
+covering_hash = "cae2cfdda10f2d4c"
+input_count = 4
 text = '''
-Three commentators each read Goliath's sword, handed to David by the priest, in a different way. [Ambrose](#c-88918b57dc45f81d) sees in it Christ taking "the spoils and weapons of spiritual wickedness," so that "he who receives Christ in hospitality despoils that intelligible Goliath of his own weapons." [Cassiodorus](#c-661e2e813ee43525) pairs it with the shewbread: the loaves stood for David's role as priest, "the consecrated sword his future rank as most powerful king."
+[Theodoret](#c-ae6b3891b41abee5) explains how Goliath's sword came to be with the priest: David himself had dedicated it to God "as a kind of first fruits of the spoils from that battle." For [Cassiodorus](#c-661e2e813ee43525), what David receives here shows who he is to be: the loaves denote his role as priest, "the consecrated sword his future rank as most powerful king." [Ambrose](#c-88918b57dc45f81d) sees in the priest's welcome a figure of Christ, who was to be received by the prophets and to take the weapons of spiritual wickedness. Whoever gives Christ hospitality, he says, "despoils that intelligible Goliath of his own weapons."
 
-[Bede](#c-e1c601b2cb6fc9c6) reads the sword lying wrapped behind the ephod as men who long fought for the devil with perverse doctrines. Christ has overcome them by the cross, and he will free them and make them teachers and bishops, since "No one is better equipped to refute doctrines of vanity than those who were once imbued with them." Bede then connects the episode to the title of Psalm 34 and runs through its four parts, among them the bread David receives here, which Christ shares with his own in the Father's kingdom.
+[Bede](#c-e1c601b2cb6fc9c6) turns the exchange into a conversation between the apostles and Christ about finding teachers for the Church. The sword stands for men long used to battling for the devil with false doctrines, whom Christ has overcome in the humility of the cross. They are still wrapped in "the trappings of the first transgression" and far from the garments of the priesthood, that is, from works worthy of God's sight. If Christ wishes to free them and make them preachers, the apostles say, that is due to his power, not to their own virtue. There is no other sword because every mortal is born subject to the same service, from a corrupted root. David's "There is none like that" becomes Christ's answer: no one is better equipped to refute vain doctrines than those who once held them and defended them against the Church, and from their number he will make teachers and bishops.
 '''

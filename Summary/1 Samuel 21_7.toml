@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "106ef5a68902b044"
-covering_hash = "751b64951dd982cd"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ce0f8a79fc625d71"
+covering_hash = "ce0f8a79fc625d71"
+input_count = 8
 text = '''
-The commentaries on this verse look at Doeg the Edomite, who sees David at Nob: why he was "detained," what his charge over the mules means (a muleteer "according to the Septuagint interpreters," [Bede](#c-ecfe915ab60204ed) notes), and how he prefigures Judas.
+Doeg is taken here as a figure of someone or something beyond himself: Judas for [Ambrose](#c-88918b57dc45f81d) and [Bede](#c-ecfe915ab60204ed), the tempting angel for [Gregory of Nyssa](#c-a51e4b4c45bf43b5), antichrist for [Cassiodorus](#c-661e2e813ee43525), and a whole class of people for [Augustine](#c-e1d0ba7a46456029), who also likens the betrayer of David to Judas.
 
-**"Detained before the LORD"**: [Origen](#c-3aaaa8cde2b6a46c) gives two explanations: either Doeg "was detained on account of sin, being tended before the Lord and making confession," or he was demon-possessed like Saul and so was not out pasturing the she-mules. In a second fragment [Origen](#c-1ad25431e15e35eb) turns to the master Doeg served: Saul "bears the type of the evil spirit," the ruler asked for by a people who had despised the Lord reigning over them.
+**"Detained before the LORD."** [Origen](#c-3aaaa8cde2b6a46c) offers two explanations: either Doeg was kept there on account of sin, "being tended before the Lord and making confession", or he was demon-possessed like Saul and so was not out pasturing the she-mules.
 
-**The keeper of the mules**: [Gregory of Nyssa](#c-a51e4b4c45bf43b5) argues that because everything the Lord made was very good and the mule was not part of creation, "mule" stands for evil: like the sterile animal, evil does not come from God and cannot keep itself in being. [Bede](#c-ecfe915ab60204ed) also reads the mules as a sterile flock, an image of "the unfruitful works of darkness" born of lustful or deceitful thoughts, which Doeg tends with impious zeal.
+**Keeper of mules.** Several of these texts make Doeg a keeper of mules; [Bede](#c-ecfe915ab60204ed) notes that this is the Septuagint's reading. For [Ambrose](#c-88918b57dc45f81d), only "the keeper of an unfruitful herd" could fulfil the type of Judas. Bede compares mules, which mate without bearing, to the unfruitful works of darkness. [Gregory](#c-a51e4b4c45bf43b5) sees in them evil itself, which does not come from God and, like the mule, cannot preserve itself. Their herdsman is "the wicked angel who draws the human soul to evil through the various passions of sin". When he sees the soul in the house of the true priest, where he cannot strike it, he informs the ruler of wickedness.
 
-**Doeg and Judas**: [Ambrose](#c-88918b57dc45f81d) says only "the keeper of an unfruitful herd would fulfil the type of Judas the traitor." [Bede](#c-ecfe915ab60204ed) widens this to the false brothers among the apostles, Judas foremost, and takes "Edomite" to mean a bloodthirsty man. In another passage [Bede](#c-240bf2be40fd3d5b) notes that Doeg is spying here and will betray later, and says that as a type of Judas he deserved to be rooted out of the land of the living because he plainly knew the truth.
+**"Doeg, an Edomite."** [Augustine](#c-e1d0ba7a46456029) explains Doeg as "movement" and Edomite as "earthly": he represents people who will not remain stable forever, citizens of the earthly kingdom that is to be uprooted, still present today and opposed to the body that is king and priest. [Cassiodorus](#c-661e2e813ee43525), citing "the authority of the fathers", takes the two names together as "earthquakes". Antichrist will likewise disturb the whole world, be the enemy of Christ as Doeg was of David, and make martyrs as Doeg destroyed priests. [Bede](#c-ecfe915ab60204ed) takes Edomite to mean a bloodthirsty man, and sees in Doeg the false brothers within the Church, Judas foremost, who betray its peace. Elsewhere in the same work, [Bede](#c-240bf2be40fd3d5b) says that Doeg, spying here and betraying later, deserved as a type of Judas to be rooted out of the land of the living.
+
+**Servant of Saul.** [Origen](#c-1ad25431e15e35eb), in another fragment, makes Doeg's master a type of the evil spirit, since Israel had despised the Lord who reigned over them when they asked for Saul as ruler.
 '''

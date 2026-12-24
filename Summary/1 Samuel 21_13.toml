@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "6481beab3bd40019"
-covering_hash = "003454428617bbc5"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "84d1889620e169a4"
+covering_hash = "84d1889620e169a4"
+input_count = 10
 text = '''
-The commentaries take David's feigned madness before Achish in three ways: as a sign that is not a lie ([Augustine](#c-dac5d46b6a28a64f)), as an example for others ([Philoxenus](#c-2c998c57af47583e)), and, in most detail, as a mystery: of Christ for [Augustine](#c-8a1bf6b11b31ff7c) and [Bede](#c-31e4b0365b089df7), of the Scriptures for [Cassiodorus](#c-bed1de02a88ad8de).
+David's pretence is explained here as the means of his escape, and also as a sign of Christ. [Basil](#c-af91df4a969fc84c) tells how David, seized among enemies who were preparing vengeance, got himself dismissed by it and came safely away. [Augustine](#c-8a1bf6b11b31ff7c) finds the cross and the Eucharist in the details, and [Bede](#c-31e4b0365b089df7) finds Christ's passion in them.
 
-**The story and its morality**: [Basil](#c-af91df4a969fc84c) retells the episode: David, caught among enemies who were plotting revenge, changed his countenance and drooled upon his beard. [Cassiodorus](#c-bed1de02a88ad8de) explains the motive: David wanted to be thought possessed and let go "as an object of pity." [Augustine](#c-dac5d46b6a28a64f), arguing against lying, counts "David's pretense of insanity" among the figurative actions that are not lies but "prophetic expressions and actions," veiled so as to exercise the pious inquirer. [Philoxenus](#c-2c998c57af47583e) argues from the lesser to the greater: if David played the fool to save his life in this world, the monk should all the more hold to his simplicity under scoffing for the sake of life everlasting.
+**What David feigned.** [Theodoret](#c-8a43dc998d61df81) says it was epilepsy, on the first of two visits to Gath; on the later one David was trusted and lived there in peace. [Cassiodorus](#c-bed1de02a88ad8de) says David wanted to be thought possessed by the devil, and so released unharmed as an object of pity.
 
-**The changed countenance**: [Augustine](#c-8a1bf6b11b31ff7c), reading from Psalm 34's title, says Christ changed the Aaronic sacrifice into that of his Body and Blood and passed from the Jews to the Gentiles. "David drummed, to signify that Christ should be crucified," opening the doors of hearts closed to him. Being "carried in His Own Hands" points to the Supper. [Bede](#c-a7ce3c62f81c8533) takes the changed mouth as Christ speaking in parables to the proud. He rejects relating it to "But I say to you," because that change was shown to disciples, not enemies.
+**Was it a lie?** [Augustine](#c-dac5d46b6a28a64f), writing against lying, says no: David's pretended insanity belongs with the prophetic actions, in which one thing stands for another so that a truth may be understood. [Philoxenus](#c-2c998c57af47583e) does not raise that question, but draws a lesson from the pretence: if David feigned to be without understanding to save his life in this world, how much more should his reader abide in simplicity, not overcome by scoffers, for the sake of everlasting life.
 
-**Spittle on the beard**: [Augustine](#c-10e74f02dcdd4295) reads it through 1 Corinthians: "as by the spittle, weakness; so by the beard, strength is signified." Christ covered his divine strength with the weakness of the flesh, which commends humility to us. [Bede](#c-31e4b0365b089df7) gives the same pairing and applies it to the cross, where the Lord hid his divinity "with the show of human frailty." He also explains the Gittites' hands as the works of the Jews and the gate's doors as the beginnings of grace. [Cassiodorus](#c-bed1de02a88ad8de) reads the spittle another way: it stands for the Scriptures, and its running down the beard means they "had great strength."
+**"He changed his behaviour."** For [Augustine](#c-8a1bf6b11b31ff7c), whose text speaks of a changed countenance, Christ changed his "in the Priesthood", from the sacrifice of Aaron's order to that of his own body and blood, and came to the Gentiles. [Bede](#c-a7ce3c62f81c8533), reading that David altered his mouth, refers it to Christ's speaking in parables before the proud while explaining everything privately to his own. He corrects some who refer it to Christ's words "but I say to you", or to his wanting the law and ceremonies transferred along with the priesthood: that kind of change was shown not specifically to his enemies but to those receiving the faith, whereas David altered his mouth so that enemies would not recognize him.
+
+**The hands and the doors.** [Augustine](#c-8a1bf6b11b31ff7c) reads that David "was carried in His Own Hands", and explains that Christ "in a manner carried Himself" when he said, "This is My Body." He also reads that David drummed on the doors: a drum is skin stretched on wood, so it signifies the crucifixion, by which Christ opened hearts closed against him. [Bede](#c-31e4b0365b089df7) takes the hands as the works of the Jews, beside which Christ seemed to the blind to fall into sin. The doors are the beginnings of heavenly grace, where, as salvation was first being proclaimed, Christ met death.
+
+**The spittle on the beard.** [Augustine](#c-10e74f02dcdd4295) takes the spittle as foolishness and weakness and the beard as strength, citing the Apostle's words that "the Foolishness of God is wiser than men": Christ covered his divine strength with weakness, and so commends humility to us. [Bede](#c-31e4b0365b089df7) likewise sees weakness over strength, and places it on the cross, where Christ "temporarily covered the strength of His divinity with the show of human frailty". For [Cassiodorus](#c-bed1de02a88ad8de) the spittle is instead the holy Scriptures, and its running down the beard shows their great strength.
 '''

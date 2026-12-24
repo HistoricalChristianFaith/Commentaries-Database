@@ -1,17 +1,25 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "cae6b09a8ab20073"
-covering_hash = "cae6b09a8ab20073"
-input_count = 13
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f89fdde0806a9fc4"
+covering_hash = "f89fdde0806a9fc4"
+input_count = 14
 text = '''
-The priest's gift of bread lawful only for priests is read as a figure of Christ the king-priest, as a case of necessity that Christ cites in the Gospels, and as a lesson in eucharistic purity. [Bede](#c-2f83224b135cab3c) stresses that the priest gave it only "Because he heard that they were clean who were to receive it".
+The bread given to David was reserved for priests, and these commentaries ask how he could eat it and what his eating meant. [Jerome](#c-725156a9e6ed3c9d) and [Ambrosiaster](#c-ccb412f9b7637706) answer from his hunger. [Origen](#c-1eb49fd369f2526c) and [Augustine](#c-78a21bf856af8282) see a king taking a priest's food, and so a figure of Christ, king and priest in one.
 
-**A king eating priests' bread**: [Origen](#c-1eb49fd369f2526c) calls the gift a "prophecy that reveals through deeds": the royal tribe of Judah and the priestly tribe of Levi would be made one in the Savior, David's descendant, priest and king at once. [Augustine](#c-78a21bf856af8282) likewise asks whether David did not "prefigure the union of the kingdom and priesthood in one person, Jesus Christ." Elsewhere [Augustine](#c-e1d0ba7a46456029) says David here "acted in the role not of a king only, but of a priest too", and [Augustine](#c-81b33d52d46789f6) counts the episode among the testimonies to Christ as king and priest. [Cassiodorus](#c-661e2e813ee43525) pairs the loaves, signs of David's priestly role, with Goliath's sword, sign of his future kingship. [Ephrem](#c-3649fdc35acf9e49) says David, though not a priest, "was a priest, because he was a temple of the Spirit." [Bede](#c-609ee852bbe20ae7) extends the figure: priestly food would go to all the Gentiles, "a royal priesthood."
+**Need and the law.** Explaining Christ's appeal to this story, [Jerome](#c-725156a9e6ed3c9d) says the priest judged it better "to free men from the danger of hunger than to offer sacrifice to God", though he gave the loaves only after hearing that the young men were clean from women. For [Ambrosiaster](#c-ccb412f9b7637706) the bread was "not lawful except in case of necessity". He limits the principle to commands given "not for salvation but for reverence"; what is always unlawful is not excused by any necessity. [Ephrem](#c-3649fdc35acf9e49) takes another path: David was not a priest, and yet he was one, "because he was a temple of the Spirit".
 
-**Necessity and the Sabbath**: [Ambrosiaster](#c-ccb412f9b7637706), asking why Christ cited David, answers that the bread "was not lawful except in case of necessity". Commands given for reverence rather than salvation may yield to need without guilt. His question assumes David did not act on the Sabbath. [Tertullian](#c-14d29a830970ea6a), against Marcion, has David go into the temple "on the Sabbath", a precedent for the Sabbath's freedom from fasting. [Jerome](#c-725156a9e6ed3c9d) says the priest judged it better to save men from hunger than to offer sacrifice: "I desire mercy and not sacrifice."
+**Was it the Sabbath?** [Tertullian](#c-14d29a830970ea6a) places the meal on the Sabbath and finds in it the freedom from fasting which the Creator allowed that day from the beginning; Christ, he argues, was therefore following the Creator's will. The question that [Ambrosiaster](#c-ccb412f9b7637706) sets out to answer says instead that David did not do this on the Sabbath.
 
-**The one loaf and eucharistic purity**: [Ambrose](#c-88918b57dc45f81d) notes that David asked for five loaves and received one, a type of food given no longer through the five books but through Christ's body. [Bede](#c-609ee852bbe20ae7) reads the five books as fulfilled in the one command of love, and adds Josephus on how the shewbread was made. [Bede](#c-2f83224b135cab3c) and [Jerome](#c-de03545f3664efad) argue from the lesser to the greater: if the figure demanded purity, the body of Christ demands far more.
+**King and priest.** [Origen](#c-1eb49fd369f2526c) calls the event a "prophecy that reveals through deeds": the royal tribe and the priestly tribe were distinct, but the two dignities would be united in the Savior descended from David. [Augustine](#c-e1d0ba7a46456029), preaching on the Psalms, extends the figure to the "kingly and priestly body today", which still has its opponents, represented by Doeg. [Cassiodorus](#c-661e2e813ee43525) divides the signs: the loaves denote David's role as priest, Goliath's sword his future rank as king.
+
+**Bread for all who believe.** [Theodoret](#c-83f71fe2f7e36dc5) grants that the priest gave the loaves "contrary to the decree of the Law", yet sees the mysteries of grace sketched in advance, since the divine food is no longer set apart for priests alone but open "to those who wish it". [Bede](#c-609ee852bbe20ae7) likewise sees the priestly food passing beyond Levi and Israel to all the Gentiles who are to be called to faith. He also reads the bread as the law and the prophets, "sanctified by the grace of the Gospel", which the apostles gave to Gentile believers.
+
+**Five loaves asked, one received.** [Ambrose](#c-88918b57dc45f81d) notes that David asked for five loaves and received one, a sign that the faithful would be fed "not by the five books but by the body of Christ". [Bede](#c-609ee852bbe20ae7) also notices that the bread is named in the singular, and thinks of the five books of the law fulfilled in the one command to love one's neighbor. But he allows that the singular may stand for several loaves, as the Lord's own words in the Gospel show.
+
+**Purity at the altar.** [Bede](#c-2f83224b135cab3c) reasons from the lesser to the greater: if such purity was required for bread that was only a type, those who receive the sacrament of Christ's body must take much more care, each examining himself. [Jerome](#c-de03545f3664efad), commenting on Titus, applies the story to the bishop, who is to be chaste in act, glance and thought; the loaves differ from the body of Christ as a shadow does from the body.
+
+**"Hot bread in the day when it was taken away."** For the plain sense, [Bede](#c-609ee852bbe20ae7) cites Josephus, himself a priest: the unleavened loaves were set on the holy table on the Sabbath morning and stayed until the next Sabbath, "when other loaves are brought in their place", and the old ones went to the priests.
 '''

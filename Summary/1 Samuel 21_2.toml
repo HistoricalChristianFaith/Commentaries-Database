@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "5b9d0589e58fd6ce"
-covering_hash = "5ef8f9f29b8f519b"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d7453b3419bf9522"
+covering_hash = "3e6f3efe46baa93f"
+input_count = 4
 text = '''
-David covers his flight from Saul by claiming to be on the king's business, and these commentaries ask whether that was a lie. [Basil](#c-af91df4a969fc84c) finds here the moment when David "changed his countenance": he spoke with the priest "concealing his flight and pretending to be zealous to perform the royal command."
+Did David lie to the priest? [Cassian](#c-8215e78f45595223), giving Abbot Joseph's answer, says that David "used lying words", and that lying was condemned even under the Old Testament. Yet it was then properly used as "a last resort" when some need or plan of salvation was bound up with it, and for that reason ought not to be condemned. David sought no gain and wished no one harm; he only wanted to escape Saul's unjust persecution without staining his hands with the king's blood. [Bede](#c-1ee8efeb40033fd5) replies to those who use the verse to excuse their own lies or to disparage Scripture: the sins of good people are recorded not to teach us to sin, but so that we may distrust our own righteousness and hope for pardon through penance. Here, however, he believes it can easily be defended that David "did not lie, but, given the necessity, concealed the truth in more cautious words", since he neither called the king his friend nor denied fleeing. The king's "business" could mean that Saul had in effect driven him to flee quickly, and the secrecy that no enemy should learn where he was. Bede still grants that, though truth is always to be preferred, a lie may sometimes be useful for a time, as with Rahab.
 
-[Cassian](#c-8215e78f45595223) grants that David "used lying words" to Abimelech, though the Old Testament condemns lying. He holds that this lie was allowed as a last resort. David sought no gain and meant no harm. He wanted only to escape an unjust persecution without shedding the blood of the Lord's anointed.
+[Basil](#c-af91df4a969fc84c) connects the scene with the inscription of Psalm 33, which speaks of David changing his countenance: he did so before the priest by hiding his flight and "pretending to be zealous to perform the royal command". He changed it a second time, out of fear, before King Achis.
 
-[Bede](#c-1ee8efeb40033fd5) first reads the verse allegorically: Christ tells the apostles that the persecutors forbade him to call them to faith, and sends them to the nations. On the letter, he answers those who use the verse to excuse lying. Scripture records the saints' sins to humble us, not as models. Yet he thinks David "did not lie, but, given the necessity, concealed the truth in more cautious words," since the king's "command" can be read as the need to flee unseen. Bede still allows that a lie may sometimes be "usefully resorted to", as Rahab did. He sends readers to Augustine on the eight kinds of lies, and to Abbot Joseph's conference, the work Cassian's passage comes from.
+[Bede](#c-1ee8efeb40033fd5) also hears Christ speaking here to the apostles. The king who commands is the unbelieving people, who wanted him not to call them to faith by teaching and hoped their plots would stay unknown; the servants appointed to their places are the peoples of the nations who would believe and obey him in various parts of the world.
 '''
