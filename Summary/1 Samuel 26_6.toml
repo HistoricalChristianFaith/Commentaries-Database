@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "dbf390022a3f4b4d"
+covering_hash = "dbf390022a3f4b4d"
+input_count = 2
+text = '''
+[Bede](#c-f35394b172fdbf55) reads David's question to his two companions as a figure of Christ choosing his first preachers. Many Gentiles and many Jews came to faith while the Lord preached in the flesh, but he chose from the Jews "the first ministers of his word", through whom he would conquer the camps of the persecutor's kingdom, and who adhered to him with closer affection and the reception of the sacraments. Ahimelech the Hittite stands for the Gentiles: by nation he is one of them, but his name, which Bede interprets as "My brother the king cut off", and his faith show them cut off from the rites of idolatry and united to Christ's kingdom. Abishai stands for the disciples chosen from the Jews. Bede takes the names in his description to mean "the incense of my father, the son of distress, the brother of the enemy", and so sees disciples fervent in love, children of penitence, and brothers by nature of the people who persecuted.
+
+[Ambrose](#c-3aa82528e14b5c4d) takes the whole episode literally, as a moral example. Instead of the invented story of a ring that makes its wearer invisible, he offers David's entry into Saul's camp as a true case of a wise man who could have sinned undetected and gained a kingdom by it, yet chose to risk his own safety rather than commit the crime. David did Saul no injury, and also guarded him from being killed by any who had entered with him, as when Abishai asked to strike. He "never put safety before innocency".
+'''

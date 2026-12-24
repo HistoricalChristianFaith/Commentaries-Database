@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "039c34b20f638340"
-covering_hash = "039c34b20f638340"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3131aa195aeb60c6"
+covering_hash = "3131aa195aeb60c6"
+input_count = 12
 text = '''
-David's "Destroy him not" to Abishai is read as a lesson in patience, as a teaching on the honor due to the anointed, and as an example of waiting for a kingdom rather than seizing it. [Gregory of Nyssa](#c-251bf0c86523a374) calls it "obviously the voice of God," repeated by the Spirit like chisel blows so that it is carved on "the stela of our memory" for anyone boiling with anger to imitate.
+Two questions stand out in these commentaries: why Saul, for all his wrongs, is still "the LORD's anointed", and what David's refusal to have him killed teaches. [Ambrosiaster](#c-41030835b9556dcc) answers the first from the royal office, [Bede](#c-10f9218ef1eaab37) from the holy oil; others dwell on David's mastery of anger, fear and ambition.
 
-**"The LORD's anointed"**: [Ambrosiaster](#c-41030835b9556dcc) explains why David still honors Saul after the Lord had departed from him: kingship is a divine institution, and the king, bearing God's image, is honored "if not for his own sake, then for the sake of the order," as even an unworthy pagan ruler is (Rom 13:1). [Bede](#c-10f9218ef1eaab37) gives two senses. In his running allegory no one is free of sacrilege who invades the Jewish kingdom consecrated by the Lord and profanes its city and temple. Morally, since David spared his persecutor "solely because of the holy oil of anointing," sacraments are to be revered even from wicked hands, and bishops, presbyters and deacons are not to be defamed.
+**"The LORD's anointed":** [Ambrosiaster](#c-41030835b9556dcc) asks how David can still honor Saul after the Lord had departed from him. Kingship is a divine institution, he answers, and the king bears God's image; so as long as Saul remains in that office he is to be honored, "if not for his own sake, then for the sake of the order". He extends this even to an unworthy pagan ruler. [Bede](#c-10f9218ef1eaab37) says David held back solely because of the holy oil, and draws a lesson for the Church: sacraments are to be revered even when wicked hands dispense them, and clergy, however badly they live, are not to be harmed or indiscriminately defamed.
 
-**Patience and forbearance**: [Cyprian](#c-d26065901bb4724c) praises a "great and wonderful and Christian patience" in David, who saved Saul and even avenged his death. [Chrysostom](#c-7d1005eab76ad168) stresses that neither past wrongs nor fear of the future moved him: killing Saul in self-defense would still have surpassed "an eye for an eye," yet David spared him "just as if he was some benefactor," leaving us no excuse for revenge. For [Bede](#c-bae7d0648d5e4d6d) David restraining Abishai is Christ recalling his disciples to patience, for "the Son of Man did not come to destroy souls, but to save them."
+**"Destroy him not":** [Gregory of Nyssa](#c-251bf0c86523a374) hears in this command "the voice of God", carved by the Holy Spirit as if on a stone slab, so that anyone boiling for revenge may look up, read it and grow calm. [Chrysostom](#c-7d1005eab76ad168), telling of Saul found asleep in the cave, says David weighed not what Saul deserved but what was fitting for himself. Killing him out of fear of future attacks would still have left David the credit of moderation, yet he preferred the danger. [Theodoret](#c-c4544a0ce012b4e2) finds this night recalled in the psalm's words "you visited it by night": David repaid injustice with a benefit.
 
-**Waiting for the kingdom**: [Gregory of Nyssa](#c-26148c13c5ef58f6) notes that David, already anointed, knew he could reign only with Saul gone, yet chose to suffer "in his private low estate." [Ambrose](#c-3aa82528e14b5c4d) sets him against the fable of an invisibility ring: a true wise man who would rather risk his safety than gain a kingdom by crime. In his *Apology* [Ambrose](#c-bb93b9f766b2523f) draws the lesson "that a kingdom must not be seized beforehand, even if it is owed, but must be waited for," wishing Rome had imitated it instead of murdering a king.
+**The kingdom within reach:** [Gregory of Nyssa](#c-26148c13c5ef58f6) adds that David, already anointed, knew he could not reign unless Saul were out of the way, yet chose to suffer patiently. For [Ambrose](#c-3aa82528e14b5c4d) he is the true example, better than the invented tale of a ring of invisibility, of a wise man who refuses a crime that would bring him both safety and a throne. [Ambrose](#c-bb93b9f766b2523f) elsewhere draws a political rule: a kingdom, even one that is owed, must be waited for and not seized. Had later generations imitated David, he laments, the Roman world would have been spared bitter wars.
+
+**As a figure of Christ:** [Bede](#c-bae7d0648d5e4d6d) sees in Abishai the disciples who, still hindered by "carnal ignorance", wanted fire from heaven on those who despised Christ's word, and in David's reply the Savior calling them back to patience, since he did "not come to destroy souls, but to save them". In the same allegory, [Bede](#c-10f9218ef1eaab37) takes the question "who can stretch forth his hand" to mean that no one who attacks the Jewish kingdom, given by the Lord and consecrated with oil, or profanes its city and temple, is free of sacrilege.
 '''

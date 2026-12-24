@@ -1,11 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "e851cffe8d0b5288"
-covering_hash = "04c8ec68cd36dfbc"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "17f01a16432cf7c5"
+covering_hash = "17f01a16432cf7c5"
+input_count = 8
 text = '''
-David's oath and his taking of the spear and cruse are read both as an example and as allegory. [Athanasius](#c-a28d17717c1e3cbf), in his Defence of His Flight, cites the words with verse 10 to show that the end of a persecution is left to God: David, urged (by Joab, Athanasius says) to slay Saul, would not stretch out his hand. [Ambrose](#c-3aa82528e14b5c4d) stresses the restraint: "he did not suffer him to be slain, but removed only his spear, which stood by his head, and his cruse of water," never putting safety before innocence, though killing the king would have brought "a kingdom instead of exile." [Bede](#c-8e1a90ccd5c1c256) allegorizes: the spear is the power of the kingdom (or the arms of spiritual virtues), the cruse of water the observance of carnal types, water beside the gospel's wine; their removal by Abishai at David's command is the kingdom and "the literal custody of the law" taken from the Jews through the apostles' preaching, and "let us go" signifies Christ passing to the Gentiles, as he said at his Passion, "Rise, let us go hence."
+David's refusal to strike Saul is read here chiefly as a moral example, though its lesson is drawn differently: self-command, innocence before safety, waiting for God's time. [Bede](#c-8e1a90ccd5c1c256) instead takes the spear, the cruse and the departure as figures: the kingdom and the letter of the law are taken from the Jews, and Christ goes over to the Gentiles.
+
+**"The LORD's anointed."** [Chrysostom](#c-7d1005eab76ad168) notes that Saul had called David merely "the son of Jesse", yet David gives his persecutor his title of honour. He asked not what Saul deserved but "what was becoming for himself both to do and to say". Chrysostom grants that killing Saul out of fear of future attacks would not have cost David the praise of moderation; David went further, preferring danger to himself. What excuse, then, have we if we take revenge?
+
+**Innocence and the crown.** For [Ambrose](#c-3aa82528e14b5c4d), David is a true example of the wise man who could sin undetected and gain a kingdom by it, yet risks his own safety to stay free from crime. [Ambrose](#c-bb93b9f766b2523f) elsewhere draws a political lesson: even a kingdom that is owed must not be seized early, but waited for until it is conferred in its own time. Had later generations imitated David, he says, the Roman world would have been spared bitter wars.
+
+**Leaving the time to God.** [Athanasius](#c-a28d17717c1e3cbf) quotes David's words while defending the saints who fled persecution. Not knowing the end appointed for them, they did not hand themselves over at once, but endured until their time came or God decided the outcome.
+
+**The spear and the cruse.** [Theodoret](#c-1c9e36d40b114545) says David took them as proof that he had found Saul asleep and kept him safe. For [Bede](#c-8e1a90ccd5c1c256), the spear is the power of the kingdom, or the arms of spiritual virtues that could help it; the water is the observance of "carnal types", as water to wine beside the perfection of the Gospel. Their removal signifies the kingdom and the literal custody of the law being taken from the Jews for unbelief, as the apostles, at the Lord's command, teach that the old things are to pass away. "Let us go" signifies that Christ was about to depart from the Jews and pass over to the Gentiles with his preachers; Bede adds that Christ himself, coming to his Passion, said almost the same: "Rise, let us go hence."
 '''

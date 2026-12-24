@@ -1,11 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "01a78045f0a9cfce"
-covering_hash = "dcf49c9be7c939b2"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "debc320bdd06af15"
+covering_hash = "debc320bdd06af15"
+input_count = 5
 text = '''
-The three inputs take up different parts of the verse. [Chrysostom](#c-55bb68080da87182) treats the taking of the cruse, with the cutting of the fringe, as lovingkindness: David showed them to Saul "not with a view to display and ostentation", but to prove by deeds that Saul suspected him without cause, and to win him into friendship. The "deep sleep from the LORD" draws the other two. [Salvian](#c-ff5bc8b54d9e7d72) applies it to the cities of Gaul, left unguarded with the barbarians almost in sight because their sins had taken away their fear: "A deep sleep indeed fell upon them that destruction might follow closely." [Bede](#c-489973cd7942ee4e) reads it of the reprobate, none of whom awoke to repentance on hearing the coming desolation of Judea preached, because the Lord blinded them; alternatively, it was a sleep "heavier than usual", imposed because of David's coming and lasting until he had gone back.
+Two things in this verse draw comment: what David took from the sleeping king, and why, and the "deep sleep from the LORD" that let him go unseen. [Bede](#c-489973cd7942ee4e) explains the sleep in two ways, one of them as an image of a blindness sent on the guilty, and [Salvian](#c-ff5bc8b54d9e7d72) applies the words to the fallen cities of Gaul.
+
+**The spear and the cruse.** [Theodoret](#c-1c9e36d40b114545) says David took them "as proof of the truth of his words": he had found Saul asleep and, instead of killing him as an enemy, "had kept him safe as a benefactor." [Chrysostom](#c-55bb68080da87182), who mentions the water but not the spear, looks at the motive for showing such things to Saul. It was not display. David wanted to convince the king by deeds that he was wrong to suspect him as an enemy, and so to win him "into friendship."
+
+**"No man saw it."** [Ambrose](#c-3aa82528e14b5c4d) sets the scene against the tale of a ring that made its wearer invisible, told to ask whether a wise man would do wrong if he could never be found out. He sees no need for the fable, since David really was in that position. He could have killed Saul undetected and gained a kingdom, and sparing him meant danger to himself. Yet he removed "only his spear" and the cruse, and left while all were sleeping, choosing to risk his safety rather than commit the crime.
+
+**"A deep sleep from the LORD."** [Bede](#c-489973cd7942ee4e) first reads the sleepers as the reprobate who heard the Lord or his apostles foretell the desolation of Judea and would not "awake to repentance"; the Lord had blinded their senses because of what they already deserved. Alternatively, he takes it of the night itself: a sleep "heavier than usual," imposed because David was coming, which kept them from waking until he had gone back. [Salvian](#c-ff5bc8b54d9e7d72) turns the words on the cities of Gaul, so possessed by their vices that they stayed unguarded with the barbarians almost in sight. Their fear was taken away so that they would take no precautions, for when, "as it is written," a sinner's iniquity is full and he is due to perish, "foreknowledge is taken from him, that he may not escape his doom."
 '''
