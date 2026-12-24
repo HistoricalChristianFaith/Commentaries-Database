@@ -1,19 +1,25 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "57456323e06662bb"
-covering_hash = "57456323e06662bb"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3fcadbe6ae5a0dab"
+covering_hash = "3fcadbe6ae5a0dab"
+input_count = 10
 text = '''
-David's anointing is read as a type of Christ ([Aphrahat](#c-460872dc2febde95), [Bede](#c-f3e481f6dbc02999)), as a pattern for the Church's rulers ([Gregory](#c-dac2e3f5d5dc7091)), and as a lesson in trusting God's promises ([Macarius](#c-bd7dda9096f58640)). [Jerome](#c-20d63355a3ea092b) glosses the name David: "strong of hand, or desirable."
+[Gregory](#c-dac2e3f5d5dc7091) gives the longest reading, taking David's anointing as a pattern for the Church's pastors and then for all the elect. [Bede](#c-f3e481f6dbc02999) and [Aphrahat](#c-460872dc2febde95) each set it beside Jesus and John the Baptist, while [Macarius](#c-bd7dda9096f58640) dwells on how long David waited for what it promised.
 
-**David and Christ**: [Aphrahat](#c-460872dc2febde95) sets the two side by side: "David was anointed by Samuel to be king instead of Saul who had sinned", as Jesus was anointed by John as High Priest in place of the priests of the Law, and both were persecuted after their anointing. [Bede](#c-f3e481f6dbc02999) sees Christ, whom "God has anointed" (Psalm 44), who had the fullness of the Spirit from his conception and on whom John saw the Spirit descend. In Samuel's return to Ramah [Bede](#c-8f732296da603000) reads the prophets falling silent once the Lord had come, as John said, "He must increase, but I must decrease."
+**A figure of Christ.** For [Aphrahat](#c-460872dc2febde95), David was anointed king in place of Saul, who had sinned, and Jesus was anointed by John as High Priest in place of the ministers of the Law; both were about thirty, and both were persecuted afterwards. [Bede](#c-f3e481f6dbc02999) recalls the Spirit descending on Jesus among those John baptized, but insists that Christ had the Spirit's fullness "from the hour of his conception." That David alone was anointed shows, [Bede](#c-2c832ba52e6e3d73) adds, that the Church has "many members, but one head."
 
-**"The horn of oil... in the midst of his brethren"**: [Gregory](#c-dac2e3f5d5dc7091) makes the full horn the pastor's rebuke and the oil his mercy, hidden within: "the horn and the oil are shown together, so that discipline may always be maintained with mercy." Anointed in the midst, the ruler is an example seen from every side, yet one among equals, unlike Saul, anointed alone.
+**The horn of oil.** [Gregory](#c-dac2e3f5d5dc7091) sees in the horn the sharpness of a pastor's rebuke, and in the oil his mercy. Those corrected often feel the horn without seeing the love hidden within, but the ruler needs both in full: severity to strike the wound, mercy to heal it.
 
-**"The Spirit of the LORD came upon David"**: [Gregory](#c-dac2e3f5d5dc7091) sees outward sacrament and inward grace, and in "from that day forward" the elect who persevere to the end. Elsewhere [Gregory](#c-25ba1f8c5920facf) makes the day faith in the Redeemer, when the Spirit is "taken from the Synagogue and given to the elect of holy Church." [Cassiodorus](#c-ed21abaa4482a056) cites the verse to show that David was inspired directly, so that the psalms are "expressions of prophecy through the holy Spirit."
+**"In the midst of his brethren."** The chosen teacher, says [Gregory](#c-dac2e3f5d5dc7091), is to be an example visible from every side. Or he is to remember both that he is anointed and that he is in the middle, high in rank but the equal of those he governs. Saul, by contrast, was anointed alone, a sign of the self-love in which he would swell with pride.
 
-**After the anointing**: [Macarius](#c-bd7dda9096f58640) notes that the anointed king at once fled, hungered and lived among the heathen; only after long trial "the anointing at the hands of the prophet was shewn to be sure and true."
+**The Spirit "from that day forward."** [Gregory](#c-dac2e3f5d5dc7091) finds here the order of the sacraments: a man acts outwardly, and God gives the grace of the Spirit inwardly. He takes the lasting gift as true of the elect alone, who persevere to the end; others are forgiven at the beginning of their faith but later lose the grace through sin, and no one can know who will persevere. In his closing words on the verse, [Gregory](#c-25ba1f8c5920facf) makes the "day" faith in the Redeemer, when the Spirit's grace passes from the Synagogue to the elect of the Church. [Cassiodorus](#c-ed21abaa4482a056) uses the words to show that David was filled with heavenly inspiration, not taught through visions, dreams or angels, so that the psalms are prophecy through the Holy Spirit.
+
+**Anointed, then afflicted.** "Where then was God's anointing?" asks [Macarius](#c-bd7dda9096f58640), when David was soon a fugitive without bread. David trusted that what God had said must come to pass, however much patience it required, and his reign at last proved the anointing true.
+
+**Samuel goes to Ramah.** His return home, his duty done, signifies for [Bede](#c-8f732296da603000) the prophets falling silent once the Lord they foretold had come.
+
+**A sect's claim.** [Hippolytus](#c-332d4d921d74b818), refuting heresies, reports a sectarian teacher's boast that his own people alone are anointed with an "unspeakable chrism from a horn," like David, and not from an earthen vessel, like Saul.
 '''

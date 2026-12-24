@@ -1,19 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "2dbed3dbb2bb8ca8"
-covering_hash = "2dbed3dbb2bb8ca8"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f267bf251f120772"
+covering_hash = "f267bf251f120772"
+input_count = 6
 text = '''
-[Gregory](#c-80be8eef22a007f0) and [Bede](#c-1e5ebff6513c18b1) read Samuel's answer and summons at Bethlehem as a figure of preaching and of the Church, and Gregory also draws a lesson for priests from the letter.
+Gregory the Dialogist and Bede both read Samuel's visit as a figure of preaching about Christ, but they place it at different moments. For [Gregory](#c-aaa32df372831ff9), Samuel stands for the preachers of the Church, and "Peaceably" announces a peace already given: "We do not promise future things, but we show the present gifts of peace." For [Bede](#c-a9fa968c561d239d), the answer is that of the prophets, sent to bear witness to the one who was to come to reconcile the world to God through his blood; he adds that it can also be understood of John the Baptist.
 
-**"Peaceably"**: For [Gregory](#c-aaa32df372831ff9) this is the new teachers telling that what the ancient fathers promised is fulfilled: "We do not promise future things, but we show the present gifts of peace", as Simeon and the angels at the Nativity had already witnessed.
+**"I am come to sacrifice"**: [Gregory](#c-76149adfea6ef4b3) says that a priest sacrifices when he joins the hearts of the elect to the Redeemer through love, since it is no use to know that Christ has come without loving him. [Bede](#c-1e5ebff6513c18b1) paraphrases the words as "I have come to teach and suffer for the Lord", and the invitation as a call to be baptized and believe, "so that we may live together in Christ."
 
-**"I am come to sacrifice"**: To sacrifice, says [Gregory](#c-76149adfea6ef4b3), is "to join the hearts of the elect to our Redeemer through love". [Bede](#c-1e5ebff6513c18b1) glosses: "I have come to teach and suffer for the Lord; be baptized and believe with me, so that we may live together in Christ."
+**"Sanctify yourselves"**: Taking the historical sense, [Gregory](#c-80be8eef22a007f0) argues that if even the guests must be sanctified, the priests who sacrifice must be all the purer. Sanctification of the body is chastity; that of the mind is charity and humility. "Come with me" holds only where pure priests and pure people approach together: if the people are pure but the priests are not, they do not come together, since they do not approach in equal purity. He also finds here a type of the choosing and consecrating of a bishop, to which many wise and religious men should be called, resolved to follow nothing carnal in the election. In another passage, [Gregory](#c-76149adfea6ef4b3) applies the command to those who hear preaching: they must cast hatred from the heart and bring a pure intention, or coming profits them nothing.
 
-**"Sanctify yourselves, and come with me"**: In one passage [Gregory](#c-76149adfea6ef4b3) makes sanctification the hearers' casting "hatred from the heart" to hear the word with a pure intention, which he says the Jews refuse; "come with me" is the Holy Spirit speaking through holy teachers. In another, attending "a little to the historical sense", [Gregory](#c-80be8eef22a007f0) argues from the people to the priests: "How pure, then, ought the priests to be, where the people invited to the sacrifice are not to be admitted unless sanctified?" "Come with me" means pure priests approaching with a pure people, and the invited elders signify that many wise and religious men, following nothing carnal, must be called to choose and consecrate a bishop.
-
-**"He sanctified Jesse and his sons"**: [Gregory](#c-76149adfea6ef4b3) sees the many Jews who heard and believed at the beginning of the nascent Church. [Bede](#c-2c832ba52e6e3d73) notes that Samuel sanctified them all "but anointed David alone with the oil of chrism": the Church has many members but one head, and "John baptized many, but the dove descended upon one."
+**Jesse and his sons**: [Gregory](#c-76149adfea6ef4b3) sees in them the many Jews who heard devoutly and believed at the Church's beginning. [Bede](#c-2c832ba52e6e3d73) notes that Samuel sanctified them all but anointed David alone, "because the Church has many members, but one head"; so too John baptized many, but the dove descended upon one.
 '''

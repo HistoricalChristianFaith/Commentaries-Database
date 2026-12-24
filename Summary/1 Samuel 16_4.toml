@@ -1,13 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "a790abfd8075e193"
 covering_hash = "a790abfd8075e193"
 input_count = 3
 text = '''
-[Gregory](#c-7552247ecedfd17c) begins with the history: the elders marvel because the prophet was not accustomed to come there. This suggests that chosen teachers should seldom be seen in public, and that their virtue is praised by "the great and the learned" rather than the simple. Asking "Comest thou peaceably?" is the faithful seeking to know God's secret counsel, and a teacher's coming is peaceful when he comes to exhort rather than to strike for a fault (1 Corinthians 4:21). In a Christological reading, [Gregory](#c-aaa32df372831ff9) takes the coming to Bethlehem as Christ born of the Jews and the preachers converting Judea before the Gentiles. The elders' wonder is the mature hearing the new preaching gladly, and their question shows the elect Jews longing for the promised peace, Christ who "is our peace" (Ephesians 2:14).
+On the historical level, [Gregory](#c-7552247ecedfd17c) explains that the elders were amazed because Samuel "was not accustomed to come there." This perhaps signifies, he says, that chosen teachers should scarcely ever be seen in public, but be often in solitude, free from civil affairs and full of spiritual ones. That the elders marvel, and not the people, shows that the perfect virtue of teachers is praised by "the great and the learned." Knowing Samuel to be a prophet, they ask whether he comes in peace because they wish to learn God's counsel, and Gregory wishes that we too would ask holy men "how we are seen by God." A teacher's arrival is peaceful, he adds, when he comes to people who are to be exhorted for the sake of righteousness, not struck for fault.
 
-[Bede](#c-a9fa968c561d239d) makes the elders the prudent, who ask the prophets whether their oracles promise peace or an "unbearable yoke similar to the Mosaic Law." The prophets answer that they were sent to bear witness to the one who would reconcile the world to God by his blood. Bede applies the same to John the Baptist, who testified that he was announcing peace to come.
+The scene is also read of the preaching of Christ. For [Gregory](#c-aaa32df372831ff9), Samuel comes to Bethlehem because Christ according to the flesh is born from the Jews, and because preachers strove to convert Judea before they turned to the Gentiles. The elders are those of mature understanding, astonished at so new a message yet glad to hear it, and their question voices the longing of "the elect Jews" for the promised peace, which the new teachers declare already present. [Bede](#c-a9fa968c561d239d) thinks instead of the ancient prophets who foretold Christ: the more prudent met them devoutly and asked whether their oracles signaled peace to come, or were going to impose "an unbearable yoke similar to the Mosaic Law" on the disciples. The prophets answered that God had sent them to bear witness to the one who would reconcile the world to God by his blood. Bede says it can also be understood of John, whom the people thought to be Christ and questioned about himself, and who testified that he was announcing peace to come to the earth.
 '''

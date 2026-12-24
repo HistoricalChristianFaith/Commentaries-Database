@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "67bd8778bbd3aa17"
-covering_hash = "67bd8778bbd3aa17"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "68757de446cc2e7a"
+covering_hash = "68757de446cc2e7a"
+input_count = 6
 text = '''
-The commentaries ask why the Spirit left Saul, how the verse's "evil spirit from the LORD" can come from God ([Jerome](#c-ac1c248e5fd9a46c) asks this outright), and what Saul's loss stands for.
+Two questions stand out here: how an evil spirit can be "from the LORD", and why the Spirit left Saul. On the first, [Jerome](#c-ac1c248e5fd9a46c) asks whether God has an evil spirit and answers, "By no means". God had departed from Saul so that the evil spirit might afterward choke him, and for that reason it is called God's.
 
-[Aphrahat](#c-526386ba9f788bfc) says the Holy Spirit Saul received at his anointing left him "because he grieved it," and God sent a vexing spirit in its place. This, he says, shows that the Spirit "is not at every time found with those that receive it." [Basil](#c-14bce7f4060ace94) also gives Saul as an instance, alongside the seventy elders except Eldad and Medad: the Spirit "does not abide with those who, on account of the instability of their will, easily reject the grace which they have received."
+**"An evil spirit from the LORD":** [Tertullian](#c-dd36fa6323368145) uses Saul to show the limits of the devil's power. Against those who dwell in God's house the devil can do nothing by his own right. He may be allowed to touch them to try them, to humble them (as with Paul's thorn), or to bring about the reprobation of a sinner, "who is handed over to the devil as to an executioner". Saul's was this last case.
 
-[Jerome](#c-ac1c248e5fd9a46c) explains "the evil spirit of God" as "from God" and asks: "Does God, then, have an evil spirit? By no means." God withdrew so that the evil spirit could choke Saul, and that is why it is called God's. [Tertullian](#c-dd36fa6323368145) counts Saul among the cases in which the devil is allowed to touch those of God's house. The devil may be let in for a trial, to humble someone (like Paul's thorn), or "for the purpose of the reprobation of a sinner, who is handed over to the devil as to an executioner," and Saul is that last case.
+**"The Spirit of the LORD departed":** [Aphrahat](#c-526386ba9f788bfc) says that the Holy Spirit, received when Saul was anointed, left him "because he grieved it". He takes this as proof that the Spirit is not at every time with those who receive it, and says the same of David, who could not have sinned with Uriah's wife had the Spirit been with him always. [Basil](#c-14bce7f4060ace94) says that the Spirit is very often in the soul as health or heat is in the body, a condition that can change. The Spirit does not abide with those who, through an unstable will, "easily reject the grace which they have received", and Saul is one of his examples.
 
-[Bede](#c-04c7091c62795b4e) reads Saul as the faithless Jews. As the preaching of Christ spread, the Spirit's grace left them and they turned with fury to persecute his name. The Lord allowed this by just judgment, so that the tested might be shown in the Church and the wicked sink deeper into their own malice.
+**A warning about works:** [Chrysostom](#c-fa8b7e127f473cd9) argues that if we have no works the Spirit flies away, and when he has gone the unclean spirit comes, as Saul shows. Even if it does not choke us as it did him, it strangles us in another way, "by wicked works". The remedy is David's harp, meaning both divine songs and good actions; to hear the songs while our actions fight against them turns the cure into judgment.
+
+**Saul as a figure:** [Bede](#c-04c7091c62795b4e) reads the verse of the time when the preaching of Christ was spreading. The grace of the Spirit deserted the hearts of those Jews he calls "faithless", and they were stirred up to persecute Christ's name. The Lord permitted this by just judgment, he says, so that the tested might be made manifest in the Church and the wicked plunged deeper into their own malice.
 '''
