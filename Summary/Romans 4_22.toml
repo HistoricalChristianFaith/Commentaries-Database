@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "fac949157bad2172"
 covering_hash = "fac949157bad2172"
 input_count = 6
 text = '''
-The commentaries on this verse ask what was reckoned to Abraham and why. [Theodoret](#c-2f377f421af507ec) answers that what was imputed for righteousness was faith: "that is, faith was." [Origen](#c-111e3e47a73ad189) ties the reckoning to Abraham's believing the promise, and [Pelagius](#c-39d0021d8908e6e4), whom a council condemned, and [Aquinas](#c-1fe70c36ea6b2837) read the "therefore" as pointing to the quality of that faith: it was reckoned "because Abraham believed so completely and so steadfastly" (Pelagius), "because Abraham believed this so firmly" (Aquinas). Aquinas calls this the effect of Abraham's faith in Abraham himself, before Paul turns to its effect on others.
+What was imputed to Abraham, [Theodoret](#c-2f377f421af507ec) specifies, was his faith. The commentators explain the "therefore" of this verse in different ways: by how firmly he believed, by how far what he believed lay beyond the world's reasoning, or, in one passage of Origen, by his perfection in every virtue.
 
-[Ambrosiaster](#c-81bf1452f2ea4604) frames the reckoning as merit and reward: "great is the merit with God" of one who believes against his own knowledge, and "such a one is to be rewarded by God, because he attributes more to his Maker than he himself understands." Abraham's faith is the more praiseworthy because "it was not drawn by any wonders of signs," and Paul holds it out to the nations as their example.
+**"And therefore."** [Pelagius](#c-39d0021d8908e6e4), whom a council condemned, gives as the reason that Abraham "believed so completely and so steadfastly." [Aquinas](#c-1fe70c36ea6b2837) likewise points to how firmly he believed, and takes the verse as commending Abraham's faith by its effect in him. [Ambrosiaster](#c-81bf1452f2ea4604) speaks of merit and reward: Abraham believed God against his own knowledge, and such a person is to be rewarded "because he attributes more to his Maker than he himself understands." This would be of no value, he says, if everyone felt alike, but the unbelief of many commends the faith of believers before God. Abraham's faith deserves more praise than that of others because no signs drew him to it. Yet Ambrosiaster adds that it would be foolish to believe such a thing if it were said to happen without God.
 
-In another passage [Origen](#c-07a15609f4af9840) widens the verse beyond faith: as "faith was reputed unto justice," perhaps charity, piety or mercy could be said to be reckoned so, and the phrase fits Abraham as one "who held perfection not only in faith, but in all the virtues."
+**Faith joined with hope.** [Origen](#c-111e3e47a73ad189) traces the words to Genesis, where Abraham, who had despaired of having children, is told that his seed will be like the stars, and believes. Hope, he says, cleaves inseparably to faith. Those who are Abraham's sons by faith believe in the same way about the resurrection and the kingdom of heaven, things that seem against hope to human nature but not to God's power, provided that faith, hope and charity abide in them.
+
+**Faith alone, or every virtue?** In another passage [Origen](#c-07a15609f4af9840) asks how righteousness could fail to be reckoned to one "who held perfection not only in faith, but in all the virtues." He suggests that "perhaps" charity, piety or mercy could also be said to have been reputed to him as justice, just as faith was. Beyond the simple sense, he reads Abraham's "dead" body as one in which lust had been put to death. He adds that Abraham could not have given God as much glory for the birth of Isaac as he could if he understood that Christ was to be born from that body. For these reasons too he finds the words about righteousness fittingly added.
 '''

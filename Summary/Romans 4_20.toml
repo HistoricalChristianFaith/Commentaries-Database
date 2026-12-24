@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "7f46b3556266726c"
-covering_hash = "1546af38a16d615b"
-input_count = 13
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8da9a1c1358306cc"
+covering_hash = "4c2968d4e9685abf"
+input_count = 17
 text = '''
-Abraham's faith had nothing to lean on but God's word: [Chrysostom](#c-d833492e1b7f0931) notes that God "neither gave any proof nor made any sign", only bare words. [Ambrosiaster](#c-81bf1452f2ea4604) likewise praises a faith "not drawn by any wonders of signs". Comment on the rest of the verse turns on the effort such faith took, and on "giving glory to God", read both as its source and as its fruit.
+Two questions stand out in these commentaries: what made Abraham's faith strong, and how believing a promise gives glory to God. [Theodoret](#c-e8c782103af1c86f) puts the first simply: Abraham "looked not to the impotence of nature, but trusted, without doubting, in the Creator of that nature."
 
-**"He staggered not."** [Chrysostom](#c-d833492e1b7f0931) observes that Paul does not say "He did not disbelieve", but that he "neither doubted nor hesitated" despite such hindrances. For [Pelagius](#c-c5e9430428d962b9), neither the impossibility of old age nor the greatness of the promise made him doubt. [Theodoret](#c-e8c782103af1c86f) has him look past nature's impotence to "the Creator of that nature", and [Cyril of Jerusalem](#c-bad44c85c7cfbdf9) to "the power of Him who promised". [Aquinas](#c-d35c741940374b70) takes "the promise" as the repeated promise to multiply Abraham's seed, or else to exalt it.
+**"He staggered not."** [Chrysostom](#c-d833492e1b7f0931) stresses that God had given Abraham no proof or sign, only "bare words" promising what nature gave no hope of, and still he neither doubted nor hesitated. [Ambrosiaster](#c-81bf1452f2ea4604) finds this faith more praiseworthy than that of others because no signs drew it. The more impossible the thing believed is thought to be, he says, the more honorable the believer; yet it would be foolish to believe it "if it were said to happen without God." [Aquinas](#c-d35c741940374b70) offers two senses of the promise: that Abraham's seed would be multiplied, or that his descendants would be exalted.
 
-**"Strong in faith."** [Chrysostom](#c-d833492e1b7f0931), followed by [Theophylact](#c-d13f60438429cd0d), answers those who counted faith effortless: the believer needs more power than the worker, to thrust aside unbelief's suggestions. In another passage [Chrysostom](#c-328f2d770569ac2a) adds that in faith the soul labours alone, without the body to share the toil. [Ambrosiaster](#c-81bf1452f2ea4604) says Abraham attributed to his Maker more than he himself understood.
+**"Strong in faith."** [Chrysostom](#c-d833492e1b7f0931), followed by [Theophylact](#c-d13f60438429cd0d), answers people who thought little of faith because it seemed to involve no labor: the believer needs a powerful soul to drive off the suggestions of unbelief. [Chrysostom](#c-d833492e1b7f0931) goes further, saying that the believer works more than "them that work." [Chrysostom](#c-328f2d770569ac2a) also explains that the body often shares the toil of works, while in faith the soul labors alone.
 
-**"Giving glory to God."** [Chrysostom](#c-d833492e1b7f0931) makes this how Abraham thrived in faith, having become strong in it by trusting the matter to faith, not to reasonings. Elsewhere [Chrysostom](#c-328f2d770569ac2a) draws the lesson that "Abstaining then from curious questionings is glorifying God". Commenting on Job, [Chrysostom](#c-29b66efa461c3f35) says that one who pries into God does not honour him; on the Psalms, [Chrysostom](#c-48abfbdd56bb62c8) says Abraham "rebuked his reasonings". [Theophylact](#c-d13f60438429cd0d) takes it to mean thinking thoughts worthy of God's glory, that God can do the impossible. [Aquinas](#c-7416263ae8994415) sees here the cause of Abraham's firmness, the consideration of God's omnipotence: wavering faith detracts from God's veracity or power. [Origen](#c-07a15609f4af9840) says Abraham gave glory because the gift was God's alone where nature had failed. He adds that Abraham understood Christ would be born from his body, "already dead and purged of vices". [Augustine](#c-15cac9a1ae631648) sets the phrase against those who sought their own glory before men from the works of the law.
+**"Giving glory to God."** For [Aquinas](#c-7416263ae8994415) this is the reason Abraham's faith was firm: he grew strong by considering God's omnipotence. Whoever is not firm in faith therefore detracts from God's glory, as regards either his truthfulness or his power. [Chrysostom](#c-5da0fd78521874d2) takes glorifying God to mean not prying into his promises, and argues that prying into God's very essence dishonors him. [Augustine](#c-15cac9a1ae631648) hears a contrast with those who "sought their own glory from the works of the law before men."
+
+**Isaac and Christ.** In the simple sense, says [Origen](#c-07a15609f4af9840), Abraham gave God glory because he understood that a child would be God's gift alone, where "the laws of human fruitfulness had ceased." Origen then looks deeper. Since Paul interprets Abraham's seed as Christ, Abraham could give God far more glory than Isaac's birth would call for, if he understood that Christ was to be born from his body, which Origen here takes to be "dead" in the sense of being purged of vices.
+
+**Whose work is faith?** [Augustine](#c-b2d56616eda153bc) uses the verse, with the next, to argue that faith itself is God's gift. God promised Abraham children who would follow his faith, and Abraham gave him glory by believing that he was able "to do" this, not merely to foretell or foreknow it. So the promise rests on God's power, not on human will. [Augustine](#c-e8767ce3bd60c494) elsewhere warns against claiming the first beginnings of faith for oneself, as if to earn the rest from God.
 '''
