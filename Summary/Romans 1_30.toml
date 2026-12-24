@@ -1,19 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "50bd378f65be34f6"
-covering_hash = "866f57f889d32eba"
-input_count = 10
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "400706807aa90f06"
+covering_hash = "eb4b003a4eabf1b9"
+input_count = 13
 text = '''
-[Ambrosiaster](#c-3756f3da1bbbd917) traces a sequence: hatred "gives rise to whisperings and slanders"; Paul then says "hateful to God" because these displease God, and "proud, arrogant" because they displease men too. [Augustine](#c-1edc55e32c044521) counts these vices among crimes that harm others; [Theodore](#c-d9f606b98e2c9b35) lists pride, boasting, invention of evil and disobedience to parents as "clearly from the soul."
+This verse continues Paul's list of the evils that fill those whom God gave over to a reprobate mind. Some of these commentators define the vices one by one, and pride and the inventing of evil draw the most comment. Others ask what the list as a whole shows about sin, and [Origen](#c-5a7e9d2b868ce887) turns it on his readers in the Church.
 
-**Backbiters, haters of God.** [Theodoret](#c-ab3089eb43500fa5) defines backbiters as those who scandalize the absent, and [Aquinas](#c-c21dff889a0e949a) as those who detract from a reputation secretly; [Theophylact](#c-6e41b8e653b34a29) instead makes them "obvious revilers," keeping "secret whisperers" for slanderers. Theophylact takes "God-haters" as haters of God or hated by him; Aquinas says these sins of words are added as "hateful to God" because they attack the mutual love God loves. [Pelagius](#c-88c029d6bb753bc4) notes that Scripture gives slander the same penalty as idolatry.
+**The list as a whole.** For [Origen](#c-5a7e9d2b868ce887), such crimes spring up at once in anyone God has handed over, and a soul marked by them has certainly been abandoned, since God cannot dwell together with these evils. He thinks heretics are meant here, but urges those who seem to hold the right faith to examine whether only "the name of the true worship" separates them from such people. [Augustine](#c-1edc55e32c044521) takes these sins as crimes that harm others, distinct from the shameful deeds named earlier. The one leads to the other, when a person tries to remove whoever hinders his pleasures. [Augustine](#c-476c89b96873ea5b) elsewhere cites the list against an opponent, to show that God's punishment of sin often begets further sins. [Theodore of Mopsuestia](#c-d9f606b98e2c9b35) observes that most of these evils, among them pride, boasting, inventing evil and disobedience to parents, come from the will of the soul, not the passions of the body.
 
-**Despiteful, proud, boasters.** [Chrysostom](#c-d0538e258c15aaf8), followed by Theophylact, sees Paul rising to "the stronghold" of wickedness: "For even worse than sinning is it, even though sinning to be haughty-minded," since such a one cannot repent. Theophylact distinguishes haughtiness, "contempt of God," from pride, "contempt of people, from which insult is born." For Pelagius "The haughty are those who want to be more than they are," like the devil; Theodoret calls boasters "vainly puffed up"; Aquinas makes pride the root of sins of omission, from which boasting grows.
+**"Backbiters, haters of God."** [Theodoret](#c-ab3089eb43500fa5) defines backbiters as those who spread scandal about the absent. [Aquinas](#c-c21dff889a0e949a) likewise has them speak without the victim's knowledge, while [Theophylact](#c-6e41b8e653b34a29) calls them "obvious revilers," in contrast to secret whisperers. The next term is read in two ways. Theodoret understands people hostile to God; Aquinas reads "hateful to God," because sins of speech attack the mutual love God loves in men, and so should not be thought trivial. Theophylact allows either sense.
 
-**Inventors of evil things.** [Chrysostom](#c-d0538e258c15aaf8) and Theophylact read this as deliberate sin: not content with existing evils, they devised more. Theodoret likewise speaks of devising "further means of ill-doing"; Aquinas adds that since good things are already established, pride devises new evils. Ambrosiaster says these imitators of the Devil invented idolatry, and are worse than the Devil, who has not dared to declare openly "I am God."
+**"Proud, boasters."** [Chrysostom](#c-d0538e258c15aaf8), followed by [Theophylact](#c-6e41b8e653b34a29), argues that if pride ruins even a good deed, pride in the midst of sin is far worse, for such a person cannot repent. Theophylact adds that contempt for people gives birth to insult, though we notice the insult first. [Pelagius](#c-88c029d6bb753bc4), whom a council condemned, says the haughty want to be more than they are, as the devil did to his own destruction. [Aquinas](#c-c21dff889a0e949a) finds in pride a refusal of any rule outside oneself, from which come boasting and the presumption that devises new evils.
 
-**Disobedient to parents.** Chrysostom and Theophylact see them rising against nature itself; Theodoret calls it baseness "of the grossest kind, nature herself condemning it." [Ambrosiaster](#c-683f1c0bc8722270): "they despise those through whom they began to exist." [Aquinas](#c-f80b43d690b8b111) counts it an omission against authority, contrary to "children, obey your parents in the Lord."
+**"Inventors of evil things."** [Chrysostom](#c-d0538e258c15aaf8) sees people "not content with those already existing" but inventing further evils, like men who act in earnest and of set purpose, not men "hurried away and forced out of their course." [Ambrosiaster](#c-3756f3da1bbbd917) names the invention: idolatry, "through which all vices in the world have been born." He judges those who ascribe divinity to the elements and to mere inventions worse than the devil, who has not yet dared to say openly, "I am God."
+
+**"Disobedient to parents."** [Chrysostom](#c-d0538e258c15aaf8) sees here a stand against nature itself. [Ambrosiaster](#c-683f1c0bc8722270) explains the outrage: they "despise those through whom they began to exist." [Aquinas](#c-f80b43d690b8b111) classes it as a sin of omission, a failure toward authority.
 '''

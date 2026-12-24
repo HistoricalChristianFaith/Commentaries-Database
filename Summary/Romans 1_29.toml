@@ -1,21 +1,23 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "af1cc428638f0bc5"
-covering_hash = "ead6fe179243cc0f"
-input_count = 11
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "7971fd54bb4e45b9"
+covering_hash = "6a2157c77426b32b"
+input_count = 13
 text = '''
-[Chrysostom](#c-eade82caa73f71ad) remarks: "See how everything here is intensitive": "filled," "with all," then the particulars. [Theophylact](#c-4d5df7ba48dc78a4), following him, reads "all" as "the utmost degree of every vice"; [Aquinas](#c-2280fbc44232b02c) sees the guilt's enormity in "filled" and its extent in "all." [Isidore](#c-eaf6033d1605d6c2) and [Ambrosiaster](#c-3756f3da1bbbd917) note that Paul names iniquity in general and then its species; for [Theodoret](#c-ab3089eb43500fa5) unrighteousness is the root whose "natural fruits" follow, while Ambrosiaster calls hatred "the head of iniquity."
+Paul's catalogue of vices begins with a general term, unrighteousness, and [Theodoret](#c-ab3089eb43500fa5) takes the rest as its "natural fruits": it is the disposition directly opposed to righteousness, from which every kind of reprehensible conduct springs. [Chrysostom](#c-eade82caa73f71ad) points to the intensity of the wording, "being filled" and "with all". [Aquinas](#c-2280fbc44232b02c) separates the two: "filled" shows the enormity of the guilt, affections wholly given to sinning, and "all" its extent, sin in every matter and not in one only.
 
-**Filled before or after?** Isidore argues from "filled" that God gave over people already full of vice, not to make them so. [Origen](#c-5a7e9d2b868ce887) sees the two as signs of each other: once God hands a soul over, "that whole harvest of crimes springs up," and whoever is filled with these evils has been abandoned. He turns it on the Church: anyone "filled with iniquity, malice, wickedness, avarice" is among those handed over.
+**Filled before or after being given over?** [Isidore](#c-eaf6033d1605d6c2) argues from the word "filled" that God did not hand people over in order that they might be filled with vice. They were full of it already, and he abandoned them "as a general abandons soldiers who, disobeying his orders, are beaten by their own fault". [Origen](#c-5a7e9d2b868ce887) also counts their being filled among the reasons for the handing over, but adds that in anyone so handed over "that whole harvest of crimes springs up". [Augustine](#c-476c89b96873ea5b), writing against Pelagius, cites the list to show how often a punishment God inflicts "begets other sins as its natural offspring".
 
-**What kind of sins.** [Augustine](#c-1edc55e32c044521) calls them crimes that "pertain to doing harm to others," reached by way of shameful deeds; [Theodore](#c-d9f606b98e2c9b35) says most come not from the body but "exclusively of the will of the soul."
+**What kind of sins these are.** [Augustine](#c-1edc55e32c044521) elsewhere distinguishes the crimes named here, which harm others, from the shameful deeds Paul spoke of before. The shameful deeds lead to the crimes, when a person pursuing their pleasure tries to remove whoever stands in the way. [Theodore](#c-d9f606b98e2c9b35) observes that most of the evils listed come not from the passions of the body but from the will of the soul.
 
-**The vices one by one.** [Ambrosiaster](#c-3756f3da1bbbd917) says "fornication" includes adultery, the lesser named so the greater cannot seem unpunished; Theodoret defines it as intercourse outside marriage, Theophylact as every impurity, Aquinas as any unlawful concubinage. Wickedness is "a savage disposition" (Theodoret), treachery against a neighbour (Theophylact), or villainy attempting what it cannot accomplish (Aquinas).
+**Fornication.** [Ambrosiaster](#c-3756f3da1bbbd917) says it includes adultery: Paul named the lesser sin so that no one could think the greater goes unpunished, whereas naming only adultery would have seemed to excuse fornication, as Roman laws did. [Theophylact](#c-4d5df7ba48dc78a4) takes it as every kind of impurity.
 
-**Envy, murder.** Chrysostom, followed by Theophylact, derives murder from envy, citing Abel and Joseph; Theodoret cites Cain, envy being "the parent of murder" that "conceives deceit." [Pelagius](#c-a3a32f6270b2fb19): "Envy is rightly linked to murder." Aquinas notes the plural "murders," since murder lies in the will as well as the deed. Pelagius defines strife as defence "not by reason but by a proud spirit" and deceit as "secret malice covered in flattering speech"; Aquinas calls malignity ill will in the heart.
+**Envy, murder, debate, deceit.** [Chrysostom](#c-eade82caa73f71ad), followed by [Theophylact](#c-4d5df7ba48dc78a4), says murder comes from envy, as the stories of Abel and Joseph show; Theophylact derives strife and deceit from envy too. [Theodoret](#c-ab3089eb43500fa5) describes envy as unable to bear a neighbour's prosperity, and sees it take deceit as its helper when Cain leads his brother into the field. [Aquinas](#c-2280fbc44232b02c) explains the plural "murders" by saying that murder lies in the will as well as the act, in one who hates his brother so as to kill him. For [Pelagius](#c-a3a32f6270b2fb19), whom a council condemned, strife is defending something "not by reason but by a proud spirit", and deceit is secret malice covered in flattery.
 
-**Whisperers.** Theodoret: those who "privily murmur into the ear"; for [Aquinas](#c-c21dff889a0e949a) they aim at discord, as the slanderer aims at ill repute.
+**Whisperers.** [Aquinas](#c-c21dff889a0e949a) says they speak secretly in people's ears to sow discord, and so differ in aim from slanderers, who want to give another a bad name.
+
+**A warning to believers.** [Origen](#c-5a7e9d2b868ce887) thinks this third handing over points to heretics, but he turns the list on those in the Church who seem to hold the right faith. They should examine whether, "separated from these men only by the name of the true worship", they share in the very same deeds, since whoever is filled with such evils has not approved of holding God in his knowledge. [Pelagius](#c-6f0f963add206301) warns that embracing even one of them may lead to our being abandoned as well.
 '''
