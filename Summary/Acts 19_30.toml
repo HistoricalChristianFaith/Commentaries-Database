@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "b660eb8523e840b9"
-covering_hash = "b660eb8523e840b9"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "9b4041fab5efcaa7"
+covering_hash = "9b4041fab5efcaa7"
+input_count = 5
 text = '''
-[Peter of Alexandria](#c-82b2961e46bb04bb) uses the verse as a precedent: Paul wished "to enter in unto the people," since it was his preaching that had caused the tumult, but "The disciples suffered him not," so those who retire to save their lives are not to be accused of exposing others in their place.
+[Chrysostom](#c-bb5635d80273af45) explains why Paul wanted to go in: to address the crowd, "for he took his persecutions as occasions for teaching." The disciples held him back out of the forethought they always showed for him. They had heard him say that he must see Rome, yet "they would not that he should even suffer any evil." On their refusal [Chrysostom](#c-419e1f61517a14be) also remarks, "so far were they from all display and love of glory." [Theophylact](#c-a4e3e7119c6904e2) takes the refusal as a sign of how much all the believers loved Paul, and adds a word on Paul's own response: he listened to them, "since he was not ambitious."
 
-[Chrysostom](#c-bb5635d80273af45) explains Paul's motive: "he took his persecutions as occasions for teaching" and wanted to harangue the crowd. He stresses the disciples' constant forethought for Paul: they held him back although they had heard him say "I must also see Rome," a prediction given beforehand "that they might not be confounded at the event," for they would not have him suffer any evil. In another note he takes their restraint as showing how far they were "from all display and love of glory" ([Chrysostom](#c-419e1f61517a14be)). [Theophylact](#c-a4e3e7119c6904e2) puts it down to love ("so much did all the believers love him") and adds that Paul listened to them "since he was not ambitious."
+**What the disciples feared.** [Cassiodorus](#c-7400cb2ffbb23eab) says that Paul's disciples and friends were afraid the people's whole rage would turn on him, since he was known to have begun the preaching that was harming them.
+
+**May a Christian withdraw from danger?** [Peter of Alexandria](#c-82b2961e46bb04bb) uses the episode to defend those who left everything and retired to save their lives. They are not to be accused as if others had been seized on their account. At Ephesus, he argues, Gaius and Aristarchus were seized "instead of Paul", though it was Paul's winning of many to the true God that caused the tumult; and Paul himself wished to go in, but the disciples did not let him.
 '''

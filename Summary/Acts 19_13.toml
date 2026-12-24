@@ -1,21 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "2d42e64ac442b8e4"
-covering_hash = "27d916db464ccfaf"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6377cb0da7650eac"
+covering_hash = "6377cb0da7650eac"
+input_count = 9
 text = '''
-[Chrysostom](#c-15eb22d0bfa41035) asks why the exorcists used the Name and what their formula, "whom Paul preacheth", gives away; [Oecumenius](#c-c3364e83eb9e5c2f) and [Theophylact](#c-0ee597a779a03867) see them testing rather than believing.
+These exorcists used the name of Jesus without believing in him. [Chrysostom](#c-15eb22d0bfa41035) says they had no mind to believe, but wished to cast out demons by that Name. [Oecumenius](#c-c3364e83eb9e5c2f), followed by [Theophylact](#c-0ee597a779a03867), says they did not adjure the spirits as believers in Jesus would, but were testing, and soon paid the penalty.
 
-**Trade, not faith.** [Chrysostom](#c-15eb22d0bfa41035) exclaims, "So entirely did they do all by way of trade!": "to believe indeed, they had no mind; but by that Name they wished to cast out the demons." He likens them to Simon, who "for the sake of merchandise sought the grace of the Spirit" ([Chrysostom](#c-ca6c82122fd3ee15)), and says they were itinerant "For the sake of merchandise: not assuredly to bear tidings of the word"; though all Asia heard the word, "nothing convinces malice" ([Chrysostom](#c-dea6e8aa286fd80d)).
+**Why they did it.** [Chrysostom](#c-15eb22d0bfa41035) sees a trade: they were itinerant, [Chrysostom](#c-dea6e8aa286fd80d) says, "For the sake of merchandise", not to carry the word. [Chrysostom](#c-ca6c82122fd3ee15) compares them to Simon, who sought the grace of the Spirit for gain, and marvels at their hardness, since they had seen Paul's garments work miracles and paid no heed. It also seems to [Chrysostom](#c-bc0678c0d914da03) that they acted in mockery, and that after their punishment no one dared to name that Name even at random. [Theophylact](#c-0ee597a779a03867) finds the test in the wording: "began to use" shows that they did not hope for success, yet went ahead to carry out their trial.
 
-**Testing, not believing.** [Oecumenius](#c-c3364e83eb9e5c2f) says they did not, "like exorcists believing in Jesus", adjure the spirits, "but were testing them". [Theophylact](#c-0ee597a779a03867), following him, has them use the name "not as those who believed in Jesus, but as those who were testing Him"; "began to use" shows they tried without hoping for success, and so they soon "paid the penalty for their recklessness." [Cassiodorus](#c-30a266b0883edd93) calls them "seven deceitful brothers".
+**"By Jesus whom Paul preacheth."** For [Chrysostom](#c-af000bac849246e9) the added words give them away. They spoke as if the demons did not know Jesus, when they ought to have said "the Saviour of the world"; the exorcists did know, but "did not choose to confess His glory." They would have made a far more splendid appearance, [Chrysostom](#c-dea6e8aa286fd80d) adds, had they claimed him as their own Master. He also admires the writer's forbearance, who tells the history "and does not call names." The phrase shows, too, [Chrysostom](#c-15eb22d0bfa41035) remarks, "what a name Paul had got!"
 
-**"Whom Paul preacheth".** For [Chrysostom](#c-dea6e8aa286fd80d) these are "senseless words": they should have claimed Jesus as their Master. Instead of "the Saviour of the world" they said "Whom Paul preacheth", and "By this they show that they do know, but they did not choose to confess His glory" ([Chrysostom](#c-af000bac849246e9)). The phrase also shows "what a name Paul had got!" ([Chrysostom](#c-15eb22d0bfa41035)). He praises the writer's forbearance, who "writes history and does not call names" ([Chrysostom](#c-dea6e8aa286fd80d)).
+**Why Paul did not rebuke them.** It would have looked like envy, [Chrysostom](#c-ca6c82122fd3ee15) answers. He recalls a similar case in Christ's time, when the person was not hindered because it was "the beginning of the new state of things."
 
-**Why Paul did not rebuke them.** A rebuke "would have looked like envy", says [Chrysostom](#c-ca6c82122fd3ee15); so too Christ did not hinder the man casting out demons in his name, for Christ came to save, not to judge.
-
-**Exorcism through reprobates.** [Bede](#c-cff5bf7ac34906e2) reports Josephus's account that Solomon taught adjurations for expelling spirits, and says such things happen "even through reprobates", either to condemn them or to benefit onlookers, who despise the performers yet "honor God".
+**Exorcism by the unworthy.** [Bede](#c-cff5bf7ac34906e2) cites Josephus's report that Solomon devised forms of adjuration and taught them to his people, so that spirits once expelled might not dare to return. This, Bede says, sometimes happens even through reprobates, either to condemn those who do it or to benefit those who see and hear: they may despise the performers, yet they honor God, at whose invocation such miracles are done.
 '''

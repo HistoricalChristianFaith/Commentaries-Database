@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "5eb0c6242be392eb"
-covering_hash = "5eb0c6242be392eb"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "609285b16765cfb6"
+covering_hash = "609285b16765cfb6"
 input_count = 4
 text = '''
-[Peter of Alexandria](#c-82b2961e46bb04bb) cites the plea of "certain of the chief of Asia, who were his friends," together with the disciples' restraint, as a precedent: those who retire for the safety of their life are not to be accused of exposing others in their place. [Chrysostom](#c-8506308a36fb8afe) dwells on Paul's response to the Asiarchs, who kept him from "a disorderly populace and tumult": "And Paul complies, for he was not vainglorious, nor ambitious." They besought him, he adds, because they knew his eagerness: "so much did all the believers love him" ([Chrysostom](#c-04bc01e0cf39e2d4)). The catena excerpt of [Chrysostom](#c-189b35be88feeaf4) makes the same two points: Paul "was neither vainglorious nor ostentatious," and the faithful begged him because they loved him.
+[Chrysostom](#c-04bc01e0cf39e2d4) hears affection in the message: Paul's friends knew "his eagerness", and so they "besought him" not to enter the theatre, "so much did all the believers love him." [Chrysostom](#c-8506308a36fb8afe) also looks at Paul's response. The theatre held "a disorderly populace and tumult", and Paul gave way to the request, "for he was not vainglorious, nor ambitious."
+
+[Cassiodorus](#c-7400cb2ffbb23eab), who speaks of Paul's "disciples and friends" together, explains what they feared: that the people's whole rage would turn on Paul, since the people knew him to have begun the preaching that was harming them.
+
+[Peter of Alexandria](#c-82b2961e46bb04bb) draws a rule from the episode. Christians who have left everything and withdrawn to save their lives may not be accused on the ground that others were held because of them. At Ephesus, too, Gaius and Aristarchus were seized "instead of Paul", though it was his winning of a great multitude to the worship of the true God that had caused the tumult. Paul himself wished to go in to the people, but the disciples would not allow it, and these friends among the chief men of Asia also urged him to stay away.
 '''

@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "52324b954ccf58e4"
-covering_hash = "76737199891210b7"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "48e4f853f386058c"
+covering_hash = "ac6deaada73e9a89"
 input_count = 12
 text = '''
-Paul's question, and the disciples' answer that they had not heard of a Holy Spirit, are read chiefly as evidence about John's baptism. [Tertullian](#c-3b10a1ff2e0211e2) concludes from it that John's baptism "was no celestial thing which furnished no celestial (endowments)"; in another rendering of the same passage, [Tertullian](#c-bc9ff6582073396f) says "it was not of heaven because it offered nothing heavenly."
+Why does Paul ask these disciples about the Holy Ghost, and what does their answer show? [Chrysostom](#c-93d3c0e126e677c9), followed by [Theophylact](#c-3df377cbf8b25546), says Paul already knew that they had not received the Spirit; he puts the question so that they may learn what they lack and ask for it. Other commentaries use the answer to show what John's baptism could not give, or why these disciples were baptized afterwards.
 
-**Why Paul asks about the Spirit.** [Chrysostom](#c-93d3c0e126e677c9) notes that Paul does not ask whether they believe in Jesus: "He knew that they had not, but wishes themselves to say it, that having learnt what they lack, they may ask." [Theophylact](#c-3df377cbf8b25546) follows him closely, adding that these disciples "differed greatly from the other disciples." [Bede](#c-a5b6c3e053e06ba8) takes the question to mean "Did you receive the laying on of hands, by which the Holy Spirit is usually given, after baptism?" [Cassiodorus](#c-2f013a5007ca4cb2) has Paul asking about "the grace of the Holy Ghost" at their baptism, and the disciples "entirely ignorant of that name."
+**"Have ye received the Holy Ghost"**: [Bede](#c-a5b6c3e053e06ba8) takes the question to be about the laying on of hands after baptism, "by which the Holy Spirit is usually given". In [Cassiodorus](#c-2f013a5007ca4cb2)' paraphrase, Paul asks whether they received the grace of the Spirit when they were baptized.
 
-**Ignorance of the Spirit and a new baptism.** [Origen](#c-e295bda5abbd9ba2) cites these men, who are "baptized over again by the Apostle," to show John's baptism inferior to Jesus', since the Spirit "comes from God and is over and above the water." [Jerome](#c-fedec5b3abf881a2) says they were baptized again "lest any should suppose that water unsanctified thereby could suffice"; elsewhere [Jerome](#c-1fa5476caef36679) notes they believed in the Father and Christ, and calls their second baptism the true one, "because without the Holy Spirit the Trinity cannot exist." [Ambrose](#c-80fe080f7730eaa1) explains their ignorance: "they knew not the Spirit, because in the form in which John baptized they had not received baptism in the Name of Christ," and only through Paul's preaching came to know Him. [Aquinas](#c-55a49b966599d5f5) qualifies the point: they were baptized "not only because they knew not of the Holy Ghost, but also because they had not received the baptism of Christ."
+**What John's baptism lacked**: [Tertullian](#c-81c738481037cfa2) cites their ignorance as evidence that John's baptism, though divinely commanded, was human in its nature: it "conveyed nothing celestial, but it fore-ministered to things celestial". Only God gives the Spirit, and Christ had said that the Spirit would not descend until he himself had ascended; what the Lord was not yet conferring, his servant could not supply. For [Origen](#c-e295bda5abbd9ba2), regeneration came not with John but with Jesus, through his disciples.
 
-**Against the Donatists.** [Optatus](#c-542137ba1e1e080e) denies that Paul's question supports repeating baptism: "he did not ask about the person of the 'Minister,' but about the thing."
+**Did they believe in Christ?** [Chrysostom](#c-b0c7d438a769eacc) and [Theophylact](#c-3df377cbf8b25546) infer that they did not, since Paul goes on to explain that John told people to believe in the one coming after him. [Jerome](#c-1fa5476caef36679), however, describes them as believing in the Father and in Jesus Christ, but not knowing that there was a Holy Spirit. They were baptized again, he says, and this can be called the occasion of their true baptism, "because without the Holy Spirit the Trinity cannot exist".
+
+**Was baptism repeated?** [Jerome](#c-fedec5b3abf881a2) elsewhere says that such people are "baptized again", lest anyone think that water not sanctified by the Spirit could suffice for salvation. [Ambrose](#c-80fe080f7730eaa1) says that baptism "was not repeated in their case, but administered differently": they had been baptized neither in Christ's name nor with faith in the Spirit, and where the sacrament is incomplete no baptism is considered even to have begun. Yet John himself, he notes, had preached both Christ and the Spirit. [Aquinas](#c-55a49b966599d5f5) says that their ignorance of the Spirit was not the only reason; they had also not received the baptism of Christ.
+
+[Optatus](#c-542137ba1e1e080e), writing against the Donatists, denies that the episode justifies baptizing again those who already profess faith in the Father, the Son and the Holy Ghost. Paul, he says, was dissatisfied with the baptism they had received, not with the person who gave it.
 '''

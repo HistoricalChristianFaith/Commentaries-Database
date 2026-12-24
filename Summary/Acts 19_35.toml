@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "e51d8d7f8c5bb9ee"
-covering_hash = "e51d8d7f8c5bb9ee"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1bbebb580b439c0c"
+covering_hash = "1bbebb580b439c0c"
+input_count = 6
 text = '''
-The town clerk's opening words draw comment on his tactics ([Chrysostom](#c-9090d816a0fc8e60), [Cassiodorus](#c-8002bc7987d22892)), on what the Ephesians really honoured, and on the obscure "Diopetes," the image said to have fallen from Jupiter ([Oecumenius](#c-6ea0ab426a26f340), in an excerpt his catena gives to Ammonius).
+The town clerk's words quiet the crowd, and they raise a question: what was it that "fell down from Jupiter"? [Chrysostom](#c-9090d816a0fc8e60) says that with this opening "first he extinguished their wrath." [Cassiodorus](#c-8002bc7987d22892) gives the clerk's motive: he feared that so great an uproar would throw the city into confusion.
 
-**"What man is there that knoweth not"** [Cassiodorus](#c-8002bc7987d22892) says the clerk, "fearing that such a great uproar would throw the city into confusion, obtained silence and persuaded the people." [Chrysostom](#c-9090d816a0fc8e60) hears the question as spoken "As if the thing were not palpable": "With this saying first he extinguished their wrath." In another note he hears rebuke (is it, the clerk asks, that you do not worship her?) and observes, "he does not say, "That knoweth not" Diana, but, "our city," that it always worshipped her" ([Chrysostom](#c-6a220642d27a0ae4)). The catena excerpt presses the point: the city was "what they were worshiping," and "they were trying to make their faith a pretext for making money" ([Chrysostom](#c-67f38f1629bfcc69)). [Theophylact](#c-76e8ad1c00a16ff0), close to Chrysostom, says the clerk "answers justly and with reproach": "So why are you making an uproar, as though this were something unknown?"
+**"What man is there that knoweth not"**: [Chrysostom](#c-6a220642d27a0ae4), followed by [Theophylact](#c-76e8ad1c00a16ff0), hears a rebuke in the question and notes its wording: the clerk does not ask who is ignorant of Diana, but who is ignorant that their city worships her. Theophylact draws out the reproach: "So why are you making an uproar, as though this were something unknown?"
 
-**"A worshipper of the great goddess"** [Oecumenius](#c-4b95f25943eb5d24), in an excerpt his catena gives to Ammonius, explains "temple-keeper" from sweeping ("to "sweep" is the act of cleansing"), the one who tends and sweeps the temple, rendered "temple-servant"; [Theophylact](#c-76e8ad1c00a16ff0) likewise calls the "servant" "an attendant who sweeps or cleanses the temple." In another Ammonius excerpt in [Oecumenius](#c-6ea0ab426a26f340), the clerk's words show "how great the superstition of the Ephesians was" in adorning Artemis' temple and honouring her image.
+**"A worshipper of the great goddess"**: [Chrysostom](#c-9090d816a0fc8e60)'s text of the verse has "temple-keeper" here. [Oecumenius](#c-4b95f25943eb5d24), in an excerpt his catena gives to Ammonius, explains it as one who tends and sweeps the temple, and [Theophylact](#c-76e8ad1c00a16ff0) explains his word "servant" in the same way. In another excerpt given to Ammonius, [Oecumenius](#c-6ea0ab426a26f340) says the clerk shows how great the Ephesians' superstition was, both in adorning the temple of Artemis (Diana) and in honoring her image.
 
-**"The image which fell down from Jupiter"** [Chrysostom](#c-9090d816a0fc8e60) takes the Diopetes as another sacred object: "Either he means the piece of burnt earth or her image. This (is) a lie." That Ammonius excerpt in [Oecumenius](#c-6ea0ab426a26f340) offers a statue fallen from the sky or the Palladium, which the Greeks invented "in order to astonish the more gullible," and the other gives the round temple of Zeus or another sanctuary ([Oecumenius](#c-4b95f25943eb5d24)). [Theophylact](#c-76e8ad1c00a16ff0) gives the domed temple of Zeus or the Palladium, a myth "meant to astonish naive people."
+**"Which fell down from Jupiter"**: Three of the authors explain the name "Diopetes", each with alternatives. [Chrysostom](#c-9090d816a0fc8e60) says another sacred object bore that name, and that what is meant is either "the piece of burnt earth or her image"; he adds, "This (is) a lie." The first of the excerpts given to Ammonius in [Oecumenius](#c-4b95f25943eb5d24) speaks of the round temple of Zeus, or else another sanctuary "among them"; the second, also in [Oecumenius](#c-6ea0ab426a26f340), says they all gave the name to a "shell" sent from heaven by Zeus, either a statue fallen from the sky or the Palladium. [Theophylact](#c-76e8ad1c00a16ff0) offers the domed temple of Zeus or the Palladium, which he identifies as an image of Athena. He calls its fall from heaven a Greek myth "meant to astonish naive people", much as the second excerpt in [Oecumenius](#c-6ea0ab426a26f340) speaks of what the Greeks invented "to astonish the more gullible", who supposed it fashioned by Zeus and not by humans.
 '''

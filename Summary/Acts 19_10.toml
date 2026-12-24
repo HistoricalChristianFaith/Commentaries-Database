@@ -1,13 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "baf961f0f38338ff"
 covering_hash = "baf961f0f38338ff"
 input_count = 5
 text = '''
-[Chrysostom](#c-a27f9e6905fef55e) reads the verse as the fruit of Paul's perseverance: "Do you mark how much was effected by his persisting?" Jews and Greeks throughout Asia heard, and he suggests this was why the Lord earlier did not let Paul go into Asia (16:6), "waiting, as it seems to me, for this same conjuncture." A catena excerpt of [Chrysostom](#c-cc6277c7c7b0e15a) credits the result to Paul's withdrawal from the synagogue: "See how much separating oneself accomplishes: both the Jews and Hellenes came to listen." In another passage [Chrysostom](#c-1dec1051852feeca) notes that there were believers "exceedingly (advanced in the faith)," so that Paul writes to them "as to great men." [Cassiodorus](#c-30a266b0883edd93) simply records that Paul disputed daily in Tyrannus's school "for two years."
+[Chrysostom](#c-a27f9e6905fef55e) sees in the two years at Ephesus "how much was effected by his persisting": all who lived in Asia, Jews and Greeks, heard the word. This, he suggests, also explains why the Lord had earlier not let Paul go into Asia (Acts 16:6): the Lord was waiting, "as it seems to me, for this same conjuncture." In a catena excerpt, [Chrysostom](#c-cc6277c7c7b0e15a) credits the result to Paul's withdrawal from his opponents: "See how much separating oneself accomplishes." Paul, he says, teaches those who believe in the Son of God to separate themselves from those who blaspheme him. [Chrysostom](#c-1dec1051852feeca) also remarks that there were believers there far advanced in the faith, and that Paul writes to them "as to great men."
 
-[Bede](#c-49d04895d8c1be6e) uses the Ephesian stay to date Paul's letters: during it Paul is said to have written 1 Corinthians, whose greeting from Aquila and Priscilla "with the church that is in their house" shows they kept a congregation of the faithful in their home; 2 Corinthians is said to have been written from Troas, and Romans later, on his journey to Jerusalem. Bede's text gives the stay as "three years."
+[Bede](#c-49d04895d8c1be6e), whose text of the verse reads "three years," turns from it to when Paul's letters were written. It was during this stay in Ephesus, he reports, that Paul is said to have written 1 Corinthians, which sends greetings from Aquila and Priscilla "with the church that is in their house"; Bede takes this to show that they not only served Christ faithfully but had a congregation of believers in their home. Second Corinthians is said to have been written when Paul was in Troas, and Romans was written later, since Paul himself testifies that he wrote it on his journey to Jerusalem.
 '''

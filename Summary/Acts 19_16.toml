@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "3fc288809498c48f"
-covering_hash = "3fc288809498c48f"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6a166e067f38d0a4"
+covering_hash = "6a166e067f38d0a4"
+input_count = 8
 text = '''
-The comments on the beating of Sceva's sons dwell on the demon's wrath, which [Chrysostom](#c-af000bac849246e9), [Oecumenius](#c-c3364e83eb9e5c2f) and [Theophylact](#c-b4d23a0469cecd04) all stress, and on why it had such power over them.
+[Chrysostom](#c-47ec00fb391ad60f) blames the exorcists' defeat on their own imposture, not on any weakness in the Name of Jesus: the Name does nothing "unless it be spoken with faith", and the same did not happen to Paul. What they did in secret ended in public exposure. [Oecumenius](#c-c3364e83eb9e5c2f) likewise says that they did not adjure the spirits as exorcists who believe in Jesus do, and so "shortly paid the penalty of their foolishness".
 
-[Chrysostom](#c-af000bac849246e9) sees great wrath in the demon's leap, but also fear: it would not have rent their garments without first confessing Jesus and Paul, for "He feared as I said, the unapproachable force, and would not have had such power had he not said this." He notes the apostles' forbearance: they had power to do this to the men themselves "but they did it not as yet". Elsewhere he draws the lesson that "the power of the demons is shown to be a great one, when it is against unbelievers" ([Chrysostom](#c-dea6e8aa286fd80d)), and explains "naked and wounded": "he sorely battered their heads, perhaps rent their garments" ([Chrysostom](#c-47ec00fb391ad60f)).
+**Why the demon turned on them.** [Chrysostom](#c-47ec00fb391ad60f), followed by [Theophylact](#c-b4d23a0469cecd04), marvels that the demon did not help the fraud along but exposed it. Each thinks it acted in great anger, like someone in extreme danger who wants to vent all his rage on a pitiful creature that troubles him.
 
-[Oecumenius](#c-c3364e83eb9e5c2f) says they "shortly paid the penalty of their foolishness", the angry spirit exposing their deceit like one in extreme danger who pours out all his wrath on an enemy; [Theophylact](#c-b4d23a0469cecd04) uses the same image of a creature on whom the spirit "wants to pour out all his wrath". [Cassiodorus](#c-30a266b0883edd93) notes only that the possessed man fought them "tenaciously".
+**Why it spoke before it struck.** For [Chrysostom](#c-af000bac849246e9), an attack without the words "Jesus I know, and Paul I know" would have satisfied the demon's anger and also "established the delusion". But it feared a power it could not approach, and would not have had such strength against them had it not said this. In another passage [Chrysostom](#c-47ec00fb391ad60f) says that it first confesses Jesus, so that no slight may seem to fall on his Name, and only then is given permission.
+
+**"Naked and wounded".** [Chrysostom](#c-47ec00fb391ad60f) pictures the demon battering their heads and perhaps tearing their garments. Elsewhere in the homily [Chrysostom](#c-bc0678c0d914da03) says it seems to him that they acted in mockery, and that because of this punishment no one dared to name that Name even casually.
+
+**A warning to false clergy.** The [Apostolic Constitutions](#c-9350e130ca2a6de4) argue that neither prophesying nor casting out demons makes the ungodly holy. The sons of Sceva, wounded and fleeing "in an unseemly manner", stand beside Balaam, Caiaphas and the impious kings as examples of punishment, showing that bishops and presbyters "falsely so called" will not escape God's judgment.
 '''

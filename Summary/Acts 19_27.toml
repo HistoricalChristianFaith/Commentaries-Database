@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "6e9ee1299d2771f4"
-covering_hash = "6e9ee1299d2771f4"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6831623249c55f14"
+covering_hash = "6831623249c55f14"
+input_count = 6
 text = '''
-[Chrysostom](#c-edebc8770d53cade) studies how Demetrius builds his speech. He saves the temple of Diana, the thing that "most grieved them," for last. Then, "lest he should seem to say this for the sake of lucre," he adds "Whom the whole world worshippeth." In another passage [Chrysostom](#c-9c5f035876f0b4bd) says the appeal to the temple is offered "as if forsooth alleging a greater consideration." Its purpose is to keep the crowd from reasoning that a man with such power ought to be believed.
+[Chrysostom](#c-edebc8770d53cade) finds in Demetrius's complaint an unintended argument for Paul's God: what he said was "enough to bring them to true religion." If one man can turn everyone away and put the worship of the gods in jeopardy, his hearers should have reflected how great that man's God must be, and that he would "much more" give them the things they feared for. [Theophylact](#c-69204f04a25bcb50) follows him as far as the question what kind of God Paul's must be.
 
-[Chrysostom](#c-edebc8770d53cade) says that Demetrius unwittingly shows Paul, "a mere tentmaker," to be more powerful than all their gods. He sets this beside other testimonies enemies gave to the apostles: at Lystra, in Acts 5 and 17, and in the Jews' complaints about Christ in John. [Theophylact](#c-69204f04a25bcb50) likewise says that the danger Demetrius named "could have led them to true worship of God."
+**Craft, temple, goddess.** [Chrysostom](#c-edebc8770d53cade) watches how the speech is built. It is driven throughout at the craft; the danger to Diana's temple comes afterwards, and "whom all Asia and the world worshippeth" is added so that Demetrius will not seem to speak for the sake of gain. In a second passage [Chrysostom](#c-9c5f035876f0b4bd) gives another reason for what Demetrius adds about the temple: to keep the hearers from reflecting that, if a human being has such power, they ought to be persuaded by him. [Bede](#c-f5b25a9d0fc82ae4) restates the double danger: if Paul's teaching that idols are not gods prevails, the craftsmen's works will be found "vain and unworthy of reward" and their religion dishonored too. He is astonished that the Gentiles are not ashamed to worship what they know humans can build or destroy.
 
-[Bede](#c-f5b25a9d0fc82ae4) paraphrases the verse: if Paul's teaching that idols are not gods prevails, the craftsmen's works will be found vain and their religion dishonored. He adds: "the foolishness of the Gentiles is astonishing, who are not ashamed to worship those whom they know can be built or destroyed by humans."
+**What moved Demetrius?** [Theophylact](#c-08b4f189874dfae4) says it was money, not the danger to their "impious religion": Demetrius knew he was deceiving people with silver gods and shrines, and feared that Paul's true teaching might expose his craft. Yet he was also afraid that the temple might disappear altogether, and so foretold a disappearance "which indeed came to pass." [Cassiodorus](#c-7400cb2ffbb23eab), briefly retelling the scene, mentions the trade's wages but has Demetrius stir up the craftsmen on seeing that Paul's preaching threatened the observance of the rites with "complete extinction."
+
+**An enemy's testimony.** For [Chrysostom](#c-edebc8770d53cade), the apostles' opponents here bear witness that the apostles overthrew their worship. He sets beside this what the Jews said of Christ, "Ye see how the world is going after Him" (John 12:19).
 '''
