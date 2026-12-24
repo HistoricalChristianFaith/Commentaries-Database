@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "54004dc0cf136066"
-covering_hash = "d40016d5fede4167"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6feda67611e8cc9e"
+covering_hash = "6feda67611e8cc9e"
+input_count = 10
 text = '''
-[Chrysostom](#c-be2bc4748b2a05c4) and [Cyril of Jerusalem](#c-7cc3a3da1295f374) trace Peter's boldness to the Spirit's power, while [Chrysostom](#c-efb2d12ef92d4036), [Oecumenius](#c-274a6d65bc0d07b7) and [Theophylact](#c-82ffe9ba6e5bfac6) look at the respectful way he addresses the council.
+Two points about Peter's reply stand out here: the power of the Holy Ghost behind it, as in [Cyril of Jerusalem](#c-7cc3a3da1295f374), and the respect with which he addresses the rulers even as he exposes them, as in [Chrysostom](#c-efb2d12ef92d4036).
 
-**"Filled with the Holy Ghost."** [Chrysostom](#c-be2bc4748b2a05c4) recalls Christ's promise in Luke 12 that when the disciples are delivered up "it is the Spirit of your Father which speaketh in you," and concludes: "So that it was a mighty Power they enjoyed." [Cyril of Jerusalem](#c-7cc3a3da1295f374) likewise says the apostles confuted the rulers not by their own wisdom, "for they were unlearned and ignorant men, but through the mighty power of the Holy Ghost," citing this verse.
+**"Filled with the Holy Ghost."** [Cyril of Jerusalem](#c-7cc3a3da1295f374) cites the verse to show how "unlearned and ignorant men" confuted the rulers and chief priests: not by their own wisdom, but by "the mighty power of the Holy Ghost". [Chrysostom](#c-be2bc4748b2a05c4) asks his hearers to recall Christ's saying that, when they are delivered up to the synagogues, they should take no thought for what to say, "for it is the Spirit of your Father which speaketh in you."
 
-**"Ye rulers of the people."** [Chrysostom](#c-efb2d12ef92d4036) marks "the Christian wisdom of the man": full of confidence, "he utters not a word of insult, but says with respect" these titles. [Oecumenius](#c-274a6d65bc0d07b7) also notes that they addressed the council "with honor." [Theophylact](#c-82ffe9ba6e5bfac6) adds the other side: Peter "called them by honorable names; but when he came to the matter itself, he no longer retreats from the fitting rebuke."
+**Respect, then rebuke.** [Chrysostom](#c-efb2d12ef92d4036) admires Peter's wisdom and confidence: he "utters not a word of insult", yet by the opening of his speech he exposes the rulers, and reminds them that it is for a work of beneficence that they are calling the apostles to account. [Oecumenius](#c-274a6d65bc0d07b7) and [Theophylact](#c-82ffe9ba6e5bfac6) likewise note the honorable titles, and add that the fitting rebuke is not held back once the speech comes to the matter itself. [Ambrose](#c-12289e7707c75c49) notes that Peter spoke steadfastly, and puts his meaning this way: the rulers set Christ too before them, and "We count this injury as glory, because we are accused for the healing of a sick man".
 
-**The two titles.** [Oecumenius](#c-2d1ee2f8ab25e2e3) glosses "rulers of the people" by their position over "the rough crowd," and in another comment ([Oecumenius](#c-7e6b7653e6d63ab6)) takes "elders of Israel" to refer to their teaching authority; he says Peter "divided the assembly of hearers into two," so that both the casual listeners and those who received the word more deeply might be addressed suitably.
+**"Rulers of the people, and elders of Israel."** Oecumenius also finds a purpose in the double address. "Rulers", [Oecumenius](#c-2d1ee2f8ab25e2e3) says, answers to "the position of the rough crowd", while "elders", [Oecumenius](#c-17c08f8ac5da65e3) goes on, answers to the teaching and authority of the people raised toward greater sanctity. Peter so divides his hearers, he says, because they are not equally able to understand: some hear only casually, others take the message more deeply into the soul, and each kind is to be addressed suitably.
 
-**The text.** [Bede](#c-50b91468ab99f1a6) notes that the Greek has more than the Latin "Rulers of the people and elders": "And elders of Israel, listen."
+**A word in the Greek.** [Bede](#c-50b91468ab99f1a6) notes that where his text reads "Rulers of the people and elders", the Greek has more: "And elders of Israel, listen."
 '''

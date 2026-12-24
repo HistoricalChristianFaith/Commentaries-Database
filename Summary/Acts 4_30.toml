@@ -1,19 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "5a6af99b354b704b"
 covering_hash = "5a6af99b354b704b"
 input_count = 7
 text = '''
-[Chrysostom](#c-f8d2b238a5a35113), [Bede](#c-1e864b01af493bdf) and [Oecumenius](#c-10bc5f8c6974991c) ask how the boldness prayed for in verse 29 was to come: through God's hand and the signs done in Jesus' name.
+What the apostles ask for here, and what they leave unasked, is the point [Chrysostom](#c-adcae6e9476e31d6) presses in his commentary on the Psalms. After prison and extreme danger they do not say "Dash them down, or, Kill them"; they ask to speak freely, and that this come about "By doing signs and wonders through your holy Child Jesus." He holds the prayer up as a pattern for Christians, who should never pray against their enemies.
 
-**Signs as the ground of boldness.** In his homily on Acts [Chrysostom](#c-f8d2b238a5a35113) reasons: "If in that Name the mighty deeds are wrought, great will be the boldness." In another passage of the same homily [Chrysostom](#c-a441945b686e846e) says they promise for their own part not to be dismayed but pray for signs, "for without these, however great the zeal they showed, they would be striving to no purpose." [Bede](#c-1e864b01af493bdf) likewise has them seek confidence to resist "through the signs of virtues," and [Cassiodorus](#c-d14774b6b81b8063) has them ask for "a greater grace of preaching and of miracles."
+**Why ask for signs?** In his homily on Acts, [Chrysostom](#c-a441945b686e846e) says that the apostles promise for their own part not to be dismayed, but pray for signs because without these, "however great the zeal they showed, they would be striving to no purpose." [Chrysostom](#c-f8d2b238a5a35113) also ties the miracles to the boldness they have just requested: if the mighty deeds are done in Jesus' name, "great will be the boldness." [Bede](#c-1e864b01af493bdf) likewise links the two: having heard the threats, they ask for "the confidence to resist through the signs of virtues."
 
-**Not by destroying enemies.** In his commentary on Psalm 140 [Chrysostom](#c-adcae6e9476e31d6) sets the verse against the curses people call down: the boldness is not to come "By killing those who plot against us" but "By doing signs and wonders through your holy Child Jesus," a prayer that "asks for no punishment of the enemies."
+**"Thine hand."** [Oecumenius](#c-10bc5f8c6974991c), in an excerpt his catena gives to Chrysostom, takes the hand stretched out here to mean God's "invincible power." He distinguishes this from the "hand" mentioned earlier in the prayer, with God's counsel, where it signifies that God orders all things "decently and with reason."
 
-**"Stretching forth thine hand".** [Oecumenius](#c-10bc5f8c6974991c) takes the hand to signify God's "invincible power," as in "Your hand destroyed the nations" (Psalm 44:2).
-
-**"Thy holy child Jesus".** In his Retractions [Bede](#c-6fcc7615202f47f2) notes that the Greek reads "holy Boy Jesus," which suits the apostles' aim: that the man the Jews crucified, through miracles done in his name, "should be recognized as the Son of God."
+**"Thy holy child Jesus."** [Bede](#c-6fcc7615202f47f2), in his later Retractions, notes that the Greek reads "through the name of your holy Boy Jesus." This, he says, seems to suit the apostles' wishes better, since they strove to make it known, through the miracles done by his name, that the man who was crucified, and has been taken up into heaven, should be recognized as the Son of God.
 '''

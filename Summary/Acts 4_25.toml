@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "432744556dcf1825"
-covering_hash = "432744556dcf1825"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2d782be68f60a355"
+covering_hash = "2d782be68f60a355"
+input_count = 10
 text = '''
-The apostles' prayer quotes the opening of Psalm 2. [Chrysostom](#c-133922d44c3bfd72) and those who follow him ask why they cite it; [Didymus](#c-65b284c5a1adc8de) draws from it the unity of God; [Oecumenius](#c-3d260130c837ac6f) and [Bede](#c-ff0fffc1f80037f0) ask who the raging "nations" and "peoples" are.
+[Chrysostom](#c-133922d44c3bfd72) explains why the believers bring Psalm 2 into their prayer: it is "to sue God, as one may say upon His own covenants", and at the same time to comfort themselves that all their foes' imaginations are "in vain". [Theophylact](#c-7a78ce68cbf7a4bc) follows him on both points, as does the excerpt that [Oecumenius](#c-10bc5f8c6974991c) gives under Chrysostom's name. [Cassiodorus](#c-d14774b6b81b8063) says that in citing the psalm they confirmed that what was written had come to pass in Jerusalem according to God's counsels.
 
-**Why they cite David.** [Chrysostom](#c-133922d44c3bfd72) says they produce the prophecy "to sue God, as one may say upon His own covenants," and also to comfort themselves that their foes' imaginations are vain. [Oecumenius](#c-10bc5f8c6974991c) and [Theophylact](#c-7a78ce68cbf7a4bc) follow him closely, the latter "as if asking God for the fulfillment of the covenant." [Cassiodorus](#c-d14774b6b81b8063) notes simply that they recited Psalm 2, confirming that what was written had come to pass in Jerusalem by God's counsel.
+**"Why did the heathen rage"**: For [Bede](#c-ff0fffc1f80037f0) the prophet does not ask out of ignorance, but "reproves the madness of the impious in astonishment", since they rose against a Saviour who had done them no harm and much good. [Bede](#c-c8bb1e21c56917fe) also reads the psalm's two verses as completing each other: the raging and vain devising, too, are "against the Lord and against His Christ", and the "why" also governs the kings and rulers.
 
-**One God speaking through David.** [Didymus](#c-65b284c5a1adc8de) sets out the heretics' division of the demiurge from the Father of Christ, and of the old covenant from the new, then answers it from this prayer: the apostles thank the Creator of heaven and earth for speaking through David, so "it is clear that the demiurge and the Father of the Savior is the same God and that both covenants are given by him." In another passage [Chrysostom](#c-00edccf05ed26198) observes that the Father speaks "by the Holy Ghost" through David, as Christ cast out devils by the Spirit of God.
+**Who are the heathen and the people?** [Bede](#c-ff0fffc1f80037f0) takes the nations as the Roman soldiers and the peoples as the Jews, and finds each verb fitting. The soldiers laid no plots but obeyed the governor's orders; they "rage" like wild beasts, setting reason aside. The peoples "devised vain things", since the Jewish leaders carefully plotted the Lord's death; Bede sets this people, meditating against God himself, against the blessed man of Psalm 1, who meditates on God's law day and night. [Oecumenius](#c-3d260130c837ac6f) instead takes the nations that rose against Christ to be Jews, so called because they came from the various nations among which they were scattered.
 
-**"The heathen" and "the people."** [Oecumenius](#c-3d260130c837ac6f) takes the nations to be the Jews themselves, gathered from the various nations among which they were scattered. [Bede](#c-ff0fffc1f80037f0) instead says "He mentioned nations because of the Roman soldiers, peoples because of the Jews": the soldiers raged with bestial, unreasoning fury while merely obeying the governor, whereas the Jewish leaders plotted with diligent meditation. Their meditating "vain things" against God, he adds, is the reverse of Psalm 1's blessed man who meditates on the law day and night. The prophet's "why" is not ignorance but astonished reproof of men who rose against a Savior who had done them only good.
+**"By the mouth of thy servant David"**: The Creator to whom the apostles pray is the one who spoke through David, and [Didymus](#c-65b284c5a1adc8de) turns this against heretics who assign the old covenant to a demiurge and the new to a different God, the Father of Christ. The prayer shows, he argues, that the two are the same God, who gave both covenants. [Irenaeus](#c-0b100a72c020e618), against Valentinus and Marcion, cites the whole prayer as the voice of the Church "from which every Church had its origin", which called on the Maker of heaven and earth, announced by the prophets, and on Jesus Christ his Son, and knew no other God. As Irenaeus and [Chrysostom](#c-00edccf05ed26198) quote the verse, God speaks through David by the Holy Ghost. Chrysostom compares this with Christ's saying that he casts out devils by the Spirit of God: "the Father also speaks by the Spirit."
 '''

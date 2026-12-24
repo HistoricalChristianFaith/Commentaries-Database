@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "6352d346e84d7fee"
-covering_hash = "b352a9cfd4a784a1"
-input_count = 10
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "4b450111884dff34"
+covering_hash = "4b450111884dff34"
+input_count = 12
 text = '''
-Commentators ask who this Joses is, what his surname means, and why a Levite lived in Cyprus. [Chrysostom](#c-78521e951dfdc88e) says Luke tells his good deed first so that Ananias's sin, amid "so great grace, so great miracles," appears at its worst, and [Oecumenius](#c-62b58f6239e6b4b1) likewise calls it "a greater rebuke to Ananias"; [Cassiodorus](#c-f7e8c43b5d582f4c) sets him as the faithful example who "went away unhurt, because he brought the entire price."
+Much of the comment on this verse concerns the new name the apostles gave Joseph (Joses). [Chrysostom](#c-5d0f30d8279b175a) supposes that he received it "from his virtue, as being qualified and suited for this duty". [Bede](#c-f780fa09a6e6abe2) finds a sacred meaning in it: he is rightly called son of consolation who, "despising present things, is consoled by the hope of future things", and the Holy Spirit is called Paraclete because He grants consolation, the joy of heavenly things, to those who are hard pressed in the world.
 
-**Which Joseph**: [Chrysostom](#c-5d0f30d8279b175a) doubts he is the companion of Matthias, who was called Justus and Barsabas; [Theophylact](#c-e32f1f1ff9359e4b) agrees. [Bede](#c-22ba9ac30824aa30) identifies him with the Barnabas later ordained apostle to the Gentiles with Paul, who returned to his native Cyprus, and distinguishes him from the candidate of the lot, whose name the better manuscripts give as Barsabas, "son of quiet." In his Retractions [Bede](#c-f0f9195e76955af5) questions Eusebius's placing Barnabas among the seventy, since Luke shows him joining the apostles after the ascension, unless he had followed Christ earlier without yet renouncing his possessions.
+**From Joseph to Barnabas.** [Bede](#c-1090314521e323cf) elsewhere says that the name was changed immediately after his renunciation. Joseph means "increased"; once he had been "increased and added to the number of the elect", he deserved, through the grace of the Spirit, both to be called son of consolation and to be one. Bede compares Saul, named Paul after receiving the rank of apostle. [Jerome](#c-7c55d4d15f7fd1c2) records other possible meanings of Barnabas, "son of a prophet, or son of one coming", beside "son of consolation", which he says most accept.
 
-**"The son of consolation"**: [Chrysostom](#c-5d0f30d8279b175a) and [Theophylact](#c-e32f1f1ff9359e4b) think he received the name for his virtue; [Oecumenius](#c-62b58f6239e6b4b1) calls it the apostles' "testimony of compassionate virtue," a name meaning "encouragement and mercy." [Jerome](#c-7c55d4d15f7fd1c2) offers three meanings: "son of a prophet, or son of one coming, or (as most think) son of consolation." [Erasmus](#c-de4091664695459f) notes the name is Aramaic. [Bede](#c-f780fa09a6e6abe2) finds a sacred sense in any interpreted name: "He is rightly called the son of consolation, who, despising present things, is consoled by the hope of future things," since the Spirit is called Paraclete for granting consolation; so Peter is Bar Jona, "son of the dove."
+**Which man is this?** [Chrysostom](#c-5d0f30d8279b175a), followed by [Theophylact](#c-e32f1f1ff9359e4b), thinks he is not the man named with Matthias (Acts 1:23), since that man was also called Justus. [Bede](#c-22ba9ac30824aa30) also separates the two, by a letter and by meaning: he appeals to the more correct manuscripts for the name Barsabas, and to the Book of Hebrew Names, which explains the other man's name as "son of quiet". He thinks this Barnabas is the later apostle to the Gentiles with Paul. In his Retractions, [Bede](#c-f0f9195e76955af5) finds it remarkable that Eusebius counts Barnabas among the seventy disciples, when Luke clearly writes that he came to the apostles after the ascension; unless perhaps he had followed Christ earlier without yet renouncing all he owned. Whether that would agree with the gospel's teaching, Bede adds, anyone can easily see.
 
-**"A Levite, and of the country of Cyprus"**: For [Chrysostom](#c-5d0f30d8279b175a) the detail shows "the breaking up of the Law," Levites having moved abroad while keeping the name. [Oecumenius](#c-62b58f6239e6b4b1) says the law "was already relaxed"; [Theophylact](#c-e32f1f1ff9359e4b) is sharper: Levites were "relocating to foreign countries and deriving profit for themselves there."
+**"A Levite, and of the country of Cyprus".** How could he be both? [Chrysostom](#c-5d0f30d8279b175a) answers that Levites were by then moving to other countries and were still called Levites, and he sees here a sign of "the breaking up of the Law". [Theophylact](#c-e32f1f1ff9359e4b) says that the law was already being violated, and that Levites were settling abroad and making a profit there.
+
+**Before Ananias and Sapphira.** [Chrysostom](#c-78521e951dfdc88e) explains that Luke puts the virtuous man first to show how grave Ananias's sin was: with so many giving, and such grace and miracles around him, he learned from none of it. [Oecumenius](#c-62b58f6239e6b4b1) likewise takes Joseph's example as a rebuke to Ananias.
 '''

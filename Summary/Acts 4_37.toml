@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "5d64697ea76ded9e"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "555952e4ce48d75c"
 covering_hash = "555952e4ce48d75c"
-input_count = 5
+input_count = 6
 text = '''
-Barnabas's sale is read in two ways: as the foil for Ananias in the next chapter, and as a lesson about money. [Chrysostom](#c-78521e951dfdc88e) takes "Having land" to mean "that this was all he possessed," and says Luke records the deed first so that Ananias, "taught by none of these, but blinded by covetousness," stands condemned. [Oecumenius](#c-62b58f6239e6b4b1) calls Joseph's example "a greater rebuke to Ananias" and the passage "the preparation for the destructive narrative concerning Ananias and Sapphira." [Cassiodorus](#c-f7e8c43b5d582f4c) draws the contrast plainly: Barnabas "went away unhurt, because he brought the entire price."
+Several of these commentaries read Barnabas's gift against the story that comes next, the fraud of Ananias and Sapphira. [Chrysostom](#c-78521e951dfdc88e) says that the writer of Acts, about to tell of Ananias, "first mentions him who performed the virtuous deed" to show that Ananias's sin was of the worst kind: with so great a multitude doing the same, and such grace and miracles around him, he learned from none of it and, "blinded by covetousness", destroyed himself. He takes "having land" to mean that this was all Barnabas possessed.
 
-On laying the money at the apostles' feet, [Bede](#c-f314598e6b35f254), quoting Arator, says they "teach that gold should be trampled, placed under the feet," since from it "earthly cares come to the hearts." [Erasmus](#c-56758b738a33b687) makes Barnabas "an example to many to imitate evangelical generosity," laying down the money "as though it were a trifle, to be treated with disdain."
+**Barnabas and Ananias.** [Oecumenius](#c-62b58f6239e6b4b1) follows Chrysostom closely in making Barnabas's success "a greater rebuke to Ananias", and adds that Ananias too imitated Barnabas, but did not carry the act out properly, and so brought destruction on himself. [Cassiodorus](#c-f7e8c43b5d582f4c) sets the two side by side as examples of faithful and deceitful people, and locates the difference in the price: Barnabas "went away unhurt, because he brought the entire price", while Ananias and his wife kept part back by fraud.
+
+**"At the apostles' feet."** [Bede](#c-f314598e6b35f254) explains the gesture by quoting Arator: the apostles avoid touching the money and, by having it placed under their feet, "teach that gold should be trampled", since earthly cares come to the heart from it. [Erasmus](#c-56758b738a33b687), in the 16th century, sees in it the giver's own attitude: Barnabas laid the money down "as though it were a trifle, to be treated with disdain", and so was an example to many of "evangelical generosity".
+
+**From selling land to giving it.** The letter of [Pope Urban I](#c-f7f393f9ecfa2d34) cites the passage for the life in common, which it says still continues among good Christians, and most of all among the clergy. It then explains why the practice changed: the clergy and the rest of the faithful saw that lands handed over to the churches, instead of being sold, could support believers better from their revenues, "not only in present but also in future times", than the money from an immediate sale.
 '''

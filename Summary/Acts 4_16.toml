@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "cc80311be2cbacd2"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "612fd9d7bcfea0c8"
 covering_hash = "612fd9d7bcfea0c8"
-input_count = 6
+input_count = 9
 text = '''
-Every input here is by Chrysostom: three passages from his homily on Acts read the verse, and three other works turn the council's question into a lesson on persecution. In the homily, [Chrysostom](#c-bbfa25fdb742c207) answers "What shall we do?" with "O the folly!": the council supposed that men "who had tasted of the conflict, would now take fright at it." Instead, "The more they wished to hinder, the more the business grew upon their hands."
+Most of what is gathered here is Chrysostom's. Preaching on Acts, he hears in the council's question the difficulty of men who cannot undo what has been done, and the folly of expecting to frighten the apostles ([Chrysostom](#c-bbfa25fdb742c207)). In other works he returns to the same question as proof that those who suffer for God get the better of those who make them suffer ([Chrysostom](#c-985d6cdcdb8a303c)).
 
-**"We cannot deny it"**: the admission is forced, not honest. [Chrysostom](#c-21741ac151ebb553) infers "they would have denied it, if the thing had not been so: if the testimony had not been that of the people in general." Owning the miracle yet moving against it, the rulers show "effrontery," [Chrysostom](#c-ecc86f5ca352c585) says, as the apostles show "greatness of mind."
+**"What shall we do to these men?"** [Chrysostom](#c-bbfa25fdb742c207) sees "the fear of men" at work in the council. As in the case of Christ, they could neither undo the deed nor cast it into the shade, and their hindering only made the faith gain ground. It was folly, he says, to suppose that men who had "tasted of the conflict" would now take fright at it. [Oecumenius](#c-288dd3dc0c73572a) notes that they do not take the apostles to Pilate, as they did Christ, but judge the case themselves. He gives two motives: first shame, then fear of being accused themselves.
 
-**The persecuted prevail**: Elsewhere Chrysostom cites the rulers' perplexity as proof that the sufferers win. Expounding "more than conquerors" in Romans, [Chrysostom](#c-985d6cdcdb8a303c) marvels that though the rulers "imprisoned them and beat them, they were yet at a loss and in perplexity, as they got overcome by the very things whereby they expected to conquer," for they waged "a war not against men, but against that invincible Might." In the Genesis homilies, [Chrysostom](#c-3f9228d773613228) says that when God wills he "makes those who suffer stronger than those who inflict it": "Though they had them in their power, they were at a loss," since virtue "prevails even in suffering." On Psalm 48 (49), [Chrysostom](#c-deb68d7e8fdac144) contrasts the "judges and rulers" with the "men on trial": "nevertheless the latter prevailed over the former."
+**"We cannot deny it."** [Chrysostom](#c-21741ac151ebb553) takes these words as an admission: they would have denied the miracle, had it not been so and had the people in general not testified to it. The sign itself, he says, "stopped their mouths." [Cassiodorus](#c-7f28762070936400), summarizing the whole episode, says it was while "perturbed by the truth itself" that they forbade the preaching.
+
+**Judges at a loss before their prisoners.** Commenting on a psalm, [Chrysostom](#c-deb68d7e8fdac144) points to the reversal: one side sat as judges and rulers, the other stood bound and on trial, yet the prisoners prevailed. In a homily on Genesis he hears the question as asked even after the apostles had been scourged, and concludes that virtue overcomes those who inflict suffering "even in the very act of suffering" ([Chrysostom](#c-853a9bb209ce95f7)). Another Genesis homily adds that this happens when God wills it, and that wickedness "displays its own weakness even in acting" ([Chrysostom](#c-3f9228d773613228)). On Romans he uses the scene to explain "we are more than conquerors": the persecutors were overcome by the very things with which they expected to conquer, so that one might learn that their war was "not against men, but against that invincible Might" ([Chrysostom](#c-985d6cdcdb8a303c)).
 '''

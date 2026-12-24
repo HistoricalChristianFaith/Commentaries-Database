@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "8225571d6b00290c"
-covering_hash = "3ce36ec5f8551584"
+covering_hash = "6a9f575d64001853"
 input_count = 10
 text = '''
-The commentaries take up both halves of the verse: how the apostles bore "witness of the resurrection" with great power ([Chrysostom](#c-6f15dabc19121b3c), [Bede](#c-678f70b506d003f2)), and why "great grace was upon them all" ([Oecumenius](#c-f820e1a698fdb0a2)).
+The comments on this verse take up its two halves: the apostles' powerful witness to the resurrection, and the "great grace" that rested on the believers. [Chrysostom](#c-890149f73ccffe37) ties the second to the sharing of goods described in the next verse: grace was upon them all because none among them lacked.
 
-**"Witness of the resurrection".** [Chrysostom](#c-30c61ac4b7ae0c8e) reads the Greek verb, "rendered," as the language of a deposit: "he speaks of it as a debt or obligation," which the apostles paid off with boldness to all. [Oecumenius](#c-06da966896afc812) and [Theophylact](#c-a42f5c3be4d20f6b) follow him, the apostles speaking as men entrusted with something, "as if concerning a debt" (Oecumenius) or "as if of a duty" (Theophylact). [Irenaeus](#c-fa0e711926a2f42f) gives the content of the witness from the apostles' own preaching: "The God of our fathers raised up Jesus," whom the rulers slew, to give repentance and forgiveness of sins. Answering an objection that cited this verse, [Aquinas](#c-d418e0809d2ac4e4) says the apostles could testify to the Resurrection "even by sight," because they saw alive the Christ they had known to be dead, though they came to that sight through the message already received from angels.
+**"With great power."** For [Chrysostom](#c-6f15dabc19121b3c) this means that the apostles showed their testimony "Not in word, but with power", as Paul says that his own preaching was not with persuasive words of human wisdom but "with manifestation of the Spirit and of power"; and the verse says not merely power, but great power. [Oecumenius](#c-06da966896afc812) points to miracles: by divine signs they were showing the divine power of the one who had risen.
 
-**"With great power".** For [Chrysostom](#c-6f15dabc19121b3c) the witness was "Not in word, but with power," as Paul preached "with manifestation of the Spirit and of power" (1 Corinthians 2:4), and not merely with power but with great power. Oecumenius explains: "by divine signs they were showing divine power of Him who had risen from the dead." [Bede](#c-678f70b506d003f2) sees the verse distinguishing "the order of teachers and the attentive listeners": the believers bound by charity, the apostles, "shining with powers," revealing the mysteries of Christ.
+**A witness that was owed.** [Chrysostom](#c-30c61ac4b7ae0c8e) hears in the verb for giving witness the language of "a debt or obligation": the apostles are like people entrusted with a deposit, who boldly pay it off to all. [Oecumenius](#c-06da966896afc812) and [Theophylact](#c-a42f5c3be4d20f6b) also speak of something entrusted to them, Oecumenius comparing it to a debt and Theophylact to a duty.
 
-**"Great grace was upon them all".** [Chrysostom](#c-890149f73ccffe37) links the grace to the next verse: it came because "there was none that lacked," through the ardour of the givers, who neither kept back part nor gave as if it were their own. [Theophylact](#c-a878df2731885ac7) follows him: "great grace," because there was not a single poor person, owing to the givers' generosity. [Oecumenius](#c-f820e1a698fdb0a2) traces the grace to "mutual love."
+**What they testified.** [Irenaeus](#c-fa0e711926a2f42f) fills in the witness with the apostles' own words: "The God of our fathers raised up Jesus", whom their hearers had killed, and exalted him to give repentance to Israel and forgiveness of sins. He places this after the believers' prayer, in which he hears the voices of the first Church, calling on the Maker of all things and knowing no other God, at a time when there was neither Valentinus nor Marcion. [Aquinas](#c-d418e0809d2ac4e4) explains how the apostles could testify to the resurrection "even by sight": with their own eyes they saw alive the Christ whom they had known to be dead, though people came to that sight through a message first received from angels.
+
+**Teachers and hearers.** [Bede](#c-678f70b506d003f2) finds two groups distinguished here: the multitude of believers, who despised their possessions and were bound together by charity, and the apostles, who, "shining with powers, revealed all the mysteries of Christ."
+
+**"Great grace was upon them all."** [Chrysostom](#c-890149f73ccffe37), followed by [Theophylact](#c-a878df2731885ac7), explains that no one was in want because the givers were so ardent: they did not keep back a part, nor give everything as though it were still their own. Theophylact adds that all the believers were sustained as though from a single household. [Oecumenius](#c-f820e1a698fdb0a2) says that the grace came "from mutual love": because they claimed nothing for themselves, none among them was in need, and in this he sees an imitation of David's words, "You open your hand and satisfy every living thing."
 '''

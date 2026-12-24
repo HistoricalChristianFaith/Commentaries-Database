@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "a86923c2277f3e69"
-covering_hash = "a86923c2277f3e69"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "4f87dfffd4cb8e8a"
+covering_hash = "4f87dfffd4cb8e8a"
+input_count = 9
 text = '''
-[Chrysostom](#c-e8126796b94858e2), [Oecumenius](#c-bec15d1bf1b0cc33) and [Theophylact](#c-34ec9421101039fa) dwell on why the rulers seized the apostles and kept them overnight, and on how the plan turned against them.
+[Chrysostom](#c-77519326568aefb8) sees in this arrest how sin grows bolder. The men who had needed someone to deliver Christ up to them now seize the apostles with their own hands, "more audacious and more impudent since the Crucifixion." Sin still "struggling to the birth" feels some shame, he explains, but once fully born it makes those who practise it more shameless. [Oecumenius](#c-bbbb0bb1e1f705ad) and [Theophylact](#c-0a79e032133dacfd) follow him in the contrast with Christ's betrayal. All three also say that the apostles met these dangers only after their speeches and a miracle, once they had grown bold, and by God's disposing or permission.
 
-**Boldness in the arrest.** [Chrysostom](#c-e8126796b94858e2) exclaims "What impudence!": with the captain of the temple beside them they did not fear the crowd, their hands "still reeking with the blood of the former victim." In another passage [Chrysostom](#c-1b6c96fd2da178f2) contrasts Christ, taken at midnight and led away at once for fear of the multitude, with the apostles, held boldly until morning; nor do the rulers take them to Pilate, "being ashamed and blushing at the thought of the former affair." [Oecumenius](#c-bbbb0bb1e1f705ad) notes the Jews' "progress... to boldness" after the cross, now laying hands on the apostles themselves. [Cassiodorus](#c-7f28762070936400) gives the motive plainly: they were jailed "to prevent the whole crowd believing them."
+**"Put them in hold unto the next day."** [Chrysostom](#c-e8126796b94858e2) says the captors wished to abate the apostles' spirit, "but the delay only served to make the Apostles more intrepid"; [Theophylact](#c-34ec9421101039fa) repeats the point. [Oecumenius](#c-bec15d1bf1b0cc33) treats the evening hour as the reason the captors alleged for not bringing the apostles before the assembly at once. The interval let them use prison to frighten and soften the apostles, yet the delay "was contrived in order that they might become bolder."
 
-**Bound in public, questioned in private.** [Oecumenius](#c-bbbb0bb1e1f705ad) says the apostles were bound before the multitude to frighten the onlookers but examined privately "so that the hearers might not profit from their boldness." [Theophylact](#c-69bab5b138aaf0bc) says the same and adds that "the opposite happened."
+**Compared with Christ's arrest.** [Chrysostom](#c-1b6c96fd2da178f2) notes that Christ was taken at midnight and led away without delay, because His captors feared the multitude, whereas here they were bold enough to wait. But they no longer go to Pilate, being ashamed of the former affair and afraid of being taken to task for it.
 
-**The night in custody.** For [Chrysostom](#c-e8126796b94858e2) the delay was meant "to abate their spirit" but "only served to make the Apostles more intrepid"; he also notes that the chiefs of the apostles are the ones arrested, becoming a pattern so the rest need no longer lean on each other. [Oecumenius](#c-bec15d1bf1b0cc33) says the rulers pleaded the evening for not convening the assembly at once, hoping to terrify and soften the apostles by imprisonment, but the delay was "contrived in order that they might become bolder." [Theophylact](#c-34ec9421101039fa) likewise says the Jews wished to humble them, "while the prolonged time made the apostles all the more fearless."
+**Why arrest them, and why in public?** [Cassiodorus](#c-7f28762070936400) gives the motive as the success of the preaching: seeing that about five thousand had believed, the leaders jailed the apostles to keep the whole crowd from believing. For [Chrysostom](#c-77519326568aefb8), the temple captain's presence was meant to make the matter look like a public crime and not a private prosecution. [Oecumenius](#c-bbbb0bb1e1f705ad) adds that they bound the apostles before the multitude to make those who saw it more cowardly, but examined them privately so that hearers would not profit from their boldness. [Theophylact](#c-69bab5b138aaf0bc) says the same, and remarks that with the onlookers "the opposite happened."
+
+**An example to the other apostles.** [Chrysostom](#c-e8126796b94858e2) asks us to consider who is arrested: the chiefs of the apostles, who become a pattern to the rest, teaching them no longer to "crave each other's support, nor want to be together."
 '''

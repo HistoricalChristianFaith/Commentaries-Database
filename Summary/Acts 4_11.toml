@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "1296b11fb6da9ea8"
 covering_hash = "4d08138bd3fa9159"
 input_count = 9
 text = '''
-Peter applies the psalm's rejected stone (Ps 118:22, "Psalm 117" in [Cassiodorus](#c-7f28762070936400)) to Jesus, and [Oecumenius](#c-6a6e3231bddc0d69) insists the stone is Christ, "in whose name the lame man was healed," not the lame man himself. Two lines of reading follow: the warning Peter's hearers should take, and the corner that joins two walls.
+"This is the stone" does not mean the lame man, [Oecumenius](#c-6a6e3231bddc0d69) explains, but Jesus Christ, in whose name he was healed. Peter is adding words from Scripture, [Oecumenius](#c-c33e1dcb659f91b7) also notes, citing the psalm about the stone the builders rejected.
 
-**A warning to the builders**: [Chrysostom](#c-fb330f1cff0a2cfe) hears Peter recalling "a saying which was enough to frighten them": whoever falls on this stone will be broken (Matt 21:44). In another passage [Chrysostom](#c-6957adf270758ab2) has Peter go on to teach that "the Stone is indeed approved!" [Oecumenius](#c-c33e1dcb659f91b7) notes that after pressing them Peter adds the testimony of Scripture.
+**"The head of the corner."** A cornerstone joins two walls, and [Oecumenius](#c-6a6e3231bddc0d69) takes these as the people from the Jews and the people from the Gentiles, brought into one faith. [Theophylact](#c-b4e8706dc4ec6473) sees the two peoples, those of each who believe, united through the stone "into one building of the Church". [Erasmus](#c-106528a315229f7b), in the 16th century, ties this to the resurrection: when Christ rose, He was set in place as head of the Church, binding all together as a cornerstone makes the walls on either side continuous.
 
-**The head of the corner**: [Bede](#c-1857745d8d837802) makes the builders the Jews, who alone read the law and the prophets and found there the cornerstone meant to embrace two walls; "because they preferred to stand on one wall, that is, to be saved alone, they rejected the stone," yet God set it as cornerstone so that one building of faith might rise "from the two testaments and the two peoples." [Oecumenius](#c-6a6e3231bddc0d69) likewise sees the stone joining the people from the Jews and those from the Gentiles in one faith, and [Theophylact](#c-b4e8706dc4ec6473) calls it the head of believing Jews and believing Gentiles "united through it into one building of the Church." [Erasmus](#c-106528a315229f7b), in the Reformation era, makes the builders the Jewish teachers and dates the stone's placing to the resurrection: as a corner stone makes the walls continuous, "so Christ has bound all together in one faith."
+**"You builders."** For [Erasmus](#c-106528a315229f7b) these are the teachers of the Jews, who rejected Christ "as if He were useless". [Bede](#c-1857745d8d837802) says the builders were the Jews, who alone read the law and the prophets while the nations lived among idols. There they found that Christ would come in the flesh and build two peoples in Himself. Because they preferred "to stand on one wall, that is, to be saved alone", they rejected a stone suited to two. God set it in place against their will, so that one faith might arise from the two testaments and the two peoples.
 
-**Among the stones of Scripture**: [Cyprian](#c-4621c0269be09ba5) cites Peter's speech among testimonies "That Christ also is called a Stone," beside Isaiah's precious corner stone and Zechariah, and then reads other stones as figures of Christ: Jacob's pillow anointed with unction, the stone Moses sat on while Amalek, "that is, the devil," was overcome, David's stone that struck Goliath, and Samuel's Ebenezer, "the stone that helpeth."
+**A warning and a lesson.** [Chrysostom](#c-fb330f1cff0a2cfe) says Peter reminds the rulers of a saying that was enough to frighten them: whoever falls on this stone will be broken, and it will grind to powder anyone it falls on. But Peter also goes on to teach them, [Chrysostom](#c-6957adf270758ab2) says: by adding that it became the head of the corner, he shows that the stone they despised "is indeed approved".
+
+**The stone throughout Scripture.** [Cyprian](#c-4621c0269be09ba5) cites Peter's words among his proofs that Christ is called a stone, and finds the same stone in Israel's history. It is the one Jacob placed at his head, "because the head of the man is Christ"; the one Moses sat on while Amalek was overcome, as the devil was by Christ; and the one with which David struck Goliath's forehead, signifying that the devil and his servants are thrown down.
 '''

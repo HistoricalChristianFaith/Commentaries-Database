@@ -1,13 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "75d8242657bba888"
-covering_hash = "001969fa8ab9f1e9"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "cb7028cf93733ac7"
+covering_hash = "11333f70f224e78f"
+input_count = 7
 text = '''
-[Chrysostom](#c-133922d44c3bfd72) reads the prophecy of kings and rulers gathered "against the Lord, and against his Christ" as a comfort to the apostles, "that in vain are all the imaginations of their foes," and as a way to hold God to His own covenants; [Oecumenius](#c-10bc5f8c6974991c) and [Theophylact](#c-7a78ce68cbf7a4bc) follow him closely.
+The verse continues the psalm that the believers quote in their prayer. [Bede](#c-c8bb1e21c56917fe) asks who its kings and rulers are, while [Chrysostom](#c-133922d44c3bfd72) asks why the believers pray these words at all: they hold God to His own promises, and comfort themselves that their enemies' plans are in vain.
 
-[Bede](#c-c8bb1e21c56917fe) identifies the rulers as the leaders of the Jews and Pilate, and explains the plural "kings" by Herod the tetrarch, who consented with Pilate in the Lord's death. It may also take in the Herod who killed the children in Bethlehem: though not living at the same time, both stood against the Lord "with the same hatred and wickedness of mind." He notes that the two verses complete each other, the first borrowing "against the Lord and against His Christ" from the second and the second borrowing "why" from the first. "Kings of the earth" distinguishes them from pilgrims on earth for whom the kingdom is kept in heaven.
+**The kings and the rulers.** [Bede](#c-c8bb1e21c56917fe) says the verse speaks of the leaders of the Jews and Pilate, with "kings" in the plural because of Herod the tetrarch, as the apostles' next words show. He also allows that the plural may cover two Herods: the tetrarch who consented with Pilate in the Lord's death, and the earlier Herod who killed the children in Bethlehem. They did not live at the same time, but they stood against the Lord "with the same hatred and wickedness of mind." They are called kings "of the earth," he adds, to distinguish them from those who are pilgrims on earth and whose kingdom is kept in heaven.
+
+**How the two verses fit together.** [Bede](#c-c8bb1e21c56917fe) notes that each half of the quotation completes the other. "Against the Lord, and against his Christ" belongs also to the raging of the nations in the verse before, and the "why" of that verse belongs also to the kings and rulers here. [Oecumenius](#c-3d260130c837ac6f) takes the nations that rose up against Christ to be Jews, who came from the various nations among which they were scattered.
+
+**Why they pray this prophecy.** For [Chrysostom](#c-133922d44c3bfd72), they bring it forward "to sue God, as one may say upon His own covenants," and to console themselves. [Theophylact](#c-7a78ce68cbf7a4bc) gives the same two reasons, as does [Oecumenius](#c-10bc5f8c6974991c), in an excerpt his catena gives to Chrysostom. That excerpt also points to their modesty: they do not ask for their enemies to be destroyed, but for boldness to speak God's word. [Cassiodorus](#c-d14774b6b81b8063) says they confirmed that what was written had come to pass in Jerusalem according to God's counsels.
+
+**One God, and His Christ.** [Irenaeus](#c-0b100a72c020e618) quotes the prayer, this verse included, as the "voices of the Church from which every Church had its origin." The disciples, he says, perfected by the Spirit, called upon the God who made heaven and earth and was announced by the prophets, and upon Jesus Christ His Son, whom God anointed, and they knew no other God. Valentinus, Marcion and the other subverters of the truth, he adds, were not there at that time.
 '''
