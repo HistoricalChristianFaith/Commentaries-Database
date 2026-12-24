@@ -1,13 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "ff0e922206b5d42f"
-covering_hash = "99c5627cc97d7bf7"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a8febb1806edbcbe"
+covering_hash = "705e1134ee16cb58"
+input_count = 7
 text = '''
-[Chrysostom](#c-b3bfbf1cee8ef8fd) finds the wonder in the timing: the people's champion is born "neither after nor before, these things, but in the very midst of the storm." Elsewhere [Chrysostom](#c-bc2f2d2de0770a8b) sees here God's "fulness of ways and means," more wonderful than Joseph's sale: the king nourished the very one who was to overthrow his dominion. He calls this a "figurative enacting" of the resurrection, though the resurrection, unlike these events, is God's act independent of human purpose.
+For [Chrysostom](#c-b3bfbf1cee8ef8fd) the wonder lies in the timing: the people's future champion is born "neither after nor before, these things, but in the very midst of the storm." [Oecumenius](#c-947c5c800e721412) and [Theophylact](#c-30e70a74929b4257) explain what it means that the child was fair, and several of the comments marvel that Moses grew up in the care of the very king he was to overthrow.
 
-On "exceeding fair," [Oecumenius](#c-947c5c800e721412) reads "pleasing to God, that is, well-pleasing or beloved of God," a word that "primarily signifies one sinless in body in childhood." [Theophylact](#c-30e70a74929b4257) says the child was beautiful "because grace was flourishing in him"; seeing this, his parents spared him, but, fearing the decree, hid him.
+**"Exceeding fair"**: [Oecumenius](#c-947c5c800e721412), whose text says that Moses was "pleasing to God", takes this as "well-pleasing or beloved of God", and adds that the word "pleasing" primarily describes someone "sinless in body in childhood." [Theophylact](#c-30e70a74929b4257) says that the parents saw the child was beautiful "because grace was flourishing in him."
+
+**Three months in his father's house**: [Theophylact](#c-30e70a74929b4257) explains that the parents spared the child because of his beauty, but hid him because they feared the decree. Fear at last made them resolve to cast him away, yet compassion made them do it cunningly. They made an ark in imitation of Noah's, called on Noah's God, and put the child into the river, so as to seem obedient and still save him.
+
+**Raised by the king he would overthrow**: [Chrysostom](#c-bc2f2d2de0770a8b), followed by [Theophylact](#c-cf969f1ed395f642), finds this more wonderful than the story of Joseph, sold by his brothers: the king reared the one who was to end his power, a child who had himself been meant to die. [Oecumenius](#c-0f8864b1f7b339e7), in an excerpt his catena gives to Chrysostom, adds that the Devil advanced God's promise by the very things with which he strove to dissolve it. In another comment, [Oecumenius](#c-0d2d5baf217daf32) asks why this was mentioned, and answers that it shows that even now those who "arm themselves against Christ and his disciples" do not recognize that they will meet a like fate, caught in the works of their own hands.
+
+**A figure of the resurrection**: [Chrysostom](#c-bc2f2d2de0770a8b) sees in these events "a figurative enacting, so to say, of the resurrection of the dead." But he marks a difference: they came about "in connection with man's purpose", which is not the same as God himself doing a thing.
 '''

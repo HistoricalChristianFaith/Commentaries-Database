@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "6276863925891466"
-covering_hash = "bea59beda446d5e7"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "23f4c33c6de8d013"
+covering_hash = "26531aebd0e414ab"
+input_count = 4
 text = '''
-Three different notes attach to "Solomon built him an house." [Chrysostom](#c-e20e6551e114529c) deflates the builder: "They thought Solomon was great," but he was "not better than his father, nay not even equal to him." [Oecumenius](#c-44c91bb36a32f034) gives the history: Solomon began the temple in the four hundred eightieth year after the exodus, as the third book of Kings relates, when after long wandering Israel chose one place in Jerusalem, "which God had held in honor." [Jerome](#c-b6cfeef8281cc352), in his commentary on Isaiah, reads the verse with what follows: Solomon built a house "without doubt for God; but the Most High does not dwell in things made with hands," and Solomon himself, "the builder of the Temple," confesses this at length in his prayer (1 Kings 8).
+[Chrysostom](#c-a3d62e575dc1f99b) hears in this verse a contrast between son and father. David found favor and desired to build, yet "he builded not, he, the wonderful, the great; but the castaway, Solomon." Commenting on the verse by itself, [Chrysostom](#c-e20e6551e114529c) corrects those who "thought Solomon was great": he was plainly not better than his father, "nay not even equal to him."
+
+[Jerome](#c-b6cfeef8281cc352), who cites Stephen's words while explaining Isaiah, grants that Solomon built the house "without doubt for God", but reads on at once to what follows: the Most High does not dwell in things made with hands. If heaven is his throne and earth his footstool, he asks, how can he "be shut up in a small place who fills all things"? Jerome directs this against those who think the invisible and incorporeal God can be enclosed in the temple of Jerusalem, and notes that Solomon, its own builder, confesses the same truth at length in his prayer to the Lord (1 Kings 8).
+
+[Oecumenius](#c-44c91bb36a32f034) supplies the history: Solomon began the temple in the four hundred eightieth year after the exodus, after the people had long wandered and had chosen one place, Jerusalem, "which God had held in honor." The mistake he sees is that they then said God dwelt only there. God's question, "What house will you build for me, who have heaven for a throne, and the earth for the footstool of my feet?", answers those who supposed his nature to be confined, showing that he is everywhere and that nothing can contain him.
 '''

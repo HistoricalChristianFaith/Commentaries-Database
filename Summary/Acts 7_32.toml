@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "9033448aef9dca1d"
 covering_hash = "7826afdc197efaf1"
 input_count = 7
 text = '''
-The comments on this verse turn on who is speaking from the bush and on Moses' trembling, with one note on the wording of the text ([Chrysostom](#c-52589dab5a5a5eef), [Oecumenius](#c-431bcbe4d3bc7080), [Bede](#c-57e795e02ea1c4f1)).
+The main question here is who says "I am the God of thy fathers", since Stephen has just said that an angel appeared in the bush. [Chrysostom](#c-52589dab5a5a5eef) answers that the speaker is Christ, "the Angel of the Great Counsel" of Isaiah 9:6 in the Greek, who by these words shows that he is "none other than" the God of Abraham, Isaac and Jacob.
 
-**I am the God of thy fathers.** For [Chrysostom](#c-52589dab5a5a5eef) the voice shows that the Angel who appeared is "none other than 'the God of Abraham, and the God of Isaac, and the God of Jacob'", the "Angel of the Great Counsel", and that God here exhibits great loving-kindness. [Oecumenius](#c-82330afa8b5e03d5) makes the same identification: the angel is shown "speaking to the blessed Moses" as the God of the fathers. [Augustine](#c-4c9da280aa48efda) observes that Stephen "speaks both of angel and of Lord; and of the same as the God of Abraham, and the God of Isaac, and the God of Jacob; as is written in Genesis." [Theophylact](#c-d02736a5e45db2c9) notes simply that "Moses is also deemed worthy of a voice." [Bede](#c-57e795e02ea1c4f1) records that the Greek reads "I am the God of your brothers."
+**The angel who is God.** [Oecumenius](#c-82330afa8b5e03d5) gives the same reading from the same prophecy: Stephen calls the Son of God an angel, and shortly afterwards shows him speaking these words to Moses. In his next comment, [Oecumenius](#c-431bcbe4d3bc7080) says that the one first spoken of as an angel is now shown to be Lord and God. [Theophylact](#c-d02736a5e45db2c9) also takes the Angel as the Son. He sees here that Moses' flight did not disrupt God's plans, for the Angel appeared to him when he "did not even hope to return"; and the appearance came not in a temple but in a bush in the wilderness, where Moses was also "deemed worthy of a voice". [Augustine](#c-4c9da280aa48efda) makes a different point. Stephen has said that the God of glory appeared to Abraham, and he goes on to mention an angel appearing to Moses so that no one should think God was then seen by mortal eyes "in that which He is in Himself"; yet he speaks here "both of angel and of Lord", and of the same one as the God of Abraham, Isaac and Jacob.
 
-**Moses trembled.** [Oecumenius](#c-431bcbe4d3bc7080) admits that Stephen's wording is not exactly that of Exodus but holds it "equivalent", since "the one who trembles is not far from becoming fearful"; he compares Moses at Sinai saying "I am exceedingly afraid and trembling." [Chrysostom](#c-7b595b8e10931825) sets the scene above the Temple: in the Holy of Holies God is nowhere said to have appeared in this manner, "nor Moses to have thus trembled."
+**"Then Moses trembled."** For [Chrysostom](#c-7b595b8e10931825), the trembling helps to show how great this appearance was. There is no temple, yet the place is holy "through the appearance and operation of Christ", and this is "far more wonderful" than the Holy of Holies, where God is nowhere said to have appeared in this manner, nor Moses to have trembled so. [Oecumenius](#c-431bcbe4d3bc7080) notices that the wording does not seem to match Exodus exactly, but finds it equivalent, since one who trembles "is not far from becoming fearful"; at Sinai, too, Moses uses the two words side by side: "I am exceedingly afraid and trembling" (Hebrews 12:21).
+
+**The wording of the voice.** [Bede](#c-57e795e02ea1c4f1) records a different reading from the Greek, in which the voice comes "from heaven" and says, "I am the God of your brothers", instead of "your fathers".
 '''

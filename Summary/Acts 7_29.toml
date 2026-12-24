@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "2bcf455c095a5c67"
 covering_hash = "0db3cfd65764338c"
 input_count = 5
 text = '''
-Moses' flight to Midian is read as a step in God's plan that his people's hostility could not undo ([Chrysostom](#c-be6d92d74e86a6c4), [Chrysostom](#c-77a3fce3272264a0)), as a type of Christ's withdrawal from Judea ([Oecumenius](#c-490d0a6448b55994)), and as a lesson in patient exile and preparation ([Chrysostom](#c-3ef21f018da3b625), [Jerome](#c-20722fe071f96048)).
+Moses' flight looks like the defeat of his mission, but [Chrysostom](#c-77a3fce3272264a0) says that "neither did flight extinguish the plan of Providence, as neither did death", which an editor's note in the text takes to mean the death of Christ. [Oecumenius](#c-490d0a6448b55994) also turns to Christ here, reading the move to Midian as a figure of his withdrawal into Galilee.
 
-**Driven from one strange land into another.** [Chrysostom](#c-be6d92d74e86a6c4) sets the flight beside the story of Joseph: as the brothers sold Joseph "out of their own into a strange land", so "here, they drive from one strange land into another strange land" the man who was giving them good counsel. Yet in each case the one plotted against became the author of salvation for those plotting against him, and "by the means whereby the devil tried to bring to naught the promise of God, by those very means it was advanced." In a brief remark elsewhere in the same homily, [Chrysostom](#c-77a3fce3272264a0) adds that "neither did flight extinguish the plan of Providence, as neither did death", the death of Christ.
+**A benefactor driven out.** [Chrysostom](#c-be6d92d74e86a6c4) sets Moses beside Joseph. Joseph was sold out of his own land into a strange one; Moses is driven "from one strange land into another strange land", and that while giving good counsel. The people did not actually kill him, but in intention they did. Yet they were saved by the very man they had wronged, so that the means by which the devil tried to defeat God's promise were the means that advanced it.
 
-**Moses and Christ.** [Oecumenius](#c-490d0a6448b55994) makes the parallel explicit: when Christ's opponents said he cast out demons by Beelzebul, he "transferred from Judea into Galilee, just as Moses was transferred into the land of Midian", and called together a contest from among the nations.
+**Christ's withdrawal.** For [Oecumenius](#c-490d0a6448b55994), the Savior had pity on Israel, oppressed by Satan, and shut Satan up, as it were, in Hades. But those who should have thanked him said that he cast out demons by Beelzebul. For this reason he passed from Judea into Galilee, "just as Moses was transferred into the land of Midian", and "called together a contest from among the nations".
 
-**A stranger in the land.** [Chrysostom](#c-3ef21f018da3b625), in a later homily, holds up the exile as a model: for the sake of the afflicted Moses "became a fugitive, a wanderer, lonely and deserted", yet he never complained that God had overlooked him through forty years abroad. [Jerome](#c-20722fe071f96048) treats the same years as preparation: Moses "was trained for forty years in the wilderness" to lead the Jewish people, and only then "the shepherd of sheep became a shepherd of men."
+**The years as a stranger.** In another homily [Chrysostom](#c-3ef21f018da3b625) holds up the exile as an example of patience. Moses gave up royal luxury for the sake of the afflicted and became a fugitive, yet through forty years in a foreign land he never complained that God had overlooked him. So whoever suffers for doing good, or waits long, should not be offended: "The more the recompense is delayed, the more is the interest of it increased." [Jerome](#c-20722fe071f96048), who calls a town a prison and solitude paradise while granting that others may think otherwise, sees the forty years in the wilderness as training to lead the Jewish people: only after them did "the shepherd of sheep" become "a shepherd of men".
 '''

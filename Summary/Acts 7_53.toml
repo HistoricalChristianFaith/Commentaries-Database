@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "5fe018cd58fbca0c"
-covering_hash = "bc1a5d750f5fe782"
+covering_hash = "7b181d5b4ebd7b79"
 input_count = 7
 text = '''
-These comments ask how the Law came "by the disposition of angels," whether through angels in general or through the one who appeared to Moses in the bush, and what that mediation means; [Chrysostom](#c-a55f91980d897bee) and [Theophylact](#c-62c73e98894eb683) also press the charge that the Law's defenders do not keep it.
+Stephen's last words before his hearers' fury turn their own charge back on them. They stood up for the Law and accused him of blaspheming Moses; [Chrysostom](#c-a55f91980d897bee) says Stephen shows that it is they who blaspheme, against God as well as Moses, and who do not keep the Law. The other question the verse raises is what part angels had in giving a Law that came from God.
 
-**"By the disposition of angels"**: [Chrysostom](#c-a55f91980d897bee) offers two readings: "Some say (The Law), disposed by Angels; or, put into his hand by the Angel Who appeared to him in the bush." [Oecumenius](#c-23f77d75567af6c2), in a passage marked as Chrysostom's, glosses it as received "as commands of angels" and gives the bush reading as what "some also say," adding the mountain. [Theophylact](#c-62c73e98894eb683) combines the two: "arranged by Angels and delivered by the One who appeared in the bush."
+**"By the disposition of angels."** [Chrysostom](#c-a55f91980d897bee) gives two explanations: some say the Law was "disposed by Angels"; or it was put into Moses' hand by the Angel who appeared to him in the bush. [Theophylact](#c-62c73e98894eb683) joins the two: it was "arranged by Angels and delivered by the One who appeared in the bush." [Oecumenius](#c-23f77d75567af6c2), in an excerpt his catena gives to Chrysostom, takes the phrase to mean that they received the Law "as commands of angels", who gave Moses orders in the bush and on the mountain. The excerpt adds that some also speak of its being ordered by angels and entrusted to Moses through the angel who appeared to him in the bush.
 
-**The Word in the angels**: [Augustine](#c-488906bf38a6dd0c) takes the verse as the clearest proof that the Law was given through angels ("What is more evident than this?"), and holds that the Son, as the Word of God, "was in some wonderful and unspeakable manner in the angels," preparing His own advent. He joins it to Galatians, "ordered through angels in the hand of a mediator," taking the mediator to be not an angel but Christ, and says Father, Son and Spirit were figuratively signified in those angels, "by His own creature, not by His substance." [Bede](#c-ac6b8c632e2ebed4) glosses the verse with the same phrase: "ordained by angels, in the hand of a mediator."
+**God speaking through angels.** For [Augustine](#c-488906bf38a6dd0c), no believer doubts either that God gave the Law to Moses or that it was given by angels. The Word of God was "in some wonderful and unspeakable manner in the angels", and through them the Son was preparing his own coming. Father, Son and Holy Spirit were in these angels and were signified by them figuratively, in visible forms, but through a creature and not in God's own substance.
 
-**An order of mediation**: [Pseudo-Dionysius](#c-a178266a01b6ea44) notes that the Law comes straight from God yet "came to us through Angels," and reads this as a divine rule "that, through the first, the second are brought to the Divine Being," holding within every hierarchy of ranks.
+**Why angels at all?** [Pseudo-Dionysius](#c-a178266a01b6ea44) finds a rule of divine order here. Scripture describes the Law as coming straight from God, yet also teaches that it came to us through angels, as though God were laying down the rule that "through the first, the second are brought to the Divine Being": the more divine instruct and lead the less.
 
-**"And have not kept it"**: [Chrysostom](#c-a55f91980d897bee) says Stephen shows them "disobedient both to God, and to Angels, and the Prophets, and the Spirit": while accusing him of blaspheming Moses, they themselves oppose Moses and do not keep the Law. [Theophylact](#c-62c73e98894eb683) repeats the list of those they disobey. [Oecumenius](#c-c96ac60da7ae52cd), in an excerpt his catena gives to Ammonius, remarks that some of them treat bringing an offering like paying a tax.
+**"And have not kept it."** [Chrysostom](#c-a55f91980d897bee), followed by [Theophylact](#c-62c73e98894eb683), hears a disobedience that reaches to God, the angels, the prophets and the Spirit alike. [Augustine](#c-488906bf38a6dd0c) sees a purpose in the unkept Law: it made people transgressors, so that Christ might find some who would confess their guilt and receive him.
 '''

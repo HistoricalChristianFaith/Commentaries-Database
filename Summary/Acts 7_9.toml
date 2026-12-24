@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "4088dc54099ffb20"
-covering_hash = "59dfa9a60c82d0db"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "33c90b2f0e6c795a"
+covering_hash = "a0a023eae0decc57"
+input_count = 6
 text = '''
-These commentaries read the selling of Joseph as both a type of Christ and a lesson in providence: the brothers' envy unwittingly served God's plan. [Chrysostom](#c-2f792d6c511f43b3) says, "Here again, the type of Christ": the brothers had no fault to find with Joseph, and he came to bring them food, yet they ill-treated him. Even so, the promise, though long delayed, is fulfilled.
+[Chrysostom](#c-34b4f44480bc45de) finds in Joseph's story that the saints "were not exempt from tribulation, but that in their very tribulations they obtained help", and that the very people who did them harm helped to bring the outcome about. The brothers' crime made Joseph "the more glorious", and he came to reign in the very place where he was thought a slave.
 
-**Persecutors serving the outcome.** In a longer passage [Chrysostom](#c-34b4f44480bc45de) notes that Stephen humors his hearers' pride in the patriarchs "where it does no harm." He shows that the saints were not spared tribulation but found help in it, and that those who tried to cut the story short brought about the result. The brothers made Joseph more glorious, as Pharaoh's order to kill the children did Moses. "Thus also him who was sold for a slave, makes He to reign as king there, where he was thought to be a slave," and so Christ reigns "there... where they sold Him." On "God was with him," [Chrysostom](#c-6e8e258a32ba0e2c) says this too is aimed at the hearers: the brothers "unknowingly... helped to fulfil the prophecy," were themselves the cause, and the evils recoiled on them.
+**"Sold Joseph into Egypt."** [Chrysostom](#c-2f792d6c511f43b3) sees here "the type of Christ": the brothers had no fault to find with Joseph, who had come to bring them food, and still they ill-treated him. [Chrysostom](#c-34b4f44480bc45de) elsewhere carries the likeness further: as Joseph became king where he had been a slave, so Christ gives proof of His power in His death, and reigns "where they sold Him".
 
-**Joseph's forbearance.** [Theophylact](#c-0db6ab618d93cdcb) says the brothers sold a blameless brother who had come with food for them, "involuntarily becoming the agents of his prosperity" and bringing fear and shame on themselves. Joseph bore no malice, fed them in the famine and made them known to Pharaoh. [Oecumenius](#c-8160256cb3016aaf) sets the brothers' envy beside Joseph's forgetting of injuries: "when he could have done so, he did not take vengeance on those who had wronged him, but rather returned benefits."
+**Unwitting helpers of the promise.** The brothers, says [Chrysostom](#c-6e8e258a32ba0e2c), helped to fulfil the prophecy without knowing it, and the evils recoiled on themselves. [Theophylact](#c-0db6ab618d93cdcb) follows him in this: against their will they became the agents of Joseph's prosperity, though "only after many trials for him", and they brought on themselves "great fear and unbearable shame". [Chrysostom](#c-be6d92d74e86a6c4) also sets Joseph beside Moses: each was injured by his own people and then saved them. He takes this as proof of Gamaliel's saying, "If it be of God, ye cannot overthrow it": the means by which the devil tried to defeat God's promise were those that advanced it.
+
+**"Moved with envy."** For [Oecumenius](#c-8160256cb3016aaf), the history sets before us both the brothers' envy and Joseph's forgetting of injuries: when he could have taken vengeance, he "returned benefits". After this, he notes, comes the rebuke of those who were openly and furiously moved against Christ and his disciples. [Theophylact](#c-0db6ab618d93cdcb) likewise says that Joseph bore no malice, but fed them in their hunger and made them known to Pharaoh.
 '''

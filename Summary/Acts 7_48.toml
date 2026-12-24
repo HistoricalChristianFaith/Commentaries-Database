@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "e1690441049e2889"
 covering_hash = "6ac5d9e03ac9dc8f"
 input_count = 4
 text = '''
-These commentaries take the verse as the point of Stephen's argument against shutting God up in the temple. [Chrysostom](#c-ab7c6101a3102275) says it "was shown indeed already by what had been before said: but it is shown also by the voice of a prophet." In the same homily [Chrysostom](#c-a32535119b0a90fc) sees Stephen leading his hearers "on by little and little": since heaven and earth are creatures, "the works of His hand," not even they are worthy of God. [Jerome](#c-b6cfeef8281cc352) says the words are spoken "to refute the Jewish error, who think that the invisible, incorporeal and incomprehensible God can be shut up in the temple of Jerusalem"; he gathers Paul at Athens (Acts 17:24), Moses, the Psalmist and Jeremiah to show that God "fills all things." [Oecumenius](#c-44c91bb36a32f034) likewise describes hearers who, taking Jerusalem for the city of God, said God "dwelt only therein"; to those who thought his nature "confined and limited" it was necessary to show "that He is everywhere and that nothing is capable of containing him."
+[Jerome](#c-b6cfeef8281cc352), explaining the words of Isaiah that Stephen cites, says that Stephen used them "against the contentiousness of the Jews," and that they refute the error of thinking that "the invisible, incorporeal and incomprehensible God can be shut up in the temple of Jerusalem." If heaven is God's throne and earth his footstool, Jerome asks, how can he be shut up in a small place "who fills all things, and in whom all things are?" He adds that Solomon, who built the Temple, confesses the same in his own prayer, and that Paul repeats it in Acts 17. Nor do heaven and earth measure God's greatness, since Isaiah also says that he holds them in his palm and fist: he is "both outside and within," not enclosed by his throne but himself enclosing it.
+
+[Oecumenius](#c-44c91bb36a32f034) hears God in the prophet's words refuting people who took Jerusalem for the city of God and said that he dwelt only there. Because they supposed his nature "to be confined and limited," they had to be shown openly that he is everywhere, that nothing can contain him, and that heaven and earth are full of him.
+
+[Chrysostom](#c-a32535119b0a90fc) turns to what is worthy of God. Not even heaven and earth are, because they too are made, "the works of His hand"; Stephen leads his hearers to this "by little and little." In the same homily [Chrysostom](#c-ab7c6101a3102275) notes that what Stephen had said before already showed that God does not dwell in places made with hands, and that the prophet's voice now shows it also.
 '''

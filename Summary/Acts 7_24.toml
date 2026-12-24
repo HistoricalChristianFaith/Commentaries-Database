@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "e0be816e2e889c4f"
-covering_hash = "3027e5f31a316af5"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "83df287baccccdbf"
+covering_hash = "e060ff798f48bdc6"
+input_count = 8
 text = '''
-[Oecumenius](#c-0dd0e7751addbc20), followed closely by [Theophylact](#c-bcb0f49fd46f7396), defends the killing: Moses acted "not moved by anger or wrath, but by zeal," and what is done for God, even killing, is not murder, as the example of Phinehas shows; in Oecumenius's words, "the intention of a murderer and of a holy man is different, though the act be the same." Both read the deed as a sign that God was about to destroy the Egyptians through Moses and save Israel; Theophylact calls it "an unsolved riddle."
+Was Moses' killing of the Egyptian a murder? [Oecumenius](#c-0dd0e7751addbc20), followed by [Theophylact](#c-bcb0f49fd46f7396), says no: Moses acted out of zeal and not anger, and a killing done for God is not murder. Both compare Phinehas, who killed two with one hand, after which the plague was stayed. Oecumenius adds that the intention of a murderer and that of a holy man differ, "though the act be the same."
 
-**A figure of the Savior.** In a second passage [Oecumenius](#c-490d0a6448b55994) reads the scene of Christ, who pitied Israel crushed by Satan, killed the wrongdoer and "hid him in the earth, that is, he shut him up among the underworld into Hades," and so appeared as Israel's champion of justice.
+**Not done in passion.** [Chrysostom](#c-215e1767fd452e49) argues from what happened the next day. Had the first act been one of "passion and frenzy," Moses would also have struck down and killed the Hebrew he had defended, who answered his admonition with an insult.
 
-**By his word alone.** [Clement](#c-63a8f4a0016dc4b1) reports, seemingly with approval, that "the mystics" say Moses slew the Egyptian "by his word alone," as Peter afterwards slew with his word those who kept back part of the price of the land and lied.
+**A sign of what was coming.** For [Oecumenius](#c-0dd0e7751addbc20) and [Theophylact](#c-bcb0f49fd46f7396), the blow signified that God would destroy the Egyptians and save Israel through Moses. [Oecumenius](#c-490d0a6448b55994) also sees Christ here: the Savior, seeing Israel oppressed by Satan, had mercy, shut the oppressor up, as it were, in Hades, and appeared as Israel's "champion of justice." He too was met with ingratitude, and he moved from Judea to Galilee as Moses did to Midian.
 
-**An example to imitate.** [Chrysostom](#c-9967af5e793ea7c8) sees Moses, like Joseph, overlooking his own safety "in order that they may save others." In another homily [Chrysostom](#c-3ef21f018da3b625) urges his hearers, "be thou filled with zeal, imitate Moses": he avenged the wronged, "despised royal luxury," and became a fugitive in a foreign land for forty years, yet never complained that God had overlooked him.
+**"He defended him."** [Chrysostom](#c-215e1767fd452e49) admires Moses for leaving the court and facing danger for enslaved kinsmen whom anyone else would have been ashamed to own. Yet he ranks the defense of the wronged man, great as it was, below what followed, since it was "not as yet for the sake of enemies." [Chrysostom](#c-9967af5e793ea7c8) elsewhere remarks that Moses showed his championship "by deeds," so that it took no special intelligence to understand it.
+
+**An example to imitate.** [Chrysostom](#c-3ef21f018da3b625) urges his hearers to have the zeal of Moses, who avenged the wronged and for it became a fugitive for forty years, without complaining that God had overlooked him. Those who suffer for doing good should not be troubled by delay, for the reward only grows.
+
+**How he struck.** [Clement of Alexandria](#c-63a8f4a0016dc4b1), as quoted in Cramer's Catena, reports a saying of the mystics that Moses slew the Egyptian "by his word alone," and compares Peter's slaying with his word those who lied about the price of the land.
 '''

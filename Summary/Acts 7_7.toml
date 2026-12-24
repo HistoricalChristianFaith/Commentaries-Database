@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "d4e49fd85b0e5850"
-covering_hash = "43a9308fbc2182e1"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "450cd5eb0608c9b3"
+covering_hash = "ff55ee811fbd22a8"
+input_count = 7
 text = '''
-These commentaries take God's promise to judge the oppressing nation as proof that the afflicters of an innocent people were not left unpunished, and some see deliverance foretold in the rest of the verse. [Chrysostom](#c-8679c6d7572b3c5a) says the Egyptians "did not these things with impunity." God's judgment shows that suffering is no measure of who is pious, against those who said of Christ, "He trusted in God, let Him deliver Him." The matter does not end with punishing the oppressors: Israel itself "shall enjoy a mighty salvation." [Theophylact](#c-da3b66b79e186a34) also says the afflicters did not act with impunity, because the Egyptians regarded the Jews "not as slaves, but as enemies and adversaries."
+[Chrysostom](#c-8679c6d7572b3c5a) hears two promises in this verse: the oppressors will not go unpunished, and the oppressed will themselves "enjoy a mighty salvation". God let Abraham's descendants suffer though he had nothing to charge them with, so affliction is no measure of who is pious. The same God who promised the land first permitted the evils, and Chrysostom applies this to Christians: "though He has promised a Kingdom, yet He suffers us to be exercised in temptations". If freedom took four hundred years, a wait for the Kingdom is no wonder; the delay did not falsify God's word.
 
-**Judgment as comfort.** [Oecumenius](#c-8160256cb3016aaf) observes that Abraham asked for no shortening of the time. His only encouragement was God's promise of "vengeance against those who afflicted them," though the afflicted had themselves done no injury.
+**"Will I judge":** [Theophylact](#c-da3b66b79e186a34) gives the reason for the judgment: the slavery was bitter, since the Egyptians regarded the Jews "not as slaves, but as enemies and adversaries". [Oecumenius](#c-00da3ff94fdc7c91) identifies the judgment as the destruction of the Egyptians at the Red Sea, foretold so that the burden of suffering should not lead to despair and unbelief. [Oecumenius](#c-8160256cb3016aaf) also takes the promised vengeance as a comfort to Abraham, who does not ask for the time to be shortened. His example teaches that one should not hasten what God's promises delay, nor think them impossible because the wait is long.
 
-**Coming forth to serve.** In another passage [Chrysostom](#c-43f4280f680c572e) reads the phrase to mean that God "foretold that they should be set in great liberty," returning to the land, and with impunity. [Theophylact](#c-880fc7c1f0d5cb2e) uses it for chronology: having reconciled the four hundred years of verse 6 with the 430 of Exodus, he says that in "after that they shall come out and serve Me" "one can see an indication of these thirty years as well."
+**"After that shall they come forth, and serve me":** In a second pass over the passage, [Chrysostom](#c-43f4280f680c572e) takes these words to mean that they would "be set in great liberty". He sees the riches of God's resources in the nation's growing even while it was enslaved and threatened with extermination; growth in its own land would have been less wonderful. [Theophylact](#c-880fc7c1f0d5cb2e) uses "after that" to reconcile Stephen's four hundred years with the four hundred and thirty of Exodus 12:41: the text does not say they left as soon as four hundred years were complete, and the phrase can be seen as pointing to the remaining thirty.
+
+**The God who speaks:** [Irenaeus](#c-d9b5739c923319a6) quotes the promise as part of Stephen's teaching about the God who appeared to Abraham, and says that the rest of the speech announces "the same God, who was with Joseph and with the patriarchs, and who spake with Moses".
 '''

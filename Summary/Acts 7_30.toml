@@ -1,19 +1,23 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "4503b463b2cfb9f1"
-covering_hash = "fe22b8725d1a09ad"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ac27f6a6e7b483bd"
+covering_hash = "8d380a7d6b475edb"
+input_count = 8
 text = '''
-The commentaries on this verse ask who the "angel of the Lord" is ([Chrysostom](#c-022d001aabfc5b53), [Augustine](#c-4c9da280aa48efda)), what the burning but unconsumed bush signifies ([Oecumenius](#c-82330afa8b5e03d5), [Gregory of Nyssa](#c-967eed2ef1df0cc3)), and what the forty years of waiting teach ([Jerome](#c-20722fe071f96048)).
+[Chrysostom](#c-022d001aabfc5b53), followed by [Theophylact](#c-d02736a5e45db2c9), takes the angel in the bush to be the Son of God, who appears when Moses, an exile with two sons, no longer hoped to return. [Jerome](#c-20722fe071f96048) and another homily of Chrysostom draw lessons from the forty years, while [Gregory of Nyssa](#c-967eed2ef1df0cc3), [Oecumenius](#c-82330afa8b5e03d5) and [Bede](#c-8bd2597ca2c7e070) each find a different meaning in the fire that does not consume the bush.
 
-**When forty years were expired.** [Chrysostom](#c-022d001aabfc5b53) stresses that God's purpose "is not hindered by lapse of time": the Angel appears when Moses is an exile, has two sons, and "no longer expected to return." [Theophylact](#c-d02736a5e45db2c9) follows him closely: "his flight did not disrupt God's plans." In another homily [Chrysostom](#c-3ef21f018da3b625) draws a moral: Moses passed forty years abroad without complaint, so whoever suffers for doing good should not be offended at delay, since "the more the recompense is delayed, the more is the interest of it increased." For [Jerome](#c-20722fe071f96048) the forty years were training, after which "the shepherd of sheep became a shepherd of men."
+**"An angel of the Lord."** Chrysostom says that Stephen calls the Son of God an angel "as also he calls Him man" ([Chrysostom](#c-022d001aabfc5b53)). [Oecumenius](#c-82330afa8b5e03d5) says the same and gives reasons: the Son is "the angel of great counsel", and shortly afterwards he is shown telling Moses, "I am the God of your fathers". [Augustine](#c-4c9da280aa48efda) explains the word differently: Stephen has said that "the God of glory" appeared to Abraham, and he goes on to speak of an angel so that no one should think God was seen by mortal eyes as he is in himself. Yet Augustine notes that Stephen speaks here "both of angel and of Lord", and of the same one as the God of Abraham, Isaac and Jacob.
 
-**An angel of the Lord.** [Chrysostom](#c-022d001aabfc5b53) says Stephen calls the Son of God an Angel, "as also he calls Him man", and [Theophylact](#c-d02736a5e45db2c9) repeats it. [Oecumenius](#c-82330afa8b5e03d5) agrees, adding that he is "the angel of great counsel" and is soon heard saying "I am the God of your fathers." [Augustine](#c-4c9da280aa48efda) reads the same passage with a different concern: lest anyone think the God of glory was seen as he is in himself, Stephen says an angel appeared, yet "he speaks both of angel and of Lord", the same being called the God of Abraham, Isaac and Jacob.
+**"When forty years were expired."** In another homily [Chrysostom](#c-3ef21f018da3b625) holds up Moses as a model of patience: he had avenged the wronged and lost royal honor for it, yet through forty years abroad he never complained that God had overlooked him. So whoever suffers for doing good should not be troubled by delay, since the reward grows with it. [Jerome](#c-20722fe071f96048), praising solitude over the town, sees the years in the wilderness as training for leadership, after which "the shepherd of sheep became a shepherd of men".
 
-**In the wilderness, in a bush.** [Chrysostom](#c-022d001aabfc5b53), followed by [Theophylact](#c-d02736a5e45db2c9), notes that the appearance happens "in the desert, not in a temple", with "no word of Temple, no word of Sacrifice."
+**"In the wilderness."** [Chrysostom](#c-022d001aabfc5b53) stresses that the angel appears in the desert, "not in a temple": miracles take place with no word of temple or sacrifice.
 
-**A flame of fire.** Two readings see the incarnation in the unburnt bush. For [Oecumenius](#c-82330afa8b5e03d5) the fire is the divine nature, which overpowers grass, that is, man; in Christ the deity dwelt in humanity as fire held by thorns, showing "that he made his own flesh stronger than corruption." [Gregory of Nyssa](#c-967eed2ef1df0cc3) sees the light of divinity reaching down to human nature, and also "the mystery of the Virgin": the light that shone from her "did not consume the burning bush, even as the flower of her virginity was not withered by giving birth."
+**"In a flame of fire in a bush."** [Gregory of Nyssa](#c-967eed2ef1df0cc3) sees the light of God reaching down even to human nature, and also "the mystery of the Virgin": the divine light shone from her into human life through birth, and her virginity was not withered, as the bush was not consumed.
+
+[Oecumenius](#c-82330afa8b5e03d5) applies the fire in the bush to Christ's own person. The divine nature is like fire because it overpowers man, who is like wood and grass; yet in Christ it became "as if subdued", so that it could be held, as fire is by thorns. The wood was kept unconsumed as a mysterious sign that he made his own flesh "stronger than corruption", because the deity had taken up residence in humanity.
+
+[Bede](#c-8bd2597ca2c7e070) reads the fire as the Holy Spirit and the thorny bush as the sins of the people. The Lord came with the Spirit's light and fervor to instruct them, but would not consume their sins, although he would always oppose them with his benefits. Bede thinks Stephen himself explains the vision, as if interpreting it, when he tells his hearers, "you always resist the Holy Spirit".
 '''

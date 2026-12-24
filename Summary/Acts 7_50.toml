@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "63fe6a1959771f19"
+covering_hash = "56b61eb0b4f97d78"
+input_count = 3
+text = '''
+[Chrysostom](#c-a32535119b0a90fc) finds in God's having made all things the reason that not even heaven and earth, his throne and footstool, are worthy of him, "seeing they are creatures, the works of His hand". Stephen, he observes, leads his hearers to this "by little and little". [Chrysostom](#c-ab7c6101a3102275) also remarks that what Stephen had already said showed that God does not dwell in places made with hands; the prophet's voice now shows it too.
+
+[Jerome](#c-b6cfeef8281cc352), commenting on the words of Isaiah that Stephen quotes, says they refute those who think that "the invisible, incorporeal and incomprehensible God can be shut up in the temple of Jerusalem", something Solomon, its builder, himself denied in his prayer. Nor is God's greatness to be measured even by heaven and earth, since he holds them in his palm and fist: he is both within all things and outside them. Jerome extends what God's hand has made beyond heaven and earth to the invisible angels and other heavenly powers, and to all men. From this hand, which Job and the Psalmist also mention, he passes to John's words about the one through whom all things were made, and to the Word of the Lord by whom the heavens were made firm.
+'''

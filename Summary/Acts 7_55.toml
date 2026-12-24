@@ -1,15 +1,23 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "9ce1c436d86e5874"
-covering_hash = "9e7c4b35092fe702"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "93d1ebab7285149c"
+covering_hash = "c26de46a126a6466"
 input_count = 13
 text = '''
-Two questions occupy these commentators: how Stephen could see this, and why Jesus stood rather than sat. [Irenaeus](#c-022e7d7b8c3230b8) and [Cassiodorus](#c-04b6d9631bf86b75) simply restate the vision. [Theodoret](#c-f386aae211db87fb) argues from it that, because "the divine nature cannot be seen", what Stephen saw was the Lord's body, still a body after the resurrection.
+Why does Stephen see Jesus standing, when Scripture elsewhere speaks of him as sitting at God's right hand? That question draws the most comment here. The answers include a helper in battle ([Gregory the Dialogist](#c-5b492de60f654f95)), an advocate pleading a case ([Ambrosiaster](#c-2709851359ed3619)), a priest offering his martyr ([Ambrose](#c-7cf755a77ce568d2)), a sign of unchanging stability ([Basil](#c-51ff269a47802ac6)), and a concession to Stephen's hearers ([Chrysostom](#c-03e84869f63dc63c)).
 
-**"Being full of the Holy Ghost"**: [Cyril of Jerusalem](#c-23df2cbb40074eff) stresses that Stephen saw "not by his own power" but by the Spirit. [Ambrose](#c-7cf755a77ce568d2) makes this an invitation: receive the Spirit as Stephen did and confess Jesus at God's right hand, so that heaven may be opened to you too, for "he whose soul's eye is closed, seeth not Jesus". [Chrysostom](#c-277cb0477ccd10ce) takes the Spirit as the cause of Stephen's angelic appearance.
+**Standing to fight or help.** [Gregory the Dialogist](#c-5b492de60f654f95) explains that "sitting belongs to one who judges, while standing belongs to one who fights or helps." Mark describes Christ as seated because he judges all things now and will be seen as judge at the end; Stephen, in the midst of his struggle, saw him standing as his helper, whose grace "fought for him from heaven." [Aquinas](#c-ba3c4a08fdd83455), in the 13th century, answers with Gregory's words. Earlier, [Jerome](#c-c44fe643d501e36b) said that Stephen saw him standing "because he was fighting on behalf of his martyr"; unless the Lord stands with us, we cannot overcome our adversaries.
 
-**"Standing on the right hand"**: [Basil](#c-51ff269a47802ac6) holds that standing and sitting alike "indicate the fixity and entire stability of the nature", and the right hand "equality of honour" with the Father; [Theophylact](#c-e77ba3d91b3aaefa) likewise reads standing as "firmness and immovability". Others read it as Christ acting for Stephen. For [Jerome](#c-c44fe643d501e36b), "he was fighting on behalf of his martyr", and unless the Lord stands with us we cannot overcome our adversaries. [Aquinas](#c-ba3c4a08fdd83455), quoting Gregory, sets the judge, who sits, against "the combatant or helper", who stands: Stephen in his combat saw his helper, while Mark shows him seated because he will be seen as judge at the end. [Ambrosiaster](#c-2709851359ed3619), asking why Isaiah saw him seated, answers that the Jews' slander made Christ's cause suffer violence, so before God the seated judge he stood "as one who was pleading a case", at the right hand because his cause is good. [Chrysostom](#c-03e84869f63dc63c) gives a reason aimed at the hearers: his sitting was offensive to the Jews, so he appeared standing that they might receive him, and Stephen brought forward for the present only the Resurrection. [Tertullian](#c-858d13c5a4c467cb), by contrast, has Stephen see him "still sitting at the right hand of God" until the Father makes his enemies his footstool.
+**Standing to plead, offer and reward.** For [Ambrosiaster](#c-2709851359ed3619), Christ appeared seated to Isaiah as a king rebuking the people, but to Stephen as one pleading a case before God the seated judge, because in Stephen the Savior's own cause "was suffering violence"; he is at the right hand because his cause is good. [Ambrose](#c-7cf755a77ce568d2) says that Christ sits as Judge and stands as his people's Advocate, and here also as a Priest offering the Father "the sacrifice of a good martyr" and as an Umpire giving the wrestler his prize. To anyone who makes an objection of the Son's standing, he replies that Stephen did not say the Father was sitting.
+
+**What the posture says of the Son.** [Basil](#c-51ff269a47802ac6) takes standing and sitting alike to indicate "the fixity and entire stability of the nature", and the right hand to indicate equality of honour, so the Son must not be ranked lower in the doxology. [Theophylact](#c-e77ba3d91b3aaefa) also reads the standing as "firmness and immovability." [Tertullian](#c-b990a3b90bdcd28e), stressing that the Son is at the Father's right hand, "not the Father at His own", says that Stephen saw him "still sitting" there, where he will remain until the Father makes his enemies his footstool.
+
+**For the sake of the hearers.** [Chrysostom](#c-03e84869f63dc63c) thinks that Stephen, having spoken of Christ's death, wished to add his resurrection. Since the idea of Christ's sitting at God's right hand offended the Jews, he spoke for the present only of what concerns the resurrection, and Christ appeared in this way so that they might receive him.
+
+**"Full of the Holy Ghost."** [Cyril of Jerusalem](#c-23df2cbb40074eff) stresses that Stephen saw Christ "not by his own power", but as one filled with the Spirit. [Ambrose](#c-7cf755a77ce568d2) urges his readers to receive the Spirit as Stephen did, and to confess Jesus at God's right hand, so that the heavens may be opened to them too.
+
+**A witness to the Church's teaching.** [Irenaeus](#c-022e7d7b8c3230b8) uses the vision to show that the apostles and their disciples taught as the Church preaches: Stephen taught these truths, saw the glory of God and Jesus at his right hand, and was perfected in martyrdom, knowing "one and the same God."
 '''

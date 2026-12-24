@@ -1,11 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "ae285b63f63d432e"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "232cb50e0b321d47"
 covering_hash = "232cb50e0b321d47"
-input_count = 4
+input_count = 5
 text = '''
-[Chrysostom](#c-61de2ff0f6b896ac) sees in "cut to the heart" the wrongdoers in trouble, though it was Stephen, falsely accused, who had the right to be incensed: "Ill to do, is ill to fare." He then asks why they did not kill Stephen at once over his words. They wanted "a fair-seeming plea" of impiety, as with Christ, rather than seem to kill him for insulting them, especially since the rebuke was the prophet's, not his. They were cut to the heart because they also wished to hurt his reputation, afraid "lest he should on the contrary become an object of even greater reverence." [Oecumenius](#c-1706591beb3040bd) and [Theophylact](#c-8c1103bc82e8390d) follow this closely; Oecumenius adds that the insult warranted driving him away or chastising him, "not for killing him," and Theophylact that they meant "to stain the honor of the one being killed as well." [Cassiodorus](#c-04b6d9631bf86b75) says simply that the unbelievers, "unable to tolerate Stephen's preaching," hastened together to bring about his death.
+[Chrysostom](#c-61de2ff0f6b896ac) finds it telling that the accusers are the ones in distress. Stephen, who had done no wrong and was treated like a criminal, "had good right to be incensed", yet it is they who are "cut to the heart": "Ill to do, is ill to fare." A person shamefully treated with a clear conscience, he adds, is none the worse for it. [Cassiodorus](#c-04b6d9631bf86b75) puts it more simply: unable to tolerate Stephen's preaching, they were hurrying with one mind to bring about his death.
+
+If they wanted him dead, why not kill him at once for what he had said? [Chrysostom](#c-61de2ff0f6b896ac), followed by [Oecumenius](#c-1706591beb3040bd) and [Theophylact](#c-8c1103bc82e8390d), answers that they wanted a respectable-looking reason. The insult would not serve, since the accusation was really the prophet's and not Stephen's own, and they did not want to seem to be killing him over what he had said against them. [Oecumenius](#c-1706591beb3040bd) adds that even in their eyes an insult might perhaps justify driving him away or chastising him, but not putting him to death.
+
+The charge they wanted, say [Chrysostom](#c-61de2ff0f6b896ac) and [Theophylact](#c-8c1103bc82e8390d), was impiety, as this would ruin his good name as well as take his life. But Stephen's words, Chrysostom observes, were an expression of piety. He therefore traces their being "cut to the heart" to fear that Stephen would end up more revered than before. Theophylact explains that they expected this if they were seen to kill him for a personal insult.
+
+[Augustine](#c-f7805c1d793e7f50) looks instead at the rebuke that offended them. Stephen spoke "as though in rage and resentment", yet he loved those he rebuked, as his dying prayer for them showed. Augustine turns this on his hearers, who cry out when someone offends them but do not rebuke the one who offends God.
 '''

@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "34a58db954c33071"
-covering_hash = "5271282489ee1ede"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1b0c524b7dffacd0"
+covering_hash = "2c6832cabb50c024"
+input_count = 8
 text = '''
-Verse 4's sequence (out of Chaldea, a stay in Haran, Canaan after Terah's death) draws comment on its chronology, which [Augustine](#c-36067e4a22ba5ee3) and [Chrysostom](#c-1db9ae36154127c1) settle differently, on its meaning, and on what Terah's fate warns Stephen's hearers of.
+Stephen's outline of Abraham's journey raises questions of order: when God's command came, what "then came he out" means after it, and whether Abraham left Haran only once his father was dead. [Chrysostom](#c-1b137715d6d65373) also finds Stephen teaching a lesson by it: the land was the reward of obedience alone.
 
-**"Then came he out of the land of the Chaldaeans"**: [Augustine](#c-36067e4a22ba5ee3) says "then" does not mark what followed God's word, since God had already spoken in Mesopotamia: it "refers to that whole period from his going out of the land of the Chaldeans and dwelling in Haran." [Bede](#c-bb895aab0842bd6b) reads the phrase another way: it "does not signify a physical departure, but a departure of the mind", by which Abraham separated himself forever from the Chaldeans; by the chroniclers' reckoning he left Chaldea, stayed in Haran and reached the promised land in the same year. [Chrysostom](#c-66d991c302112b8a) notes that all came from God and nothing from themselves: "For he came, having left both kindred and country."
+**"Then came he out."** Genesis says that Terah led the family out, while Stephen says that God appeared to Abraham. [Chrysostom](#c-1db9ae36154127c1), preaching on Genesis, denies any contradiction: God commanded Abraham to move, and Terah, though an unbeliever, consented to go with him "out of affection for his son". [Oecumenius](#c-b8197f2cce856f41) likewise says that the oracle was given to Abraham, though Scripture attributes it to the father. He sets Terah, who did not oppose his son's counsel, against Stephen's hearers, who persecute even after seeing divine signs.
 
-**"When his father was dead"**: In his Genesis homilies [Chrysostom](#c-1db9ae36154127c1) has Terah settle and die in Haran, then Abraham move at God's command: "Indeed God did not raise him up from there until Terah had died." [Augustine](#c-36067e4a22ba5ee3) instead dates Abraham's leaving Haran to his seventy-fifth year, his father's 145th; what came after the death was his settlement, "because his father was already dead when he purchased the land". [Oecumenius](#c-b8197f2cce856f41) notes that though Terah is said to have left, the oracle was Abraham's and Terah did not oppose his son's counsel.
+[Augustine](#c-36067e4a22ba5ee3) holds instead that Abraham had already left the Chaldeans when God spoke to him in Mesopotamia. So "then" does not mean "after these words", but covers the whole period from his leaving Chaldea to his dwelling in Haran. The command to leave his country meant that he should "tear away his soul" from it, giving up the hope of returning; though he grants it would be "no incredible supposition" that Abraham fulfilled the command later, when he left Haran with Sarah and Lot. [Bede](#c-bb895aab0842bd6b) also takes the command as one to the mind, not the body, but carries this into the present verse: "Then he left" is itself "a departure of the mind", by which Abraham separated himself forever from the Chaldeans.
 
-**A warning to the hearers**: [Chrysostom](#c-1b137715d6d65373) draws the lesson: the patriarch "left both the grave of his father and all that he had" at God's command, and "if Abraham's father was not allowed to take part with him in the privilege of migrating to Palestine, because he was unworthy", much more will the unworthy children be excluded, "for all that they may have gone a good distance on the way." [Oecumenius](#c-f85427826720b5ff) makes the same argument almost word for word.
+**"When his father was dead."** For [Chrysostom](#c-1db9ae36154127c1), God did not move Abraham from Haran until Terah had died there. [Augustine](#c-36067e4a22ba5ee3) disagrees about the departure: Abraham left Haran at seventy-five, when his father was 145 and still living. What followed the father's death was his settlement in Canaan, when he purchased land and took possession of it in person.
+
+**Obedience and unworthiness.** In his homily on Acts, [Chrysostom](#c-1b137715d6d65373) notes that Abraham left even his father's grave at God's command, and concludes that one must do as God bids, without miracles and whatever the hardship. Terah was not allowed to share in the move to Palestine "because he was unworthy"; much more, then, may the children be shut out, however far they have gone on the way. [Oecumenius](#c-f85427826720b5ff) repeats this warning and adds that descent from Abraham comes by imitating his ways, not by birth.
+
+**"Into this land, wherein ye now dwell."** [Chrysostom](#c-66d991c302112b8a) sees Stephen raising his hearers' thoughts away from their possession of the land: nothing came from themselves, since Abraham arrived having left country and kindred. The promise to Abraham also shows what God can do "out of impossibilities": he says that he will make a man in far-off Persia lord of Palestine.
 '''

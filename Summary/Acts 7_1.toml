@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "feac18101c375747"
+covering_hash = "feac18101c375747"
+input_count = 3
+text = '''
+[Chrysostom](#c-c20924d1e018c412) hears a mild tone in the high priest's question, but a mildness with a purpose: it is put this way "that he may effect some great mischief." For this reason, he says, Stephen too begins gently, with "Men, brethren, and fathers, hearken." Yet from the outset his speech overthrows his hearers' conceit, showing "that the temple is nothing, that the customs are nothing either, without their suspecting his drift." For [Cassiodorus](#c-c642620f9f55cfc3), the council's inquiry into the charge of blasphemy, brought by false witnesses, gave Stephen an opportunity: he used it to narrate the Old Testament events "that pertained to the Lord Savior."
+
+[Bede](#c-18bbbd266032feb7) makes only a textual note: the Greek adds that the high priest spoke "to Stephen," before the words "Are these things so?"
+'''

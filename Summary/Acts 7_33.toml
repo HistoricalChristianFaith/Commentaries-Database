@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "8201e5d71e29ed1b"
 covering_hash = "1758b9579535c2a7"
 input_count = 7
 text = '''
-The commentaries read this verse along three lines: why the ground is holy, who gives the command, and what taking off the sandals means ([Chrysostom](#c-7b595b8e10931825), [Oecumenius](#c-431bcbe4d3bc7080), [Gregory of Nyssa](#c-967eed2ef1df0cc3)).
+Two questions draw most of the comment here: what makes the ground holy, and what the shoes stand for. [Chrysostom](#c-7b595b8e10931825) answers the first by pointing to Christ's appearing there, while [Gregory of Nyssa](#c-967eed2ef1df0cc3), [Oecumenius](#c-4c95048e3f0e30eb) and [Bede](#c-57e795e02ea1c4f1) each read the shoes as something dead that must be put away, though not the same thing.
 
-**Holy ground.** [Chrysostom](#c-7b595b8e10931825) points out that there is "not a word of Temple, and the place is holy through the appearance and operation of Christ", which is "far more wonderful" than the Holy of Holies, where God is nowhere said to have appeared in this manner. [Theophylact](#c-f82f4cba80f85a38) follows him: "The place is holy because of the appearance of Christ." [Bede](#c-57e795e02ea1c4f1) gives a moral sense: the holy ground is the Church, and "while standing in the Church... we should renounce dead works."
+**"Holy ground."** [Chrysostom](#c-7b595b8e10931825) remarks on Stephen's account: "Not a word of Temple, and the place is holy through the appearance and operation of Christ." He calls the place far more wonderful than the Holy of Holies, since God is nowhere said to have appeared there in this manner, nor Moses to have trembled so. [Theophylact](#c-f82f4cba80f85a38) follows him on the appearance of Christ and the comparison.
 
-**Then said the Lord.** [Oecumenius](#c-431bcbe4d3bc7080) recalls from Exodus that when Moses turned aside to see why the bush did not burn, the Lord forbade him to come near and ordered him to remove his sandal: "he whom the angel spoke of earlier now shows him to be Lord and God", for he is "the angel of the great counsel... and Son of God." [Augustine](#c-4c9da280aa48efda) likewise notes that Stephen "speaks both of angel and of Lord."
+**"Put off thy shoes."** For [Gregory](#c-967eed2ef1df0cc3), "Sandaled feet cannot ascend that height where the light of truth is seen." What must come off the feet of the soul is the "dead and earthly covering" of skins placed around our nature when disobedience left us naked; knowledge of the truth then follows.
 
-**Put off thy shoes.** Two readings make the sandal a figure of deadness. For [Gregory of Nyssa](#c-967eed2ef1df0cc3), "sandaled feet cannot ascend that height where the light of truth is seen": the "dead and earthly covering skins" put around our nature after the first disobedience must be removed from the feet of the soul before the knowledge of truth appears. [Oecumenius](#c-4c95048e3f0e30eb) argues that "the sandal is a sign of death and corruption", being made from a dead animal, so the mind ascending to divine contemplation must cast off every dead and fleshly imagination; he also applies it to the law, under whose types and shadows Christ stays inaccessible until its worshippers put off the sandal and approach "the worship in Spirit and in truth."
+[Oecumenius](#c-4c95048e3f0e30eb) reasons that a sandal is what remains of a dead animal, and so a sign of death and corruption. A mind trying to rise to divine contemplation must therefore cast off "every dead and fleshly imagination". He also takes Moses as "the face of the law": Christ is inaccessible to those under it unless perhaps they are first cleansed from sin and put away the worship "still in types and shadows". If they were willing to be freed from that sandal, they would draw near to him, worshipping in Spirit and in truth.
+
+[Bede](#c-57e795e02ea1c4f1) gives a moral sense: the holy ground is the Church, and those who stand in it should renounce dead works.
+
+**Who is speaking.** [Oecumenius](#c-431bcbe4d3bc7080) identifies the one who gives the command as Lord and God, "the angel of the great counsel" and Son of God. [Augustine](#c-4c9da280aa48efda) observes that Stephen speaks here "both of angel and of Lord", and of the same one as the God of Abraham, Isaac and Jacob. He thinks Stephen mentions the angel so that no one should suppose that the God of glory, who appeared to Abraham, was seen by mortal eyes as he is in himself.
 '''

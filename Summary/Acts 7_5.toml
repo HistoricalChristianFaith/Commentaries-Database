@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "2d6db8eac090b61a"
-covering_hash = "35bba5c7562ae9f9"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "96bb764d89fe64cc"
+covering_hash = "ab4b915cebc2e727"
+input_count = 9
 text = '''
-The gap between promise and possession is the centre of comment on this verse: why Abraham received none of the land, and what the promise made "when as yet he had no child" shows. [Irenaeus](#c-a94e7b24b88f73c2) stresses the gap: Abraham "did not receive an inheritance in it, not even a footstep, but was always a stranger and a pilgrim therein", and even bought his wife's burial place rather than take it as a gift.
+God promised Abraham the land, yet gave him no foothold in it. [Irenaeus](#c-a94e7b24b88f73c2) concludes that Abraham must still receive it, at the resurrection. [Chrysostom](#c-66d991c302112b8a) answers that the land was "a figure of another land", and [Jerome](#c-a402f070c0bfedda) that the saints were longing for a heavenly homeland.
 
-**Why no inheritance**: For [Irenaeus](#c-a94e7b24b88f73c2) the promise stands, so Abraham and his seed, the Church of those justified by faith, "shall receive it at the resurrection of the just." [Jerome](#c-a402f070c0bfedda), lest a reader suppose the promise simply passed to Abraham's descendants, turns to Hebrews: the patriarchs sought a heavenly homeland, the heavenly Jerusalem. [Chrysostom](#c-66d991c302112b8a) says Stephen raises their thoughts above the land: "Truly it was a figure of another land." [Theophylact](#c-5a1325288471fdfc) follows him and adds that Abraham's inheritance "is preserved through his seed, which is Christ". [Oecumenius](#c-f85427826720b5ff) notes that the promise came before land, circumcision, sacrifice and temple, and that "the reward of obedience alone was the land".
+**"None inheritance in it"**: [Irenaeus](#c-a94e7b24b88f73c2) recalls that Abraham lived in the land as a stranger and even bought Sarah's burying-place, unwilling to appear to receive from men what God had promised to give. Since God is true and the promise was not kept in his lifetime, he will receive the earth "at the resurrection of the just", together with his seed: the Church, those justified by faith. [Jerome](#c-a402f070c0bfedda) heads off the idea that what was not given to the parent was simply made good to his posterity. He turns to Hebrews, where Abraham looks for the city whose builder is God, and those who died in faith without receiving what was promised seek a better, heavenly homeland.
 
-**"When as yet he had no child"**: [Chrysostom](#c-83eca8d35ada2062) finds here "the greatness both of God's goodness and of Abraham's faith": he believed although the events showed the contrary, with no foothold and no child. In another passage [Chrysostom](#c-66d991c302112b8a) sees God making all "out of impossibilities", promising a man far off in Persia that he would be lord of Palestine; [Theophylact](#c-5a1325288471fdfc) repeats both points. [Oecumenius](#c-8160256cb3016aaf) draws encouragement not "to pervert the promise into impossibility on account of the long delay", and [Oecumenius](#c-f85427826720b5ff) says the story that follows recounts "the patriarch's patience up to the fulfillment of the promises", in contrast with the negligence of Stephen's hearers.
+**A figure of another land**: For [Chrysostom](#c-66d991c302112b8a), Stephen is raising his hearers' thoughts away from their possession of the land. [Theophylact](#c-5a1325288471fdfc), who also calls it a type, asks how a sojourner who was to depart could have it as a "possession". His answer is that Abraham's inheritance is preserved through his seed, "which is Christ", with whom the saints also shall reign.
+
+**"When as yet he had no child"**: [Chrysostom](#c-66d991c302112b8a), followed by [Theophylact](#c-5a1325288471fdfc), sees here God's power to do the impossible: he promises to make a man from far-off Persia lord of Palestine. The words also show God's goodness and Abraham's faith, [Chrysostom](#c-83eca8d35ada2062) adds, for he believed the promise although what he met on arrival, no foothold and no child, was "contrary to his faith".
+
+**The promise and Stephen's hearers**: [Oecumenius](#c-f85427826720b5ff) notes that the promise in which the Jews placed such confidence came before circumcision, sacrifice and temple, and that the land was the reward of obedience alone. The history of Abraham and his descendants is told, [Oecumenius](#c-f86da1c4e9899bd5) says, to show the ready obedience of the ancestors and the disobedience of those descended from them. From Abraham's example [Oecumenius](#c-8160256cb3016aaf) also draws a lesson: one should not try to hasten what God's promises delay, nor think it impossible because the wait is long and the matter great, "since everything rests in the power of the one who promises".
 '''
