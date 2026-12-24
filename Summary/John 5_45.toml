@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "daac0e4fb68810c8"
+covering_hash = "daac0e4fb68810c8"
+input_count = 7
+text = '''
+Two questions occupy these commentaries: in what sense Christ will not accuse, and how Moses, the very man his hearers relied on, becomes their accuser. [Chrysostom](#c-6e5cb27fc48a8921) sees Christ here "conquering them by their own weapons": they claimed to show their belief in Moses by what they did against Christ, and he answers that their conduct insults Moses more than himself, since it is Moses they have disbelieved.
+
+**"Do not think that I will accuse you."** [Ambrose](#c-c4b5e7f1e38910a2) hears the Saviour offering pardon, since he justifies "those who confess their sins". Moses can accuse but not judge, and those who chose the accuser and rejected the "merciful Judge" are left without absolution, but not without punishment. [Bonaventure](#c-d8b74b1a8decc94a) asks how a just judge and true witness could fail to accuse the wicked. He gives two answers: Christ offered himself for all, so as far as it depends on him he accuses no one, and does so only on account of our fault; or else he is not the principal accuser, as Moses is. [Aquinas](#c-d6f190b16cfcd1cf) offers three reasons: the Son came to save, not to condemn; he will be the judge rather than the accuser; or he means that he will not accuse alone, since Moses will too.
+
+**Not an acquittal.** [Cyril](#c-fa0ad756628f18e4) warns against concluding that unbelievers will be free of blame from Christ, who also said he would deny before the Father whoever denies him. The point, for Cyril, is that they need no other accuser: the law given through Moses would be enough to charge them with unbelief, even if Christ the Judge were silent.
+
+**"Even Moses, in whom ye trust."** [Chrysostom](#c-6e5cb27fc48a8921) says that Christ names Moses himself because the Scriptures frightened them less, and to set their own Lawgiver against them made "the terror more impressive". He grounds the charge in Moses' instruction to heed one who works miracles, leads people to God and truly foretells the future, all of which Christ had done. [Theophylact](#c-b7c0ea25aa42192e) likewise appeals to Moses' test of a prophet, adding its other side: a wonder-worker who leads away from God is not to be believed, and is the antichrist. [Aquinas](#c-d6f190b16cfcd1cf) explains their trust as a belief that they were saved through Moses' precepts. He says Moses accuses them in two ways: they deserve accusation for breaking his commands, and he and the other saints will have authority in the judgment.
+'''

@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f9b012b1ee8053dd"
+covering_hash = "f9b012b1ee8053dd"
+input_count = 11
+text = '''
+John does not name the feast, and these commentaries differ over it: [Irenaeus](#c-eaa600b2691e94f6) counts it as a Passover, while [Chrysostom](#c-1352fcf92df1e0eb) thinks it was Pentecost. Several also ask why Jesus went up for it, and [Cyril of Alexandria](#c-3109158beb9c89e4) finds in his return to Jerusalem a sign of his future return to the Jews.
+
+**Which feast?** For [Irenaeus](#c-eaa600b2691e94f6) this is the second of three Passovers for which the Lord went up after his baptism, the last being that of his Passion. He uses the count to show that these events cannot all fall within one year. [Chrysostom](#c-1352fcf92df1e0eb) offers Pentecost as his opinion, as does [Theophylact](#c-f4de718c875f9012). [Cyril](#c-3109158beb9c89e4) also says Pentecost, as the next feast in Jerusalem, not long after the Passover. [Aquinas](#c-1d6749f5585a0dd5), citing Chrysostom, reasons that John mentioned the Passover at Christ's earlier visit, so this is the festival that followed it.
+
+**Why he went up.** [Chrysostom](#c-1352fcf92df1e0eb) gives two reasons: to be seen keeping the feast with the people, and to attract the guileless, who came together more at such times. [Theophylact](#c-f4de718c875f9012) has much the same, adding that Jesus did not want to appear "an opponent of the law", and that farmers and craftsmen, busy on other days, were free to gather. In another homily [Chrysostom](#c-5e6152720557d0d9) says Christ watched for the crowded season to reach the sick, who "did not have so great a desire to be rid of their diseases as the physician had zeal to rid them of their illness." [Theodore of Mopsuestia](#c-80a9090a0f8d97be) says he chose the time when everybody gathered so as to offer his help to everyone, yet with restraint: he did not travel to every place where people were ill, lest he seem to be looking for fame, but healed one man only and through him "revealed himself to many."
+
+**The return to Jerusalem.** [Cyril](#c-b297b713699b2497) thinks John probably placed this visit straight after the events in Samaria and Galilee to show how much readier the foreigners were to obey: the nobleman believed with his whole house, while those in Jerusalem wanted to kill their benefactor. [Cyril](#c-3109158beb9c89e4) also reads the journeys spiritually. Christ's departure after the Passover signifies his turning to the Gentiles after the Cross; his return at Pentecost signifies, "as it were in types and darkly," that in the last ages he will return in kindness to the Jews.
+
+**A different paralytic.** [Chrysostom](#c-d54ae837704af3d1) uses the setting, Jerusalem at a festival, as part of his proof that the man healed here is not the paralytic of Capernaum, so that the evangelists do not contradict each other.
+'''

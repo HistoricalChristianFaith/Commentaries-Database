@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c0768af990a3fbe1"
+covering_hash = "c0768af990a3fbe1"
+input_count = 16
+text = '''
+How can Christ, who calls himself the Truth, say that his witness "is not true", when he later says, "Though I bear witness of Myself, yet My witness is true" (John 8:14)? [Chrysostom](#c-a8de1c71da267eb4) warns that the two sayings destroy each other if they are lifted out of context, without asking to whom and why each was spoken. One answer is that Jesus is voicing his hearers' objection; another is that he is speaking as man.
+
+**The hearers' objection.** For [Chrysostom](#c-a8de1c71da267eb4), Jesus anticipates what the Jews were about to say, that no one is readily trusted when he testifies of himself. The words mean "to you it is not true", while John 8:14 states the reality: as God he ought to be believed even about himself. [Theophylact](#c-1c3863c38ee01d75) follows him on the objection, but takes 8:14 as a concession: even granting that I bear witness of myself, my witness is true, because I am God. [Cyril of Alexandria](#c-df5b9b8fa9aa8b3e) finds the concession here instead: Jesus grants the point "for argument's sake", then appeals to the Father's witness. [Theodore of Mopsuestia](#c-4150d21f5f7b50e3) has Jesus reply that the objection would be fair if he were the only one testifying. [Augustine](#c-1a02f8f96e998b25) adds why he turned to other witnesses at all: weak eyes could not bear his brightness, so "the Sun looked out for lamps."
+
+**Speaking as man.** [Ambrose](#c-0d12240f521e6dcd) holds that the testimony is called not true only as given "in accordance with the frailty of man", since "every man is a liar"; as God, Christ's testimony is true. [Alcuin](#c-75d972e95f5ed2bc) explains it as "If I, a man, bear witness of Myself, i. e. without God". [Macarius Magnes](#c-6a018587f6142989) brings the two answers together: Jesus allows that his witness would be untrue if he were merely man, as they wrongly supposed, and so contradicts their opinion of him, not his own statement.
+
+**Weighing the answers.** [Aquinas](#c-d19c7a345b90dc6e) sets out Chrysostom's explanation and then the Gloss's, that a man's word has no truth unless God supports it; because Christ was not alone but with the Father, his testimony is true. [Bonaventure](#c-8076013ee35a56a1) finds the appeal to human nature insufficient by itself, since Christ does not lie as man either. He offers two other answers: "not true" means not effective in winning belief from the Jews, or the saying means "I alone", without another witness.
+
+**Witness to oneself.** Cyprian and Ambrose draw a rule of conduct from the verse. [Cyprian](#c-04a67963d1987b2b), rebuking a correspondent who believed slanders against him, says that self-testimony is suspect because everyone favours himself; if the Lord preferred the Father's testimony to his own, his servants should all the more rely on God's. [Ambrose](#c-764378c613149ebf) learns from it "what kind of witness I ought to be": one who testifies not to himself but to another. [Origen](#c-eb63b4874e4a195f) sees here Jesus' habit of avoiding "unnecessary talk about Himself", showing by acts rather than words that he was the Christ. [Tertullian](#c-ce4d10617a8a464f) uses it against heretics who set the Scriptures aside: Paul's own word about his past, taken alone, is not enough for anyone who examines before believing, "since even the Lord Himself did not bear witness of Himself."
+'''

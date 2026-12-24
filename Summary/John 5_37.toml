@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "fdbd9bf16b4fbd46"
+covering_hash = "fdbd9bf16b4fbd46"
+input_count = 21
+text = '''
+Two questions run through these commentaries: where the Father bore witness to Christ, and how Jesus can tell his hearers they never heard God's voice or saw his shape. [Chrysostom](#c-5b64a67e8a882e3b) sets the second against Scripture itself, where God speaks with Moses and Isaiah is said to have seen him. He answers that Jesus is leading them by degrees to see that God has no voice or shape at all, not that he has ones that cannot be heard or seen.
+
+**"Hath borne witness of me."** Chrysostom points to the Father's words at the Jordan; [Aquinas](#c-9e01d73994fd72ab) adds the transfiguration. [Theophylact](#c-0fa5bbcabcde51a2) knows the baptism reading but thinks it better to understand the witness given in all of Scripture, "in the Law and the Prophets." [Hilary](#c-2af49b43577b0cda) hears in "This is My beloved Son" a true Sonship, not one by adoption. Elsewhere [Hilary](#c-40ad19768d6889c0) says that perhaps those in Jerusalem had not heard that voice, but they are not excused: Christ's works are themselves the Father's testimony, which shows one nature in both. For [Augustine](#c-928946577a09f3fd), God bore witness through Moses, John, the prophets and the apostles, yet also in another way: he "reveals His Son through the Son Himself." [Bonaventure](#c-df299f740af10294) takes the witness as inward inspiration.
+
+**What of Sinai?** [Cyril of Alexandria](#c-0785d3f792a02ce7) thinks Jesus is answering an unspoken objection, that their fathers saw and heard God there. Cyril explains that those events were types, and points out that Exodus says only that God answered Moses "by a voice," not that the voice was his own. [Alcuin](#c-5e372a9293c48436) imagines the same objection, and [Alcuin](#c-04ce8273ee904e65) further explains that God is heard by spiritual understanding, through the Spirit's grace, and his shape seen "by faith and love"; they did not hear because they did not love or obey him. [Bonaventure](#c-df299f740af10294) distinguishes God speaking through a created thing, as when the Law was given, from his speaking inwardly through himself, which he does not do to the wicked; Jesus means the second. [Aquinas](#c-9e01d73994fd72ab) likewise says they lacked the inward testimony. He also offers another reading: they had neither heard the Father's voice at the Jordan and at the transfiguration, nor seen God's essence, nor received his inner word.
+
+**The Son as the Father's form.** [Athanasius](#c-03a9e097973dd588) says the Word is himself the Form of the Father, so those who did not receive him did not receive God's Form. [Hilary](#c-40ad19768d6889c0) draws out the converse: had they believed the Son, they would have heard God's voice and seen his form, since the Father is made known in him.
+
+**Who appeared of old?** [Tertullian](#c-d248f5b76b2734b0) concludes from the verse that in former times it was the Son, not the Father, who was seen and heard. [Ambrosiaster](#c-7d810e9ba4d11f72) also holds that it was the Son who appeared to the patriarchs as God, while the Father is seen only by the Son; but he adds that not even the Son was seen in his divine substance.
+
+**Not another God.** [Origen](#c-8e66aef96a1646ed) reports that followers of Valentinus and Basilides used the verse to argue that Jesus brought a God other than the God of the Law. He replies that their not hearing means that they did not understand: had they truly heard God speaking in the prophets, they would have received the Christ whom God sent.
+'''

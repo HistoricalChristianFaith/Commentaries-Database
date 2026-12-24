@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1505b0743b9e63b8"
+covering_hash = "bd0637f7e83768d6"
+input_count = 25
+text = '''
+[Chrysostom](#c-a3522e7750536c2f), followed by [Theophylact](#c-39b04b7383feb879), finds two claims in the verse: "as the Father" shows that the Son's power is the same, and "whom he will" that his authority is equal. Chrysostom uses this to explain the earlier saying that the Son "can do nothing of himself" (5:19). Taken as a denial of his authority, it would contradict "whom he will"; it declares instead that his power and will exactly resemble the Father's. For [Cyril of Alexandria](#c-cd8244e3d971237a), one who works equally in reviving the dead cannot be inferior or of another nature, since the power to give life is "a Property of the Divine Essence."
+
+**The same dead, not different ones.** [Augustine](#c-0406bc7b1c3edf34) denies that the Father raises some and the Son others: all things are made through the Son, so both raise the same persons. [Cyril](#c-cd8244e3d971237a) and [Aquinas](#c-e9c6e0d0dcc59c93) also rule out such a division, because the Father does all things through the Son. Cyril adds that the verse speaks as though the power belonged to each separately because each has it by nature.
+
+**"Whom he will."** [Hilary](#c-467801a0cce4de18) answers those who say the Son is bound by necessity: his will is free, yet it never dissents from the Father's, because their nature is the same. [Augustine](#c-756863bd25b15bdb) says the phrase excludes the idea that the Son raises the dead by another's power, as a servant or an angel might act. [Aquinas](#c-e9c6e0d0dcc59c93) likewise denies that he is the Father's instrument, for then he would lack "freedom of power." [Ambrose](#c-b7c15afdb8fc6242) argues that, since their action is one, the Father also does the Son's will. This life comes through Christ's passion, which is itself the Father's will.
+
+**Which dead?** Augustine answers in more than one way. In one sermon on John, [Augustine](#c-756863bd25b15bdb) says the verse means not miracles like the raising of Lazarus, who would die again, but the resurrection to eternal life, since Christ goes on at once to speak of judgment. In another, [Augustine](#c-568a4aa0756f9852) refers this verse to the resurrection of souls, the work of the eternal substance of Father and Son, and the next verse to that of bodies, accomplished through the Son's humanity. Preaching on the widow's son, [Augustine](#c-c7407eee304340c5) says the dead are raised even now, though only those already risen in heart can see "the dead in heart rise again." [Gregory of Nyssa](#c-3d2c0f750fbccf1b) takes the dead to be "us who had fallen from the true life." [Bonaventure](#c-20a67a63ff094716) points to raising both in body, as with Lazarus, and in soul.
+
+**The "greater works."** [Augustine](#c-0406bc7b1c3edf34) and, after him, [Aquinas](#c-e9c6e0d0dcc59c93) see here the greater works promised in 5:20, since raising the dead is greater than healing the sick. [Hilary](#c-4a15e04eba692ec1) stresses that the Son already knows what he will be shown: the showing is "an aid, not to ignorance in Him, but to faith in us."
+
+**Our own quickening.** On one interpretation of Christ's saying that he lives by the Father and we by him, to which he joins this verse, [Ambrose](#c-7c49d43f19afaeaf) also finds a likeness between Christ and us: as the Son was quickened in the flesh by the Father, so we are quickened by the Son. On that interpretation, immortality belongs to the Godhead, which gives life, and comes to us by grace, because our humanity is given life in Christ.
+'''

@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ac3f4ff16b266e7a"
+covering_hash = "ac3f4ff16b266e7a"
+input_count = 30
+text = '''
+Two questions run through these commentaries: what Jesus tells his hearers not to marvel at, and what sort of rising he promises. [Augustine](#c-59cc3b257d79f812) finds the second answered by the word "graves": bodies are in graves, souls are not, so this is a resurrection of bodies.
+
+**"Marvel not at this."** [Chrysostom](#c-136f70f72a3d9cca), followed by [Theophylact](#c-4ced9b8eedcacc6b), joins these words to the end of the verse before: do not marvel that he is the Son of man. Both reject Paul of Samosata's reading, that Christ received judgment because he is the Son of man; he is Judge by his divine nature. [Chrysostom](#c-176a9fa6e2b70d92) adds that Jesus does not here say outright that he is God's Son, but names a work proper to God and lets his hearers draw the conclusion. [Augustine](#c-d65da97fc58c9b58) does take "because he is the Son of man" as the reason for the authority, and as the thing not to marvel at: the wicked cannot see the form of God, so the Judge must appear in a form that good and bad alike can see. [Cyril](#c-01d1387519568b36) refers "this" to the healing of the paralytic. Jesus is not forbidding wonder at his works, but showing that raising all the dead is far greater.
+
+**"The hour is coming."** [Augustine](#c-2dca08b1be971077) notices that "and now is," said in verse 25, is missing here. That verse spoke of souls rising now by faith; this one speaks of bodies rising at the end of the world. Nor does Jesus repeat "shall live," since all will come forth but not all to life. So, [Augustine](#c-b025717200b0a4b4) urges, whoever would not be damned in the second resurrection should rise in the first. [Theophylact](#c-3f4f3ebd681a16d9) draws a different contrast, between the raising of Lazarus and others and the general resurrection. [Aquinas](#c-36630e34f98ab556) gives both explanations.
+
+**"All that are in the graves."** [Tertullian](#c-ff906d20fd5aa42a) argues against heretics who took the "graves" to be sinners, dead through ignorance of God. Such sinners must themselves come out of their graves for judgment, and "how are graves to come forth from graves?" [Aphrahat](#c-e21d338fad88d061) answers those who say the spirits of the just put on a heavenly body in heaven: such a body would not enter a tomb and come out again. [Irenaeus](#c-d822c3e6c15ff4ff) points to those Jesus raised in the same bodies in which they had died, so that his words about the future resurrection might be believed. To anyone who sees only dust and bones in the tomb, [Augustine](#c-c4a26f7045ec3303) replies that God, who made what was not, can remake what was. [Bonaventure](#c-baaac9ee78596249) distinguishes rising from judgment: all will rise, but only the wicked will be judged.
+
+**"Shall hear his voice."** For [Aphrahat](#c-221d462c07803b47) the voice is Christ himself, the Word, who will come down like rain and make all that is sown spring up. [Aquinas](#c-36630e34f98ab556) describes a "sense perceptible sign" whose power comes from Christ's divinity.
+
+**Who raises the body?** [Augustine](#c-5a66a5f32a9fa344) says that souls rise now by the Word of God, and bodies will rise by the Word made flesh. [Aquinas](#c-36630e34f98ab556) raises a difficulty: Christ's divinity is the first cause of both resurrections, and his humanity the meritorious cause of both, so Augustine's division seems untrue. He answers that Augustine is speaking of the pattern to which each is conformed: souls to the Word, bodies to Christ's glorified body.
+'''
