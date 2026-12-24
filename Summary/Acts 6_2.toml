@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "4249225b037bf727"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "443834dbcec4bc7d"
 covering_hash = "443834dbcec4bc7d"
-input_count = 9
+input_count = 12
 text = '''
-[Chrysostom](#c-56b1d5dcff734486) approves the apostles' reasoning, "for the needful must give precedence to the more needful," noting that they still take thought for the lesser matter without neglecting the preaching; [Theophylact](#c-0aa486f126a25f24) puts it as "what is necessary should be preferred to what is not necessary."
+The apostles' reason for not serving tables is, for [Chrysostom](#c-56b1d5dcff734486), a matter of priority between two real needs: "the needful must give precedence to the more needful." He adds that they took thought for the widows at once, yet did not neglect the preaching. [Theophylact](#c-0aa486f126a25f24) draws the contrast more sharply, as between what is necessary and what is not.
 
-**How the twelve act**: For [Chrysostom](#c-f08a5db63dccbfa9) the verse is a model of church procedure: "They do not act at their own discretion, but plead for themselves to the congregation. So ought it to be done now." They first show the necessity, as when Matthias was chosen, and they waited until the murmuring arose without letting it spread. Elsewhere [Chrysostom](#c-0cc8907d01505039) observes that the writer does not extol them but says only that it was "not reason" to leave their work, and that they had learned from Moses "not to undertake the management of everything by themselves." [Oecumenius](#c-2f9d773a85d8753d) stresses that they called the multitude and allowed them the choice.
+**"It is not reason"**: [Chrysostom](#c-f08a5db63dccbfa9) explains that the two tasks cannot both be done "with the same attention." Elsewhere in the same homily, [Chrysostom](#c-0cc8907d01505039) says that Moses's example had taught the apostles not to manage everything by themselves.
 
-**The word above food**: [Arator](#c-f1165039645c24d8) praises the apostles for never letting the people "feel a famine of virtues," since "food for the mind is better for an uncultivated people than victuals spread through their limbs." [Bede](#c-aef798724b779763), citing Arator, says "the offerings of the mind are better for an unlearned people than the dishes served to the body."
+**"The word of God"**: [Arator](#c-f1165039645c24d8), whom [Bede](#c-aef798724b779763) cites, takes the verse to show that food for the mind is better for an unlearned people than food for the body; what use is bodily nourishment, Arator asks, "when the soul is hungry?" In his treatise on the priesthood, [Chrysostom](#c-595695f125c1abed) says the apostles handed over the care of the widows only to have leisure for the ministry of the word. He concludes that those without the power of working miracles must likewise apply themselves to the word, as a weapon against the enemies who attack them.
 
-**Applications**: [Clement of Alexandria](#c-558fe231830ce2c1), writing on temperance at meals, argues from the verse: "If they avoided this, much more did they shun gluttony." [Jerome](#c-d19c3d4b54591a22) turns it against deacons who sit among presbyters and bless them: they "must consider the reasons which led to the appointment of deacons at the beginning" and remember their true position.
+**"Called the multitude"**: [Chrysostom](#c-f08a5db63dccbfa9) notes that the apostles do not act at their own discretion but plead their case to the congregation, and says the same ought to be done in his day. [Theophylact](#c-0aa486f126a25f24) says they left the choice to the people because it was the people who would benefit from the service. [Cyprian](#c-84b71cdac6910e83) finds here a rule for ordinations, those of deacons as well as of bishops and priests: the whole people were called together so that "no unworthy person might creep into the ministry of the altar."
+
+**Were these the first deacons?** [Cassiodorus](#c-c55db10789bfd92e) says the seven were appointed as deacons to manage such matters, leaving the apostles to preach. [Chrysostom](#c-0cc8907d01505039) thinks that neither deacon nor presbyter was their title, and that they were ordained for this particular purpose. [Oecumenius](#c-2f9d773a85d8753d), in an excerpt his commentary gives to Chrysostom, does call them deacons, but not in the rank the churches now have: their task was to distribute provisions carefully to widows and orphans.
+
+**Applied to conduct**: [Jerome](#c-d19c3d4b54591a22) quotes the verse against deacons who act as one he saw at Rome, who in the bishop's absence sat among the presbyters and at social gatherings gave them his blessing; they must consider why deacons were first appointed. [Clement of Alexandria](#c-558fe231830ce2c1) argues that if the apostles avoided serving tables, "much more did they shun gluttony."
 '''

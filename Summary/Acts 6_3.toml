@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "efb4d1bd8274a0a0"
-covering_hash = "3e34128b7dae1bc1"
-input_count = 11
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "943986ddd7e9ca1f"
+covering_hash = "943986ddd7e9ca1f"
+input_count = 12
 text = '''
-[Chrysostom](#c-40367c8ac6437938) and others treat three things in this verse: who chooses the seven, the qualities required of them, and the number seven itself.
+The apostles could have made the choice themselves, moved by the Spirit, says [Chrysostom](#c-40367c8ac6437938), yet they handed it to the people "that they might not seem to act from favor". Fixing the number, ordaining the men and defining the task they kept for themselves. [Theophylact](#c-0aa486f126a25f24) gives a different reason for leaving the choice to the people: it was they who would benefit from the service.
 
-**"Look ye out among you"**: [Chrysostom](#c-40367c8ac6437938) notes that the apostles might have made the election themselves, as moved by the Spirit, and did not use the lot as with Matthias, yet "they desire the testimony of the people." Fixing the number and ordaining rested with them, "but the choice of the men they make over to the people, that they might not seem to act from favor," as God left Moses to choose the elders. [Theophylact](#c-0aa486f126a25f24) says the people, who were to benefit from the deacons' service, "choose and appoint." [Ambrosiaster](#c-09ef8bcd63ad4d4e), writing on the boastfulness of Roman deacons, reads the business as serving "the mysteries of the Church" rather than tables and concludes that "by the testimony of laypeople deacons were created"; yet giving testimony does not make the witness equal to the one chosen: "all can judge, and yet not all can be what they judge."
+**"Full of the Holy Ghost and wisdom."** Why ask for wisdom in men who will hand out alms? Because, [Chrysostom](#c-647f278775b5c83a) answers, it takes a superior mind to bear the complaints of widows, and an honest dispenser is no use if he "waste all, or be harsh and easily provoked". [Oecumenius](#c-bae3468166b5ff69) likewise warns of the man who is no thief but loses everything through sloth and negligence. [Bonaventure](#c-f7ac095fac577c26), in the 13th century, applies the verse to all who govern others, who ought to have mercy: a steward who steals God's goods is not wise, and the greatest wisdom is to spend fruitfully what one was given to distribute.
 
-**"Full of the Holy Ghost and wisdom"**: [Chrysostom](#c-647f278775b5c83a) says they had to be not simply spiritual, for "it needed very great superiority of mind (φιλοσοφίας) to bear the complainings of widows"; an almoner who does not steal is no use if he wastes all or is harsh. [Oecumenius](#c-bae3468166b5ff69) repeats this closely, and [Theophylact](#c-9ed6bd82c513c2d0) calls receiving the widows' complaints "a matter of the greatest wisdom." [Chrysostom](#c-40367c8ac6437938) adds that one not entrusted with the word still needs much wisdom. [Bonaventure](#c-f7ac095fac577c26) applies the verse to prelates: "The greatest wisdom that can exist is that the steward fruitfully expend what he has to distribute," as Stephen and Lawrence did, whereas now "there is concern for having temporal goods, not for distributing them."
+**"Seven men."** [Chrysostom](#c-0cc8907d01505039) draws a practical inference: if seven were needed, the money coming in and the number of widows must have been great. For [Arator](#c-d3ee2cbb985e8f56) the "heavenly number" and the distinction of the men keep the task the apostles gave up from being thought lowly. [Bede](#c-23ec5b0715e0a997) traces to this verse the decree that churches should have seven deacons of higher rank, who stand near the altar "like columns", and says there is some mystery in the number.
 
-**"Seven men"**: [Chrysostom](#c-0cc8907d01505039) infers from the need for seven how great the sums of money and the number of widows must have been. [Arator](#c-d3ee2cbb985e8f56) says the service was entrusted to seven distinguished deacons so that it would not seem lowly, and so "possessed a heavenly number." [Bede](#c-23ec5b0715e0a997) reports that the apostles or their successors decreed seven deacons of higher rank in every church, standing "like columns of the altar, not without some mystery of the number seven." [Cassiodorus](#c-c55db10789bfd92e) says the seven were appointed to manage such matters "with moderate authority."
+**Were they deacons?** [Arator](#c-d3ee2cbb985e8f56) and [Cassiodorus](#c-c55db10789bfd92e) call them so. [Chrysostom](#c-0cc8907d01505039) thinks not: this charge does not belong to deacons in the churches he knows, nor were the seven presbyters, since there was as yet no bishop, only the apostles. They were ordained "for this particular purpose".
+
+**"Of honest report."** [Ambrosiaster](#c-09ef8bcd63ad4d4e) uses the verse against a man who ranked Roman deacons with presbyters. That deacons bear witness when a presbyter is made does not prove them his equals, he argues, for here deacons themselves were created on the testimony of laypeople: "all can judge, and yet not all can be what they judge."
 '''

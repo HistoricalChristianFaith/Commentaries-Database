@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "6226a204a6ec2280"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "abdefc9cdec0d2ec"
 covering_hash = "abdefc9cdec0d2ec"
-input_count = 6
+input_count = 7
 text = '''
-The comments on Acts 6:7 explain why Luke reports the growth here, which [Chrysostom](#c-510e4f0332883e43) ties to almsgiving and good order, and dwell on the priests who came to the faith.
+[Chrysostom](#c-510e4f0332883e43) holds that this growth is not reported for nothing: coming after the care of the widows was set in order, it shows "how great is the virtue of alms and good order." [Theophylact](#c-d6f9efdbd3f176f2) says much the same, naming the power of almsgiving and "of this institution of deacons." [Oecumenius](#c-b8c58c52dfb34e50) also sees the power of almsgiving here, and connects the priests' coming in with it.
 
-**"The word of God increased"** [Chrysostom](#c-510e4f0332883e43) says Luke does not record this "for nothing": "it shows how great is the virtue of alms and good order." He also notes that Luke, about to tell the affair of Stephen, first sets out the causes that led to it. [Oecumenius](#c-b8c58c52dfb34e50) echoes the point about almsgiving, and [Theophylact](#c-d6f9efdbd3f176f2) writes that the growth is told "to show how great is the power of almsgiving and of this institution of deacons."
+**"In Jerusalem":** [Chrysostom](#c-0e0fc8821c00e1b5) marvels at the place: "where Christ was slain, there the preaching increased!" He also points to the time. The increase came after the trials, "and not before": some had been scourged, while others had threatened, tempted the Spirit or murmured, yet the awe only grew.
 
-**"Multiplied in Jerusalem"** In a second passage [Chrysostom](#c-0e0fc8821c00e1b5) marvels at the place: "Wonderful, where Christ was slain, there the preaching increased!" He stresses the timing too: the multitude grew after the scourgings, threats and murmuring, "and not before."
+**"A great company of the priests":** [Chrysostom](#c-0e0fc8821c00e1b5) sees here the greatness of God's mercy, since he takes these believers to be from the very chief priests who had cried out against Christ, "He saved others, Himself He cannot save." Elsewhere in the homily [Chrysostom](#c-510e4f0332883e43) gives a reason for their obedience: perceiving "the mind of their ruler and teacher," whom he does not name here, they "put the matter to the test of facts."
 
-**"A great company of the priests"** [Chrysostom](#c-510e4f0332883e43) says the priests believed because "they perceived such to be the mind of their ruler and teacher," and so put the matter to the test of facts. He also sees God's mercy in it: many of the very chief priests who had mocked, "He saved others, Himself He cannot save," were now "obedient unto the faith" ([Chrysostom](#c-0e0fc8821c00e1b5)). [Oecumenius](#c-b8c58c52dfb34e50) says the word grew so that even the assembly of the priests was "taken up together," and [Cassiodorus](#c-c55db10789bfd92e) notes that "a multitude of the priests, too, hastened at that time to obey the Lord."
+**Imitating this mercy:** From the welcome given to such enemies [Chrysostom](#c-4ef24ab7b2440f07) draws a lesson. Christ "received them, and did not cast them out": though they had crucified him and scourged his disciples, he made them "equally partakers of His gifts" with those disciples. So we should do good to those who have wronged us and share with them whatever good we have; to imitate Christ in this "makes a man like unto God."
 
-**Application** From the priests' welcome [Chrysostom](#c-4ef24ab7b2440f07) draws a moral lesson. Those who crucified Christ and scourged his disciples he "admits them to the same honor with His disciples"; so "He received them, and did not cast them out," and we too should do good to our enemies, for in this "it is possible to imitate Him."
+**The Church's beginnings:** [Bonaventure](#c-57bfda6cc03020a1), in the 13th century, cites the priests' conversion in describing the "great perfection" in which the Church began, when no one called anything his own, because "the love of Christ was still recent." He says that this perfection is observed in his own day in the religious life.
 '''

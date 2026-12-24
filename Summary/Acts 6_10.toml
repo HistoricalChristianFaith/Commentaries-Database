@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "6ecb536fdd9d51c8"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c23aa14c1c680dbd"
 covering_hash = "b8518349ba58d401"
-input_count = 6
+input_count = 7
 text = '''
-Chrysostom, Cassiodorus and Bede each tie the opponents' defeat to the false witness that follows: "when he overcame in argument, it was false-witness!" [Chrysostom](#c-e5fff6d5ddb4d0ec); "since none of the unfaithful could withstand his preachings, false witnesses were brought against him" [Cassiodorus](#c-c642620f9f55cfc3); "when they could not contradict the truth, then they suborned men" [Bede](#c-261e7f102323d477).
+[Bede](#c-5d5b4fc83a896b1e) hears in this verse Christ's own promise to his martyrs, to give them "words and wisdom that none of your adversaries will be able to resist or contradict." It was fitting, he says, that what the Lord promised to all who are betrayed for his name should be confirmed in the first martyr. [Chrysostom](#c-a2d28a23f38328fa) sees here the power of the preaching. Stephen's enemies were many and "exceeding shameless," yet they were not only worsted but unable even to resist, for "the battle was not man's, but God's against men."
 
-**The source of his victory.** Chrysostom sees here "the power of the preaching": though the opponents "were exceeding shameless," they "were not able" even "to resist," for "the battle was not man's, but God's against men" [Chrysostom](#c-a2d28a23f38328fa). Oecumenius describes Stephen anticipating their craftiness and attacking first, so that "by the power of the divine Spirit and wisdom in him he shut them up in confusion" [Oecumenius](#c-1bb4477bc03bf141). Bede, in his Commentary, hears the Lord's promise to his martyrs, "I will give you words and wisdom that none of your adversaries will be able to resist or contradict," and judges it "fitting that in the first martyr" that promise should be confirmed [Bede](#c-5d5b4fc83a896b1e).
+**What Stephen said.** [Chrysostom](#c-78fc2bc490022137) thinks the opponents disputed in order to force some statement out of him that they could use as a charge. Stephen now spoke more openly, and "perhaps spoke of the cessation of the Divine Law," or only hinted at it; had he said it plainly, they would have needed no false witnesses. [Oecumenius](#c-1bb4477bc03bf141) reasons in the same way that Stephen did not speak openly of the law's abolition. He adds that Stephen anticipated their craftiness and attacked first, and by the power of the Spirit and the wisdom in him "shut them up in confusion."
 
-**The Greek text.** In his Retractions Bede notes that the Greek reads more: "And they were not able to resist the wisdom that was in him, and the Holy Spirit who spoke: for which reason they were reproved by him with all confidence" [Bede](#c-261e7f102323d477).
+**From argument to false witness.** [Chrysostom](#c-e5fff6d5ddb4d0ec) notes the sequence: the miracles brought Stephen ill-will, "but when he overcame in argument, it was false-witness!" [Bede](#c-261e7f102323d477), returning to the verse in his Retractions, reports that the Greek text has more here: they could not resist the wisdom that was in him and the Holy Spirit who spoke, "for which reason they were reproved by him with all confidence." So it was when they could not contradict the truth, he says, that they suborned men against him.
 '''

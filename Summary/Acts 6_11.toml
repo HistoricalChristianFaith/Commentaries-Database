@@ -1,19 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "f420a78fb66493bc"
-covering_hash = "f420a78fb66493bc"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "bb5dc3b3b347e376"
+covering_hash = "bb5dc3b3b347e376"
+input_count = 8
 text = '''
-Defeated in argument, Stephen's opponents turn to false testimony: "when he overcame in argument, it was false-witness!" [Chrysostom](#c-e5fff6d5ddb4d0ec); "their proceedings already became more like robbery" [Oecumenius](#c-1bb4477bc03bf141). The commentaries ask why they chose this means and what lay behind the charge.
+For [Chrysostom](#c-e5fff6d5ddb4d0ec), the bribed witnesses are the answer of men who have lost the argument: "when he overcame in argument, it was false-witness!" The charge is also a new one. [Chrysostom](#c-78fc2bc490022137) explains that Gamaliel had stopped them from pressing the former plea, so they bring another. [Oecumenius](#c-c36696fc0c0c7367) likewise says that Gamaliel had kept them from attempting anything against the apostles, and that they now turn on Stephen with slander.
 
-**Why hired witnesses.** Chrysostom says they did not kill out of hand but wished to kill "by means of a sentence, that they might hurt their reputation also," and that "leaving those (the Apostles), they attack these (the disciples), thinking in this way to terrify those also" [Chrysostom](#c-e5fff6d5ddb4d0ec). Elsewhere he notes that the accusers did not testify themselves, "for they would have been refuted: but they simply hire others, that it may not seem to be an act of mere violence," as they had done with Christ [Chrysostom](#c-a2d28a23f38328fa). Theophylact gives a like reason: they would "immediately be exposed as slandering Stephen out of envy," and they "turned their gaze to the opinion of men" rather than fearing God [Theophylact](#c-37a5334f8bccaf3c). Cassiodorus simply records that false witnesses were brought because none could withstand his preaching [Cassiodorus](#c-c642620f9f55cfc3).
+**Why hire others?** [Chrysostom](#c-a2d28a23f38328fa) answers that the accusers would have been refuted had they testified themselves, and that they hired others so "that it may not seem to be an act of mere violence." He sees the same method in their proceedings against Christ. [Theophylact](#c-37a5334f8bccaf3c) says they would at once have been exposed as slandering Stephen out of envy; they bribed others so that the matter would not be thought unjust, since they did not fear God but looked to "the opinion of men."
 
-**A new charge.** Since Gamaliel "had stopped them from finding fault on the former plea, they bring in another charge" [Chrysostom](#c-78fc2bc490022137); Oecumenius likewise says that, "being prevented by Gamaliel from attempting anything against the apostles," they "now attack Stephen with slander" [Oecumenius](#c-c36696fc0c0c7367). Chrysostom adds that what angered them now was healings: "The things for which they ought to give thanks, they made matter of blame" [Chrysostom](#c-a2d28a23f38328fa).
+**What had Stephen really said?** [Chrysostom](#c-78fc2bc490022137) thinks he perhaps spoke of the Law's ceasing, or only hinted at it, since plain speech would have made suborned men unnecessary. [Oecumenius](#c-1bb4477bc03bf141) says that Stephen did not speak of the abolition of the law, for if he had done so openly they would not have needed false witnesses. Elsewhere [Oecumenius](#c-dafcd3918b1f4770) takes up the report that Jesus "will destroy this place": Stephen did say this, "though not perhaps in so bare a form." The men are still false witnesses, because they had heard one thing and reported another, just as it would be false to testify that Christ said "I will destroy" the temple, when he had said "you destroy," assigning the act to his hearers and not to himself. So too, he says, they are false in claiming that Stephen ascribed the destruction of the law and the place to the Nazarene.
 
-**What Stephen had said.** Chrysostom suggests he "perhaps spoke of the cessation of the Divine Law: or, spoke it not, but hinted as much," since otherwise "there had been no need of suborned men" [Chrysostom](#c-78fc2bc490022137). Oecumenius reasons the same way about "The abolition of the law": "For if he had spoken openly, they would not have needed false witnesses" [Oecumenius](#c-1bb4477bc03bf141).
-
-**"Against Moses."** Chrysostom explains: "This is why Moses is added—because the things of God were no great concern to them" [Chrysostom](#c-a2d28a23f38328fa).
+**"Against Moses, and against God."** [Chrysostom](#c-a2d28a23f38328fa) says Moses is added "because the things of God were no great concern to them," and [Oecumenius](#c-dafcd3918b1f4770) also says that Moses was put forward everywhere because God's concerns did not weigh with them as his did. Chrysostom turns the charge back on the accusers: "Ye work blasphemous deeds, and think nothing of it."
 '''
