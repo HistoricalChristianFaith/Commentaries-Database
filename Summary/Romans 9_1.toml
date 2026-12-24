@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "85320d93f5a15370"
-covering_hash = "85320d93f5a15370"
-input_count = 11
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "7b9a48f476d490e6"
+covering_hash = "7b9a48f476d490e6"
+input_count = 10
 text = '''
-Read as an oath, the verse gets ahead of disbelief. [Chrysostom](#c-d79264f3e12fd939) says that Paul, about to say things even greater than before, "first uses a strong asseveration", as people do when sure of something others will not believe. [Origen](#c-071e6c84c13cfeaa) names what would seem incredible: Paul has just said no power can separate him from Christ's love, and is about to wish himself anathema from Christ, so "he sends ahead a satisfaction". [Jerome](#c-6f9777d6ef977484) has him swear "lest we do not believe him", and [Theodoret](#c-d096649846ce8e3b) says he calls the Spirit's grace to witness so that what follows is "free from all falsehood".
+Why does Paul insist so solemnly that he is not lying? [Origen](#c-071e6c84c13cfeaa) looks to what he is about to say: having just declared that no power could separate him from Christ's love, he will now say that he wished to be anathema from Christ, which would seem contradictory and incredible. So he gives this assurance first. [Aquinas](#c-39e8c35c57e07a7c) looks to his hearers: Paul shows his affection for the Jews so that nothing he has said or will say against them should seem to come from hatred.
 
-**Love before a hard argument**: [Ambrosiaster](#c-938dec687447ad70) says Paul had seemed to speak against the Jews, and now shows his affection "so that his faith may not be regarded as impossible because he is their enemy." [Theodoret](#c-55cf9cb443e3880c), introducing chapters 9-11: "Being about then to denounce the infidelity of the Jews, he first displays the love he bore them". [Gennadius](#c-fb2bc07f0baef80e) states the Jews' dilemma in their voice ("Either the gospel is a lie, or God is a liar"), which Paul sets out to answer. [Theophylact](#c-5c33c4f009be619f) has Paul, about to prove that not all Abraham's descendants are his seed, speak warmly lest anyone think he speaks "in strong agitation of spirit"; for [Aquinas](#c-39e8c35c57e07a7c) it is so that nothing against them "should seem to proceed from hatred."
+**Something hard to believe.** [Jerome](#c-6f9777d6ef977484) raises the same difficulty as Origen, and says Paul swears so that we will believe his sorrow is great and lasting. For [Chrysostom](#c-d79264f3e12fd939) the point is that Paul's love for Christ, already beyond words in what came before, now appears greater still. Knowing that most people may not believe it, he begins with a strong assertion, as people do about things of which they themselves are most certain.
 
-**The witnesses**: [Theophylact](#c-5c33c4f009be619f) counts "three witnesses: Christ, his own conscience, and the Holy Spirit." For [Ambrosiaster](#c-938dec687447ad70), Christ and the Spirit, "from whom nothing is hidden", vouch for Paul through the signs done through him. [Aquinas](#c-39e8c35c57e07a7c) sees a plain assertion, with "I am not lying" ruling out falsehood mixed with truth, then an oath; "in the Holy Spirit" is added "because one's conscience is sometimes erroneous unless it is corrected by the Holy Spirit." [Pelagius](#c-5f0dd4d1d1ef5cb5), whom a council condemned, says Paul is not charged with lying "by an accusation from within." In another letter [Jerome](#c-eb256535ee6ff8a5) makes the Spirit witness to Paul's sincere pain.
+**Love before rebuke.** [Theodoret](#c-55cf9cb443e3880c) says that Paul, about to denounce the Jews' unbelief, first displays his love for them. [Theophylact](#c-5c33c4f009be619f) ties this to the argument that follows, that not all who descend from Abraham are his seed: Paul does not want anyone to think he says it in agitation.
 
-**"In Christ"**: [Origen](#c-071e6c84c13cfeaa) says there is truth outside Christ: the Python spirit's cry in Acts and Caiaphas's prophecy were true, "but that truth was not in Christ". Likewise conscience testifies even among the Gentiles, but "in the Holy Spirit" only where thought "no longer has anything to accuse", as in the Apostle.
+**"In Christ."** [Origen](#c-071e6c84c13cfeaa) asks whether there is a truth that is not in Christ, and answers that "there is truth even in injustice." The spirit in the servant girl spoke truly of the apostles, and Caiaphas spoke truly of one man dying for the people, yet neither truth was in Christ, whose truth is found where righteousness, peace and the Word of God are.
+
+**The witnesses.** [Theophylact](#c-5c33c4f009be619f) counts three: Christ, Paul's conscience and the Holy Spirit. [Ambrosiaster](#c-938dec687447ad70) stresses that nothing is hidden from Christ and the Spirit, who also commend Paul through the signs they performed through him. [Aquinas](#c-39e8c35c57e07a7c) distinguishes a simple assertion, "I speak the truth," from the oath that follows, which appeals to Christ, "the truth without falsehood," and to conscience.
+
+**Conscience "in the Holy Ghost."** [Pelagius](#c-5f0dd4d1d1ef5cb5), whom a council condemned, says that conscience corroborates the truth in everyone, and that Paul has no accusation of lying from within. [Origen](#c-071e6c84c13cfeaa) notes that conscience testifies even in the Gentiles, but he thinks it cannot be said to do so in the Holy Spirit over evil deeds; in Paul it rightly does, since his thoughts no longer have anything to accuse. [Aquinas](#c-39e8c35c57e07a7c) gives another reason for the phrase: conscience is "sometimes erroneous unless it is corrected by the Holy Spirit."
 '''

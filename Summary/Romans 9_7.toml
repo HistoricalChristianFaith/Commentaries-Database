@@ -1,17 +1,23 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "9c45f7939883cc39"
-covering_hash = "9c45f7939883cc39"
-input_count = 18
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ba0e0919b7760a2b"
+covering_hash = "ba0e0919b7760a2b"
+input_count = 20
 text = '''
-Paul supports 9:6 from Genesis: descent from Abraham does not make one his child, for God said "In Isaac shall thy seed be called". [Theodoret](#c-fa9121084ec256a7) takes "children" to mean children "of God", and sees Paul stating God's promise before explaining it; [Jerome](#c-4a94f3364076ca07), in his book of Hebrew names, glosses Isaac as "laughter".
+Abraham had many sons, [Origen](#c-7434f002a5c0cd0a) observes, yet his posterity was placed in Isaac alone, the son of the promise; so now only those who are sons of the promise in Isaac's manner, that is, of the faith through which Abraham received it, are reckoned as the seed. For [Theophylact](#c-2e3d58474efc8026) this clears God of reproach: the promise was made to Abraham's offspring, and once we see that the offspring are those born after Isaac's example, it proves not to have been false.
 
-**Isaac, not Ishmael.** [Origen](#c-7434f002a5c0cd0a) notes that Abraham had many sons, yet "the posterity of his seed was placed in Isaac alone". [Pelagius](#c-b6c6470889169dc4) and [Jerome](#c-eb256535ee6ff8a5) set Isaac against Ishmael, who was also of Abraham's line; [Aquinas](#c-bca1f66c872588e9) recalls that God spoke the words at Ishmael's expulsion. [Augustine](#c-5ec907dd35130b42) asks how this can be said when God also calls Ishmael Abraham's seed, and answers from Paul: the children of the promise "are called in Isaac, that is, are gathered together in Christ by the call of grace."
+**"Are they all children."** Children of whom? [Theodoret](#c-fa9121084ec256a7) supplies "of God", since Paul says so just below. [Aquinas](#c-dc94f4497024ec06) understands the spiritual sons of Abraham, those who imitate his faith and works. [Cyril of Alexandria](#c-21988c606634ba39) turns the verse on those who boasted of Abraham as their father: it is likeness of works that justly gives the right to glory in one's ancestors. [Pelagius](#c-b6c6470889169dc4), whom a council condemned, notes that some Jews still are Abraham's children.
 
-**Born as Isaac was.** [Chrysostom](#c-3694bb3295ebff12) says Isaac was born "not according to the power of the flesh, but according to the power of the promise", so those born after his fashion are "in the truest sense Abraham's children"; this is no saying of Paul's, for "the Old Testament itself explains itself" ([Chrysostom](#c-6731f2a11192dd27)). If the words meant everyone born of Isaac, the Edomites, Esau's descendants, would be Abraham's sons, yet they are "the greatest possible aliens"; in this Chrysostom sees baptismal birth "sketched out beforehand" ([Chrysostom](#c-3b96cd13184e3fdd)). [Theophylact](#c-9765e782c0367134) follows him on Scripture defining the seed and on the Idumeans, and names the true seed as Gentile believers; elsewhere he speaks of birth "by the word of God" ([Theophylact](#c-09768a782bd62d2e)), and finds the promised offspring of Genesis 13:15 in those born after Isaac's example ([Theophylact](#c-2e3d58474efc8026)).
+**Why not Ishmael?** [Theodoret](#c-68f5de3562381a7b) argues that Ishmael too was Abraham's son, indeed his firstborn, and that his slave mother does not explain his exclusion, because Scripture reckons descent from the father's side: four of Jacob's sons had slave mothers, yet all twelve were called Israel. If one of Abraham's own sons inherited the privilege and the other did not, his whole race did not share the blessing either. [Jerome](#c-eb256535ee6ff8a5) sees in the two sons a figure of two Israels, one in the flesh and one in the spirit and promise, and takes this as Paul's answer to the objection, "Are all the Israelites lost?"
 
-**Who the children of promise are.** For [Origen](#c-7434f002a5c0cd0a) they share the faith by which Abraham received the promise. [Ambrosiaster](#c-4a3b4533a5f43c3a) calls Isaac "a type of the Savior", so that "whoever believed that Jesus Christ had been promised to Abraham would be Abraham's child and Isaac's brother", Jew or Gentile. [Diodorus](#c-ee68cecabf5c4826) names them "godly and just", promised by God's foreknowledge. [Cyril](#c-21988c606634ba39) ties sonship to doing Abraham's works, and [Aquinas](#c-dc94f4497024ec06) to imitating "his faith and works". [Augustine](#c-d4577336189098fe) stresses grace: they are children of promise "not by reason of their own merits, but of the kindness of God."
+**"In Isaac."** [Chrysostom](#c-3b96cd13184e3fdd), followed by [Theophylact](#c-9765e782c0367134), rejects the reading that everyone descended from Isaac is the seed: the Edomites, through Esau, would then have to be counted, yet they are aliens. The phrase means those born as Isaac was, [Chrysostom](#c-3694bb3295ebff12) says, "not according to the power of the flesh, but according to the power of the promise."
+
+**Baptism.** [Chrysostom](#c-3b96cd13184e3fdd) finds Christian birth sketched beforehand here. Sarah's womb was only the instrument, and the promise begot the child; so in the water it is the words of God that "generate and fashion us", a birth foretold by the prophets as Isaac's was foretold. [Theophylact](#c-09768a782bd62d2e) follows him, likening the font to a womb.
+
+**Christ and the nations.** For [Ambrosiaster](#c-4a3b4533a5f43c3a), Isaac, born because Abraham believed, is a type of the Savior, and whoever believes that Christ was promised to Abraham is Abraham's child and Isaac's brother. The children of promise are those God foreknew would receive his promise, whether Jews or Gentiles. [Augustine](#c-5ec907dd35130b42) asks how the seed can be "in Isaac" when God calls Ishmael Abraham's seed too, and answers from Paul's next words: the children of the promise are called in Isaac, that is, "gathered together in Christ by the call of grace."
+
+**Grace.** [Augustine](#c-d4577336189098fe) elsewhere stresses that the children of the promise are such "not by reason of their own merits, but of the kindness of God", because what God promises he himself performs; if another performed it, that would be prophesying, not promising.
 '''

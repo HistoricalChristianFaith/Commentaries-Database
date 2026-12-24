@@ -1,15 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "46c23eeaf789d043"
-covering_hash = "46c23eeaf789d043"
-input_count = 10
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8b0edfec808e6f2b"
+covering_hash = "8b0edfec808e6f2b"
+input_count = 11
 text = '''
-Paul does not yet say why he grieves, and [Theodoret](#c-9ea7687d6f2f35c7) notes it: "The composition of the sentence is incomplete", the cause (the Jews' rejection or unbelief) being left out "through caution" and made plain in what follows. Others supply it. [Origen](#c-886936ab92f4dd6c) names "the perdition of your brothers"; [Ambrosiaster](#c-938dec687447ad70) says they had "by their unbelief" deprived themselves of Christ's saving benefit; [Jerome](#c-eb256535ee6ff8a5), in one letter, speaks of the blindness of the Israelites who "rejected the Son of God"; [Theophylact](#c-db1214867c15e1ce) says the sorrow consumes Paul's heart because the Jews "are outside of grace". [Pelagius](#c-15988dffb231b7a6), whom a council condemned, reads it as a pledge before Paul proceeds against the Jews: he speaks not "out of hatred for them, but out of love".
+Paul does not say here why he grieves. [Theodoret](#c-9ea7687d6f2f35c7) notices that the sentence is incomplete: it should have added that the sorrow was caused by the rejection, or unbelief, of the Jews, but out of caution Paul leaves the words out and lets what follows show his meaning. [Ambrosiaster](#c-938dec687447ad70) explains the grief by what they lost: by unbelief they deprived themselves of the immortal rewards Christ promised.
 
-**"Great" and "continual"**: In another letter [Jerome](#c-6f9777d6ef977484) calls the sadness "not light or casual, but great and unbelievable", a sorrow "which does not sting for an hour and pass". [Aquinas](#c-3343a58dbc938c7a) weighs it by magnitude (the exclusion of so great a people), duration ("not that he never ceased to grieve actually, but habitually") and depth ("in my heart", rooted, not superficial). [Origen](#c-886936ab92f4dd6c) marvels at "the greatness of the apostolic breast", never separated from God's love, speaking in Christ, its conscience held by the Spirit, ample enough to contain "the whole Trinity".
+**Why he says it.** For [Pelagius](#c-15988dffb231b7a6), whom a council condemned, Paul is about to proceed against the Jews, and so first assures them that he speaks from love and not hatred. [Ambrosiaster](#c-938dec687447ad70) looks back instead: Paul has seemed to speak against those who think the Law justifies them, and now shows his affection for them.
 
-**Can a saint be sad?**: [Chrysostom](#c-82c58aae24521eb1), in a homily on the Statues, raises the objection and answers that spiritual sorrow, unlike the world's, brings gain: Paul "sorrowed for sinners, and for those who disbelieved in God; and this sorrow was the means of laying up a great reward for him." [Aquinas](#c-3343a58dbc938c7a) answers the Stoics, who allowed the wise man no sadness: the Lord himself was sorrowful, and charity grieves for a neighbour as for oneself, so "sadness which is godly and springs from divine love works salvation... Such was Paul's sadness." In his Isaiah commentary [Jerome](#c-fa0b63d86c9219d7) widens it: "This not only Paul but every saint says", wishing that with the wild-olive branches "the root too may be saved."
+**"Great" and "continual."** [Jerome](#c-6f9777d6ef977484) says that this sorrow is not light or casual, and "does not sting for an hour and pass." [Aquinas](#c-3343a58dbc938c7a) finds it great because it concerns a great evil, the exclusion of so great a people; continual as a habit, not because Paul was always actually grieving; and "in my heart" because it was rooted there, not superficial.
+
+**May a holy person be sad?** [Aquinas](#c-3343a58dbc938c7a) raises the Stoic opinion that a wise man has no sadness, since only sin is evil. He answers that nature abhors other evils too, such as bodily defects, and even Christ was saddened by them; and that since charity loves a neighbor as oneself, it is praiseworthy to grieve over a neighbor's son as over one's own. Worldly sadness is rejected, but Paul's was the godly kind, which springs from divine love. [Chrysostom](#c-82c58aae24521eb1), answering someone who cites this verse to ask whether the saint was not sad, says that in spiritual things even sadness "contains a rich treasure of good things": Paul's sorrow for sinners and unbelievers laid up a great reward for him.
+
+**How far the sorrow goes.** In another homily [Chrysostom](#c-17af8d289d3273be) hears in the verse the pangs of a mother: Paul was continually in labor with the Jews, praying even to be accursed so as to bring them forth, and "since this did not happen, he was in anguish." [Jerome](#c-eb256535ee6ff8a5) says the pain was so strong that Paul desired to become anathema, which he takes to mean dying alone, if that would keep Israel from perishing. [Origen](#c-886936ab92f4dd6c) asks how sorrow for his brothers could go so far, and answers that Paul imitates his Master, who was made a curse for his servants; though he cannot be separated from Christ's love, he becomes anathema for his brothers "by devotion, certainly, not by transgression."
+
+**Not Paul's alone.** Commenting on Isaiah, [Jerome](#c-fa0b63d86c9219d7) gives these words to "every saint," who wishes that the root may be saved together with the branches of the wild olive.
 '''

@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "a0884ef51d373a24"
-covering_hash = "a0884ef51d373a24"
+covering_hash = "60744f51aec67c5b"
 input_count = 9
 text = '''
-The verse names the vessels of mercy: "us," called from both peoples. [Origen](#c-e20638fd85f70a8e) reads "even us" as completing a comparison: as the children of Israel were vessels of mercy beside Pharaoh: "Just as we too are vessels of mercy," called from Jews and Gentiles. [Jerome](#c-c9a5a1e78319847a) likewise identifies the vessels of mercy with "us," and [Pelagius](#c-55acf8a87435abd5), whom a council condemned, compares the Egyptians who left with Israel then: so now Gentiles as well as Jews are called to faith.
+The verse names the vessels of mercy as people called from both Jews and Gentiles. [Augustine](#c-7f89226eef95992c) takes this as the point to which Paul has been bringing the whole discussion: since our working well comes from God's mercy, the Jews should not glory as if from works. When they had received the Gospel, he says, they credited it to their own merits and did not want it given to the Gentiles. But if we are called "not from works but by the mercy of God, that we may believe," and believers are then granted to work well, this mercy is not to be begrudged the Gentiles.
 
-**"Not of the Jews only"**: For [Augustine](#c-7f89226eef95992c) this is where the whole discussion has been heading: since we are called by mercy, not works, "this mercy is not to be begrudged the Gentiles, as though the merit of the Jews—which is nothing—were preferred." [Aquinas](#c-1cabd2f786f43619) similarly says the calling is not for the Jews alone, who might boast that God "loved your fathers." [Jerome](#c-bd66c3dfdb8b8e84) stresses that believing Jews and Gentiles are joined into "one faithful people," since "God does not choose nationalities, but according to the wills of men."
+**"Even us":** [Origen](#c-e20638fd85f70a8e) explains the wording as a comparison. Paul seems to have been speaking of Pharaoh as a vessel of wrath and the children of Israel as vessels of mercy; now he adds, in effect, "Just as we too are vessels of mercy." [Pelagius](#c-55acf8a87435abd5), whom a council condemned, finds a precedent in the Exodus: as some Egyptians left with Israel, so God has now called Gentiles as well as Jews to faith.
 
-**"But also of the Gentiles"**: [Theophylact](#c-2285731a5b47802c) notes that Paul says "from among the Gentiles," that is, some: "even among the Gentiles some receive mercy, and others do not," so the Jew should not be offended. [Augustine](#c-3b2e18ab6e524834) makes the same point from the potter: God called only some of each, because Jews and Gentiles "belong to one lump, apart from the grace of God." [Ambrosiaster](#c-79e59354bf057ab0) says those called, near and far, were prepared for glory, God "knowing that they would remain in the faith."
+**"Of the Jews" and "of the Gentiles":** [Augustine](#c-3b2e18ab6e524834) elsewhere stresses that God called only some of each. Apart from grace, both belong to one lump of sinners sprung from Adam, and from the Jews and the Gentiles alike God has made some vessels for honor and others for dishonor. [Theophylact](#c-2285731a5b47802c) also hears "some" in "from among the Gentiles," and uses it to tell the Jew not to be offended, since even among the Gentiles some receive mercy and others do not. [Aquinas](#c-1cabd2f786f43619) sees Paul extending election and calling by grace to the Gentiles, so that the Jews cannot boast as if it were theirs alone because Deuteronomy says "he loved your fathers."
+
+**Why these were called:** [Jerome](#c-c9a5a1e78319847a) compares God's goodness to the sun's unchanging heat, which melts wax and hardens mud: by the same goodness God hardens the vessels of wrath, the lost among Israel, and calls the vessels of mercy to glory. God does not save "without reason," he says: some rejected the Son of God and others were willing to receive him. The vessels of mercy, he goes on, are not only the Gentiles but also those Jews who wanted to believe, joined as one faithful people, and this shows [Jerome](#c-bd66c3dfdb8b8e84) that God chooses not nationalities but "according to the wills of men." [Ambrosiaster](#c-79e59354bf057ab0) appeals to God's knowledge: those he called, "both those who were near and those who were far away," he prepared for glory, knowing they would remain in the faith.
 '''
