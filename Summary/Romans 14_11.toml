@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "1db4f6d89eb6b058"
-covering_hash = "8964d4aeb5689704"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "5589dfd52d64645c"
+covering_hash = "e4964adadd2a60c2"
+input_count = 9
 text = '''
-Paul quotes Isaiah to prove that all will stand before the judgment seat. [Aquinas](#c-376961a20c24a746) treats it as his appeal to authority. [Theophylact](#c-e8b01dc2f435be23) says the prophet testifies "we will be judged, as slaves by a master," and [Pelagius](#c-4ddc36fcc068357d), whom a council condemned, that "we must all account for our actions to the Lord alone."
+Paul quotes Isaiah here to back what he has just said, that all will stand before Christ's judgment seat. [Theodoret](#c-8434377fcd0bdb0f) finds in the quotation a proof that the Son is fully God. The one who swears that every knee will bow to him also says, in the same prophet, "beside Me there is none," and it is his oath that Paul cites when speaking of Christ's judgment seat. Commenting on Isaiah, [Theodoret](#c-44ae52f85243b8b0) turns the point against Arius and Eunomius: what the prophet said "as from the person of the Father," the apostle applied to the Son, and so the text "proclaims the one godhead."
 
-**"Shall confess"**: [Chrysostom](#c-c3e30716d3a4c8eb), followed by [Theophylact](#c-e8b01dc2f435be23), notes that Paul does not say merely "shall worship" but "shall confess," "that is, shall give an account of what he has done." For Chrysostom the subjection reaches "even to those in the Old Testament," and it is Christ, not the Law, who demands the account, so the Judaizer should not run back to the Law.
+**"As I live."** [Ambrosiaster](#c-63aa62b74e71efff) hears the risen Christ speaking: he was killed, he lives, and he will judge, and his astonished enemies will bend the knee, "recognizing me as God from God." [Aquinas](#c-376961a20c24a746) explains the words as an oath. God has none greater to swear by, so he swears by the life he alone lives, and this marks the prophecy as unchangeable, unlike prophecies that threaten.
 
-**"As I live, saith the Lord"**: [Ambrosiaster](#c-63aa62b74e71efff) hears the risen one speaking: "not only do I live, but I will also judge," and his enemies will bow, "recognizing me as God from God." [Aquinas](#c-376961a20c24a746) explains the oath: God swears by himself, having none greater, and by his life, being "life itself and the source of life." [Theodoret](#c-8434377fcd0bdb0f) argues that, since in Isaiah these are the words of the God beside whom there is no other, the text "proves the completeness of the divinity of the Only-begotten." Aquinas likewise takes the confessing tongue to confess "that Christ is God."
+**"Every knee shall bow."** [Origen](#c-a12a8c393e4fc12a) says every creature will bend the knee to God in the name of Jesus, through whom it has been reconciled to him. He rules out a bodily sense, since angels are spirit and fire and have no knees or tongues of flesh: the phrase means that all things are made subject and "obey the worship of God." [Aquinas](#c-376961a20c24a746) takes it of the complete subjection of rational creatures to Christ. For now this is fulfilled in classes of men, not in each person; at the judgment it will include each one, "the good voluntarily and the evil unwillingly."
 
-**"Every knee shall bow"**: [Origen](#c-a12a8c393e4fc12a) links it with Philippians, every creature bowing in Jesus' name. The words are not meant bodily, for stars and angels, "spirit and fire," have no knees or tongues: "to bend the knee" means that all are subject to God. Elsewhere [Origen](#c-01c5bcab6477a687) tentatively suggests that it will be fulfilled after Christ hands the kingdom to the Father, when all stand before the judgment seat of God. [Aquinas](#c-376961a20c24a746) finds it fulfilled now in some of every class of men, but at the judgment in all, "the good voluntarily and the evil unwillingly."
+**"Every tongue shall confess."** [Chrysostom](#c-c3e30716d3a4c8eb), followed by [Theophylact](#c-e8b01dc2f435be23), takes "confess" to mean giving an account of what one has done, and giving it to Christ, not to the Law; so there is no reason to go back to the Law. Chrysostom adds that the subjection extends "even to those in the Old Testament, and of all absolutely," and he warns against dividing the Church. [Aquinas](#c-376961a20c24a746) instead understands a confession of faith, that Christ is God.
+
+**When it is fulfilled.** [Origen](#c-01c5bcab6477a687) himself sees no difference between the judgment seat of Christ and that of God. But for anyone who wants a reason for the two names, he offers one that might "perhaps" be given: Christ reigns until his enemies are subdued and the work of reconciliation is complete, and when he hands the kingdom to the Father, all stand before God's judgment seat and this prophecy is fulfilled.
 '''

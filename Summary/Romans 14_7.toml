@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "701ec7a2f7e6cc37"
-covering_hash = "d62c06acc71b6f19"
+covering_hash = "701ec7a2f7e6cc37"
 input_count = 7
 text = '''
-"None of us liveth to himself" is read as belonging to a Lord who cares ([Chrysostom](#c-60f2d5fb76f63f48)), as living under the law ([Ambrosiaster](#c-dd8c347350976b27)), or as taking from Christ the pattern of dying to sin ([Origen](#c-a3b2936b002f81bf)). The commentators also differ on what "living" and "dying" mean.
+Why does no one live or die to himself? [Theodoret](#c-4023b2ac774f89ad) answers that we are not our own lords but "have been bought with a price", and so are the Lord's both living and dead; it follows that neither of two believers is the other's master. [Pelagius](#c-7e2b55083b6c7dda), whom a council condemned, says it of believers, and gives as the reason that Christ died for all so that the living should live for him.
 
-**A Master who cares.** Chrysostom explains: "We are not free, we have a Master who also would have us live, and willeth not that we die." That Master cares more for our life and death than we do, and "death" here means death from the faith. The verse also checks the man in haste to correct the weak, since God will set them right in due time. And Chrysostom asks how anyone who lives unto the Law can be living unto Christ. [Theophylact](#c-a0551239fc338b98) says the same: the Lord counts our life a gain and our death a loss, so he will not let the seemingly weak fall away. [Theodoret](#c-4023b2ac774f89ad) grounds it in redemption: "We are not our own lords; we have been bought with a price." So neither believer is the other's master. [Pelagius](#c-7e2b55083b6c7dda) cites 2 Corinthians 5:15, that Christ died for all so that the living might live for him.
+**A Master who cares.** [Chrysostom](#c-60f2d5fb76f63f48) hears comfort in the verse: we have a Master who wants us to live, and who has "a greater concern for us than we have ourselves", counting our life as wealth and our death as a loss. The death meant here, he says, is death "from the faith". Paul is thus also restraining the person in a hurry to see others set right, since God cannot despise them and will set them right in due time. [Theophylact](#c-a0551239fc338b98) follows him on the Lord's care and on death as falling away from faith, and concludes that the Lord will by no means allow those who seem weak to fall away.
 
-**Under the law, or with Christ.** For [Ambrosiaster](#c-dd8c347350976b27), "whoever is governed by the bridle of the Law certainly does not live for himself" but for God who gave it. Whoever dies, dies for the God who will crown or condemn him. [Origen](#c-a3b2936b002f81bf) reads it through baptism. No one dies to himself, because we take from Christ, who alone died to sin, "the example of death". Nor do we have the example of new life from ourselves: it comes from his resurrection.
+**Dying to sin.** For [Origen](#c-a3b2936b002f81bf), the death is the one by which, buried with Christ in baptism, we have died to sin, and the life is the new life lived to God and not to the flesh. Neither starts with us: we take the example of death from Christ, who died to sin, and the example of life from his resurrection.
 
-**Kinds of life and death.** [Aquinas](#c-86c9986fa0857e76) sees Paul ruling out a disordered intention. To live "to himself" could mean for one's own enjoyment, by one's own rule, or by one's own judgment. The death meant may be bodily, a spiritual death by sin, or dying to vices after Christ's example (Rom 6:10-11).
+**"To himself."** [Ambrosiaster](#c-dd8c347350976b27) explains the phrase by the Law: someone would live for himself if he did not act under it, but whoever is governed by it lives for God who gave it. Whoever dies, dies for God, who will judge him and crown or condemn him. [Aquinas](#c-86c9986fa0857e76) finds several senses in living to oneself: making oneself the goal, living by one's own rule, or living by one's own judgment. He takes the dying as bodily death, as spiritual death by sinning, or as dying to one's vices, as in baptism; this last is done by Christ's example, not one's own.
 '''
