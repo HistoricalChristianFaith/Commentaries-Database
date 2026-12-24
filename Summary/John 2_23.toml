@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "272bb133e5e980d9"
+covering_hash = "272bb133e5e980d9"
+input_count = 15
+text = '''
+What sort of faith was this, if the next verse says that Jesus did not commit himself to these believers? [Origen](#c-5a8aa7b2c93a3c03) finds the answer in the words "in his name", which he distinguishes from believing in Christ himself. [Chrysostom](#c-2b4f72b24adc471f) sees people who held the truth for a little while and then fell away. [Augustine](#c-e997a73cd0ab7438) insists that the evangelist would not have said they believed unless they did, and looks for the reason elsewhere.
+
+**"In his name"**: For [Origen](#c-5a8aa7b2c93a3c03), the promise of escaping judgment is made to the one who believes in Christ, not in his name. Whoever believes in the name is therefore "inferior to the other", though not condemned already, and many such may well sit down with Abraham in the kingdom. His advice is to "cleave to Him rather than to His name". [Aquinas](#c-7903152fcf5984a2), setting out Chrysostom's explanation, takes the phrase to mean that they believed what was said about Jesus, that he was just "or something of that sort", but not yet in his divinity. In [Aquinas](#c-602bdff00263f483)'s other comment, however, he glosses it simply as "in him".
+
+**A faith resting on miracles**: [Chrysostom](#c-2b4f72b24adc471f) compares those who fell away to Christ's seeds with roots only on the surface. Those drawn by Christ's teaching, [Chrysostom](#c-fa4ecaf0f4ded816) adds, were steadier than those drawn by miracles. [Bonaventure](#c-9fa6c07065e0f2e4) likewise calls these believers weak in faith because they rested upon signs. [Theodore](#c-e2dd96464e889e89) says they were astonished and praised Jesus as "a great and admirable man", without the firm faith that accepts him as a teacher of truth and does not doubt his words. [Theophylact](#c-02f304c36761caf9) says their faith was unsteady: they attended to him for a time "not as God, but as a God-bearing man", and then fell away even from that. [Cyril](#c-58a8b78a9953d433) looks at the miracles from Christ's side: he leads some by wise words, and takes the rest into his net by works that persuade them to confess that their maker is truly God.
+
+**True believers, not yet reborn**: [Augustine](#c-919d7f5530c7c872) counts Nicodemus among these many, since he too was convinced by the signs, and Jesus tells him that he must be born again. He compares them to catechumens, who already believe in Christ's name but have not been baptized or received his flesh and blood. For Jesus to trust himself to them, [Augustine](#c-a5e762ebf83fb387) says in another sermon, they must be born again of water and the Spirit.
+
+**Which miracles?** [Origen](#c-74865506dafcf89b) notes that no signs at Jerusalem are recorded. Some may have been done and left unrecorded, or one may consider whether the cleansing of the temple could itself be called a sign. [Aquinas](#c-602bdff00263f483) repeats both answers, adding that the evangelist purposely recorded only as many signs as were needed to instruct the Church.
+
+**"At the passover"**: [Irenaeus](#c-eaa600b2691e94f6) uses the verse for chronology. It marks the first of three Passovers for which Jesus went up to Jerusalem after his baptism, and these, he argues, cannot all fall within one year.
+'''
