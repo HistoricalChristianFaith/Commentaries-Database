@@ -1,11 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "a2f0b448087454bf"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "32a2788d7eea4f4d"
 covering_hash = "316711c2ed3e8b62"
-input_count = 4
+input_count = 6
 text = '''
-[Chrysostom](#c-62a1d5b40ef3d96f) takes James's "Simeon" to be the Simeon of Luke 2, who prophesied "a light to lighten the Gentiles"; [Theophylact](#c-46029c18d4dd0bf9) says the same, while [Oecumenius](#c-396a15bf7c3decce) only reports that "some say" so. [Chrysostom](#c-340da689505f0467) also explains that "first" means "from the beginning", that "expounded" implies Simeon spoke the mind of others, and that "for His Name" means for God's glory: "His Name is not shamed by the taking (προλήψει) the Gentiles first, but it is even a greater glory." Theophylact likewise glosses "for His name" as "for the sake of His glory."
+Two questions draw most of the comment here: which Simeon James means, whom [Chrysostom](#c-62a1d5b40ef3d96f) identifies with the prophet in Luke's Gospel, and why God is said to take a people from the Gentiles "for his name", which [Theophylact](#c-46029c18d4dd0bf9), like Chrysostom, explains as for his glory.
+
+**Which Simeon?** [Chrysostom](#c-62a1d5b40ef3d96f) takes him to be the Symeon of Luke's Gospel, who "declared" this when he prophesied of "a light to lighten the Gentiles, and the glory of Thy people Israel." James, who unlike Peter and Paul had no acts of his own to report, thus makes his case "from the prophets, both new and old." [Theophylact](#c-46029c18d4dd0bf9) makes the same identification, but [Oecumenius](#c-396a15bf7c3decce) reports it only as what "some say". [Jerome](#c-e3cacaf279f0b74b) does not discuss the name; he introduces the words as James's approval of the judgment Peter had just given.
+
+**"At the first."** [Chrysostom](#c-340da689505f0467) explains this as "from the beginning", and he sees James's appeal to the prophets, which follows, as showing that the doctrine is an old one. He also remarks on the verb, "Symeon expounded" (or "interpreted"), as implying that Symeon too was speaking the mind of others.
+
+**"A people for his name."** James does not simply say that God chose them, [Chrysostom](#c-340da689505f0467) observes, but adds "for His Name," which means "for His glory". Taking the Gentiles first does not shame that name but brings it greater glory, and he finds something great hinted at here: "that these are chosen before all." [Theophylact](#c-46029c18d4dd0bf9) likewise explains the phrase as "for the sake of His glory."
+
+**No other God.** [Irenaeus](#c-6a518c6fa9fa06a0) quotes the verse within the whole Jerusalem debate, to show that the apostles "did not teach the existence of another Father, but gave the new covenant of liberty" to those who had lately believed. The very point in dispute, whether disciples still had to be circumcised, shows that "they had no idea of another god."
 '''

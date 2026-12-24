@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "aea55b312145b28a"
+covering_hash = "a3436b921a49901b"
+input_count = 4
+text = '''
+Why send Judas and Silas when there was already a letter? [Chrysostom](#c-94a9dee7b0b6233c) answers that the letter could not go "there by itself", or people might say that Paul and Barnabas had suppressed its real meaning and "said one thing instead of another". Paul in particular might have been suspected, since it was he who had argued for this teaching. So he and Barnabas do not come alone, but with others from the church; nor, Chrysostom adds, do those from Jerusalem come alone.
+
+Sending the two men carried a risk of its own: it could look like a slight on Paul and Barnabas. [Chrysostom](#c-603bec975c2582f3), followed by [Theophylact](#c-4507ef0972c27698), says that this is why the letter praises them as men who hazarded their lives for the name of Christ. The praise of Paul had a second effect, [Chrysostom](#c-94a9dee7b0b6233c) says: it "stopped their mouths", silencing those who might have accused him and Barnabas of misreporting the decision.
+'''

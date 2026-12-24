@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "e490e076b03ade11"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "e5aa0327927c09d7"
 covering_hash = "cee98252c6cc098b"
-input_count = 6
+input_count = 7
 text = '''
-The commentaries weigh what Mark's earlier departure meant and why Paul refused him. [Bede](#c-fb9628152e46be09) says Paul rightly rejected him; [Chrysostom](#c-13d696668f1947f1) explains Paul's reasons but declines to judge between the apostles: "which of them advised best, it is not for us to pronounce." [Oecumenius](#c-b097563836b28014), in an excerpt his catena gives to Chrysostom, calls the contention "one of righteousness, not of passion," Paul seeking "what was just, and Barnabas what was compassionate"; [Theophylact](#c-eb352a0955010c88) likewise: "Paul demanded justice; Barnabas demanded compassion."
+Why did Paul refuse Mark, and was he right to? [Bede](#c-fb9628152e46be09) says that he was: Mark had stood "too tepidly" at the very front of the line, and Paul rejected him so that others would not be corrupted by his influence, as if by a contagion. [Chrysostom](#c-13d696668f1947f1) sees just reason in the dispute, but says of Paul and Barnabas that "which of them advised best, it is not for us to pronounce"; he will affirm only that it was "a great arrangement of Providence."
 
-**"Departed from them from Pamphylia."** The [Oecumenius](#c-b097563836b28014) excerpt says Mark found the road and its dangers too strenuous and went back to Palestine, "not denying Christ, but renouncing the long and heavy road"; Paul insisted that "One who did not accompany us in the Lord's work should not be taken along." [Theophylact](#c-eb352a0955010c88) closely follows him, calling Mark "a weak person" who turned back at Perga. [Bede](#c-fb9628152e46be09) judges more sharply: standing "on the very forefront of the line, he had stood too tepidly," and Paul rightly rejected him "lest others be corrupted by his influence as though it were contagion."
+**"Who departed from them."** [Oecumenius](#c-b097563836b28014), in an excerpt his catena gives to Chrysostom, explains that Mark found the road too hard and went home, "not denying Christ, but renouncing the long and heavy road." When Paul and Barnabas were praised for their work, he was distressed, perhaps thinking that had he shared the sufferings he would now share the praises, and he resolved to go with them. Barnabas received him as repentant; Paul held that one who had not gone with them in the Lord's work should not be taken. So "Paul sought what was just, and Barnabas what was compassionate." [Theophylact](#c-eb352a0955010c88) tells it in much the same way.
 
-**Paul's motive and manner.** [Chrysostom](#c-13d696668f1947f1) compares a general who "would not choose to have a low person always to his baggage-bearer": the refusal "corrected the others, and instructed (Mark) himself." Paul reverenced Barnabas, his partner in great works, "but still he did not so reverence him, as to overlook (what was necessary)." Elsewhere [Chrysostom](#c-e3ee46017b7f8fc1) grants that "here Paul is more vehement," in keeping with his stricter character, "And observe for all this, how gentle he is": the text says only that he "thought not good" to take Mark.
+**Paul's firmness.** [Chrysostom](#c-e3ee46017b7f8fc1) contrasts the stricter Paul with the more indulgent Barnabas, as Elijah was austere and Moses meek, yet he finds Paul gentle even here, in the mild words "Thought not good." Paul revered Barnabas, [Chrysostom](#c-13d696668f1947f1) adds, but not so far as to overlook what was necessary. [Theophylact](#c-eb352a0955010c88) also finds Paul forbearing as well as insistent: he "did not grow heated, but insisted firmly on not taking Mark."
 
-**One angry, one pleading.** [Chrysostom](#c-fcdda873d93f5807) likens Barnabas asking and Paul refusing to scenes where "the man requests, God is wroth," as with Moses (Exodus 32) and Samuel mourning for Saul; "by both, great good is done," the one being wroth and the other not.
+**What the refusal did for Mark.** For [Chrysostom](#c-899f148168a5c21a), followed by [Theophylact](#c-eb352a0955010c88), the two apostles' opposite responses worked together: Paul's severity led Mark to condemn himself, while Barnabas's kindness kept him from being left behind or, as Theophylact puts it, encouraged him not to abandon his calling. The excerpt in [Oecumenius](#c-b097563836b28014) adds, as Theophylact also does, that Paul told the churches not to accept Mark, not to grieve him but to make him more earnest, and that he later commended him (Col. 4:10).
 '''

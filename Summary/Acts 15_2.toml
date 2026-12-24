@@ -1,15 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "07c9e10e72502580"
-covering_hash = "0eae727de4da5750"
-input_count = 11
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "7c5a445bffe4b259"
+covering_hash = "7c5a445bffe4b259"
+input_count = 13
 text = '''
-For [Chrysostom](#c-4fd59e958ef24267), "The men of Antioch did not bear this novelty in silence": by sending Paul and Barnabas they caused pure doctrine "cleared from all Jewish imperfection" to go out to all the world, and "This is the dignity of the city!" Elsewhere [Chrysostom](#c-446734942e2a0769) likens them to "courageous hounds who saw wolves attacking". The [Apostolic Constitutions](#c-bf4f3f081c16245a) say Antioch sent men "faithful and understanding in the Scriptures", and [Cassiodorus](#c-492c6400578903fb) that Jerusalem was consulted so that its agreement might end the dispute. [Ammonius](#c-4a99d87a584dd8e5) marvels that the question was not about the Godhead or the Incarnation but about circumcision, a seemingly trifling matter: they knew that every iota of the law carried "a great spiritual meaning", and were "afraid to take authority".
+Why would Paul, an apostle, go up to Jerusalem over a question he had already settled in his own mind? [Chrysostom](#c-f2648cc9c2264267), followed by [Theophylact](#c-2625746b477004c3), notes that Paul did not protest that his many signs gave him a right to be believed; he went for the sake of the others. Other commentators look at Antioch's part in sending him, at the date of the journey, or at what the appeal to Jerusalem shows.
 
-**Paul complies.** [Chrysostom](#c-f2648cc9c2264267), followed by [Theophylact](#c-2625746b477004c3), notes that Paul did not claim the right to be believed after so many signs, "but he complied for their sakes"; another passage of [Chrysostom](#c-0cbf8f56ebee5068) adds that after his return "the doctrine also became more exact".
+**"Go up to Jerusalem":** In Galatians Paul says that he did not go up to those who were apostles before him. [Chrysostom](#c-19359940f117692b) answers that here he was sent by others, and that he came not to learn but to persuade. From the beginning he had held what the apostles later approved, that circumcision was not necessary; but his opponents did not trust him and listened more to those in Jerusalem, so he went to show them that Jerusalem agreed. Chrysostom adds that the words in Galatians mean that Paul did not go "at the beginning of his preaching or in order to learn". [Oecumenius](#c-b9820a142578137c) has the same main answer in an excerpt his catena gives to Chrysostom. [Theophylact](#c-2625746b477004c3) has it too, but speaks of a first visit, on which Paul was sent by others, and a second, on which he went not to learn but to win others to his view.
 
-**"I did not go up".** [Chrysostom](#c-19359940f117692b), followed by [Oecumenius](#c-b9820a142578137c) (in a passage marked as Chrysostom's) and [Theophylact](#c-2625746b477004c3), answers the apparent clash with Galatians 1:17: Paul did not go up of himself but was sent, and went not to learn but to persuade his opponents, since he had held from the start what the apostles later approved, that circumcision was not necessary. Chrysostom adds that Paul said he did not go "immediately". [Bede](#c-8cf60201da9f5b72) instead identifies this journey with Galatians 2, "after fourteen years", and reckons from it that Peter came to Rome in that same fourteenth year after the Passion and that Paul came to faith in the year the Lord suffered.
+**The date:** [Bede](#c-8cf60201da9f5b72) identifies this journey with the one in Galatians 2, "after fourteen years". Setting that number beside Peter's twenty-five years as bishop in Rome and the martyrdom of both apostles in the thirty-eighth year after the passion, he concludes that Peter came to Rome in the same year he conversed with Paul at Jerusalem, and, "unless I am mistaken", that Paul came to faith in the very year the Lord suffered and rose.
+
+**Antioch's part:** [Chrysostom](#c-4fd59e958ef24267), praising Antioch, finds the city's true dignity here: its people did not bear the new teaching in silence, but sent Paul and Barnabas and so caused the apostles to provide pure doctrine for the whole world. [Ammonius](#c-4a99d87a584dd8e5) stresses their care and restraint. The inquiry was not about the Godhead or the incarnation but about circumcision, yet they "were afraid to take authority" and took much thought "even for questions that seemed to be trifling", knowing that even an iota of the law was full of spiritual meaning.
+
+**"About this question":** [Irenaeus](#c-6a518c6fa9fa06a0) argues from what was in dispute: since the debate was whether the disciples must still be circumcised, the apostles plainly "had no idea of another god".
+
+**"Unto the apostles and elders":** In the [Apostolic Constitutions](#c-bf4f3f081c16245a), where the twelve themselves speak, they had already assembled because the whole Church was in danger, and Antioch, knowing this, sent "men who were faithful and understanding in the Scriptures" to learn from them. [Theodoret](#c-47117609beee48ff) makes the journey a precedent for his own appeal to an apostolic see: if Paul hastened to "the great Peter" to bring back a solution for those in doubt at Antioch, much more should insignificant men like himself seek there a cure for the churches' wounds.
 '''
