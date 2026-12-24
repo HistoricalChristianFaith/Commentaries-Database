@@ -1,19 +1,23 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "d7ca1c8b2a4aec92"
-covering_hash = "d7ca1c8b2a4aec92"
-input_count = 17
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "805594f9cda875e3"
+covering_hash = "805594f9cda875e3"
+input_count = 16
 text = '''
-Here Paul turns from the gifts to love. [Origen](#c-e9c1d01769604eb1) asks why precepts follow the gifts and answers that Paul wants to show "these too are given to Christians through the grace of God." [Chrysostom](#c-45218a6106b32f5d), followed by [Theophylact](#c-ebe1d167e3df4199), sees unfeigned love as what makes the duties of verse 8 easy, since the one who helps his neighbour is giving to himself. [Augustine](#c-879a806d14863bae) cites the passage for its temperate eloquence.
+[Chrysostom](#c-45218a6106b32f5d), followed by [Theophylact](#c-ebe1d167e3df4199), reads the verse as one connected thought: where love is sincere, every other service follows from it, but since people can also be united in love for wicked ends, such as robbery, Paul adds that evil must be abhorred, and then that good must be actively embraced. [Origen](#c-23adb94b3327c6db) asks what makes love false in the first place, and why a virtue should need hatred.
 
-**"Without dissimulation"**: For [Origen](#c-23adb94b3327c6db), "every love which is not according to God is feigned," and so is a love that will not admonish a straying neighbour. [Ambrosiaster](#c-bc90dfb4fc5296fa) asks for love of the brother because it pleases God, not "in flattery of the present life." [Pelagius](#c-9ca2affebbc5e014), whom a council condemned, says "it is typical of slaves to dissemble" and asks for a love ready to die for one another; [Theodoret](#c-9aa2eeee16ddd96d) has Paul repudiate "the mask of pretence," and [Aquinas](#c-b1dbdc2c7e71b0b8) asks for love "in deed and in truth."
+**"Without dissimulation."** [Origen](#c-23adb94b3327c6db) thinks that "every love which is not according to God is feigned and not true", because God implanted love in the soul so that it might love him and what he wills. He also calls it pretended love to see a neighbour going astray and not correct him. [Ambrosiaster](#c-bc90dfb4fc5296fa) contrasts love shown in flattery of the present life with love of a brother because it pleases God, carried out in acts of service. [Pelagius](#c-9ca2affebbc5e014), whom a council condemned, says dissembling is typical of slaves, and that Christians should love in deed, even dying for one another if necessary.
 
-**"Abhor that which is evil"**: [Chrysostom](#c-45218a6106b32f5d) and [Theophylact](#c-ebe1d167e3df4199) explain the clause as a guard, since there is love among thieves and revellers, and take the prefix as intensive: not refraining but "hating it exceedingly," even the desire for it. [Origen](#c-23adb94b3327c6db) argues that virtue such as chastity cannot be kept without hatred of its vice, and [Aquinas](#c-b1dbdc2c7e71b0b8) makes love pure when it hates a friend's vices. In Of Patience [Tertullian](#c-d424c71b906529bf) extends the loathing to revenge; in Against Marcion [Tertullian](#c-9e7374d4d99f74e0) shows that the precept is already the Creator's: "depart from it, and be doing good."
+**"Abhor that which is evil."** [Chrysostom](#c-45218a6106b32f5d) stresses that Paul asks for intense hatred of evil, not mere restraint, since many who do no evil still desire it; the thought itself must be purified. [Origen](#c-23adb94b3327c6db) argues that no one can love or preserve the virtues without hating vices: chastity is in great peril when the thing is still desired and only fear of judgment holds the soul back. For [Aquinas](#c-b1dbdc2c7e71b0b8) the words describe pure love, which does not consent to a friend in evil but "so loves him that he hates his vices".
 
-**"Cleave to that which is good"**: [Chrysostom](#c-45218a6106b32f5d) and [Theophylact](#c-ebe1d167e3df4199) read "cleave" as a disposition, like a man cleaving to his wife; [Origen](#c-23adb94b3327c6db) recalls "He who clings to the Lord is one spirit," so that we become one with the good. [Ambrosiaster](#c-b7476a5c75519f1d) says shunning evil comes from fear, following good from love. In The Instructor [Clement](#c-07aa9dc7a9eb66e5) sets the verse against bad company; in the Stromata [Clement](#c-f5f192bc0fec354f) makes it a mark of the gnostic martyr.
+**"Cleave to that which is good."** [Chrysostom](#c-45218a6106b32f5d) finds here a disposition as well as an action, comparing the way a man "shall cleave to his wife". [Origen](#c-23adb94b3327c6db) compares clinging to the Lord and becoming one spirit with him: we cling to good so as to become one with it. [Ambrosiaster](#c-b7476a5c75519f1d) says Paul does not consider it a great thing to avoid evil unless one also follows good, "for the former arises from fear, the latter from love". [Aquinas](#c-b1dbdc2c7e71b0b8) applies the phrase to friendship: honorable love holds to another because of his virtue. [Clement](#c-07aa9dc7a9eb66e5) applies the verse to the company one keeps, since whoever associates with the saints will be sanctified.
 
-**Modern applications**: [Chesterton](#c-ee6bc6709f2c7d09), in the 20th century, insists that "virtue is a vivid and separate thing," not the mere absence of vice; in another essay [Chesterton](#c-8de678d72497a527) argues that only one who finds wrong startling is stung to resist it.
+**Precept or gift?** [Origen](#c-e9c1d01769604eb1) takes up a possible objection, that these words are precepts rather than the spiritual gifts Paul had set out to discuss. He suggests that Paul may join them to the gifts to show that good morals, too, are given to Christians through God's grace.
+
+**Against Marcion.** [Tertullian](#c-9e7374d4d99f74e0) argues that the command to abhor evil and cleave to good is no new god's teaching, because the Creator had already said to depart from evil and do good.
+
+**A modern voice.** [Chesterton](#c-ee6bc6709f2c7d09), in the 20th century, does not quote the verse, but insists that virtue "is not the absence of vices or the avoidance of moral dangers" but "a vivid and separate thing". Elsewhere [GK Chesterton](#c-8de678d72497a527) also says that to resist injustice people must find it not just unpleasant but absurd and startling.
 '''
