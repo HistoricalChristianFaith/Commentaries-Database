@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "6102a1644cca5c72"
 covering_hash = "6102a1644cca5c72"
 input_count = 3
 text = '''
-The company that gathers to David is put to two different uses. [Athanasius](#c-b43b1c86cfeeccd7), defending his own flight, takes it as evidence against the persecutor: "no man flees from the gentle and the humane, but from the cruel and the evil-minded," so the distressed and indebted who fled Saul for David accuse Saul, not themselves. [Bede](#c-5a176d001767066b) reads the same people allegorically as the penitent, "depressed by the consciousness of their sins," who seek to be freed from "the debt of sin which the devil has imposed" and hope under Christ's leadership to reach the kingdom. In a second passage [Bede](#c-37d2ec006926ffd9) turns to the four hundred: those firm in faith, strengthened by the Gospel's four books, while the hundred, the first number that passes to the right hand, signifies entry into the higher kingdom once the lower labors are done. He adds that the events at Adullam can be referred to the primitive Church and also to the whole Church.
+[Bede](#c-5a176d001767066b) reads the people who gather to David as sinners coming to Christ. Their distress is the weight of a conscience aware of its sins, which they long to have washed "with the bitter tears of repentance", and their debt is "the debt of sin which the devil has imposed". They come hoping that, with Christ as their leader, they will be brought to the joys of the kingdom.
+
+In the four hundred men [Bede](#c-37d2ec006926ffd9) sees those who stay firm in faith, strengthened by the teaching of the Gospel, and called to hope for, seek and obtain the heavenly kingdom. The four stands for the unity of the four Gospel books. The hundred stands for entry into the kingdom above once the labors below are finished, because in counting it is the first number to pass from the left hand to the right. He adds that what happened in the cave of Adullam can be referred to the primitive church, and also fittingly applied to the whole Church.
+
+[Athanasius](#c-b43b1c86cfeeccd7) takes the verse as history and uses it to defend his own flight from those who reproached him with it. The distressed and the indebted, he says, "fled from Saul, and took refuge with David", and this supports his point that "no man flees from the gentle and the humane, but from the cruel and the evil-minded". Flight therefore tells against the persecutor, not against the one who flees.
 '''

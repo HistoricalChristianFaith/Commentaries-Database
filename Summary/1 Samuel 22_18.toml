@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "4b1518ffdc8ab98c"
-covering_hash = "4b1518ffdc8ab98c"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "00de9cf4df9780de"
+covering_hash = "00de9cf4df9780de"
+input_count = 9
 text = '''
-Doeg's slaughter of the priests draws typological readings of the killer, the victims and the persecuting king. [Jerome](#c-d74db8b282624f1c) adds a note on the linen ephod.
+Doeg, who slaughters the priests at Saul's order, is for [Augustine](#c-e1d0ba7a46456029) the figure of a whole class of people still present in the world, and for [Cassiodorus](#c-661e2e813ee43525) a figure of antichrist. [Bede](#c-3039c709f0b3cc7b) sees martyrs in the eighty-five slain, while [Ephrem](#c-fc991cfef2f83c37) sets the priests beside the infants killed by Herod.
 
-**Persecution of Christ.** [Ephrem](#c-fc991cfef2f83c37) sets Saul beside Herod: Saul killed the priests who had helped David unwittingly, and "The priests were slain because of David, and the infants because of our Lord." [Ambrose](#c-5d0aebd10bbe3dbd) finds in the destruction of Ahimelech's house, Abiathar alone escaping, a prophecy "that no one can harm the true chief of the priests, who alone is Christ."
+**Doeg the Edomite.** [Augustine](#c-e1d0ba7a46456029) notes that none of Saul's entourage dared touch the priests, but Doeg, who had betrayed David's whereabouts, "was like Judas" and persisted in evil to the end. He takes "Doeg" to mean "movement" and "Edomite" to mean "earthly": Doeg stands for the citizens of the earthly kingdom, which is to be uprooted, against the body of king and priest that David embodies. [Cassiodorus](#c-661e2e813ee43525), citing "the authority of the fathers", says the combined names mean "earthquakes". Doeg was David's foe as antichrist will be Christ's; Doeg "destroyed priests; antichrist will make martyrs"; and, as the name denotes earthquakes, antichrist will disturb the whole world when he constrains it to worship his name.
 
-**Doeg the executioner.** For [Augustine](#c-e1d0ba7a46456029), Doeg, killing the priest and his family at the king's order, shows himself "the enemy of both David the king and Ahimelech the priest" and stands for a whole class: the earthly kingdom opposed to the heavenly. [Cassiodorus](#c-661e2e813ee43525) makes him a figure of the antichrist: "Doeg destroyed priests; antichrist will make martyrs." [Bede](#c-78fa316bcc6c6cbc) sorts the persons of the story into kinds. Saul stands for the authors of persecution, Doeg for those who openly carry out its fury, Saul's reluctant servants for those who seem to keep their hands innocent, and the slain priests for the faithful who "struggle for the truth even unto blood." In another passage [Bede](#c-d64c75c171224909) hears Saul's order as persecutors telling their ministers to move from betrayal to torturing the faithful of Christ, "compelling them either to die or to deny."
+**"Turn thou."** [Bede](#c-d64c75c171224909) hears in Saul's command what persecutors say to their most wicked ministers: turn to evil and, after betraying Christ's faithful, torture them too, to make them die or deny. In a wider scheme [Bede](#c-78fa316bcc6c6cbc) makes Saul the author of persecution, Doeg those who openly support its fury, and the slain priests those "who struggle for the truth even unto blood".
 
-**"Fourscore and five persons that did wear a linen ephod."** [Jerome](#c-d74db8b282624f1c) explains that the Hebrew "bad" means linen, which the Seventy turned into "bar" by mistake. Only the high priest wore an ephod woven with gold, hyacinth, purple and scarlet; the others' ephod was "linen and simple, and pure with all whiteness." [Bede](#c-3039c709f0b3cc7b) reads the number of martyrs who washed their robes in the Lamb's blood: "eighty-five is made up of five times ten plus seven," the five bodily senses applied to the law's Decalogue and the Spirit's grace in the Gospel. The ephod on the shoulder shows their works adorned by mortification of the flesh before martyrdom.
+**Eighty-five in linen ephods.** [Jerome](#c-d74db8b282624f1c) explains the garment: only the high priest had the right to an ephod woven with gold and colors, so these priests wore one that was plain, white linen. [Bede](#c-3039c709f0b3cc7b) reads the number as five multiplied by the sum of ten and seven: the five senses, turned to fulfilling the commands of the law (ten) and attaining the promises of grace (seven). The linen worn over the shoulder, which usually signifies works, shows their works adorned by "the mortification of the flesh" before the glory of martyrdom.
+
+**Slain because of David.** [Ephrem](#c-fc991cfef2f83c37) says the priests had helped David unwittingly, and that they died because of him as the infants died because of Christ; Abiathar escaped the one slaughter as John did the other. For [Ambrose](#c-5d0aebd10bbe3dbd), that Saul persecuted the whole house except Abiathar, then chief of the priests, is a prophecy that no one can harm the true chief priest, Christ. [Theodoret](#c-68c1f54c97913c60) says Doeg's report drove Saul mad to the point of this "foul murder", and that David, learning of the slander against the priests, wrote a psalm to strengthen the wronged in patience and to teach the justice of God's sentence.
 '''
