@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "b722312e007f1b36"
+covering_hash = "b722312e007f1b36"
+input_count = 10
+text = '''
+Two things are asked about this verse: why Pilate shows the scourged and mocked Jesus to the crowd, and what it means that he declares him faultless after having punished him. To the first, [Theophylact](#c-33cfac521c627725) answers briefly that Pilate, faint-hearted before the crowd, once again wished "to extinguish their fury".
+
+**"Behold, I bring him forth to you."** [Chrysostom](#c-61cc95497129242c) says Pilate led Jesus out crowned so that his accusers, seeing the insult already done to him, "might recover a little from their passion, and vomit their venom". [Leo](#c-42bff932a5e8d1d6) likewise thinks Pilate hoped they would stop once they had "glutted their cruel hate", though he calls this bowing to their madness. [Augustine](#c-7c04970dee099cbd) infers from the scene that the soldiers' mockery was not done without Pilate's knowledge, whether he ordered it or only permitted it. [Bonaventure](#c-46126c6e3036934d) names a different motive: Christ is shown "so that they might be moved to pity".
+
+**"I find no fault in him."** For [Chrysostom](#c-5951d5c684fbb6b3), the accusers had wanted the death to come by the governor's decision, but the opposite happened: Jesus "was rather acquitted than condemned" by it. [Cyril](#c-b235245fd2f62fe6) hears Pilate confessing that he scourged Jesus without cause, and all but accusing the crowd in public of putting him to death unjustly and of forcing Pilate himself to break the law. Cyril also sees here the fulfilment of the saying that the prince of this world will find nothing in Christ: after throwing everything into confusion, Satan finds nothing in him "ranked under the power of sin".
+
+**If there was no fault, why the scourging?** [Bonaventure](#c-46126c6e3036934d) takes the words to mean no cause "of death" or of punishment, and has Pilate add, "and yet I have punished him." [Aquinas](#c-5f10ce5acddeca61) grants that Pilate intended to free Jesus, but challenges him: "Why then, unrighteous Pilate, was there this shameful bargaining if there was no crime in him?" If it was to avoid seeming partial, he asks what kind of partiality gives a man such a thrashing; or perhaps it was so that his enemies, glad at his disgrace, would no longer thirst for blood. He then paraphrases Pilate as saying that Jesus had perhaps committed some minor infraction that deserved a scourging, but nothing deserving death.
+
+**Whose sentence was it?** [Ambrosiaster](#c-f48f5ef834b8abc7) uses Pilate's declaration to explain why Mark puts the crucifixion at the third hour and John at the sixth. Since Pilate declared Jesus innocent under Roman law, the sentence was not the judge's but that of those who cried out for his death; the crucifixion, begun by their sentence at the third hour, was completed at the sixth. [Augustine](#c-e79d2c521f660710) offers a similar solution, while leaving room for another. He takes this showing of Jesus as meant to appease the crowd, places their answering cry of "Crucify him" at the third hour, and has Pilate's further efforts to save Jesus, and the tumults raised against them, fill the two hours and more before he hands him over.
+'''

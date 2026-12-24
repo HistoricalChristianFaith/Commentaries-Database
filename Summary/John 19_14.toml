@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ff46f8f9e72f7288"
+covering_hash = "d9aa0619bb6e2763"
+input_count = 18
+text = '''
+John puts Pilate on the judgment seat at about the sixth hour, while Mark 15:25 has Christ crucified at the third. [Augustine](#c-5cfe16c51316da0d) answers that he was crucified at the third hour "by the tongues of the Jews, at the sixth hour by the hands of the soldiers", but he offers a second solution too and lets each reader choose. Other commentaries ask what the day and hour signify, and what Pilate meant by "Behold your King!"
+
+**"About the sixth hour": John and Mark.** On Augustine's first solution, Mark names the hour of the cry "Crucify" because those who raised it wanted the guilt to fall on the Romans. John's "about", [Augustine](#c-e79d2c521f660710) adds elsewhere, means that the fifth hour was over and the sixth begun. The second solution, which he there reports as held by others, counts six hours not of the day but of the "preparation" of Christ, the true Passover, starting when the priests declared him guilty at, he conjectures, the ninth hour of the night; John's sixth hour is then the same as Mark's third hour of the day. [Aquinas](#c-addcfe09ff876131) prefers the first.
+
+[Ignatius](#c-b0fbce08ce443b80) has Pilate give the sentence at the third hour and the crucifixion follow at the sixth. [Ambrosiaster](#c-3c7653b9c51586a5) also places a sentence at the third hour, but says it was given by the Jews, not by Pilate: Mark wished to show that Christ was not killed by a judge's sentence, which would make him seem justly condemned. For [Theodore](#c-68ad42206934fd16), Mark's third hour covers the whole interval of these events, and in any case doubt about the hours "does not affect in any way the reported facts". [Bonaventure](#c-e767ae57b552b7f2) reports Victor's view that the crucifixion fell midway between the two hours, each evangelist naming one extreme.
+
+**A copyist's error?** A fragment ascribed to [Peter of Alexandria](#c-56583a5b73f8eb65), its authenticity doubted, says that the correct copies of John read "third hour", as does the evangelist's own manuscript kept at Ephesus. [Theophylact](#c-8e36631dd74d34cc) reports the theory that scribes confused the two numeral signs, then the view that Mark gives the hour of Pilate's sentence and John that of the final handing over.
+
+**"The preparation of the passover."** For [Aquinas](#c-addcfe09ff876131) this is the Friday on which food was prepared for the Sabbath, even though that Friday was itself a solemn feast. The fragment ascribed to [Peter](#c-56583a5b73f8eb65) argues instead that the Jews were to eat the Passover that evening, so that Christ did not eat it that year but suffered as the true Lamb.
+
+**The meaning of the day and hour.** [Eusebius of Emesa](#c-d1e179e83c0fc0d4) says Christ suffered on the day and at the hour of Adam's sin, so that we might overcome in Christ at the hour we fell in Adam. [Alcuin](#c-7b152d58ef3875fc) compares the week of creation: man was made on the sixth day and God rested on the seventh; Christ suffered on the sixth and rested in the grave on the seventh. [Cyril](#c-b290079c1442fac7) thinks John records the time to confirm Christ's saying about three days in the heart of the earth. [Hippolytus](#c-b40dbf5b67fcdc7d) takes the sixth hour, half a day, as a sign that the Saviour came halfway through the sixth of the world's days, leaving the remaining half for the gospel to be preached.
+
+**"Behold your King!"** [Chrysostom](#c-f6bfc3ea0c966229) says Pilate gave Jesus up without any enquiry, thinking to shame his accusers. [Cyril](#c-b290079c1442fac7) leaves two possibilities: a scornful jest as he granted them innocent blood, or perhaps a reproach that they could bear to see in such a plight the one they themselves called King of Israel. [Theophylact](#c-8e36631dd74d34cc) hears a covert rebuke of their slander, since this poor man has no soldiers, wealth or noble birth, but one made "without fighting for the truth".
+'''

@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1bb4369219697fe0"
+covering_hash = "1bb4369219697fe0"
+input_count = 11
+text = '''
+Much of the comment here turns on two questions: why the sight of the beaten Christ inflamed his accusers instead of softening them, and what Pilate meant by telling them to crucify him themselves. [Ambrosiaster](#c-f48f5ef834b8abc7) and [Augustine](#c-e79d2c521f660710) also use the cry to explain why Mark puts the crucifixion at the third hour.
+
+**"When the chief priests therefore and officers saw him"**: [Cyril](#c-f7bc366f833ad7df) thinks John chose his words carefully, to trace the outcry to the rulers. The common people were perhaps somewhat ashamed at Christ's sufferings, remembering his miracles, until their leaders started the clamour and stirred them up. [Aquinas](#c-a5f5d271c4544b9d) says the sight of one they hated only fed their hatred, and he cites Wisdom: "The very sight of him is a burden to us". [Romanos](#c-59d63e28efca1884), in a hymn, compares Christ to Abel, envied and murdered by Cain: he healed the sick, and the crowd, resenting his miracles, cried for his death.
+
+**"Crucify him, crucify him"**: For [Bonaventure](#c-4d7a13886aca8ed9) the doubled word shows an obstinate mind; for [Aquinas](#c-a5f5d271c4544b9d), the strength of their desire, which no death but the most dishonorable would satisfy.
+
+**"Take ye him, and crucify him"**: [Chrysostom](#c-5951d5c684fbb6b3) hears Pilate clearing himself of guilt and pushing them toward an act not permitted to them. They had wanted the governor's decision against Jesus, and it acquitted him instead. [Theophylact](#c-5b99ca4890e498fb) also notes that the act was not permitted to them, but takes this as Pilate's way of getting Jesus released: if the one with authority finds no fault, and those who accuse have no authority, he ought to go free. Still, he judges Pilate "more merciful, yet not steadfast for the truth." [Cyril](#c-3cb583912f46bec6) imagines Pilate speaking almost as a man insulted, refusing to be a party to the murder and leaving its guilt on those who demand it.
+
+**"I find no fault in him"**: [Bonaventure](#c-4d7a13886aca8ed9) says Pilate now appeals to equity, that an innocent man should be released, and adds that he truly found no cause, since Christ "committed no sin". [Chrysostom](#c-fdb4e8d3d8b9f841), preaching on Colossians, cites Pilate's words while arguing that the devil did everything so that Christ "might die in secret"; instead he died in full public view, so that his death could not be doubted.
+
+**The cry and the third hour**: [Ambrosiaster](#c-f48f5ef834b8abc7) argues that Pilate declared Jesus innocent, so the sentence was the accusers' own. Mark puts the crucifixion at the third hour because a condemned man is counted as dead from the moment of his sentence, though it was completed at the sixth. [Augustine](#c-e79d2c521f660710) places this verse's cry at the third hour: Christ was crucified then "by the voice of the Jews, and at the sixth by the hands of the soldiers." He offers this as a solution until a better one is found, and leaves readers free to choose another, in which Mark's third hour is that of the crucifixion itself.
+'''

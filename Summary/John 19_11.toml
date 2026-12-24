@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6d818d391bba3f1c"
+covering_hash = "ed3a65c49fa8d43f"
+input_count = 19
+text = '''
+Pilate has boasted of his power, and Jesus tells him where it comes from. [Chrysostom](#c-b40633dfe762169a), followed by [Theophylact](#c-f9ef9c664f522111), takes "given" to mean "allowed": God permitted the deed, but this clears neither Pilate nor those who handed Jesus over. Theophylact adds the reason: "their free will chose evil", and God allowed them to carry it out.
+
+**Given from above.** For [Augustine](#c-bcac053208272d8d), Pilate's power is from God, and it is a limited measure, since he is also under Caesar. [Bonaventure](#c-53eeb5ac784b189b) thinks that on this reading the "therefore" that follows seems not to connect, and so reports Victor's alternative: "from above" means from Caesar, whom Pilate fears. Taking up whether Pilate then sinned at all, Bonaventure distinguishes the authority, which is from God, from its exercise, which here was from God only by permission.
+
+**Christ's own consent.** [Cyril of Alexandria](#c-289a73989bd916e9) says the words remove a stumbling block, the idea that Christ could be dragged to suffering against his will. What was "given" is the Father's consent, together with the Son's own willingness to suffer for us. [Ambrosiaster](#c-6ba169d87902b1e7) uses the verse to explain how God "delivered him up": he permitted Christ to be killed by people acting "of their own accord", who are condemned because they willed it.
+
+**The greater sin.** [Augustine](#c-bcac053208272d8d) explains the comparison by motive: the one who delivered Jesus acted from envy, Pilate from fear. Yet even fear does not justify killing the innocent, and "greater" implies that Pilate has sinned too. [Bonaventure](#c-53eeb5ac784b189b) meets an objection, that the Jews acted in ignorance while Pilate knowingly killed an innocent man. He answers that they did not know Jesus was God but did know he was innocent, or, if they were ignorant of both, that malice was the cause. [Aquinas](#c-7246b98488c8e022) finds here a refutation of those who say all sins are equal.
+
+**He that delivered me.** [Cyril](#c-289a73989bd916e9) names Judas, and besides him the rulers and people of the Jews; Pilate was a "minister to the crimes of others", though his cowardice made him a partaker. [Aquinas](#c-7246b98488c8e022) in his commentary allows either Judas or the chief priests. In the Summa, [Aquinas](#c-bda551f18b09c03a) notes that Judas delivered Christ to the chief priests, and they to Pilate, but holds that all of them sinned more than Pilate.
+
+**Beyond Pilate.** Some apply the saying to other powers that assail us. [Origen](#c-fb88341514e3cbc3) says every believer should repeat it when struck by loss, as Job was: such things come about "not indeed by God, and yet not without Him", since he permits the hostile powers to act, though only on certain occasions and against certain people. [Cassian](#c-88bf0383cd626424), in a conference of Abbot Serenus, finds in it clear support for his teaching that demons cannot hurt anyone without God's permission; if their power were unlimited, he says, no one could live alone in the desert. [Cyprian](#c-f1beaf42decb5998) says power is given against us either to punish our sins or to bring glory when we are proved. [Augustine](#c-288f83f712b559fa) elsewhere turns to the human will: when an evil will receives the ability to do what it intends, this comes from God's just judgment, yet the ability imposes no necessity. David was able to kill Saul and spared him.
+'''
