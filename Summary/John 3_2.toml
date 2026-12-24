@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "0d7843883b2d3524"
+covering_hash = "0d7843883b2d3524"
+input_count = 13
+text = '''
+Two questions run through these commentaries: why Nicodemus came by night, and how much he had grasped when he called Jesus "a teacher come from God". [Aquinas](#c-70103d2efd7b1205) judges his words true but insufficient, while [Bonaventure](#c-eebfacc4297840bf) sees in them a man ready to be taught.
+
+**"By night": fear or eagerness.** [Chrysostom](#c-87cf190c82dcfbf0) says Nicodemus was well disposed towards Christ but feared to come by day. He was liable to condemnation, yet less so than those who acted from wickedness. [Cyril of Alexandria](#c-f6ca18ead29d5be8) is severer: the miracles pressed his conscience to believe, but he could not bear to lose his rulership, and so tried to keep his repute while being a disciple in secret, "convicted of double mindedness". [Bede](#c-8ebab84d0de1098a) gives a better motive: having gained an elementary knowledge from the public miracles, he hoped to learn more in a secret interview. [Bonaventure](#c-eebfacc4297840bf) notes that night is a quiet hour for instruction, and finds three causes together: shame (citing Hugh of Saint Victor), weakness (citing Chrysostom) and earnestness (citing Bede).
+
+**Night as a sign.** For [Augustine](#c-919d7f5530c7c872), Nicodemus is one of those who believed on seeing the signs, but to whom Jesus did not yet trust himself. He is like the catechumens, who believe in Christ's name but still need baptism. The night, he says, "perhaps pertains to the matter": Nicodemus "came to the Light, and came in the darkness", whereas those born again belong to the day. [Haymo](#c-4b82a8509828231b) takes night as ignorance, since Nicodemus did not yet believe that the Lord was very God. [Aquinas](#c-70103d2efd7b1205) finds the hour suited both to his fear and to his imperfect understanding.
+
+**"A teacher come from God".** [Cyril](#c-65637a662f5d5ef3) says Nicodemus imagined that marvelling at wonders would be enough for salvation, and approached Jesus as a mere man, not knowing that he is God by nature. [Aquinas](#c-70103d2efd7b1205) explains that coming from God as a teacher is common to all good prelates, whereas Christ also teaches within. [Bonaventure](#c-eebfacc4297840bf) stresses instead that he believed Christ to be a perfect teacher and wished to be his disciple.
+
+**"Except God be with him".** [Chrysostom](#c-23633154a78859c5) objects that this makes Christ need another's help, when he has sufficient power in himself. [Aquinas](#c-70103d2efd7b1205) grants that such signs can be worked only by God, and that God was with Christ, but by unity of essence, not merely by an infusion of grace as Nicodemus supposed. [Bonaventure](#c-eebfacc4297840bf) asks how Nicodemus can say this if evil men also work miracles. He answers that the good and the evil differ in their manner of working and in their end, edification or glory, and that Nicodemus could recognize this difference in Christ.
+
+**Christ's gentleness.** [Chrysostom](#c-23633154a78859c5), followed by [Theophylact](#c-619dc187632a8f23), observes that Jesus did not rebuke him for coming secretly to one he called a teacher from God. Chrysostom adds that Christ refrained for a while from declaring his own power openly, because it would have been too hard for his hearer, and instead led him up from his low thoughts by "dark sayings", teaching him that he had sufficient power in himself to work miracles.
+'''

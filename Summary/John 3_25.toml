@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2f4aa2664dfe997c"
+covering_hash = "2f4aa2664dfe997c"
+input_count = 7
+text = '''
+The "purifying" in dispute is commonly taken here as baptism: [Bonaventure](#c-b1d3ce29a4c87aa8) puts the question as where the greater purification was, in John's baptism or in Christ's, with John's disciples arguing for the first and the Jews for the second. [Cyril of Alexandria](#c-d6d52a49a2c0bb06) has the quarrel begin elsewhere, with John's baptism set against the purifications of the Jewish law.
+
+**Who began it.** [Chrysostom](#c-216b802f924c37b5) blames John's disciples, who were jealous of Christ and His disciples and tried, without success, to persuade one of the baptized that their own baptism was superior to that of Christ's disciples. He finds this in the wording: the questioning arose "from the disciples of John", not from the Jew. Yet the Evangelist, he adds, softens the charge, saying only that a question arose and leaving the sequel to show the jealousy.
+
+**Why they were troubled.** [Augustine](#c-4e43eb1ccfda3b29) points to an imbalance: John sent those who came to him on to Jesus, but those baptized by Christ were not sent to John. He takes the Jews to have declared that Christ was greater and that people ought to go to His baptism; John's disciples, "not yet understanding this", defended John's. [Aquinas](#c-849b85765ef4a43d) gives the same cause, and adds that they had rebuked the Jews for preferring Christ because of His miracles, when John did none. He grants them zeal for their teacher, but also sees envy, and, calling them "not yet become spiritual", applies to them Paul's words that envy and fighting are marks of the carnal (1 Cor 3:3).
+
+**Praise against their will.** In the account of [Cyril of Alexandria](#c-d6d52a49a2c0bb06), John's disciples argued that his baptism far surpassed the "legal sprinklings", probably pointing to the many who came to him. The Jews, losing, turned the same argument around: still more were going to Christ, so His baptism was better. [Cyril](#c-959e478926c7dddc) insists that they did not believe this. They said it to vex their opponents, offering no proof from Scripture, and perhaps hoping that a victory over John's baptism would let them speak up again for the law's purifications. So they crown the Lord "with compulsory praises, and against their will".
+'''

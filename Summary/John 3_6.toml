@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1923767794d30993"
+covering_hash = "13ec203e714dfdb3"
+input_count = 28
+text = '''
+[Theodore of Mopsuestia](#c-3eed2ac648b3ecae) states the rule he finds here: a begetting is necessarily like the nature of the one who begets, bodily when flesh begets, incorporeal when the Spirit does. For [Aquinas](#c-cadb88c7c5864218) the verse gives the reason for the new birth: no one reaches the kingdom without being made spiritual, and only the Holy Spirit makes anyone so. Much of the comment asks in what sense the reborn are "spirit", and whether the saying also describes Christ's own birth.
+
+**"Is spirit"**: [Chrysostom](#c-9ffb718ceff9718d), followed by [Theophylact](#c-bf30e4c2b37b25d2), takes the word to mean "spiritual"; the birth is one of honor and grace, and the baptized, Theophylact adds, do not become the divine Spirit. [Cyril of Alexandria](#c-8061cc550c8b3d5c) says a person's spirit is the Spirit's offspring not by nature, but because it was called into being through him and is then re-formed to God, stamped with his impress. [Bonaventure](#c-96d23fb2168b2039) meets the objection that we would then all be gods: we are spirit "not through essence, but through conformity and adherence."
+
+**Two births, two lives**: [Gregory of Nyssa](#c-d9b74fe859c12e4f) reasons that physical birth carries the potential to return to dust, while the Spirit gives his children a potential for life; so we should wean ourselves from life in the flesh. [Cyprian](#c-c9d1988cb7479e48) tells it as his own story: born of the flesh, he had lived in the practice of sins, until the second birth made him begin to be of God. [Clement of Alexandria](#c-acdeb5a1af6c2e39) extends the saying from birth to what is acquired by learning.
+
+**Water and Spirit**: [Theodore](#c-fdd23b36408f37cc) notes that Christ does not mention the water here, because it is the symbol, while the Spirit accomplishes the birth. The acts of the council under [Cyprian](#c-a634a74a917d48dc) record the argument of Nemesianus of Thubunae that whatever heretics and schismatics do is carnal, so they need baptism in the Catholic Church.
+
+**Why the children of the baptized need baptism**: [Augustine](#c-598a21eb057afd72) answers that a baptized father begets by flesh, not by spirit, from what is corrupted in him and not from what is renewed. [Augustine](#c-fd43cf668306d895) elsewhere compares cleaned grain, which still produces wheat with chaff.
+
+**The Spirit's divinity**: [Gregory of Nyssa](#c-e6cae9ad1ce27da3) argues that those born of the Spirit are called children of God, which attests that the Spirit is divine. [Ambrose](#c-d439f504fef3fae6) quotes the verse with the added words "because the Spirit is God" and accuses the Arians of erasing that statement about the Spirit from their copies. We cannot, [Ambrose](#c-aa5c6b28b502bb96) says in another book, claim the new birth and reject its Author.
+
+**Christ's own birth**: [Tertullian](#c-0a8f216e8588dc0c) applies both clauses to Christ, against opponents who would deny him the first: he is born of God, and also of human flesh. [Hilary](#c-e827c63260ec5bcf) argues from the second that, since God is Spirit, the One born from him can have nothing alien to that Spirit; the Son was born, and did not begin to exist. [Hippolytus](#c-70a1b91185892e15) also hears the begetting of the Word in it, but as a reason to stop asking how it happened. [Chrysostom](#c-9ffb718ceff9718d), by contrast, says the birth meant here is not according to essence; if the Son were born in this way, he would be no greater than we are. [Aquinas](#c-cadb88c7c5864218) sets Christ's human birth midway between birth from the flesh and rebirth from the Spirit: materially from his mother's flesh, but effected by the Holy Spirit.
+'''

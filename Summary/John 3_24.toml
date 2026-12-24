@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "bd43c7b78ee309a1"
+covering_hash = "387dc361c1270a04"
+input_count = 11
+text = '''
+This short note of time raises two questions: how John's Gospel fits with the other three, and why the Baptist went on baptizing once Jesus' disciples were doing so. [Eusebius](#c-600f75fdcd25d0df) finds in it the key to the first, while [Origen](#c-ed9f9b8e63d9c2dc) finds a difficulty that the literal sense cannot solve. [Chrysostom](#c-a47bcd407397b2b4) takes up the second.
+
+**A gap filled in.** Eusebius passes on, and endorses, a report that the evangelist John, having received the other three Gospels, wrote to supply what Christ did before the Baptist's imprisonment, since they had recorded only what came after it. According to that report, the evangelist indicates this himself, and "clearly" in this verse. [Eusebius](#c-600f75fdcd25d0df) concludes that whoever understands that John tells the first acts of Christ, and the others the later part of his life, "can no longer think that the Gospels are at variance with one another".
+
+**Which journey into Galilee?** Matthew and Mark have Jesus go into Galilee on John's imprisonment, yet in this Gospel he has already been there. [Augustine](#c-5d872a6752448766) answers that there were two journeys: the other evangelists left out the first, when the water was made wine, and told of a later one, which this Gospel reports when Jesus leaves Judaea again. [Augustine](#c-53c15b1b5c66425f) also uses this Gospel's order of events to show that Luke, who mentions the imprisonment before Jesus' baptism, does so by anticipation.
+
+**Or a sign to look beyond the letter?** [Origen](#c-ed9f9b8e63d9c2dc) asks how those who reject a mystical solution can show both statements to be true: that Jesus left for Galilee on hearing of John's arrest, and that after his stay at Capernaum and his visit to Jerusalem John was still free. Unless the discrepancy is solved, he says, trust in the Gospels must be given up. The student staggered by such things will either choose one Gospel at random as a guide, or accept all four and consider that their truth is not to be sought "in the outward and material letter".
+
+**Why John kept baptizing.** For [Chrysostom](#c-a47bcd407397b2b4), the verse declares that John did not stop until he was imprisoned. Stopping would have made his disciples more contentious and looked like envy; by continuing he kept sending his hearers to Christ. [Aquinas](#c-161f79ff726e6224) adds that he was granted a little time so that he would not seem to deserve repudiation.
+
+**Why he was then removed.** [Chrysostom](#c-a47bcd407397b2b4), followed by [Theophylact](#c-aa34fe481d785d9d), thinks John's early death was permitted so that the people would turn wholly to Christ and not be divided between the two. [Bonaventure](#c-87136d8763d178d4) says that John's baptism ceased with his imprisonment, "the master being absent, for it was temporal". [Aquinas](#c-e4895124b3f5f209) likewise dates its end to the imprisonment, not to the moment Christ was baptized.
+'''
