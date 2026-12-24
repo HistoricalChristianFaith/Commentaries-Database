@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "4f8eb25e4f73c7c5"
+covering_hash = "4f8eb25e4f73c7c5"
+input_count = 4
+text = '''
+By driving the accusers away, says [Chrysostom](#c-4038c5a0be86be47), Gallio "effectually closed the tribunal against them." He sees prudence in how Gallio led up to it. Gallio first granted that he would have heard a charge of real wrongdoing, and so taught them that matters such as theirs do not call for a judicial sentence. Then he said not that it was not his duty but "I do not choose," so that they would not trouble him again. Chrysostom compares Pilate's words about Christ, "Take ye Him, and judge him according to your law." Gallio, [Chrysostom](#c-d9f65a2bc9ef6e94) says in the same homily, "seems to me to have been a sensible man."
+
+[Theophylact](#c-2d48853b71fd2e8c) comments on the driving away that Gallio seems to him "one of the humane people." He also answers a question someone might raise, how the Jews attacked Paul: they seized him suddenly, yet dared do nothing more than bring him to the proconsul. [Cassiodorus](#c-723425d42c1c0165), retelling the story, has Gallio turn them out of doors "saying that questions of divine law did not concern him."
+'''

@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "355089ced14b7637"
 covering_hash = "2eacd3f7dbb17fdc"
 input_count = 4
 text = '''
-Two lines of comment meet on this verse. [Chrysostom](#c-08211e9368d911c6), followed by [Theophylact](#c-935d52198dbab100), reads Claudius's decree providentially: the war against the Jews, consummated under Nero, was already "fanning up" under Claudius, and "from Rome they were now driven as common pests"; so Providence had Paul brought to Rome as a prisoner, guarded under military custody rather than driven out as a Jew. Chrysostom adds that Aquila had spent most of his life in Italy, and in another passage [Chrysostom](#c-dd087e0c0ce45fab) remarks that the crisis was coming "not in Jerusalem, nor near it ... but at a greater distance." [Bede](#c-a3b22a4285032bda) stays with the history: Josephus places the expulsion in Claudius's ninth year, and Suetonius says Claudius expelled the Jews for disturbances "at the instigation of Chrestus". Whether Claudius meant to curb Jews rioting against Christ or to expel Christians as well, Bede says, "is not at all clear."
+The decree of Claudius that brought Aquila and Priscilla to Corinth draws most of the comment. [Chrysostom](#c-08211e9368d911c6) sets it within a longer story: the war against the Jews was completed under Nero, but from the time of Claudius it was already "fanning up, at a distance indeed," so that, if only in this way, they might come to their senses, and now they were driven from Rome. He sees in this the reason Providence had Paul taken to Rome as a prisoner: as a Jew he might have been driven away, but under military custody he might "even be guarded there." [Theophylact](#c-935d52198dbab100) more briefly gives the same reason for Paul's coming as a prisoner: that he should not be expelled as a Jew.
+
+[Bede](#c-a3b22a4285032bda) asks instead what the historians record. He cites Josephus for the date, the ninth year of Claudius, and Suetonius for the cause: the Jews were "continually making disturbances at the instigation of Chrestus." Bede finds it "not at all clear" whether Claudius meant only to suppress Jews making disturbances against Christ, or wished to expel the Christians too, as people of a related religion.
+
+On Aquila himself, [Chrysostom](#c-08211e9368d911c6) explains that he is said to come from Italy, though born in Pontus, because he had spent the greater part of his life there. In another passage of the same homily, [Chrysostom](#c-dd087e0c0ce45fab) notes that Paul "is not ashamed to abide" with this tentmaker, and indeed stays for that very reason, since the lodging suited him much better than "any king's palace."
 '''

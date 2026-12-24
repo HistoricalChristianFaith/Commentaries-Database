@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "ba75fdb326d84bba"
 covering_hash = "ba75fdb326d84bba"
 input_count = 6
 text = '''
-[Didymus](#c-307443a38657e28f), [Chrysostom](#c-a5f04c75b8cb9202) and [Theophylact](#c-2ee4596b60caf363) ask why Paul needed to hear "Be not afraid" at this point in Corinth; [Oecumenius](#c-0f2f1b069beeb41c), in an excerpt his catena gives to Ammonius, asks what kind of vision it was.
+Why did Paul need to be told "Be not afraid"? [Didymus](#c-307443a38657e28f) finds the fear natural: Paul was human, nearly everyone in Corinth was still pagan, and he might well expect an attack. So God rouses the teacher to be brave, and gives him the reason to speak and not be silent: many in that town, as God knew, would receive the gospel. [Chrysostom](#c-a5f04c75b8cb9202) points instead to a danger that had just grown, because more people had believed, the ruler of the synagogue among them. He adds that Paul is not being "reproved as fearing"; the words are a promise that he will not suffer harm, for Christ "did not always permit them to suffer evil, that they might not become too weak."
 
-**Why Paul was afraid.** [Didymus](#c-307443a38657e28f) treats the fear as natural: "Paul, being human, was afraid of some attack against himself," since nearly everyone in the city was still pagan, so God encourages the teacher and gives him the reason to speak rather than keep silent. [Chrysostom](#c-a5f04c75b8cb9202) links the warning to a danger that had just grown, "both because more believed, and also the ruler of the synagogue," and insists Paul is "not... reproved as fearing"; the word is meant to keep him from suffering. What grieved Paul most, he adds, was not danger but "men's unbelief and setting themselves (against the Truth)," and that is why Christ appears to him now. [Theophylact](#c-2ee4596b60caf363) follows him: the Lord says what Paul "especially needed, because nothing grieved him so much as unbelief." In a further passage [Chrysostom](#c-c4ca623b354d73bd) notes how many reasons the Lord gives to persuade him, saving the weightiest for last.
+**Why the Lord speaks now.** For [Chrysostom](#c-a5f04c75b8cb9202) the dangers were not the worst of it. Nothing grieved Paul so much as people's unbelief and their opposition, and that is why Christ appears to him at this point. [Theophylact](#c-2ee4596b60caf363) likewise says that the Lord tells Paul what he "especially needed, because nothing grieved him so much as unbelief." [Chrysostom](#c-c4ca623b354d73bd) also notes that the reason which most prevailed with Paul is kept for last: "I have much people in this city."
 
-**"In the night by a vision."** The [Oecumenius](#c-0f2f1b069beeb41c) excerpt takes it that Paul saw the Lord Jesus in a dream, connecting it with "Did I not see Jesus our Lord?", and says it makes "no difference" whether he saw him asleep or awake, adding that he appeared to him by day as well. [Cassiodorus](#c-723425d42c1c0165) paraphrases the dream as a charge not to "fear the wishes of contradictors."
+**"In the night by a vision."** [Oecumenius](#c-0f2f1b069beeb41c), in an excerpt his catena gives to Ammonius, takes this as a dream in which Paul saw the Lord Jesus, and connects it with Paul's own question, "Did I not see Jesus our Lord?" Whether he saw him in a dream or awake makes no difference, the excerpt says, and Jesus appeared to him by day as well.
+
+**What the words did.** [Cassiodorus](#c-723425d42c1c0165), retelling the chapter, has the Lord say, "Do not fear the wishes of contradictors," and says that this reminder gave Paul the strength to stay a year and six months, "teaching confidently."
 '''

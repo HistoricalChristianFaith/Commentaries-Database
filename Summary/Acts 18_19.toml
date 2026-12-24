@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "7ea3cf706cade603"
-covering_hash = "38add7bf71d8020b"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "e56970d42bad12c7"
+covering_hash = "eee3931aa654b79c"
+input_count = 6
 text = '''
-[Chrysostom](#c-6d315af038ecac7f) notes that Priscilla, "a woman also," travelled with Paul, and that he left her and Aquila at Ephesus "With good reason, namely, that they should teach": in their long time with him they had learned many things, though he did not yet withdraw them from their Jewish custom. [Oecumenius](#c-df634caa911f0c78) follows him closely, but says Paul "had not been able to dissuade them from the Jewish custom." [Theophylact](#c-aa7be390e00f3102) gives the same reason for leaving them, "no doubt so that they might teach." [Cassiodorus](#c-723425d42c1c0165) records only the arrival at Ephesus with them.
+Two questions occupy these commentaries: why Paul left Priscilla and Aquila at Ephesus, to which [Chrysostom](#c-6d315af038ecac7f) gives more than one answer, and what his going into the synagogue shows about believers there, where Chrysostom and [Theodoret](#c-ae1e464843610f98) draw different conclusions.
 
-In another passage [Chrysostom](#c-3ec215878e568210) adds that Paul "did not wish to take them about with him"; he traces the couple afterwards to Corinth and, he thinks, back to Rome under Nero, drawn to the city from which Claudius had expelled them. Of Paul entering the synagogue he remarks: "It seems to me that the faithful still assembled there, for they did not immediately withdraw them."
+**"Left them there."** [Chrysostom](#c-6d315af038ecac7f), followed by [Theophylact](#c-aa7be390e00f3102), says that they were left to teach, having learned much in their long time with Paul. Chrysostom adds that Paul "did not at present withdraw them from their custom as Jews"; [Oecumenius](#c-df634caa911f0c78), in an excerpt his catena gives to Chrysostom, has it that Paul "had not been able to dissuade them" from it. In his recapitulation [Chrysostom](#c-3ec215878e568210) says simply that Paul did not wish to take them about with him. Elsewhere in the homily [Chrysostom](#c-b013704e2bf17076) sees a further purpose: the Spirit so ordered it for the sake of Apollos, whom they would hear at Ephesus, so that he might come with greater force to Corinth.
+
+**"Entered into the synagogue."** [Chrysostom](#c-3ec215878e568210) offers it as his impression ("It seems to me") that the faithful still assembled there, since they were not immediately withdrawn. [Theodoret](#c-ae1e464843610f98) draws a different conclusion: Ephesus "had not yet enjoyed the saving preaching", for Paul would not have passed over believers and hurried to the synagogue of the Jews.
 '''

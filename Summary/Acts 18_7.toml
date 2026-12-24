@@ -1,15 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "72ab70e683a54624"
 covering_hash = "72ab70e683a54624"
 input_count = 6
 text = '''
-[Chrysostom](#c-500fec3c58e36bab) asks why Paul settled next door to the synagogue; [Bede](#c-a89096ddb6d3d57d) asks who his host was.
+Why did Paul, having just told the Jews of Corinth that he would go to the Gentiles, move in right beside their synagogue? [Chrysostom](#c-500fec3c58e36bab) answers that he withdrew "expecting to draw them more"; it was not that he saw any danger there. For all his "Henceforth", [Chrysostom](#c-1f2d4343dc1bc12e) says, Paul "does not neglect them": he had spoken so to rouse them, and he chose a house next to the synagogue so that its very nearness might move them to jealousy. [Chrysostom](#c-61cfffe85094ceaf) also says that by staying with Justus, a worshipper of God, Paul wished to persuade them that he was in earnest about going to the Gentiles. [Theophylact](#c-b05157026609d5c0) remarks only that "Many were inflamed" by Paul's being in the vicinity.
 
-**"Whose house joined hard to the synagogue"** — [Chrysostom](#c-500fec3c58e36bab) asks why else Paul would leave that house to live by the synagogue, if not to draw the Jews, "for it was not that he saw any danger here." Elsewhere in the homily [Chrysostom](#c-1f2d4343dc1bc12e) says that despite his "henceforth" Paul did not neglect them: he said it to rouse them, and lodged with Justus so that "even from this they might have jealousy, from the very proximity." A third passage of [Chrysostom](#c-61cfffe85094ceaf) puts it differently: by staying there Paul wished "to persuade them that he was in earnest" about going to the Gentiles. [Theophylact](#c-b05157026609d5c0) notes only that "Many were inflamed" by Paul's being in the vicinity.
-
-**"A certain man's house, named Justus"** — [Bede](#c-a89096ddb6d3d57d), whose text calls him Titus Justus, explains that Justus was either the man's own name or a surname the Romans gave him for his justice, and warns that he is not Titus, Paul's disciple and bishop of the Cretans, who had been with Paul much earlier when he went up to Jerusalem over circumcision (Galatians 2:1). [Cassiodorus](#c-723425d42c1c0165) names the host simply "a certain Titus".
+Who was the host? [Bede](#c-a89096ddb6d3d57d), whose text calls him Titus Justus, says that Justus was either the man's own name or a surname given him by the Romans who knew him, for his justice. He warns against taking him for Titus, the disciple to whom Paul wrote an Epistle and whom he appointed bishop of the Cretans: that Titus was with Paul much earlier, when Paul went up with Barnabas from Antioch to Jerusalem over the question of circumcision (Galatians 2:1). [Cassiodorus](#c-723425d42c1c0165), retelling the story, calls the host simply "a certain Titus".
 '''

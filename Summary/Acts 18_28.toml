@@ -1,11 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "6576931e1711ca3c"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1b63008d2f21bbbe"
 covering_hash = "6576931e1711ca3c"
-input_count = 4
+input_count = 3
 text = '''
-[Chrysostom](#c-b64989335117a35c), followed closely by [Theophylact](#c-10f0d8086a5c8752), reads the verse's three phrases as three qualities in Apollos. Convincing the Jews "publicly" shows his boldness; the force of his arguing (its "clearness", for Chrysostom; refuting "powerfully", for Theophylact) shows his power; and proving it from the Scriptures shows his learning. Both add that one quality is useless without another: "Neither does boldness accomplish anything without strength, nor strength without boldness," in Theophylact's words. [Bede](#c-f62b334b63e3918a) notes that the Greek reads "Publicly and from house to house showing", which marks "an excellent teacher", one who teaches many together and still keeps urging individuals. [Cassiodorus](#c-45509164a290b805) paraphrases: Apollos convinced the Jews "confidently and decisively."
+[Chrysostom](#c-b64989335117a35c), closely followed by [Theophylact](#c-10f0d8086a5c8752), finds three qualities of Apollos in the wording of the verse. That he refuted the Jews "publicly" shows his boldness; his power is shown, for Chrysostom, by "the clearness of his arguing", and for Theophylact by his refuting them "powerfully"; and that he argued from the Scriptures shows his learning. Both add that the first two need each other: boldness accomplishes nothing without power, nor power without boldness.
+
+[Bede](#c-f62b334b63e3918a) looks instead at how widely Apollos taught. He reports that the Greek reads "Publicly and from house to house showing", and takes this as the mark of an excellent teacher, who teaches the many together without ceasing "to exhort individuals vigorously."
 '''

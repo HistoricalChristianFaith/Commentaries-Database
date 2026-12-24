@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "93f60c9bd43ee6d8"
 covering_hash = "f616b82349fdf796"
 input_count = 6
 text = '''
-Who beat Sosthenes, and why, divides these commentaries. [Chrysostom](#c-1b47f56eb2302ac8), whose text reads "all the Jews", has the Jews beating the ruler of their own synagogue. [Bede](#c-c7061e2ba1b54657) notes that the Greek is better read "all the Greeks": after the Jews were disgracefully driven from the tribunal, "the Gentiles also afflicted their leader with greater humiliation by beating him."
+Who beat Sosthenes, and why? [Chrysostom](#c-ee9c91d818b73203) reads the verse as saying that the Jews did it, emboldened by their belief that the governor would not stoop to notice. [Bede](#c-c7061e2ba1b54657) prefers the Greek text, "all the Greeks seized Sosthenes": once the Jews had been disgracefully expelled from the tribunal, the Gentiles inflicted a greater humiliation on their leader by beating him.
 
-**Why Sosthenes?** [Chrysostom](#c-89656ba848df677f) identifies him with Crispus, the converted ruler of the synagogue: "This (same) I take to be called Sosthenes—(evidently) a believer, insomuch that he is beaten, and is always present with Paul." [Oecumenius](#c-f382da29b70c0cf3), in an excerpt marked as from Ammonius, offers three explanations, treating him as a second ruler: Sosthenes too was attached to Paul, as Crispus was; or the Jews, maddened at failing in their purpose, struck him instead of Paul; or they struck him because they were eager to kill Paul "and Sosthenes prevented them." [Theophylact](#c-2035c665d94697fb) gives the same three reasons.
+**Why Sosthenes?** [Oecumenius](#c-f382da29b70c0cf3), in an excerpt his catena gives to Ammonius, offers three possible reasons, and [Theophylact](#c-2035c665d94697fb) gives much the same three: Sosthenes, like Crispus, was attached to Paul; or his attackers were so frenzied that they struck him instead of Paul; or they wanted to kill Paul and Sosthenes prevented them.
 
-**"Gallio cared for none of those things"** For [Chrysostom](#c-ee9c91d818b73203) the Jews were emboldened by their belief that the governor would not stoop to notice; though the whole was meant as an insult to Gallio, he cared nothing for it, and this was "a splendid victory" and a shame to them. Sosthenes, though he too had authority, did not strike back: "He was beaten, and said nothing," so that the judge could learn which party was more reasonable. In another passage [Chrysostom](#c-1b47f56eb2302ac8) says Gallio did not take the beating "as an insult to himself. So petulant were the Jews." [Theophylact](#c-2035c665d94697fb) reads Gallio's silence differently: the crowd acted "lawlessly in the very sight of the ruler," and "The proconsul did not stop them, but allowed them to beat one another"; had the victim been of another nation, he would have brought them to their senses.
+**Sosthenes and Crispus.** [Chrysostom](#c-89656ba848df677f) takes Sosthenes to be the same man as Crispus, the synagogue ruler who believed (18:8): "a believer, insomuch that he is beaten, and is always present with Paul." The first of the reasons given by [Oecumenius](#c-f382da29b70c0cf3) (from Ammonius) and [Theophylact](#c-2035c665d94697fb) instead treats them as two men, Sosthenes perhaps being devoted to Paul as Crispus also was.
+
+**The beating borne in silence.** [Chrysostom](#c-ee9c91d818b73203) notes that Sosthenes "was beaten, and said nothing." Though he too had authority, he did not strike back, so that the judge should learn which side was more reasonable. Chrysostom counts it "no small benefit" to those present to see the reasonableness of the one side and the audacity of the other.
+
+**"Gallio cared for none of those things."** The beating was meant as an insult to Gallio, says [Chrysostom](#c-ee9c91d818b73203), but [Chrysostom](#c-1b47f56eb2302ac8) also says that Gallio did not take it as one. [Theophylact](#c-2035c665d94697fb) takes the beating as a lawless act done in the ruler's very sight, by which the attackers were saying: "if everyone does what he wants, if the law no longer exists, then we too will beat him." Gallio let them "beat one another", he explains, because the victim was one of their own; had they done this to someone of another nation, he would have brought them to their senses.
 '''
