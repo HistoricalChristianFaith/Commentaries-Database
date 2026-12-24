@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "b56755607093a1c0"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8a610ce37225c558"
 covering_hash = "8a610ce37225c558"
-input_count = 3
+input_count = 4
 text = '''
-[Gregory](#c-b402dc90b9baa82e) gives the verse its fullest exposition. Resisting is like divination because resisters "judge that they know the divine will better," trusting the proud inventions of their own heart as if taking responses at the altars of demons; refusing to comply is like idolatry because "when he conceives in his heart what he intends to do, he makes, as it were, an idol" and then bows to it. Refusing is called a "crime" and resisting only a "sin," since refusing persists in the resistance. Saul's rejection marks him as incorrigible: having rejected the word he is expelled from his dignity, for "the merit of dignity is the observance of the divine word," and when it is lost the dignity goes too. [Cassiodorus](#c-55fa0b355f730a01) cites the verse against those who "take refuge in excuses rather than prostrate themselves with repentant confession," a fault among the worst because it slows repentance. [Bede](#c-5397b23fa46b549b) applies Saul's rejection allegorically to the synagogue and morally to any false Christian, teacher or disciple, faithful at first and later condemnable: hidden pride deprives both of "the seat of the heavenly kingdom."
+[Gregory the Dialogist](#c-b402dc90b9baa82e) explains why Samuel chose these two comparisons. Those who resist their superiors are like diviners because they judge that they know the divine will better, trusting "the deceitful and proud inventions of their own heart". Those who refuse to comply are like idolaters because a person's own fixed purpose becomes an idol to which he inwardly bows. Gregory counts the second as far worse: some resist for a time and comply after a little while, but to refuse is to resist and also to persist in it. Saul is therefore cast off as one "judged incorrigible", no longer to be corrected by words. Since the merit of his dignity was the observance of God's word, the dignity goes when that word is rejected.
+
+[Cyril of Alexandria](#c-5a6059bdf22d3408) finds Saul's offence in his sparing of Agag, whom God had condemned: by that deed he all but cried out that God's decree was not just. Samuel, he says, therefore foretells that Saul will be driven out of the kingdom and will pay a bitter penalty for his disobedience. [Cassiodorus](#c-55fa0b355f730a01) turns the verse on sinners who take refuge in excuses instead of repentant confession, a fault he reckons among the worst sins.
+
+[Bede](#c-5397b23fa46b549b) reads Saul's rejection allegorically of the synagogue, and morally of any false Christian, teacher or disciple, who was faithful at first but later condemnable. In both cases, he says, a hidden pride not entirely rooted out of the heart deprives people of the heavenly kingdom.
 '''

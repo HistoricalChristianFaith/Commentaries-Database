@@ -1,11 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "2d36a6bf0a084ead"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "cc1d5346a32514ce"
 covering_hash = "cc1d5346a32514ce"
-input_count = 2
+input_count = 3
 text = '''
-Both readers take Agag allegorically as a vice that confession brings into the open, but they name it differently. For [Gregory](#c-e16c337026f499f2) Agag is the vigour of sensuality: penitents who confess their lusts "offer the king of Amalek to the prophets to be slain." Agag is "very fat" in those who delight in lust, and fat feeds the fire of concupiscence. He trembles because the carnal sense grows weak once it is confessed, or because converts are frightened by the rigour of penance. His words about bitter death are carnality complaining in the newly converted, whose minds still grieve for the pleasures they have lost. [Bede](#c-44e0155cf4ebca95), reading Agag as "covered", makes him hidden pride, "the king and head of other crimes", and Amalek a people who lick, deceiving by flattery. Scripture's ministers tell their hearers to "bring out into the open the long-hidden wound of pride" by confessing, and Agag's fatness is the weight of growing crimes.
+[Gregory the Dialogist](#c-e16c337026f499f2) and [Bede](#c-44e0155cf4ebca95) both read the bringing of Agag to Samuel as a picture of confession, but they see a different sin in the king. [Cyril of Alexandria](#c-5a6059bdf22d3408) stays with the history.
+
+For [Gregory](#c-e16c337026f499f2), Agag is the vigor of sensuality, handed over "when the carnal sense which ruled the mind is revealed to the priests of Christ through confession." His text calls the king very fat and trembling. Agag is fattest in those who sin with joy and without restraint, as the subjects of a lustful teacher do, having no good example before them; the fat is also fuel, since shameful thoughts feed the fire of desire. He trembles because the carnal sense is weakened once it is confessed, or because many at the start of their conversion are terrified by the rigor of penance. Agag's words, which Gregory reads as "Does bitter death thus separate?", are the complaint of the flesh over its lost pleasures, for in the newly converted "carnality is by no means slain without great tribulation." Samuel hearing them is the preacher who recognizes by certain signs that the heart of someone in his care is tempted, which is of no profit if he then says nothing against it.
+
+For [Bede](#c-44e0155cf4ebca95), Agag, whose name he takes to mean "covered", is pride, the king and root of the other crimes. Samuel's command is what Scripture and its ministers tell their hearers: to bring into the open, by confessing, "the long-hidden wound of pride." The king's fatness is the dangerous delight of crimes that keep growing.
+
+[Cyril](#c-5a6059bdf22d3408) sees in Agag a man whom God had condemned for unholy deeds against Israel. By sparing him, Saul all but declared God's decree unjust, so Samuel, grieved and sharing God's indignation, slew him himself. The lesson is to hold God's decrees right and carry them out without delay, even when they are not pleasing to us.
 '''

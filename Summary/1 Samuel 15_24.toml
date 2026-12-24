@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "b505de8e152ec4a0"
+covering_hash = "99bbe3699054ba0a"
+input_count = 3
+text = '''
+Saul says "I have sinned", as David would later say, yet he is not pardoned. [Ambrosiaster](#c-6afe9713ecba24be) and [Augustine](#c-8dcd96873281eca6) both ask why, and both answer that God is not partial but sees the heart. Ambrosiaster says that David asked with a troubled heart, while "the pain of repentance had not touched" Saul's soul, "For God is more a hearer of the heart than of the voice." He adds that David pleaded for himself, whereas Saul wanted another to be humbled on his behalf. Since people are often deceived by words and looks, he concludes, we must follow God's judgment. For Augustine, "to the human ear the words were the same", but "the divine eye saw a difference in the heart." He draws the lesson that we must worship God from our inmost feelings and not only with our lips, and must judge those whose hearts we cannot see only as God judges.
+
+[Gregory](#c-6a8599dc28c31636) looks for the fault in the confession itself. Rebuked for not hearing the Lord's voice, Saul admitted nothing; he confessed only when he saw himself rejected from the kingdom. Gregory sees here the character of the proud, who scorn commands but cannot bear to lose high position, and who "when they are compelled, feign the virtue of humility". Even then they make their sin smaller as they accuse themselves. By saying that he feared the people and obeyed their voice, Saul presents his transgression as one of necessity rather than will, as if it deserved a lighter punishment for being done "not through malice but through weakness". Gregory grants the principle behind the plea: to sin deliberately is a great transgression, while a sin of weakness is more tolerable the less a person is able to withstand it. But he treats Saul's use of it as craftiness, an attempt to prevail over the humility of a simple teacher.
+'''

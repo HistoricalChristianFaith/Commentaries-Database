@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "683da809871fa57f"
 covering_hash = "683da809871fa57f"
 input_count = 2
 text = '''
-Both inputs read Agag as a single vice that the victor captures but fails to destroy, and they name it differently. For [Gregory](#c-bddae878b7013d2e), "Who then is Agag, king of Amalek, if not the carnal sense?" His name, "meditating" or "speaking," fits lust, which gathers images of wantonness within and stirs the flesh without. Saul fighting Amalek is a teacher of the Church arguing against fornication, and capturing Agag is receiving converted sinners as penitents and confessors. But keeping him alive means that some pastors, hearing others' confessions, "burn with desire toward the crimes they hear": "strong in fighting, but as victors they fall."
+Taking Agag alive is where Saul's victory turns into a fault. In the historical sense, [Gregory](#c-bddae878b7013d2e) says, it shows him proud and disobedient, since God had commanded that nothing of Amalek be spared. [Bede](#c-16654f715dbb2b3a) holds that Saul rightly destroyed the common people but wrongly spared the king. Taken literally, he adds, the story admonishes us that God's command should always prevail over human affection: foolish pity spares the one God has commanded not to be spared, "as if man knew better what should be done with man than He who made man."
 
-For [Bede](#c-16654f715dbb2b3a), Agag is pride, the beginning of all sin, both by his kingship and by his name, "roof." Saul takes him alive while the crowd is killed in the one who roots out the vices of the flesh and can define pride's harm "through disputation," but "does not know how to extinguish it in himself by living humbly."
+Read morally, the captive king means something different to each. For [Gregory](#c-bddae878b7013d2e), Agag is "the vigor of the carnal sense," which drags reason toward lust. A teacher of the Church captures him when sinners are converted and their carnal sense is subjected to reason. But Agag is kept alive when those who hear confessions, though not moved by passions of their own, begin to desire the very sins they hear confessed: "They are strong in fighting, but as victors they fall."
+
+For [Bede](#c-16654f715dbb2b3a), Agag is pride, "the king of vices." Some work only against detestable crimes such as fornication, idolatry and theft, and leave drunkenness, jealousy, greed and pride itself untouched, as if these were less harmful or even beneficial; they incur very grievous guilt. To take Agag alive is to eradicate the vices of the flesh, and to be able to tell pride from the virtues and define its harm, yet not know how to extinguish it in oneself "by living humbly."
 '''

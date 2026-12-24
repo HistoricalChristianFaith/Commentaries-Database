@@ -1,15 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "328af102a7fb18b8"
 covering_hash = "50767c7f9ab155e3"
 input_count = 2
 text = '''
-[Gregory](#c-d21fce1bbdb40df5) and [Bede](#c-65be66f8bf72fecd) both read Saul's answer as the excuse of the guilty, and both notice that he blames the people.
+Saul's answer is read here as a guilty man's excuse. [Gregory the Dialogist](#c-d21fce1bbdb40df5) notices that he says "They brought them", not "We brought them": when the reprobate cannot deny a fault, they "ascribe to others" what has come to light. [Bede](#c-65be66f8bf72fecd) observes that Saul claims a share with the people in killing what God had ordered killed, but says that the people, not he, spared the rest. So, he says, many negligent people credit any vice they have overcome, or think they have overcome, to their own effort and not to grace, while they blame those they will not or cannot extinguish on an inborn nature, and so indirectly on God who made it.
 
-[Gregory](#c-d21fce1bbdb40df5) goes phrase by phrase. "They brought them," not "we": the reprobate deny their faults while hidden, but "when they are caught, as it were, in the open, what they cannot deny they ascribe to others." "To sacrifice" softens the fault: the people are now blotting out their sins by confession and penance. "The Lord your God" is flattery, exalting Samuel as God's familiar friend. "The rest we destroyed" gives the lighter sins, remitted by apostolic authority to those who confess, to the leaders, and the greater to the people.
-
-[Bede](#c-65be66f8bf72fecd) notes that spiritual men see deceitful hearts, as Elisha saw Gehazi's. The spared animals are vices the careless mind thought less harmful and even offered to God as virtues, "considering foolishness as simplicity," anger as the zeal of Phinehas and Elijah. And as "Saul claims that he, along with the people, killed those things which, at the Lord's command, were to be killed" but lays what was spared on the people, the negligent credit their victories over vice to their own effort and blame what remains on nature, and so indirectly on its Author.
+The two also take the spared animals as sins, but explain the sacrifice differently. For [Bede](#c-65be66f8bf72fecd), the imprudent mind spares vices that seem less harmful and even offers them to God as virtues, calling foolishness simplicity, for example, or the "insolence of anger" zeal. [Gregory](#c-d21fce1bbdb40df5) makes Saul a pastor excusing himself by the frailty of his people: they did sin, but at his urging they now blot it out by confession and penance, which is what sacrificing the flocks means. Saul thus hints that he deserves praise, not reproach. In "the LORD thy God" Gregory hears flattery, as if Saul said, "Not mine, but yours; because I am a sinner, you are singularly holy."
 '''

@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "246c8410048aa634"
 covering_hash = "246c8410048aa634"
 input_count = 3
 text = '''
-Gregory and Bede both read Amalek as the enemy that attacks those who have left Egypt, but they name different enemies. [Gregory](#c-511b160ea6c9d9f9) takes Amalek as lust: recounting his deeds shows that "the defilements of lust are greatly hateful to God", and recalling them after so long suggests that such sinners sometimes come to their senses after long periods. Israel ("seeing God") going up from Egypt is the newly converted climbing the mountain of good works, but also those of great virtue, since Paul, caught up to the third heaven, still felt "another law in my members". Amalek "resisted" Israel, not merely met him, because the war of lust is fierce. Moses' raised hands in Exodus 17 show that it needs the other virtues as arms and intense prayer besides. In a shorter passage [Gregory](#c-7d736dff247ac622) notes that the recounting is joined to "Hear the voice of the Lord": "If you recognize the manner of his snares, you will more easily be able to overcome the enemy."
+Amalek's attack on Israel is read here as an attack on the soul, though the enemy is not defined in the same way. For [Gregory](#c-511b160ea6c9d9f9) Amalek is lust, which "hurls the weapons of pleasure against those striving toward the summit of perfection." For [Bede](#c-4fc9b17f5a7d789b) it is, more broadly, the sins that assail us daily after baptism. Egypt, he says, stands for past sins, which followed us as far as the sea of baptism and were drowned there; Amalek, met on the desert road beyond it, tries to keep us from reaching the heavenly homeland. He also finds the title "Lord of hosts" a fitting preface to a call to spiritual warfare, since the hosts are the angelic armies "by whose help we must be protected while fighting against the powers of the air."
 
-[Bede](#c-4fc9b17f5a7d789b) calls "Lord of hosts" "An appropriate preface urging spiritual warfare", fought with the help of the angelic armies. For him Egypt is past sins drowned in the sea of baptism, and Amalek ("brutish people") is the sins that "daily assail us" after baptism, trying to keep us from the heavenly homeland.
+[Gregory](#c-511b160ea6c9d9f9) takes Israel going up from Egypt to be the newly converted, but not only them: Paul, who had been caught up to the third heaven, still felt another law warring in his members, and "as long as we are in the flesh, we endure the fierce wars of lust." That God recounts Amalek's deeds shows how hateful lust is to him. Yet a sinner is sometimes recounted so as to perish and sometimes so as to rise again, and the long delay before these deeds are recalled suggests that such people sometimes come to their senses after a long time. Recalling the battle in which Amalek prevailed whenever Moses lowered his hands, he concludes that the other virtues are needed against lust, but that intense prayer is needed with them, since no one can trust in himself.
+
+[Gregory](#c-7d736dff247ac622) also asks why Saul is told to hear the Lord's voice before Amalek's deeds are recounted. Those who wish to live chastely must keep watch for the enemy's deceits: "If you recognize the manner of his snares, you will more easily be able to overcome the enemy."
 '''

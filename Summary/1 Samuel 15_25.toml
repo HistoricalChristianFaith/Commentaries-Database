@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "636fde840894b6b1"
 covering_hash = "a41e965111973cad"
 input_count = 4
 text = '''
-Two readers ask why Saul's plea for pardon failed when David's succeeded. [Ambrosiaster](#c-6afe9713ecba24be) answers that God is no respecter of persons: He accepted David, "asking for pardon with a troubled heart," but despised Saul, "because the pain of repentance had not touched his soul"; nor did David ask that another be humbled for him "as Saul did." [Augustine](#c-8dcd96873281eca6) agrees: "While to the human ear the words were the same, the divine eye saw a difference in the heart." His lesson is to worship God from the heart, and to judge men only as God judges.
+Why was Saul not pardoned, when David was? [Ambrosiaster](#c-6afe9713ecba24be) answers that God is no respecter of persons but "more a hearer of the heart than of the voice": David asked with a troubled heart, while in Saul "the pain of repentance had not touched his soul". He adds that Saul wanted another to be humbled for him, whereas David pleaded for himself. [Augustine](#c-8dcd96873281eca6) compares the two men's confession, "I have sinned": the words were the same to human ears, but "the divine eye saw a difference in the heart". The lesson he draws is that God must be worshipped from our inmost feelings, not honored with the lips while the heart is far from Him.
 
-[Gregory](#c-7c551e8bd3f5a73e), reading "Bear my sin," says a superior can bear correctable sins but not a sin fixed by impenitence, the "sin unto death" of 1 John 5:16. Still swelling with pride, Saul "heaps up an unbearable burden, and asks that it be carried as though it were light," like penitents who confess without mourning and beg others to do penance for them. His "return with me" shows him thinking the common faith alone keeps him in communion with the elect. In another passage [Gregory](#c-8bee87fb55494fbd) asks why the just Samuel, who has no need to return, is asked to: "chosen preachers are afflicted like penitents on behalf of their fallen subjects, and come as if returning."
+[Gregory](#c-7c551e8bd3f5a73e) reads the plea as "Bear my sin". Correctable sins can be borne by superiors and purged through satisfaction, he says, but not those ingrained through impenitence. Saul, still proud, asks that an unbearable burden be carried as though it were light, like people who confess without mourning and beg others to do penance for them. [Gregory](#c-8bee87fb55494fbd) also finds in Samuel's refusal a rebuke to overly lenient priests: a priest may take up another's sins, but for the most part in such a way that the sinner still weeps over them. Samuel made no promise to bear the sin, yet he mourned for Saul.
+
+On "turn again with me", [Gregory](#c-7c551e8bd3f5a73e) says that the preacher is, as it were, departing when he rejects the shameless, and so Saul calls him back, thinking himself not divided from the elect solely because he keeps the common faith. [Gregory](#c-8bee87fb55494fbd) also takes the request in another way: returning belongs to one who has departed, not to the just who stand firm. Preachers "return" with the fallen when they share their grief as if penitents themselves. Such a request would deserve to be granted if it came from a true heart, but Saul's was a hypocrite's.
 '''

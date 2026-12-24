@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "00ff055c99361f55"
 covering_hash = "00ff055c99361f55"
 input_count = 2
 text = '''
-Gregory and Bede both gloss "Kenite" as "possessing" or "possessor", but they read him differently. For [Gregory](#c-8fb1abad880f221e) he stands for married people, who are not required to give up everything. Told to "Depart from Amalek", they are to leave harlot-like obscenity and use one another "for the temperance of decency and for the fruit of offspring", under threat of being entangled with the wicked in eternal punishment. The kindness the Kenite showed Israel coming up from Egypt is the indulgence of marriage granted to the Church's weak children who cannot keep perpetual continence. He leaves "the midst" of Amalek but not every part of it, because spouses can avoid shameful acts but not all inclination to pleasure.
+[Gregory the Dialogist](#c-8fb1abad880f221e) and [Bede](#c-7aacaaba3d11896c) both hear in Saul's warning a teacher's voice, separating what can be saved from what must perish, and both draw on the meaning of the name "Kenite" ("possessing" or "possessor"). They apply it differently: Gregory to married people, Bede to the virtues found among vices.
 
-[Bede](#c-7aacaaba3d11896c) notes from Judges 4 that the Kenites were kin of Moses, and takes the Kenite as the virtue found even among pagans who are meek, humble and almsgiving like Cornelius. A good teacher separates such virtues from the vices he reproves and keeps them unharmed. He neither detests virtues because of neighboring vices nor embraces vices because of neighboring virtues.
+For [Gregory](#c-8fb1abad880f221e), the Kenite is "perhaps" the married, who are not compelled to abandon everything. To leave Amalek is not to leave marriage but to give up "harlot-like obscenity" within it, for "the temperance of decency" and the bearing of children. "Lest I destroy you with them" he takes as a warning of eternal punishment: one can depart without harm now, since even hearers who despise the word can still repent while they live, but not then. The kindness shown to Israel coming up from Egypt is the indulgence of marriage, which receives those who abandon fornication but cannot keep perpetual continence. The Kenite leaves only "the midst of Amalek", he adds, because couples can moderate carnal desire even if they cannot be entirely free of it.
+
+[Bede](#c-7aacaaba3d11896c) first notes from Judges that the Kenites were relatives of Moses. In a like way, the virtues found even among pagans, as in the centurion Cornelius, are "close to the law of God as if by kinship" and help toward the promised rest and light. A good teacher keeps them unharmed when he reproves the vices around them: virtues are not to be detested because of a person's vices, nor vices embraced because they stand near virtues.
 '''

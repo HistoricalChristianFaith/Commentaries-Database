@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "48f37fd76b5bca15"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "b98ccf35cb370a26"
 covering_hash = "b98ccf35cb370a26"
-input_count = 6
+input_count = 7
 text = '''
-[Augustine](#c-eac57a16ae9f168d) and [Bede](#c-c0c52a52ed14b79d) read the rending as Israel losing the kingdom, [Gregory](#c-a62fb0881dc35590) dwells on the word "today," and [John Damascene](#c-b9f9ce03467e8700) draws a warning for rulers.
+Saul went on reigning long after he was told that the kingdom was rent from him "this day". [Augustine](#c-11264532043b4527) counts forty years, as long as David's reign, and concludes that the sentence meant that none of Saul's race was to reign, so that we may look to the race of David, from which Christ came according to the flesh. [Gregory](#c-a62fb0881dc35590) instead asks why the day is named at all, while [Bede](#c-c0c52a52ed14b79d) reads the loss of the kingdom as a figure of the Jews and a warning to anyone who despises Scripture.
 
-**"Rent the kingdom from Israel"** [Augustine](#c-eac57a16ae9f168d) follows the Greek copies ("The Lord hath rent the kingdom from Israel out of thine hand") rather than most Latin ones, and takes Saul as a figure of "the people of Israel, which was to lose the kingdom," while Christ was to reign "not carnally, but spiritually." In another chapter [Augustine](#c-11264532043b4527) observes that Saul heard this early and still reigned forty years, so none of his race was to reign, and we look to David's line and to Christ. [Augustine](#c-e32a06b6c08a7866) also sees fulfilled at Christ's coming the division of Israel announced to Saul with this sentence and foretold "as immutable": "then truly Israel was divided in two."
+**The kingdom rent from Israel.** [Augustine](#c-eac57a16ae9f168d) prefers the Greek copies, which have the kingdom rent "from Israel out of thine hand", to most Latin ones. There "out of thine hand" can be understood to mean "from Israel", so Saul figures the people of Israel, which was to lose the kingdom when Christ came to reign "not carnally, but spiritually". [Bede](#c-c0c52a52ed14b79d) starts from the torn mantle: the Jews held only the fringe of prophecy, the letter, and tore it from the spiritual sense, so the kingdom of God was torn from them and given to the Gentiles. Today too, he says, whoever impiously despises the sacred words he was taught leaves the kingdom's happiness "to a better neighbor".
 
-**"A neighbour of thine, that is better than thou"** For [Augustine](#c-eac57a16ae9f168d) the neighbor is Christ, kin to Saul by the flesh, since both came from Israel. He prefers the rendering "Good above thee": being good, Christ must be above Israel, His persecutor, though the apostles and martyrs also came from Israel. [Bede](#c-c0c52a52ed14b79d) says that because the Jews tore the prophets, the kingdom was "torn from them and given to the Gentiles," and that anyone who despises the sacred words he was taught "leaves the taken away kingdom's happiness to a better neighbor." [John Damascene](#c-b9f9ce03467e8700) names the neighbor as "David the meek," who received the kingdom after Saul tore Samuel's cloak. His point is that the Church belongs to its shepherds, not to emperors.
+**The better neighbour.** For [Augustine](#c-eac57a16ae9f168d) this is Christ, a neighbour by fleshly kinship, since he too was of Israel. The words can mean "Better than thee", but he prefers "Good above thee": because Christ is good, he must be above Saul, as he is to be above all his enemies. Israel is among those enemies as his persecutor, yet from it also came the apostles and many martyrs.
 
-**"This day"** [Gregory](#c-a62fb0881dc35590) says Samuel repeats the sentence because perfect men are unmoved by praise. "Today" is said because, if the reprobate's life is night, removing him makes day, as when Judas went out (John 13:31). It is said also because the kingdom passed "to the humble king," whose glory is proclaimed while nothing bright is seen in Saul.
+**Israel divided.** Augustine's text adds that God "will divide Israel in twain". [Augustine](#c-eac57a16ae9f168d) denies that this means the split under Rehoboam, a threat that would have concerned David rather than Saul; it means the Israel of the bondwoman and the Israel of the free. [Augustine](#c-e32a06b6c08a7866) later places the division in the time of the gospel, when some of the Jews believed and others did not.
+
+**"This day".** If a reprobate pastor's life is night, says [Gregory](#c-a62fb0881dc35590), then day comes when his kingdom is torn away, just as Christ spoke of being glorified when Judas went out. The word also looks to the humble king who takes the proud one's place: nothing bright is seen in Saul, but his successor's glory is proclaimed.
+
+**Why Saul lost it.** [Cyril of Alexandria](#c-5a6059bdf22d3408) names the disobedience: by sparing Agag, Saul all but cried out that God's decree against the man was unjust. [John Damascene](#c-b9f9ce03467e8700) ties the loss to the torn cloak and turns it on an emperor who meddles in the church: Saul tore it, and God gave his kingdom "to David the meek". Taxes and tributes are the emperor's due, but the government of the church belongs to its pastors.
 '''
