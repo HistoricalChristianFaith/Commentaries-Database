@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "3c4883734b78cfe9"
-covering_hash = "18a24282e3f2a465"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "e912a1614664ca3f"
+covering_hash = "e3b81892612edaa2"
+input_count = 6
 text = '''
-How could Samuel, who already ministered to the Lord, "not yet know" him? [Philoxenus](#c-62a0124a6ea1a673) gives the plain answer: he kept running to Eli "because he had not yet had experience of divine revelations."
+How could Samuel not "know the LORD" when he was already serving Him? [Gregory](#c-33877ef2cbfe63ec) raises the difficulty and answers it from the second half of the verse: "the one whom he knew by love and ministry, he did not know by the revelation of His word", for he had not yet heard God calling him. For [Philoxenus](#c-62a0124a6ea1a673), the child ran to Eli instead of answering God "because he had not yet had experience of divine revelations", and it was just such simplicity that God chose to speak with, passing over old age trained in wisdom and manhood schooled in evil.
 
-[Gregory](#c-33877ef2cbfe63ec) resolves the seeming contradiction by the second clause: "the one whom he knew by love and ministry, he did not know by the revelation of His word." So the obedient beginner, once raised to contemplation, learns how little he knew, as Jacob woke saying "I did not know it." More subtly, some simple souls know the Lord by love without the word being revealed to them for preaching. In his other commentary [Gregory](#c-dc83883c4fcc15a5) takes the young order of preachers as not yet knowing the Lord with the perfection it later reached; or else Samuel only seemed ignorant, not yet revealing deep things to weak hearers, as the Son "did not know" the day and Paul knew nothing among the Corinthians but Christ crucified; he is said not to know "not through ignorance of knowledge, but under the guise of simplicity."
+**Serving before seeing.** [Gregory](#c-33877ef2cbfe63ec) finds the same thing in the life of the faithful. Many who are new serve God well under another's guidance without yet attaining to contemplation of Him. When that gift is also given them, they realize that they did not yet know the one they were serving. So Jacob woke and said, "Truly the Lord is in this place, and I did not know it": he perceived that God is everywhere and could not have doubted that He was there, but he called himself ignorant because he now knew Him more intimately. By faith we know God "as if by report"; by the love of contemplation He is revealed to us "as if by the showing of His presence".
 
-[Bede](#c-692d51241915d489) makes it a figure of Christ, not yet recognized by the carnal before his baptism: Samuel's childhood ignorance shows "the wisdom of the Son of God in the infancy of the flesh."
+**Two gifts, not one.** More subtly, [Gregory](#c-33877ef2cbfe63ec) separates knowing the Lord from having His word revealed. Some receive both. Certain simple people of perfected life taste the sweetness of God's love but do not reach the height of His revealed word, because they are called to love and not to preach. Said of Samuel, who is raised to preaching, the verse shows what a preacher ought to have: both that intimate love and an understanding of the mysteries.
+
+**Preachers who seem not to know.** Later in his commentary, [Gregory](#c-dc83883c4fcc15a5) reads Samuel as the order of preachers, and offers two explanations. Either they did not yet know the Lord as perfectly as they later would, or perhaps they are said not to know Him because they were not yet telling weak and untrained hearers the deep things they knew. In this second sense the ignorance is only "under the guise of simplicity": Paul judged himself to know nothing among the Corinthians "except Christ Jesus, and Him crucified", yet spoke wisdom among the perfect.
+
+**A figure of Christ.** [Bede](#c-692d51241915d489) turns the verse to the Savior, whom the carnal did not yet recognize as always knowing all the Father's secrets; nor, before Christ's baptism, did John see the heavens opened to Him and bear witness to it. Samuel's childhood ignorance thus points to the wisdom of the Son of God in the infancy of His flesh, since in Him "are hidden all the treasures of wisdom", to be clearly manifested in the faithful who believe.
 '''

@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "352d400930ce5f07"
 covering_hash = "352d400930ce5f07"
 input_count = 3
 text = '''
-In his moral reading, [Gregory](#c-84968504d1b23928) makes sleeping until morning resting in good work through the night of this life until the Redeemer's brightness appears, and refusing to look upon "the phantoms of demons in temptation". Samuel's fear to tell Eli rebukes subjects who rashly rebuke their superiors: it "does not suggest a servile dread, but the reverence due to the eminence of pastoral authority", even toward a negligent preacher. Opening the doors shows that he who dreaded announcing sorrowful things still obeyed, keeping "the care of his ministry and the guarding of his speech".
+[Gregory](#c-84968504d1b23928) takes Samuel's fear as a lesson for those who rush to rebuke their superiors. It was no "servile dread, but the reverence due to the eminence of pastoral authority": even if a negligent preacher deserves rebuke for his own guilt, his order still calls for reverence. If those to whom God speaks are afraid to tell their superiors what they have heard, those to whom he has not spoken should be far more afraid. By dreading to reveal the vision and yet opening the doors, Samuel showed his master a double reverence: "the care of his ministry and the guarding of his speech." The sleep until morning is the rest of one who perseveres in good work until the Redeemer appears, or perhaps of one who, in the night of temptation, disdains to look at the phantoms demons set before him until grace brings light.
 
-In his allegorical reading, [Gregory](#c-8a10a2cb030f2ad7) calls this Samuel's fifth sleep: the preachers ordering their speech in quiet, "morning" being "the perfected knowledge of pronouncing the word". The fear is the Church's teachers dreading to cast Judea's rejection in her face before its time and urging repentance instead (Acts 2:38); the opened doors are spiritual virtues laid open to the elect running to the faith.
+In another reading, [Gregory](#c-8a10a2cb030f2ad7) makes Samuel a type of the Church's preachers. His sleep is the quiet meditation in which a preacher arranges how to say what he already knows, and morning comes when he knows how to deliver it. His fear is that of teachers who saw Judea's deserved rejection but dreaded declaring it before the time, and urged her to repent instead. Meanwhile they opened the doors, the spiritual virtues of the Church, to those running to the faith.
 
-[Bede](#c-adc75e819d894b1e) reads Samuel as the Lord, resting hidden with the Father until the shadow of the law departed and evangelical truth dawned, then promising entrance to the heavenly house. Morally, Christ "sleeps" to one in the night of sin and, when forgiveness comes, "opens the doors of virtues".
+For [Bede](#c-adc75e819d894b1e) the sleeper is a figure of Christ, at rest with the Father until the shadow of the law departed and the light of the gospel appeared. This still happens, he says: Christ, though he always watches in the saints, "sleeps" to anyone who has not yet received his grace, or has cast it away by sin, and heaven's entrance is closed to that person. When that person receives the light of the forgiveness hoped and sought for, the Lord, as if awakened, "opens the doors of virtues," which he had closed when the evening of faithlessness came.
 '''

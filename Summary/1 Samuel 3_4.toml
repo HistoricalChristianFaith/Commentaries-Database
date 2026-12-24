@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "3b77e02b97ea5496"
-covering_hash = "3129dac45507ef77"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c4e0048c6c5fb189"
+covering_hash = "c4e0048c6c5fb189"
+input_count = 6
 text = '''
-The call of the sleeping boy is read as God passing over the old priesthood for something new. [Philoxenus](#c-62a0124a6ea1a673) says that while Eli slept with his sons in the temple, the Lord "forsook the old age which was trained in wisdom and exercised in the affairs of the world" and came to simplicity, choosing to speak with a child. [Gregory](#c-2993bf62a84e93ff) sees in it the Jewish priesthood condemned and "a new order of preachers unto a greater grace," the one called being a teacher who dwells "not in outward things but in inward things."
+Why did God call this boy, and in a way that he took for Eli calling? [Philoxenus](#c-62a0124a6ea1a673) sees God passing over trained old age and worldly-wise manhood to speak with simplicity; [Gregory](#c-28e73aa26d424450) finds in the hidden call a lesson in obedience; [Bede](#c-c46a56f698425892) hears in the verse the Father calling the Son.
 
-In another passage [Gregory](#c-28e73aa26d424450) reads the sleep itself: "the Lord calls one who is sleeping, because He stirs up those who are resting from earthly pursuits to an increase of heavenly knowledge." He holds that God spoke through an angel with a bodily voice, fitting for a beginner, and hid himself so that the boy, running to his master and sent back again without complaint, would become "the pattern of the highest obedience."
+**Why the caller stayed hidden.** God could have used any voice and stated his purpose at once, says [Gregory](#c-28e73aa26d424450). But he used one like Eli's and stayed unrecognized, so that the boy would run to his master, and he kept silent about the reason so that the boy might show "by what humility of obedience he would be exalted". [Cassian](#c-ff5ea63f20413247), in the conference of Abbot Moses, says that God let Samuel run to the old man to test his humility and to set an example to the young, though Eli had himself offended God. [Philoxenus](#c-62a0124a6ea1a673) gives a simpler reason for the mistake: the child "had not yet had experience of divine revelations".
 
-[Bede](#c-c46a56f698425892) takes the call as a figure of the Father calling the Son "to know the secrets of his judgment," and the Son answering that he is present, noting that Scripture speaks of God in a human manner.
+**What Samuel heard.** Since the boy took the speaker for his master, [Gregory](#c-28e73aa26d424450) reasons, he heard a bodily voice, which God produced through an angelic spirit while indicating his will by the presence of his grace. This suited a beginner, however great his merits; to "great and spiritual men" God speaks through himself, spiritually, to their minds.
+
+**Called from sleep.** To call, for [Gregory](#c-28e73aa26d424450), is "to rouse through the force of a greater grace": God stirs those who rest from earthly pursuits to more heavenly knowledge. In an allegory [Gregory](#c-2993bf62a84e93ff) gives elsewhere, the call that follows Eli's blindness is God taking up a new order of preachers once the Jewish priesthood is condemned, and the sleeper is the teacher who dwells "not in outward things but in inward things". [Bede](#c-94d72bc28d790f5e), on the wider passage, refers Samuel to Christ's humble members, who have turned from outward cares to contemplation and are shown what the rejected Eli did not see.
+
+**"Here am I."** Taking the call as the Father's to the Son, [Bede](#c-c46a56f698425892) finds it "a challenging mode of speaking": how can one born of the Father before time, to whom all things have been delivered, be called to know the secrets of his judgment? He answers that Scripture often speaks of God "according to human manner", as when Christ says, "as I hear I judge".
 '''

@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "6980f438790f87db"
-covering_hash = "6980f438790f87db"
+covering_hash = "80fb739a0d8effd7"
 input_count = 7
 text = '''
-Samuel running to Eli is read as a lesson in humble obedience ([Cassian](#c-ff5ea63f20413247), [Gregory](#c-28e73aa26d424450)), as a figure of the Church's preachers consulting Scripture ([Gregory](#c-2b5213f9972f713d)), and as Christ before the teachers of the Jews ([Bede](#c-319dc9f91d96d18e)).
+God calls, and Samuel runs to the wrong person. [Cassian](#c-ff5ea63f20413247) and [Gregory](#c-28e73aa26d424450) explain why God allowed it, and find in the boy a pattern of humility and obedience; [Philoxenus](#c-62a0124a6ea1a673) finds in him the simplicity God chooses to speak with. [Gregory](#c-2b5213f9972f713d) elsewhere reads the scene as preachers consulting Scripture, and [Bede](#c-319dc9f91d96d18e) as Christ coming to the teachers of the Jews.
 
-**Running to the old man.** [Cassian](#c-ff5ea63f20413247) asks why God did not instruct the boy directly, and answers that he let him run to Eli, "taught even by one who had offended God," in order "to test the humility of him who was called" and give the young an example of subjection to elders. [Philoxenus](#c-62a0124a6ea1a673) sees "simplicity" running to old age because the child "had not yet had experience of divine revelations." For [Gregory](#c-28e73aa26d424450) the boy who comes when called and goes back when told, without murmuring, is "the pattern of the highest obedience," which "neither examines the intention of superiors nor distinguishes between commands."
+**Why God let him run to Eli.** [Cassian](#c-ff5ea63f20413247) says that God did not instruct Samuel directly but had him trained by an elder, even one who had offended God, to test the humility of a boy called to a divine office and to set younger men an example. [Gregory](#c-28e73aa26d424450) holds that Samuel heard a bodily voice like Eli's, produced through an angelic spirit, as suited a childish hearer; his mistake let him show his virtue. For [Philoxenus](#c-62a0124a6ea1a673), he ran to Eli "because he had not yet had experience of divine revelations". Yet it was with this simplicity that God chose to converse, passing over old age, trained in wisdom and worldly affairs.
 
-**"I called not."** In his typological reading [Gregory](#c-2b5213f9972f713d) hears in Eli the ancient Fathers through whom God speaks in Scripture: Samuel runs to Eli because preachers test what they learn by hidden revelation against Scripture, "lest they be deceived by the image of false light." Eli's denial shows that Scripture "cannot give the gift of spiritual grace," though it can say how to seek it. In another passage [Gregory](#c-c373c4858f046c69) presses the same point ("I did not give you the desire for spiritual gifts") and reads the threefold call and threefold return as the three degrees of love, heart, mind and strength.
+**"He went and lay down."** Who, asks [Gregory](#c-28e73aa26d424450), would not murmur at being called, only to learn that he had not been called at all? Samuel took no offence, whether called or turned away, because he did not scrutinize the mind of the one commanding. Rising is labour and lying down is rest, yet both prepare eternal life if the mind looks only to the good of obedience. What is enjoined on a subject "according to God", he adds, should be counted great gain, because it prepares life as its reward.
 
-**"Lie down again."** The same [Gregory](#c-c373c4858f046c69) takes the command to sleep as the preacher's return "from meditation on sacred Scripture to the secret of interior contemplation," resting in quiet so that error and vain joy are kept out.
+**"I called not."** In his typological reading, [Gregory](#c-2b5213f9972f713d) takes Eli as the ancient Fathers who speak in Scripture, and Samuel as the Church's preachers. They run to Eli when they test what they learn by hidden inspiration against Scripture, lest a false light deceive them. Eli's denial means that Scripture's writers can show the gifts of virtue, but, as [Gregory](#c-c373c4858f046c69) goes on to say, the love of those virtues "is bestowed upon us by the Creator alone". The order to lie down again teaches preachers to prepare for that grace through quietness of mind.
 
-**Christ and the Jewish teachers.** [Bede](#c-319dc9f91d96d18e) reads "Here am I" as Christ, appearing in the flesh, telling the Jewish teachers, "I myself have come, I who spoke, behold, here I am." In another note [Bede](#c-613e8bb0412e1677) makes Eli's denial the voice of the scribes and Pharisees, who "deny that they sought the coming of Christ" and send him back to sleep in the temple.
+**Christ and the teachers of the Jews.** [Bede](#c-319dc9f91d96d18e) hears in "Here am I" Christ, appearing in human flesh, telling those teachers that he is the one they had long sought and desired. In Eli's "I called not", [Bede](#c-613e8bb0412e1677) says, the Scribes and Pharisees deny that they sought his coming, though he adds that some of them believed in him after his thirtieth year.
 '''

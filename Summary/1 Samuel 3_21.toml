@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "5d3ff62f03d9ab0b"
 covering_hash = "5d3ff62f03d9ab0b"
 input_count = 2
 text = '''
-In the first of two books of his commentary that treat the verse, [Gregory](#c-a86684e746ef10ba) says the Lord "appeared again" after the days with no "open vision" because God reveals his counsel to the pure and hides it from the reprobate ("Blessed are the pure in heart"). Historically, "according to the word of the Lord" marks the fulfilment of the prophecy against Eli (2:35). Spiritually, God "adds" his appearing as the sweetness of the cloud after the terror of the fire, as with Moses. And a vision must accord with Scripture: Origen saw only the cloud, preaching a mercy that would free even the reprobate angels, and Novatus only the fire, denying sinners pardon. "The Lord therefore appears according to His word when He reveals Himself to the mind by that manifestation which the faith of Sacred Scripture does not reject."
+[Gregory](#c-a86684e746ef10ba) contrasts this verse with the time of Eli, when "there was no open vision". The Lord appears again once the just preacher has been shown, because God's hidden counsel is opened to pure hearts and kept from the reprobate. In the historical sense, he says, the Lord revealed himself to Samuel by disclosing the rejection of Eli, and "according to the word of the Lord" shows that what the man of God had foretold to Eli was fulfilled.
 
-In the second, [Gregory](#c-12250838acb19b89) takes Shiloh as "sent": the Lord "shows Himself more clearly to those through whom He opens the glory of His light to others", the preachers he sends. That He appears "again" means He never withdraws his manifestation from the Church, and "the word of the Lord" is the Redeemer's promise: "Behold, I am with you all days, even to the consummation of the age."
+In the spiritual sense, [Gregory](#c-a86684e746ef10ba) asks what it means that the Lord "adds" a further appearing ("appeared again" in the verse). He first strikes the hearts of the saints with terror by appearing as just, then appears again when "the sweetness of His loving-kindness is poured back into the terrified heart", as he appeared to Moses sometimes in fire, the terror of judgment, and sometimes in a cloud, the protection of mercy. But the vision must be "according to the word of the Lord", that is, one that faith in Scripture does not reject. Gregory says Origen failed here by so preaching mercy that he denied or diminished God's justice, and Novatus by so preaching justice that he left sinners no hope of pardon.
+
+Later in the same commentary [Gregory](#c-12250838acb19b89) applies the verse to the Church and its preachers. Shiloh means "sent", and the Lord appears there because he shows himself more clearly to those through whom he gives his light to others. The text does not say how many times he continued to appear, because he never withdraws this gift from the Church, which is led to the end of the world. Here "the word of the Lord" is the Redeemer's promise: "Behold, I am with you all days, even to the consummation of the age".
 '''
