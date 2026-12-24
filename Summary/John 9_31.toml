@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3962ca79974286bb"
+covering_hash = "ba915e8f574e2508"
+input_count = 16
+text = '''
+The healed man argues that Jesus cannot be a sinner, since God has heard him. The question several commentators press is whether his premise is true, because God heard the publican who confessed his sins in the temple. [Augustine](#c-29dfe26af89ee7f3) calls the statement "entirely false": the man's eyes were open, but he "had not yet washed the face of the heart", which happened only when he believed in Christ and adored him. Others look for a sense in which the words hold.
+
+**"God heareth not sinners."** [Augustine](#c-ae7a5ff76fd8054b) warns in another sermon that the words, misunderstood, could drive people to despair of praying; the publican's example is there "that the weak may not lose hope". [Theophylact](#c-7fc44d0de65675c9) defends the saying: those who sincerely ask forgiveness are heard "not as sinners but as penitents". [Bonaventure](#c-0b0c5d2218949b77) reports two answers from the Gloss: God does not hear, unto salvation, those who persist in sin; or the man, not yet inwardly enlightened, spoke falsely while believing he spoke the truth. [Aquinas](#c-cdf02bec29009571) cites Augustine's view, then says that to save the statement we must take it of those who persist in sinning. He adds that a sinner's prayer may obtain what it asks, though it does not merit it.
+
+**Sinners and miracles.** For [Theophylact](#c-7fc44d0de65675c9) the words mean that God does not give sinners the power to work miracles. [Aquinas](#c-cdf02bec29009571) raises the difficulty that sinners often do perform them (Matthew 7:22). Besides his general answer about prayer and merit, he gives one for this case: a miracle may attest true doctrine even when the preacher is not good, but one that attests the person requires that the person be good, and Christ's miracles attested his person. So the man means that God does not hear sinners so as to let them work miracles in testimony to their supposed holiness.
+
+**The man's argument.** [Chrysostom](#c-35cb848a71d935df), followed by [Theophylact](#c-7fc44d0de65675c9), sees him turning his questioners' own words back on them ("How can a man that is a sinner do such miracles?"), and not only clearing Jesus of sin but declaring him very pleasing to God. [Cyril of Alexandria](#c-4ac316f4d04771b2) finds good grounds for the principle, which is stated generally but aimed at Christ. Yet he says that piety, which the man could ascribe without blame to one he still thought a prophet, "does not rightly apply to Christ at all", because he is by nature God and receives the worship of the pious.
+
+**"A worshipper of God, and doeth his will."** [Chrysostom](#c-35cb848a71d935df) explains that the man added the second phrase because his hearers called themselves worshippers of God, and paraphrases his meaning: "it is not sufficient to know God: men must also do His will." [Theophylact](#c-7fc44d0de65675c9) sees here faith and works, each dead without the other. For [Aquinas](#c-cdf02bec29009571), the verse names two conditions: faith, attested by worship, which anyone who wishes to obtain something from God must have, and obedience to his commandments, needed to obtain it through merit.
+
+**Sinful priests and the sacraments.** [Cyprian](#c-d45d2d779303b741) uses the verse against baptism by heretics, asking what prayer an impious priest can offer for the baptized. In another letter [Cyprian](#c-15298d8dcbcf3bd2) cites it to bar from the priesthood those who have sacrificed to idols, and in a third [Cyprian](#c-6e412be50a48766b) cites it to require "unstained and upright ministers" whose prayers for the people may be heard. [Augustine](#c-4a8aac3597e06795) rejects stretching the verse so far that a sinner cannot celebrate the sacraments: even within the Church, those who hate their brethren, and so are murderers, baptize validly, because it is God who gives the Holy Spirit.
+'''

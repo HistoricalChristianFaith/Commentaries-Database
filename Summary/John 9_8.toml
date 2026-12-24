@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "e4c60800d393157e"
+covering_hash = "7f35f7d531b7112a"
+input_count = 6
+text = '''
+The neighbours' question raises two matters here: why people who knew the man could doubt who he was, and why the Gospel recalls that he had been a beggar. [Chrysostom](#c-4b14aeec449bb0c3) takes up both: the strangeness of the miracle led them "even to unbelief", and in the beggar's healing he sees the lovingkindness of God.
+
+**Why they doubted.** [Theophylact](#c-28721a2467d8a54a) finds the neighbours' disbelief the more striking because the man had walked to Siloam with clay on his eyes for the very purpose that many would see him and could not later plead ignorance. [Aquinas](#c-11b7a91bc3f54c2c) says the miracle was so great that it was considered incredible, and sees Habakkuk's words fulfilled in them: "I am doing a work in your days that you would not believe if told." [Augustine](#c-7213bb24c4ce9c34) points to the man's face: "The opening of his eyes had altered his countenance." For [Bonaventure](#c-fa55134edc6a3e85) the question is one of real doubt, born of wonder at the change in his sight; those who then said "This is he" were going by the figure of his body.
+
+**"He that sat and begged".** [Chrysostom](#c-4b14aeec449bb0c3) says that by healing even beggars Christ showed "men of no mark" to be fit objects of the same Providence, "For He came for the salvation of all." He adds that this man did not go about begging but sat at the doors of the Temple. [Theophylact](#c-28721a2467d8a54a) holds that the Evangelist mentions the begging on purpose, to show the Lord's love in stooping even to the poor, and draws a lesson from it: "not to despise our lesser brethren". [Bonaventure](#c-fa55134edc6a3e85) remarks that the blind commonly beg, and that the Lord especially used to heal such poor and contemptible people, as with the blind man by the wayside in Luke 18. [Aquinas](#c-11b7a91bc3f54c2c) says the healing shows that Christ rejected no one because of poverty, and cites James, where God has chosen the poor to be rich in faith. He also hears contempt in the question itself, as if to say, "He is an outcast and does not deserve to be cured." Against this he sets Baruch, where it is the giants whom God did not choose.
+'''

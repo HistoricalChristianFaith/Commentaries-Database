@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a14dfaea6d5bd7d1"
+covering_hash = "708c520dfe498c41"
+input_count = 8
+text = '''
+The man's "I know not" is read as a plain statement of fact, as by [Theodore of Mopsuestia](#c-382bf67c25bbdb27), and as a picture of faith that is still incomplete, as by [Augustine](#c-de0df4bb2130333f). The question before it, "Where is he?", is heard as hostile by [Chrysostom](#c-ac59622f9adab540) and [Cyril of Alexandria](#c-be5daf7d325f3ff8), among others.
+
+**"Where is he?"** [Chrysostom](#c-ac59622f9adab540) hears "murderous intentions" in the question. [Aquinas](#c-cec75a38de62e9ce) also says the questioners were thinking of killing Jesus, and points to the conspiracy already formed against him (John 8:40). [Cyril of Alexandria](#c-be5daf7d325f3ff8) explains their anger by the sabbath: they do not seek Jesus in order to profit from him, but because they think he broke the law by handling clay and sending the man to wash on that day. They falsely suppose they are defending the law, Cyril says, and are blinder in understanding than the man had been in body; for the sabbath was instituted on man's account, and the Son of Man is its Lord. [Bonaventure](#c-d709795baa211f5e) looks to what follows: unable to find the healer, they will not release the one healed, but bring him to the Pharisees.
+
+**"I know not."** [Theodore of Mopsuestia](#c-382bf67c25bbdb27) gives a plain reason: the man had not seen Jesus, being still blind at the time of the healing. [Chrysostom](#c-ac59622f9adab540) draws attention to Christ's modesty: he did not stay with those he healed, because he sought neither glory nor a crowd nor display. [Theophylact](#c-4d037a83eeb5ce30) likewise says that Christ usually concealed himself after a miracle out of modesty. Both remark on the truthfulness of the man's answer.
+
+**Anointed but not yet seeing.** [Augustine](#c-de0df4bb2130333f) compares the man's soul at this point to one anointed but still without sight: "He preaches, and knows not the Being whom he preaches." [Bede](#c-24b369e5bdf04f18), as Aquinas quotes him in his catena, sees here the catechumen, who believes in Jesus but, not yet washed, does not strictly know him. [Aquinas](#c-cec75a38de62e9ce), citing Augustine, sets this out in stages: the anointing makes a catechumen, and the washing, which is baptism, perfects and enlightens him. "I do not know" thus represents the imperfect faith of catechumens. But Aquinas adds that it can also signify "our faith", since "our knowledge is imperfect" (1 Corinthians 13:9).
+'''
