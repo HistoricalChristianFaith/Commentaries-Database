@@ -1,0 +1,25 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "dd4ae027643ed937"
+covering_hash = "dd4ae027643ed937"
+input_count = 37
+text = '''
+Two questions run through these commentaries: what "all things" covers, and how it explains "he shall take of mine." [Chrysostom](#c-c219c2247094f339) puts the link simply: what is the Father's is Christ's, so the Spirit, speaking from the things of the Father, speaks from what is Christ's. [Theophylact](#c-7926de770a834fa2) pictures a treasure, the Father's and therefore Christ's, of riches and knowledge.
+
+**"All things that the Father hath."** [Hilary](#c-0e1562956cd19fb6) says Christ means not created things but the divine attributes: power, eternity, providence, authority. [Ambrose](#c-219360200ad1b8d6) also rules out created things, since the Son made them, and names eternity, sovereignty and Godhead. [Aquinas](#c-98b231af5753420d) distinguishes two senses of "has": the Father has creation as a possession, but his goodness, truth and eternity are what he himself is, and the verse means the second. [Gregory of Nyssa](#c-df71070fca5f4cd7), in one argument, brings in rule over creation: Christ holds all things in his hand, and so is rightly called Almighty. [Tertullian](#c-eef2e4cc995c0c5e) asks of the Father's names, such as God Almighty and the Most High, why they should not be the Son's too.
+
+**"Are mine."** [Cyril](#c-01ee9d6dcb035f61) notes that Christ did not say "I have also," which might suggest a mere likeness formed by added graces, as in us; his words show that he is of one substance with the Father. For [Basil](#c-3a368092b4897ecf), receiving is common to all creatures, but the begotten Son possesses by natural right. [Augustine](#c-258ddfc3ff5db1bd) refers the verse to the Father's own deity, in which the Son is his equal, and not to creatures. The words to the elder of two sons, "all that I have is thine," he says, were about lower creatures. [Bonaventure](#c-837ce7822b4de0a7) says no creature could speak this way, since God pours himself out completely only in begetting the Son. In giving us that Son, [Bonaventure](#c-e20fd7277eaad380) says elsewhere, the Father gave us all he could give.
+
+**Is the Son then the Father?** [Didymus](#c-3e8f1c5a006dfba4), followed by [Aquinas](#c-98b231af5753420d), answers that Christ said "the Father," not "God": by that name he declares himself the Son and does not usurp the Father's fatherhood. [Gregory of Nyssa](#c-9a9cd7ccf924529e) likewise denies that "all" makes the Son ungenerate. Aquinas adds that the two differ not in what they have but in "the order of having": the Father as giving, the Son as receiving.
+
+**Knowledge and suffering.** [Basil](#c-237e9f45817e59e6) counts knowledge of the last day and hour among the "all things," and so suggests that "my Father only" in Matthew tacitly includes the Son. [Theodoret](#c-ff859ea39a8bf0b1), in a work condemned by the Council of Constantinople in 553, also holds that God the Word knows the day, but assigns the ignorance to "the form of the servant," which at that time knew as much as the indwelling Godhead revealed. [Theodoret](#c-58657301a7e97657) elsewhere counts impassibility among the "all things": Christ therefore suffered as man, not as God.
+
+**"He shall take of mine."** [Hilary](#c-e0b066bd45e40810) argues that receiving from the Son and receiving from the Father are the same, which shows unity of nature and not merely of will. Without this verse, says [Augustine](#c-cfef2ec5c7b41868), the Spirit might perhaps have been thought born of Christ as Christ is of the Father. Instead, [Augustine](#c-6e2d008f51495f96) explains, the Spirit receives of the Father, as the Son does, and is not inferior to the Son.
+
+**Does the Spirit learn?** [Origen](#c-8d3a2b3520b92649) takes "He shall take of mine" to mean that the Spirit receives instruction, and leaves open whether he takes in everything the Son knows. [Ambrosiaster](#c-6287d72c38034557) holds that the Spirit, sharing the divine substance, has nothing to learn. [Cyril](#c-01ee9d6dcb035f61) warns that "receiveth" is human language: the Spirit never lacked wisdom or power, but comes from God somewhat as fragrance comes from sweet herbs. [Leo](#c-173790c973ef5efb) says that all the Father has, the Son and the Spirit have also, and that there was never a time without this communion.
+
+**Does the Spirit proceed from the Son?** [Aquinas](#c-98b231af5753420d) concludes from the verse that he must, since the essence given to the Spirit is common to Father and Son. [Bonaventure](#c-d04fa6e07615ac0e) also teaches this eternal procession, against the Greeks, who he says allow only a temporal one from the Son. But he bases it on the Spirit's receiving from the Son: being wholly simple, the Spirit is whatever he receives. That the Father's things are the Son's is "not a compelling reason" for it, he says, but explains why "of mine" does not exclude the Father.
+'''

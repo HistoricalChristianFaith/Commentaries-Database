@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "e9810dd9aaeb93c1"
+covering_hash = "e9810dd9aaeb93c1"
+input_count = 6
+text = '''
+Why were the disciples puzzled, and by which of Jesus' words? [Chrysostom](#c-5cfcdb2b4774a58b) finds it surprising that, after hearing such things often, they doubt "as though they had heard nothing." He gives two possible causes: grief, as he supposes, which drove the words from their understanding, or the obscurity of the words themselves. [Theophylact](#c-3bdabf828a1cbf2c) follows him on both causes, and [Aquinas](#c-da4c8ed770cdce13) offers the same two alternatives.
+
+**An apparent contradiction.** [Chrysostom](#c-5cfcdb2b4774a58b), followed by [Theophylact](#c-3bdabf828a1cbf2c), puts the difficulty in the disciples' mouths: if we shall see you, where are you going? And if you are going, how shall we see you? For Chrysostom the two sayings only seemed contrary: the disciples knew that he was about to depart, but not that he would shortly come to them.
+
+**Which words troubled them?** [Augustine](#c-3013e3854ec7cb65) points to "A little while." When Jesus had earlier said, without those words, that he was going to the Father and they would see him no more, he seemed to them to speak plainly, and they did not question one another. [Aquinas](#c-da4c8ed770cdce13) says they understood well enough that they would not see him and that he was going to the Father. What perplexed them was how they could see the same person a little while after his death, "for they did not yet know of the resurrection." [Bonaventure](#c-21d12af653a409fc) differs on the last phrase: besides the seeming contradiction, they also doubted where he was going, not knowing how he meant "I go to the Father."
+
+**What the words meant.** [Augustine](#c-3013e3854ec7cb65) says that what was obscure then is clear now: after a little while Christ suffered and they did not see him; after another he rose and they did. The earlier saying that they would see him "no more" meant that they would never again see him "in His present state of subjection to death."
+
+**Why they asked one another.** [Aquinas](#c-da4c8ed770cdce13) sees in this an admirable respect for Christ, so great that they did not presume to question him. The angels, he says, do the same when they ask, "Who is this that comes from Edom" (Isaiah 63:1).
+'''

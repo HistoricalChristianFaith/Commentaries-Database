@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ce063b04e2016be9"
+covering_hash = "ce063b04e2016be9"
+input_count = 9
+text = '''
+The disciples have just said that they are sure and believe, and the commentators differ over how Jesus receives this: does he rebuke their faith or grant it? [Bede](#c-c87daa62995f10c3), as quoted by Aquinas, allows both. As a reproach the words mean, "Ye have awaked somewhat late to belief"; as an affirmation, "That which ye believe is true", but the hour of scattering is coming.
+
+**A rebuke.** [Theophylact](#c-fdbc8fdbb4940311) hears Jesus reproaching "the slowness of their faith", since they are still imperfect and thinking about earthly things. [Aquinas](#c-ce7312ad4ab0c9c0) says the same of the slowness if the words are a question: "Have you waited till now to believe?" If they are instead a concession, he still finds a reproof, now of unstable faith: they do believe, but will leave him as soon as he is betrayed. For [Bonaventure](#c-d2ad8bc93a4eba8a) the fault is self-confidence. They thought themselves perfected in faith, so Jesus takes up their own words to teach them to think humbly.
+
+**A faith still incomplete.** [Chrysostom](#c-36595df46232dd49) says that Jesus does not accept their words: "now, when they believe, they do not yet believe", and he refers them to another season. [Cyril of Alexandria](#c-326ebf6e07d8a372) says that they would be confirmed only at the descent of the Holy Ghost. Jesus tells them "very gently" that they are not yet confirmed in perfect faith, and their coming cowardice is the proof. Yet foretelling it also helps them, for seeing that the future is not hidden from him will ground them more firmly in the faith that he is God by nature. [Augustine](#c-aea3c379844c3215) takes the reply as a reminder that they are still "small and infirm in regard to the inner man", babes who can receive milk but not yet solid food.
+
+**"Ye believe now".** [Hilary](#c-89c51ac287f1c3f7) reads a statement, not a reproach. The Lord "praised their understanding" when they confessed that he came forth from God, and he speaks to them as people who grasp this mystery, which Hilary takes to be his birth from the Father. What follows, that the Father is with him, shows that this coming out is no separation from God.
+'''

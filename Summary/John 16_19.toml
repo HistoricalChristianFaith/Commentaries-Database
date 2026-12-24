@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "adeaa4dcc12f4de4"
+covering_hash = "adeaa4dcc12f4de4"
+input_count = 8
+text = '''
+These commentaries take up two things in the verse: that Jesus knew the disciples' question before they put it to him, and what he meant by saying "a little while" twice. On the second, [Augustine](#c-c93d9c607f2d97f8) leaves one reading about Christ's death and resurrection, and [Augustine](#c-29cbee2ca185ca3b) in a sermon another about the whole of the present life.
+
+**"Jesus knew."** [Cyril of Alexandria](#c-01488993a288f72b) sees Christ showing the disciples "that He knows their hearts as God", as aware of their unspoken thoughts as if they had voiced them, and so using the occasion to nurture an unshaken faith in them. [Thomas Aquinas](#c-467933dd3e4d010b) likewise says he knew "by reason of his divinity", and that his question to them then put this knowledge into words. For [Bonaventure](#c-6b18a05b0f71a8fd) the Master removes their doubt before they inquire.
+
+**Why he answers.** [Cyril](#c-2cfa47d3b5c49942) says Christ now speaks more clearly of his Passion, not to alarm the disciples too early, but so that, forearmed, they might perhaps meet the coming terror with more courage; an expected trial is milder than one wholly unlooked for. [Theophylact](#c-9e579e30825be6c5) similarly says that they were burdened with sorrow and did not fully understand, so he taught them more clearly about his death to help them bear it courageously. [Alcuin](#c-8d3bb68386972d8b) sees in the reply a merciful Master's response to their ignorance and doubts.
+
+**"A little while... and again, a little while."** [Bonaventure](#c-6b18a05b0f71a8fd) explains that there is no contradiction between not seeing and seeing, because the words refer to two different times, one of tribulation and one of consolation. [Augustine](#c-c93d9c607f2d97f8), reading on into the next verse, says it may be understood of the disciples' sorrow at the Lord's death and their joy at his resurrection, while the world, meaning the enemies who killed him, exulted over the murder. In a sermon [Augustine](#c-29cbee2ca185ca3b) applies the saying to Christians now: the hour of sorrow is "this life in which we sojourn apart from Him", full of temptations. They rejoice even now, trusting his promises, but the fuller joy comes when they see him as he is. Likening the present to a woman's labor before her child is born, he urges them to "fast and pray, since this is our day of labor."
+'''
