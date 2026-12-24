@@ -1,19 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "a7273bd569f98419"
-covering_hash = "381cd7a27a79ddd4"
-input_count = 12
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "fcd1adb5d3c81a4c"
+covering_hash = "8bb602892dd1f1e5"
+input_count = 15
 text = '''
-Comment falls on Cornelius's fear and, above all, on what the angel's praise of his prayers and alms implies about works done before faith in Christ, a point [Augustine](#c-e7bc2044f37da3b6) and [Chrysostom](#c-830be533fa35a183) answer differently.
+The angel's words raise a question: what were the prayers and alms of Cornelius worth before he had come to know Christ? For [Augustine](#c-965744850d109bdf), his righteousness was not worthless, or the angel would not have said this; but neither was it yet enough for the kingdom of heaven, or he would not have been told to send to Peter.
 
-**"He was afraid"**: [Chrysostom](#c-11d0cfc300d71273) says Cornelius saw the angel only when called by name, "so taken up was he with the act in which he was engaged." For [Chrysostom](#c-dd45effd69dc8b5a) the fear is "a fear in moderation", enough to fix his attention: "The fear roused him: the praise mitigated what was unpleasant in the fear." [Theophylact](#c-7cef75d8ebf64e8f) follows him closely.
+**Faith before works?** [Bede](#c-9f5aafea818bd383), citing Pope Gregory, says that Cornelius came "not to faith through works, but to works through faith": he already believed in the God to whom he prayed, but did not know that the Son had become incarnate. His good works then led him to that fuller knowledge and to baptism. [Augustine](#c-e7bc2044f37da3b6) also holds that he neither prayed nor gave alms "without some faith", and ascribes all his good works, before and after he believed in Christ, to God, so that no one may boast. [Chrysostom](#c-123618b7c1cca1d2) puts the weight elsewhere: grace comes down "only after we have first done our fair share", and Cornelius took the first step by his almsgiving.
 
-**"Come up for a memorial"**: [Cyprian](#c-9074e6b5e5f7f949) sees an angel "bearing testimony to his labours"; [Arator](#c-313ec7683b15efd4) has the angel promise that "Rewards for your virtue will not be lacking" and implant the command to seek baptism. [Theophylact](#c-7cef75d8ebf64e8f) marvels that prayer reaches "the very royal throne."
+**Why an angel, and then Peter?** [Theophylact](#c-7cef75d8ebf64e8f) says that even great deeds are dead without faith, so God sends an angel to affirm their significance, that those who strive well may be crowned with faith. [Ammonius](#c-920212428734070c) draws a general rule: whoever prays earnestly with a pure conscience and gives alms is not left as he was, but is shown the true faith, by an angel or by a pious person. [Augustine](#c-8683247089fd1f36) says Cornelius might have learned everything necessary from the angel, but his prayers and alms could not benefit him unless he were joined to the Church. [Augustine](#c-b8161d54e76c2829) elsewhere uses this against the pride that refuses human teachers: God chose to speak to men through men, and love would have no way of mingling souls if they learned nothing from one another.
 
-**Works before faith**: For [Chrysostom](#c-830be533fa35a183), "grace wings its way down to us from on high only after we have first done our fair share": an uninstructed soldier, on his own initiative, showed himself deserving of the vision. [Augustine](#c-e7bc2044f37da3b6) grants that the alms were accepted before Cornelius believed on Christ, "and yet without some faith he neither gave alms nor prayed", and ascribes all his good works, before and after believing, to God. [Bede](#c-9f5aafea818bd383), citing Gregory, likewise holds that "He had the faith whose prayers and alms could be pleasing," and by them "merited to know God perfectly." [Theophylact](#c-7cef75d8ebf64e8f) says deeds without faith are dead, so the angel comes that Cornelius may be crowned with faith.
+**"He was afraid"** [Chrysostom](#c-dd45effd69dc8b5a), followed by [Theophylact](#c-7cef75d8ebf64e8f), finds the fear moderate, just enough to fix his attention, and then relieved by the angel's words.
 
-**What the praise did not settle**: [Augustine](#c-965744850d109bdf) argues against the Donatists that Cornelius's righteousness was real, yet did not suffice for the kingdom, or he would not have been told to send for Peter; [Augustine](#c-8683247089fd1f36) also notes that the angel itself could have taught him everything. [Ammonius](#c-920212428734070c) draws the rule that whoever prays and gives alms with a pure conscience does not stay as he is: God reveals "the true faith through which we are saved." [Basil](#c-2aadd9789c59d3f3) makes Cornelius the type of the eleventh-hour worker, slow to perfect knowledge for lack of teachers, whom God does not hold "culpable for the period of idleness."
+**"Come up for a memorial"** [Chrysostom](#c-f9529d824bdf830a) pictures almsgiving flying past the angels to stand beside the royal throne. He takes "before God" to mean that, even if you have many sins, you need not fear when almsgiving is your advocate. [Theophylact](#c-7cef75d8ebf64e8f) says of prayer that it reaches the throne. [Severian](#c-7c1b30bcf1e39bc9) reads Cornelius as a man who "repented well": almsgiving was the wing without which his repentance would not have gone up to heaven.
+
+**Prayer with alms** [Cyprian](#c-9074e6b5e5f7f949) uses the verse to warn that prayer without good works is barren; Cornelius "had a claim to be heard" because he gave alms as well as prayed. [Chrysostom](#c-123618b7c1cca1d2) holds him up to soldiers, since neither military service nor a household hinders virtue in a man willing to be sober, and then to everyone, monks and clergy included.
 '''

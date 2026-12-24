@@ -1,19 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "91a520835decd28e"
-covering_hash = "802c4d6594c64698"
-input_count = 11
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ff8e125e20e020c8"
+covering_hash = "271094cf2aaffc56"
+input_count = 19
 text = '''
-Peter's refusal is read mainly as a sign of how firmly he still held the law's food rules, as [Origen](#c-c9e851f5f66680fa) and [Cyril of Alexandria](#c-ead463c4e998a4c7) take it, and also as an objection arranged for the sake of others, as [Chrysostom](#c-284ff2e71bf7aeb6) takes it.
+Peter's refusal is read in different ways: by [Origen](#c-c9e851f5f66680fa) as the words of a man still bound to the letter of the law, by [Chrysostom](#c-284ff2e71bf7aeb6) as an objection the Spirit arranged so that he could answer his later accusers, and by [Cyril of Alexandria](#c-c2b2067d47f72df6), in one of his works, as a contradiction of God that earned a rebuke.
 
-**Still a Jew.** [Origen](#c-c9e851f5f66680fa) sees Peter "still observing the Jewish customs respecting clean and unclean animals," not yet risen from the letter of the law to the spirit, and so needing a vision before he would bring the word of faith to Cornelius. The Spirit came to him "while he was still in a state of superstitious ignorance" ([Origen](#c-23d20f2b4ef27ae1)), a disciple "who did not yet comprehend the doctrine concerning these matters" ([Origen](#c-ef64c061bb739aac)). [Cyril](#c-ead463c4e998a4c7) says Peter, overcome by reverence for the law's figures, "spoke as a Jew"; in his Hosea commentary [Cyril](#c-c2b2067d47f72df6) adds that though God reproved gently, the refusal "was not without blame."
+**Still keeping the law.** For [Origen](#c-c9e851f5f66680fa) the answer shows that Peter had not yet learned from Jesus to rise from the letter of the law to its spiritual sense. [Origen](#c-23d20f2b4ef27ae1) elsewhere counts the law's spiritual meaning among the "many things" the disciples could not yet bear, probably because they had been brought up as Jews; now the Spirit of truth taught Peter the spiritual meaning of meats. [Cyril of Alexandria](#c-ead463c4e998a4c7) says that Peter was trying to advance to better things, but was overcome by reverence for the law's figures, whose time to pass into truth had come.
 
-**Said for others' sake.** [Chrysostom](#c-284ff2e71bf7aeb6) denies that Peter was afraid: the objection was "contrived by the Spirit" so that Peter could tell his accusers he had objected, and it shows God was not merely proving him, as with Abraham. Elsewhere [Chrysostom](#c-5741ea666837666d) grants that it was said to answer his censurers, yet it "implies the depth of their impression on that point." [Theophylact](#c-ecbcf39ba3d6a503) likewise says it was "arranged by the Spirit so that he would have a defense" against charges of lawbreaking.
+**"Not so, Lord."** [Chrysostom](#c-284ff2e71bf7aeb6) denies that Peter was afraid or was gainsaying God. The Spirit so contrived it that, when accused of eating with the uncircumcised, he could answer that he had objected. [Theophylact](#c-ecbcf39ba3d6a503) follows him in saying that the Spirit arranged the objection as a defense, though he has Peter object to "the Angel". Yet [Chrysostom](#c-5741ea666837666d) also says that the words, though spoken for the sake of others, show how deep the scruple about meats went. [Cyril](#c-c2b2067d47f72df6) is more severe: like Moses and Jeremiah when they drew back from their calling, Peter "dared to oppose the divine decisions", and even if God wished to reprove all three gently, their refusal was "not without blame".
 
-**"Common or unclean."** [Oecumenius](#c-0fbd7ec7be74cb4d) argues that Peter did not mean all foods, since Jews eat flesh, but only "those things which the law called common and unclean"; [Theophylact](#c-ecbcf39ba3d6a503) makes the same point. [Bede](#c-635da602dd8fe6f7) distinguishes the terms: "common" foods are those all men use but the Jews refused, such as pork, oysters and hares; "unclean" is the flesh of beasts or reptiles that no one eats.
+**Who is the "Lord"?** [Ambrose](#c-e09a9c0044077572) answers that it is the Holy Spirit, and that Peter was found worthy of a second message because he acknowledged the Lord.
 
-**"Lord."** [Ambrose](#c-e09a9c0044077572) notes that Peter, answering "Lord," "was found worthy of a second message, because he acknowledged the Lord," and argues that the Lord who spoke was the Holy Spirit.
+**"Common or unclean."** [Bede](#c-635da602dd8fe6f7) distinguishes the two: the Jews call "common" the foods that all men use, such as pork, oysters and hares, while "unclean" is the flesh of beasts or reptiles that no one eats. [Oecumenius](#c-0fbd7ec7be74cb4d), in an excerpt his catena gives to Epiphanius, argues that Peter cannot have meant all foods, since Jews do eat meat, but only what the law forbade; nor was he calling people by these names.
+
+**Food, or people?** [Clement of Alexandria](#c-fe13887d230fcec6) concludes from the exchange that the use of such animals is indifferent, for what defiles is "the vain opinion respecting uncleanness". [Didymus](#c-b588d83ad6bbe256) says that Peter refused because he took what he saw as physical, but then understood that it concerned human character. Didymus uses this against heretics who hold that some people are evil by nature: none is so by nature, only by his intentions. [Origen](#c-ef53a94408571eca) sees in the clean and unclean foods the differing characters of rational beings, some nourishing for us and others the reverse, until God has cleansed them.
 '''

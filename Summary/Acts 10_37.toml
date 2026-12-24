@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "3e1c8d833287b4f2"
-covering_hash = "3e1c8d833287b4f2"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d1b3155be69f0289"
+covering_hash = "30c98f6bcdaf489b"
+input_count = 4
 text = '''
-[Irenaeus](#c-5b7989b711689132) explains why Peter turns here to the story of Jesus: Cornelius already feared the true God, but "the knowledge of the Son was, however, wanting to him; therefore did [Peter] add" the account beginning from John's baptism. So "the apostles, therefore, did preach the Son of God, of whom men were ignorant," to those already instructed about God, "but they did not bring in another god"; a shorter filing of the same passage makes the point under [Irenaeus](#c-9aa55def1d061c8c) as well.
+What does Peter mean by telling Cornelius and his household "ye know"? [Chrysostom](#c-911149289b242de0) hears him calling these Gentiles themselves as witnesses, and confirming the matter further by the mention of John's baptism. But he sets a limit: Peter "does not mean, Ye know Jesus, for they did not know Him, but he speaks of the things done by Him." In a second passage [Chrysostom](#c-3f57031be8b38a1f) ties the verse to the words just before it: what Christ achieved "throughout all Judea" is Peter's proof that he is Lord of all, and "the wonderful part of it" is that it began at Galilee. Peter speaks first of this success, and only then names "Jesus of Nazareth", a birthplace Chrysostom calls a "stumbling-block".
 
-[Chrysostom](#c-911149289b242de0) notes that with "ye know" Peter "adduces (these Gentiles) themselves as witnesses," and confirms the account from John's baptism. In another passage [Chrysostom](#c-3f57031be8b38a1f) says Peter "proves how He was Lord of all, from the things which He achieved" throughout Judea, and finds "the wonderful part of it" in its "beginning at Galilee." [Bede](#c-7b4d2f912e440ee9) sees Peter's speech as briefly including "everything that is recited in the Creed," among its articles "that he was heralded by the voice of John."
+[Irenaeus](#c-660f9df862d77c88) explains why Peter added these words. Cornelius already feared the true God, of whom he had heard through the law and the prophets, but "the knowledge of the Son" was wanting to him, and this is what Peter supplies. From this Irenaeus concludes that the apostles preached the Son of God, "of whom men were ignorant", and his advent to those already instructed as to God, but "did not bring in another god."
+
+[Bede](#c-7b4d2f912e440ee9) takes the verse as part of a speech that briefly includes "everything that is recited in the Creed", from Jesus being the Christ and Lord of all to his coming as judge and the spread of his Church through faith. Among its points he lists that Jesus "was heralded by the voice of John".
 '''

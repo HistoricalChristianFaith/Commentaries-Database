@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "20b33a9f2567057f"
-covering_hash = "253ff4eb49dcfaae"
-input_count = 10
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "12d01d86a4997222"
+covering_hash = "12d01d86a4997222"
+input_count = 12
 text = '''
-Peter's sentence is read in two ways: as a tactful opening addressed to his hearers, as [Chrysostom](#c-fbf7876991d30523) takes it, and, in [Athanasius](#c-839c09348a1b6669) and [Hippolytus](#c-5657fe0bc6130580), as a text about who the Word sent by God is.
+If God sent the Word "by Jesus Christ", are the Word and Christ two? [Athanasius](#c-839c09348a1b6669) argues at length that they are one. [Chrysostom](#c-fbf7876991d30523) looks instead at why Peter, speaking to Cornelius, names Israel first, and [Bede](#c-974f24bde8bbe9c1) at how this sending shows that God is no respecter of persons.
 
-**"Unto the children of Israel."** [Chrysostom](#c-fbf7876991d30523) holds that Peter names Israel so that the Jews present "may not seem to be in the condition of persons cast off," and to persuade them: "he gives them the preëminence." In another passage [Chrysostom](#c-a8e9e94967c60199) says Peter "reserves for the Jews the privilege of their birth," that the word came "preaching peace... not bringing judgment," and that he speaks of Christ as Lord in elevated terms to suit Cornelius's ardent soul. [Oecumenius](#c-cfd3425b90d16a5a) and [Theophylact](#c-c3c7770fe15d9c04) follow Chrysostom on Israel's precedence and the aim of persuading those present.
+**The Word sent "by Jesus Christ".** [Hippolytus](#c-5657fe0bc6130580) cites Peter as witness that the Word, and none other, was sent; if the Word is sent by Jesus Christ, he concludes, "the will of the Father is Jesus Christ." [Athanasius](#c-839c09348a1b6669) reports that followers of the Samosatene used the verse to separate the two, as if the Word spoke through Christ as through a prophet. He replies that Scripture often speaks of one person as if of two: Moses says "as the Lord commanded Moses." So the Father sent the Word made flesh to "preach by means of Himself", and Peter at once adds that this is Lord of all, which the Word is. [Athanasius](#c-4b9ef40ef2896cf4) also explains that "sent" does not mean that God changes place: it names the Word's union with the Man born of Mary, through whom the invisible nature might be known.
 
-**"The word which God sent."** [Hippolytus](#c-5657fe0bc6130580) takes the verse as Peter's testimony that the Word was sent. [Athanasius](#c-839c09348a1b6669) reports that followers of the Samosatene used it to separate the Word from Christ, as if the Word spoke through a man the way the Lord spoke through a prophet. He answers that "the Father sent the Word made flesh, that being made man He might preach by means of Himself," and that "Lord of all" names the Word. In a later section [Athanasius](#c-4b9ef40ef2896cf4) explains that the "mission" means the Word's uniting with Jesus born of Mary, not a change of place, since God fills heaven and earth.
+**"Unto the children of Israel".** [Chrysostom](#c-fbf7876991d30523), followed by [Theophylact](#c-c3c7770fe15d9c04), says that Peter gives Israel the first place, and speaks for the sake of those present, to persuade them. Chrysostom's reason is that the Jews should not seem cast off; [Oecumenius](#c-cfd3425b90d16a5a) says that Peter makes this exception for Israel so that they may not think themselves "cast off forever."
 
-**"He is Lord of all."** [Cyril of Jerusalem](#c-5c1e5f35f3a5347d) presses the "all": "do thou except nothing from His Lordship," not angels, archangels, principalities or powers. [Bede](#c-974f24bde8bbe9c1) links the clause to verse 34: God is no respecter of persons because he sent his only Son, "the Lord and Creator of all," to make peace with the human race, so that forgiveness comes to all who believe, not only Jews. Elsewhere [Bede](#c-7b4d2f912e440ee9) observes that Peter's speech briefly contains "everything that is recited in the Creed."
+**"Preaching peace".** This means "not bringing judgment", says [Chrysostom](#c-a8e9e94967c60199), though he adds: "He is sent to the Jews also: yet for all this He did not spare them." For [Bede](#c-974f24bde8bbe9c1), God sent his Son to make peace with the human race, so that not only the Jews but all who believe should receive remission of sins in his name.
+
+**"He is Lord of all".** [Cyril of Jerusalem](#c-5c1e5f35f3a5347d) applies this to the one born in Bethlehem and allows no exception: angels, archangels and every created thing are under the Son's lordship. [Chrysostom](#c-a8e9e94967c60199) thinks that Peter begins with so exalted a title because his hearer's soul was itself "more than commonly elevated".
+
+**What Cornelius still lacked.** [Irenaeus](#c-660f9df862d77c88) says that Cornelius already feared the true God, but lacked knowledge of the Son, so Peter added the "word" about Jesus; the apostles "did not bring in another god." [Bede](#c-7b4d2f912e440ee9) finds in Peter's speech, from here to its end, a brief statement of everything recited in the Creed.
 '''

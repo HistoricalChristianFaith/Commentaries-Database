@@ -1,17 +1,23 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "358de548a22deedf"
-covering_hash = "d892e6c43c7bd1b0"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d5229ebd9f67acb2"
+covering_hash = "e9fdea099ee0ad27"
+input_count = 11
 text = '''
-The praise of Cornelius is read two ways: as a model of piety to imitate, as [Chrysostom](#c-0c2960ccdb5e62c6) does, and as a test case for how works and faith relate in someone not yet baptized, as [Bede](#c-9f5aafea818bd383) does.
+Cornelius prays, gives alms and fears God before he is baptized, and the commentaries differ on what that says about faith and works. [Bede](#c-9f5aafea818bd383), citing Pope Gregory, says that he "came not to faith through works, but to works through faith": he already believed in the God who made all things, or to whom was he praying? What he did not know was that God's Son had become incarnate. By his good actions he merited to know God perfectly and to believe in that mystery, so that works in turn made his faith solid.
 
-**"With all his house"**: [Chrysostom](#c-0c2960ccdb5e62c6) turns the phrase on his hearers: "Let us hear this, whoever of us neglect them of our own house", since this man cared for his soldiers too. Elsewhere [Chrysostom](#c-eeaa5b8bfba3a972) contrasts masters who want servants only to fear them with Cornelius, who "was as the common father of those with him". [Theophylact](#c-fb1cbb25b2f94a71) repeats the point: "this man cared even for the soldiers."
+**Works before faith?** [Oecumenius](#c-45312862f0e6e29d), in an excerpt his catena gives to Chrysostom, puts it otherwise: Cornelius's deeds are "fine but dead" while he has no faith, and a representative is sent to judge them, so as to crown with faith "one who competes well". [Arator](#c-313ec7683b15efd4) says that his godly life "sanctified him for the waters" of baptism, and that he "began to believe through his actions".
 
-**Why such a man is chosen**: [Chrysostom](#c-6869d02da5f60bf4) notes that the Gentiles' beginning is made with one "proved to be worthy by his works", so that the offended Jews would have less to object. [Jerome](#c-910589d54de96e92) stresses that God so accepted him as to send him an angel, and that he was the first Gentile baptized, then applies each phrase of the verse, "with a change of name only", to his friend Nebridius.
+**"One that feared God":** [Irenaeus](#c-5ccf8463295723b8) takes Peter's words to Cornelius to show that the God whom he already feared, of whom he had heard through the law and the prophets and for whose sake he gave alms, is truly God, the same who purified the Gentiles through the blood of his Son.
 
-**Alms, prayer and faith**: [Cyprian](#c-9074e6b5e5f7f949) takes the verse as proof that prayer joined to almsgiving "had a claim to be heard." [Arator](#c-313ec7683b15efd4) says his life of godly works "sanctified him for the waters", so that he "began to believe through his actions." [Oecumenius](#c-45312862f0e6e29d) and [Theophylact](#c-fb1cbb25b2f94a71) both say that, though no Jew and not under the Law, he already led the Christian way of life; Oecumenius adds that his deeds "are fine but dead" without faith, so God sends to crown him with it. [Bede](#c-9f5aafea818bd383), citing Pope Gregory, reverses the order: Cornelius "came not to faith through works, but to works through faith", for he already believed in the creator God, or "whom was he praying to?"; what he lacked was knowledge of the Incarnation, and through his works he was "solidified in faith."
+**Rank and piety:** [Chrysostom](#c-0c2960ccdb5e62c6) insists that such pains were taken over Cornelius because of his piety, not his high rank. Scripture mentions the rank because piety is more wonderful in someone with wealth and power. [Chrysostom](#c-6869d02da5f60bf4) adds that the Gentiles' entry begins with a man "proved to be worthy by his works"; if some are offended even so, what would have followed otherwise?
+
+**"With all his house":** [Chrysostom](#c-0c2960ccdb5e62c6), followed by [Theophylact](#c-fb1cbb25b2f94a71), contrasts those who neglect their own household with this man, who cared even for his soldiers. Elsewhere [Chrysostom](#c-eeaa5b8bfba3a972) says that we do everything to make our servants afraid of us, but not to make them devout, whereas Cornelius was "as the common father" of those with him and of all the others under his command.
+
+**Alms and prayer:** [Cyprian](#c-9074e6b5e5f7f949) uses him to teach that prayer should not come to God "fruitless or naked": God, who will reward alms on the day of judgment, already in this life hears mercifully the prayer that is joined with good works. [Chrysostom](#c-123618b7c1cca1d2), urging the baptized to keep their spiritual robe bright by the same two virtues, takes from him that grace comes down "only after we have first done our fair share".
+
+**A soldier's example:** In that same instruction [Chrysostom](#c-123618b7c1cca1d2) argues that neither military service, marriage, children nor public duty hinders virtue in one willing to be sober, and he holds Cornelius up to civilians, monks and clergy as well. [Jerome](#c-910589d54de96e92) claims the whole verse, "with a change of name only", for his friend Nebridius, a soldier whose doors were beset by the sick and poor, and who prayed always that what was best might happen to him.
 '''

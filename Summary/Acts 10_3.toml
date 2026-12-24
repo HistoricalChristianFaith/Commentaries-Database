@@ -1,13 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "cb6b4fdf97bcce8b"
-covering_hash = "8bd653324895ba81"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f41cbe005a90103c"
+covering_hash = "1fdb17d4760d0540"
+input_count = 9
 text = '''
-[Chrysostom](#c-11d0cfc300d71273) stresses that the angel appeared "not in his sleep... but while he was awake, in the daytime." Asking why Cornelius sees an angel at all, [Chrysostom](#c-622bd6e25a33a6fb) answers that it was "in order to the full assurance of Peter, or rather, not of him, but of the others, the weaker ones"; and the ninth hour was the time "when he was released from his cares and was at quiet, when he was engaged in prayers and compunction." [Oecumenius](#c-45312862f0e6e29d) and [Theophylact](#c-ddee6cc5292a724c) follow him on both points almost word for word, Theophylact picturing Cornelius "in quietness and rest."
+These commentaries ask how Cornelius saw the angel, why it came at the ninth hour, and what in his life the visit answered. [Chrysostom](#c-11d0cfc300d71273) stresses that this was no dream: Cornelius was awake, in the daytime, and so absorbed in what he was doing that he would not have seen the angel had it not called him by name.
 
-[Bede](#c-b3eb7d7aef80a2e4) reads the hour typologically: Cornelius "rightly receives the oracle to seek baptism at the ninth hour" because he was to be baptized into the death of Christ, who surrendered His spirit at the ninth hour.
+**Why an angel?** [Chrysostom](#c-622bd6e25a33a6fb), followed by [Theophylact](#c-ddee6cc5292a724c), says that the vision was given to assure Peter, or rather not Peter but others who were weaker. For [Arator](#c-313ec7683b15efd4), the angel comes to a man whose godly works already prepared him for baptism, and his message plants in Cornelius "the commands for eternal washings."
+
+**"About the ninth hour."** For [Chrysostom](#c-622bd6e25a33a6fb) this was when Cornelius was free of his cares and at quiet, "engaged in prayers and compunction." [Bede](#c-b3eb7d7aef80a2e4) finds a sign in the hour: Cornelius is told to seek baptism at the ninth hour because he was to be baptized into the death of Christ, who gave up His spirit at that hour.
+
+**Prayer joined to good works.** [Cyprian](#c-9074e6b5e5f7f949) takes the angel's coming to Cornelius at prayer as an example of how God hears prayer joined with good works such as almsgiving, while a bare petition is fruitless. In his baptismal instructions, [Chrysostom](#c-123618b7c1cca1d2) says that grace comes down only "after we have first done our fair share." Cornelius, a soldier without instruction and burdened with daily business, showed himself "deserving of such a vision," so neither military service nor a household is a hindrance to virtue for one "who is willing to be sober."
+
+**Did he already have faith?** [Oecumenius](#c-45312862f0e6e29d), in an excerpt credited to Chrysostom, calls his deeds "fine but dead" and says that he has no faith; a representative is sent to judge them, "so as to crown with faith one who competes well." [Bede](#c-9f5aafea818bd383), citing Pope Gregory, holds instead that the man whose alms the angel praised had come to works through faith: he already believed in the true God, but did not know that His Son had become incarnate. By his good actions he came to that knowledge and to baptism.
 '''

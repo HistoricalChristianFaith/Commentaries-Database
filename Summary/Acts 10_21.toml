@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "d62b5f71313a8a32"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1a8e86beb9102df5"
 covering_hash = "1a8e86beb9102df5"
-input_count = 5
+input_count = 6
 text = '''
-Comment falls on Peter's prompt descent and on the question he puts to the messengers. [Chrysostom](#c-d7672a35fa607d35) takes his going down as a model: "this is the way the Spirit must be obeyed, without demanding reasons," for it is enough to be told by the Spirit, "This do, this believe."
+Peter goes down at the Spirit's word, names himself, and then asks why the men have come. [Chrysostom](#c-ca5fe835a7b0ecac) explains the question by what Peter meant to do next, [Bede](#c-cae02a7174dca82c) by what the Spirit had left unsaid.
 
-On Peter's words, [Chrysostom](#c-ca5fe835a7b0ecac) observes that seeing a soldier he was not afraid: "having first confessed that he was the person whom they sought, then he asks for the cause," so that no one would suppose he wished to hide himself. He asks so that, if the matter were urgent, he might go with them, and if not, "receive them as guests." [Theophylact](#c-f2fc0f94adff0af2) follows him closely, and [Oecumenius](#c-68e6df7f5ed8ebfc) gives the same reason for the question: if he needed to leave immediately "he might rush," and if not, "he might entertain them in the house."
+**"Then Peter went down."** [Chrysostom](#c-d7672a35fa607d35) notes that the Spirit did not tell Peter that this was the purpose of the vision, but only "I have sent them", and Peter went. This, he says, is how the Spirit must be obeyed, "without demanding reasons": to be told by Him what to do and believe is assurance enough.
 
-[Bede](#c-cae02a7174dca82c) explains why Peter had to ask at all: the Spirit told him the soldiers were present but "was silent about why they had come, because to preserve the humility of the human mind, sometimes the Spirit of prophecy touches on part and does not touch on part."
+**"I am he whom ye seek."** Peter saw a soldier, [Chrysostom](#c-ca5fe835a7b0ecac) remarks, but he was not afraid. He first confessed that he was the man they sought and only then asked the cause, so that no one would suppose he asked because he wished to hide himself.
+
+**"What is the cause wherefore ye are come?"** For [Chrysostom](#c-ca5fe835a7b0ecac), followed by [Oecumenius](#c-68e6df7f5ed8ebfc) and [Theophylact](#c-f2fc0f94adff0af2), the question was practical: if the matter was urgent Peter would leave with them at once, and if not he would receive them as guests. [Bede](#c-cae02a7174dca82c) looks instead to why Peter did not already know. The Spirit had told him that soldiers were there but was silent about their reason for coming, because, "to preserve the humility of the human mind, sometimes the Spirit of prophecy touches on part and does not touch on part."
 '''

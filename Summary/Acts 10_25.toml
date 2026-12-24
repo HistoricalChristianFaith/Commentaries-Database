@@ -1,11 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "216605130607f606"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "0f3d2b17a778594e"
 covering_hash = "0f3d2b17a778594e"
-input_count = 3
+input_count = 5
 text = '''
-[Chrysostom](#c-fe47fb224306bead) reads Cornelius's prostration as one more sign of how worthy he is: the Eunuch merely invited Philip into his chariot, "But here Cornelius fell at his feet." In another passage [Chrysostom](#c-e83cb188d3f63072) gives three purposes for the gesture: to teach the others, to give thanks to God, and to show his own humility, proving that "though he had been commanded, yet in himself he had great piety." [Bede](#c-fc12e9fa3541ea50) takes it as an outward sign of inward devotion and turns it into a picture of the hearer meeting his teacher with "a pure heart, attentive ear, and eager desire": whoever falls on his face, ashamed of his sins, "rightly merits to be raised by his teacher."
+[Chrysostom](#c-e83cb188d3f63072) and [Bede](#c-fc12e9fa3541ea50) look at what Cornelius's prostration shows about Cornelius himself, while [Gregory](#c-2eb71aa8228cd179) asks what Peter's refusal of it teaches about authority in the Church.
+
+**"Fell down at his feet"**: [Chrysostom](#c-e83cb188d3f63072) gives three reasons for the act: to teach the others, to give thanks to God, and to show his own humility. In this way he made it plain that, "though he had been commanded, yet in himself he had great piety." Going over "what relates to Cornelius" again in the same homily, [Chrysostom](#c-fe47fb224306bead) remarks how "on every side it is shown how worthy he is," and draws a contrast with the Eunuch, who asked Philip to sit with him in the chariot without knowing who he was: "But here Cornelius fell at his feet."
+
+**Meeting and falling**: For [Bede](#c-fc12e9fa3541ea50), the gesture of the body showed the devotion within the heart, and each part of it has a meaning. A listener goes to meet his teacher when he receives the word of faith "with a pure heart, attentive ear, and eager desire." One who is slowly drawn to believe is, as it were, raised by his teacher from lying down. But one who falls on his face, blushing at the stains of his life, shows humility and modesty, and "rightly merits to be raised by his teacher."
+
+**The honour Peter declined**: [Cassiodorus](#c-3ec3cd9a1f45a747), retelling the story, says that Peter, keeping his humility, stopped Cornelius. [Gregory](#c-2eb71aa8228cd179) makes it a lesson about rule: Peter had received from God "the principality of Holy Church," yet refused "immoderate veneration" from a man who was acting well and humbly, since good conduct "merited the communion of equality." This did not mean that he lacked authority. Against the guilt of Ananias and Sapphira he showed how far he had been raised above others, remembering that he was chief "against sins," though he did not acknowledge this before brethren who acted well.
 '''

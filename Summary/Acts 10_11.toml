@@ -1,19 +1,23 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "51c2213d02c8f729"
-covering_hash = "3776064ddf69f421"
-input_count = 14
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "58ed8193fb3f1721"
+covering_hash = "58ed8193fb3f1721"
+input_count = 25
 text = '''
-These commentaries read Peter's vision as a figure of the Gentiles' calling, but they differ over what the vessel itself stands for: the world, the Church, or the Gospel. [Theophylact](#c-09e4fe6b77b6224c) explains why the vision was needed at all: Peter "did not know that circumcision and uncircumcision make no difference with regard to faith," and the descending sheet, with the Spirit given to Gentiles, convinced him.
+Several of these commentaries find the calling of the Gentiles in this vision, but they differ on what the vessel itself stands for: the world, the Church, or the gospel. For [Chrysostom](#c-284ff2e71bf7aeb6), "It is a symbol of the whole world": the linen sheet is the earth, and the wild beasts in it are the Gentiles, to whom Peter must go. [Theophylact](#c-e89ab57098023eed) reads the sheet and the beasts in the same way.
 
-**The vessel.** [Chrysostom](#c-284ff2e71bf7aeb6) calls it "a symbol of the whole world," the linen sheet denoting the earth and the beasts the Gentiles; [Theophylact](#c-e89ab57098023eed) repeats that the sheet signifies the earth. [Oecumenius](#c-de1ed5ee3d81f228), in an excerpt his catena gives to Evagrius, makes it a symbol of the whole inhabited world; then, "to speak more clearly," the next comment in [Oecumenius](#c-d2b592d8b1c04127) says that "the Church is the sheet." [Arator](#c-000c32fbd07aade0) and [Bede](#c-327a35ab609e10c2) also see the Church; for [John Cassian](#c-0a0b6d9990045df3) it is "nothing else than the Gospel," one body though told four ways.
+**The sheet as Church or gospel.** [Oecumenius](#c-d2b592d8b1c04127) says that the sheet is the Church, bound by the four Gospels and containing all the peoples. [Jerome](#c-ddd4ab06cb7a7c22) also takes the corners as the four gospels, and sees in the sheet's return to heaven the Church carrying believers there from earth. For [Cassian](#c-0a0b6d9990045df3) the vessel is the Gospel itself, fourfold in its narrative yet one in its body. He notes that it is only "as if of linen": linen signifies death, and Christ died of his own free will, not by the law of human nature. [Gregory of Nyssa](#c-1b2c3acf3912202f) calls it "the gospel linen", holding the whole human race in the forms of the beasts.
 
-**The four corners.** Here the readings divide three ways. The four gospels or evangelists: [Jerome](#c-ddd4ab06cb7a7c22), Cassian, the second Oecumenius comment, and Bede as an alternative. The four quarters of the world, showing that the whole world would believe: [Augustine](#c-1b7f0c7563f99619), [Bede](#c-703cb241ae0a4b42), and Arator, who joins both ideas in a Church rising "from the four parts of the world." The four elements: the Evagrius excerpt in Oecumenius, and Theophylact. In another sermon [Augustine](#c-6601b5ab7e540686) notes that the vessel was lowered three times, "so that the four became twelve." [Cassiodorus](#c-3a0e22e2963e40f3) says simply that nations all around the world would believe in Christ.
+**Why linen.** [Bede](#c-327a35ab609e10c2) says that moths do not consume linen, so the vessel is the Church with its incorruptible faith, and whoever would belong to it must shut out the corruption of evil thoughts. Alternatively, he says, the moth is a heretic, who wishes to corrupt the Lord's garment but cannot.
 
-**"As it had been a great sheet."** [Cassian](#c-0a0b6d9990045df3) stresses the "as if": linen signifies death, and Christ's death was undergone "of His own free will," not by nature's law. [Bede](#c-327a35ab609e10c2) takes linen, which moths do not consume, as the Church's incorruptible faith, a call to shut out corrupting thoughts; or else the moth is the heretic, who cannot corrupt the Lord's garment, as the soldiers did not dare tear his tunic.
+**The four corners.** [Augustine](#c-1b7f0c7563f99619) takes them as the four quarters of the world, showing that the whole world should believe. [Augustine](#c-6601b5ab7e540686) elsewhere multiplies the four by the three times the vessel was lowered, to reach twelve, the apostolic number. [Bede](#c-703cb241ae0a4b42) sees the four regions to which the Church extends, but adds that the corners can also prefigure the evangelists. [Oecumenius](#c-de1ed5ee3d81f228), in an excerpt his catena gives to Evagrius, makes them the four elements and the sheet the denser world, a reading [Theophylact](#c-09e4fe6b77b6224c) also gives.
 
-**"Heaven opened."** For [Bede](#c-64070ecd37c672ac) this foretells heavenly mysteries revealed to the Gentiles and the kingdom opened to them. Arator sees heaven opened to "the celestial keeper of the keys."
+**Heaven opened.** [Bede](#c-64070ecd37c672ac) understands this as the coming revelation of heavenly mysteries to the Gentiles, and the opening of the kingdom's entrance. That the vessel comes down from heaven shows, [Bede](#c-703cb241ae0a4b42) says, that the Church is preserved and increased by the grace of the Holy Spirit alone. For [Chrysostom](#c-375a48aca8669a92), its coming from above and being drawn back there help to show that the vision was of God and that the creatures were made clean.
+
+**Why Peter was shown it.** [Origen](#c-c9e851f5f66680fa) says that Peter, still living by Jewish traditions, needed a vision to lead him to share the word with Cornelius. [Chrysostom](#c-375a48aca8669a92) says that it was done for the sake of those to whom he would later relate it.
+
+**What it teaches.** [Clement of Alexandria](#c-fe13887d230fcec6) applies it to food: the use of these animals is indifferent, since what enters the mouth does not defile. In the [Didascalia](#c-6a42a59ff9dc8a93), Peter says that he was shown something both about the Gentiles and "concerning all meats". [Didymus](#c-b588d83ad6bbe256) turns the vision against heretics who hold that some people are evil by nature: the animals are human characters, and no one is unclean by nature. [Ambrose](#c-d544f6c851358b57) says that Peter recognized here the mystery of the Church that was to be gathered, so that he should not judge unclean the Gentiles, whom faith can cleanse. He adds a moral lesson: Peter received the mystery because he went up, and we must not abandon the pursuits of the mind for the desires of the body.
 '''

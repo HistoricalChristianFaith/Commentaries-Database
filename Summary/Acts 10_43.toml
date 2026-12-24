@@ -1,13 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "db1966a6cc41b7fc"
-covering_hash = "db1966a6cc41b7fc"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "5c89eca76d64d785"
+covering_hash = "27e3369d76733039"
+input_count = 7
 text = '''
-The comment on this verse asks what the prophets testified and why Peter appeals to them here. [Oecumenius](#c-e8b7a3a3a0039afc), followed by [Theophylact](#c-a404e9cb921ff350), says that whatever the prophets spoke about remission of sins, they said it is granted by Jesus, and both cite Isaiah 43:25, where the prophet speaks in his person: "I am the one who wipes away your sins" (Oecumenius's wording). [Didymus](#c-01ad30f4c20ee427) stresses the condition: whoever repents and believes in the Lord's name is absolved of the sins "he has sincerely recognized."
+Peter ends his speech to Cornelius with a promise of forgiveness and calls the prophets as its witnesses. [Oecumenius](#c-e8b7a3a3a0039afc) explains what the prophets said, [Chrysostom](#c-3c14b0f614d39455) how their mild words follow Peter's warning of the Judge, and [Didymus](#c-01ad30f4c20ee427) who receives the pardon.
 
-On Peter's strategy, [Chrysostom](#c-101f54827718215d) calls the citation "a proof of that which was about to be." Having first agitated his hearers with terror, Peter brings in pardon not in his own voice: "what is terrifying is from him, what is mild from the Prophets," as [Chrysostom](#c-3c14b0f614d39455) puts it. [Theophylact](#c-a404e9cb921ff350) repeats this, adding that the prophets were chosen because "they enjoyed great renown." [Bede](#c-7b4d2f912e440ee9) finds in the speech's close the last article of the Creed it briefly includes: "that through faith, he will also spread his Church throughout the whole world."
+**What the prophets said.** [Oecumenius](#c-e8b7a3a3a0039afc) takes the verse to mean that those who prophesied about the forgiveness of sins said that sins are forgiven by Jesus. His example is Isaiah 43:25, where he hears the prophet speaking in Jesus' own person: "I am the one who wipes away your sins, and your lawless deeds." [Theophylact](#c-a404e9cb921ff350) explains the verse in the same way, from the same text of Isaiah.
+
+**Fear first, then pardon.** [Chrysostom](#c-3c14b0f614d39455) notices the order of the speech. Peter has just alarmed his hearers by calling Christ the Judge of the living and the dead; only then does he bring in the pardon, and "not spoken from himself but from the Prophets." The terrifying part comes from Peter, the mild part from them. [Theophylact](#c-a404e9cb921ff350) follows him here, and adds that Peter draws on the prophets because "they enjoyed great renown." [Chrysostom](#c-101f54827718215d) also gives a reason why Peter cites them at this point: their testimony is "a proof of that which was about to be."
+
+**Whoever believes in him.** [Didymus](#c-01ad30f4c20ee427) joins repentance to faith: one who repents of the evil he has done and believes in the name of the Lord is absolved "from the sins that he has sincerely recognized." [Bede](#c-7b4d2f912e440ee9) reads the speech as a brief statement of everything in the Creed, and the last point he lists from it is that through faith Christ "will also spread his Church throughout the whole world."
+
+**No other God.** [Irenaeus](#c-660f9df862d77c88) quotes the speech through to this verse to show that the apostles "did not bring in another god." Cornelius already feared the true God, of whom he had heard through the law and the prophets; what he lacked was the knowledge of the Son, and this is what Peter's preaching gave him.
 '''

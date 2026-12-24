@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "66f6a6c051e51602"
-covering_hash = "a609255526b58c9e"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "4a9629673fb5aee3"
+covering_hash = "5d453f895516a3e5"
+input_count = 9
 text = '''
-Peter's words to Cornelius's household are read both for what they show of Peter and for what the command means for the Gentiles. [Irenaeus](#c-2be28cee4bd481fb) stresses his reluctance: though sent and "constrained by a vision," Peter "spake nevertheless with not a little hesitation," and his words show he would not have come unless commanded.
+Peter applies to people what he was told in a vision of animals. [Bede](#c-2311e35ebef5aad8) says that God undoubtedly showed him this when the voice sounded, "What God has purified, do not call common." [Didymus](#c-b588d83ad6bbe256) explains that Peter at first took what he saw as physical, then concluded that it was said about the character of people.
 
-**"Ye know... but God hath shewed me"**: [Chrysostom](#c-f66d394dcc031067) hears Peter showing that his coming is God's doing while, free of vainglory, saying nothing yet of the linen sheet; "He makes their knowledge stand surety for him." In a second passage [Chrysostom](#c-1f76429ee111737c) finds Peter speaking of God's mercy, and "while he utters great things, at the same time he speaks modestly": he presents the prohibition as God's command rather than Jewish disdain, says God showed it to him "that none may account the thanks due to him," and says "no man" so that it "may not look like obsequiousness." [Theophylact](#c-6210f656d69e9154) follows him closely: Peter "speaks of something great, yet speaks with humility."
+**"Any man common or unclean."** [Didymus](#c-b588d83ad6bbe256) uses the verse against heretics who hold that the people Scripture calls dogs, pigs or wolves are evil by nature and cannot share in salvation. God showed Peter that no one is unclean by nature. A person is evil "by his intentions", and even an extremely evil character can be left behind. [Methodius](#c-5a74554bb65a62af) says that the voice to Peter abolished the distinction between foods, as did the Lord's own words, but that one might also understand it of the Gentiles: God forbids rejecting anyone from the faith. He reads Peter's "anyone" as anyone "that comes to the faith."
 
-**"Any man common or unclean"**: For [Ammonius](#c-3fc277549f3cb1b9), "God himself ordered the Christian people not to call anyone common or unclean" but to associate with them as those who may come to faith in Christ; [Theophylact](#c-6210f656d69e9154) repeats this, adding that they "perhaps, would believe in Christ with particular fervor." [Bede](#c-2311e35ebef5aad8) locates the showing in the vision, "when the angelic voice sounded: What God has purified, do not call common."
+**No one kept from grace.** [Cyprian](#c-8fa5ff38e57b6cf0) argues from Peter's words that "absolutely every man is to be admitted to the grace of Christ." The eighth day in Jewish circumcision was a figure, which ceased when Christ came and spiritual circumcision was given; for this reason no one should be hindered from obtaining grace by that earlier law.
 
-**No one hindered from grace**: [Cyprian](#c-8fa5ff38e57b6cf0) cites the verse to argue that, now that the eighth-day figure has ceased, spiritual circumcision ought not to be hindered by carnal circumcision: "absolutely every man is to be admitted to the grace of Christ."
+**A command to Christians.** [Ammonius](#c-3fc277549f3cb1b9) takes the words as God's own order to the Christian people to call no one common or unclean, but to associate with them as those who hope most of all for faith in Christ. [Theophylact](#c-6210f656d69e9154) says much the same, giving as the reason that they too, "perhaps, would believe in Christ with particular fervor."
+
+**"Ye know how that it is an unlawful thing."** [Irenaeus](#c-2be28cee4bd481fb) hears "not a little hesitation" here: Peter indicates that he would not have come to them unless he had been commanded. [Chrysostom](#c-1f76429ee111737c), followed by [Theophylact](#c-6210f656d69e9154), hears modesty: Peter speaks of God's great grace to them, and does not say that he and his companions have come although they do not deign to keep such company. [Chrysostom](#c-1f76429ee111737c) adds that Peter says "God has shown" so that no one may think the thanks due to himself, and "no man" so that it may not look like obsequiousness to Cornelius. [Chrysostom](#c-f66d394dcc031067) also notes that Peter says he is sent by God but does not yet mention the linen sheet of his vision, which shows his freedom from vainglory.
 '''
