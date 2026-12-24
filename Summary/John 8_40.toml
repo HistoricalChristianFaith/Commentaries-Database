@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3a7a4c6f4f8b813e"
+covering_hash = "3a7a4c6f4f8b813e"
+input_count = 21
+text = '''
+Much of the comment here turns on why Jesus calls himself "a man" when he speaks of being killed. [Origen](#c-bda563a3c2e976b1) answers that those who seek to kill him seek to kill a man, "since even if they should kill him, God is not killed"; nor would anyone go on plotting against him if convinced that he is God. [Augustine](#c-c1c675a5734d05f4) hears Jesus leaving "Son of God" and "Word" unsaid for the moment, "for the Word dies not": they can kill only what they see, but they can offend the one they do not see.
+
+**Who dies?** Against Celsus, [Origen](#c-1c1412e427c3065a) uses the verse to show that Jesus knew the one who was to die must be a man; no Christian, he says, would affirm that the Truth or the Life died. [Theodoret](#c-bb34d125762af072), in a work condemned by the Council of Constantinople in 553, concludes that "it was not the Christ who suffered, but the man assumed of us by God", though the form of God made the sufferings its own because of the union. [Cyril](#c-2bd218aef4397a24), writing to Nestorius, will not divide Christ's sayings between two persons: this one suits him as man, "I and my Father are one" as God, and both belong to the one incarnate Word. For [Aquinas](#c-3402ecdeb9c4b0a7), the Son of God is said to have died because his person is one, yet he died through human weakness, not insofar as he was Son of God.
+
+**A real and whole man.** [Tertullian](#c-b48c8e306ab9e80d) cites the verse against those who deny that Christ's flesh was human. [Gregory of Nyssa](#c-7c12a9ccc93b9c03) says that "man" means soul and body together, not the body only; [John Damascene](#c-75bc94c2cdaa3d62) uses the verse to show that the Word did not take flesh without soul or mind.
+
+**"The truth, which I have heard of God."** [Chrysostom](#c-8b1880fa5f90c637), followed by [Theophylact](#c-d7c592c721b9ba54), says this truth is that he is equal with the Father, the very claim for which they sought to kill him. [Aquinas](#c-3402ecdeb9c4b0a7) agrees, and explains the hearing as the Son's receiving the Father's nature by eternal generation. He adds that the words clear Jesus of the two grounds on which the Law put prophets to death: lying, and speaking for false gods or without God's command. [Cyril](#c-563e9bdc2ecacf90) offers three meanings: he hears as man, just as he dies as man; or, as seems likely, "heard" stands for his inherent knowledge of the Father's will; or he is the promised prophet like Moses, in whose mouth God puts his words.
+
+**"This did not Abraham."** [Cyril](#c-563e9bdc2ecacf90) sets their conduct against Abraham's, who left his country, trusted the promise of a son and was ready to offer him, and did not insult by unbelief the God who spoke to him. [Augustine](#c-6e7cf44fce874499) says of the hearers, "Their flesh was from him, but not their life", while people of other nations become Abraham's children by imitating him.
+
+But how is it praise, if Jesus had not yet come in Abraham's time? [Origen](#c-2b8c3b55ab38ee16) replies that a man speaking the truth heard from God did arise in Abraham's day, and Abraham did not seek to kill him, for "the spiritual economy according to Jesus was never absent from the saints". So he thinks that those who fall away after enlightenment crucify the Son of God again, whether before his bodily coming or after it. [Aquinas](#c-3402ecdeb9c4b0a7) gives two answers: Abraham did this to no one who spoke the truth in his day; or Christ had come into his mind as Wisdom, which he did not kill by mortal sin.
+'''

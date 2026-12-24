@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f1c85f2294243b6d"
+covering_hash = "f1c85f2294243b6d"
+input_count = 13
+text = '''
+Two questions run through these commentaries: what it means to judge "after the flesh," and how Christ can say "I judge no man" when, as [Augustine](#c-5d55102a2ab65468) points out, Christians confess that he will come to judge the living and the dead.
+
+**Seeing only a man.** For [Augustine](#c-5d55102a2ab65468), Christ's hearers saw the man and did not perceive God, so his witness to himself looked like arrogance. [Cyril](#c-da31f7c62b49ddf3) says they looked to the flesh alone when they ought to have heeded "the magnificence of the deeds." [Novatian](#c-3fd110c4abd30cea), whom a council condemned, turns the words on heretics who hold that Christ is only man: like the Jews before them, they take his birth in the flesh to be his only one. [Ambrose](#c-0d12240f521e6dcd) applies them to those who think Christ had no power to bear witness, since they judge by his manhood and not his Godhead.
+
+**Judging unjustly.** [Chrysostom](#c-4f40492373340ff9) explains the phrase by a parallel: "As to live after the flesh is to live badly, so to judge after the flesh is to judge unjustly." [Theophylact](#c-41ea2e636d21565f) repeats this alongside the charge that they took Christ for mere flesh, and [Aquinas](#c-b1aa8943bc81a605) offers the two as alternative readings. [Chrysostom](#c-a0d15fa68d1ab2a7) also gives an instance: they believe Moses even when he speaks about himself, but not Christ. In a second passage [Cyril](#c-2aa9f0682e80143e) widens the fault to all who admire wealth and rank and do not look to holiness; so the rulers condemned Christ for his low estate.
+
+**"I judge no man": not yet.** [Chrysostom](#c-4f40492373340ff9) hears Christ answering an unspoken question, why he does not condemn them if they judge unjustly. He did not come for this, and the time of judgment is not yet; had he judged them, he would justly have condemned them. [Theophylact](#c-21efc7eb0b0fc0f2) follows him, and says the words concern the first coming, not the second. [Bonaventure](#c-895ccdb9d07e8f1f) likewise limits them to the present, adding that Christ refrains from condemning not because he cannot or does not know how. [Augustine](#c-5d55102a2ab65468), giving this as one of two solutions, explains why mercy had to come first: all were sinners, so a Christ who came first to judge would have found no one to reward. [Cyril](#c-da31f7c62b49ddf3), who in his first explanation also has Christ put off judging them until another time, compares him to a gentle physician who bears the insults of the sick and tells them the cause of their illness.
+
+**Or: not as you judge.** The other solution of [Augustine](#c-5d55102a2ab65468) carries "after the flesh" over into the second clause: Christ does not judge after the flesh, as he was judged by men. [Aquinas](#c-957c1deb6b9bc83a) also allows this beside the deferred judgment, citing Isaiah that "He will not judge by the sight of his eyes." [Cyril](#c-da31f7c62b49ddf3) has a different alternative: they count Christ as nothing because he is seen as a man, but he does not condemn them for being men by nature, for "I condemn not Mine Own creation." Elsewhere [Cyril](#c-2aa9f0682e80143e) adds that this does not clear them: Christ has many true charges to bring, unbelief among them, and will one day appear as their Judge.
+'''

@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "bd49bae90d3153fa"
+covering_hash = "7adbf0b8ac3a0e8f"
+input_count = 14
+text = '''
+Jesus tells his hearers that their deeds show whose children they are, and they answer by claiming God himself as Father. The main difference is over "We be not born of fornication": [Origen](#c-0d1786b9e24a6c57) and [Cyril of Alexandria](#c-3865cf0fdb57ec43) hear a veiled insult to Jesus' own birth, while [Augustine](#c-0bf04d0f78b78930), [Bonaventure](#c-dab7bee6bca65082) and [Aquinas](#c-c3a69130707d42fb) hear a denial of idolatry.
+
+**"The deeds of your father."** [Augustine](#c-c1c675a5734d05f4) notes that Jesus does not yet say who this father is. [Origen](#c-8a96ab8279248ce0) identifies him as the devil from the later words "You are of your father the devil", and turns the saying on Christians: so far as we sin, we have not yet put off being the devil's children, even if we are thought to believe, since our fruits show whose sons we are. [Cyril of Jerusalem](#c-5520d8c76628fc64) says the devil is father of men "not by nature, but by fraud": as Paul was called father of the Corinthians through his teaching, so the devil is called father of those who willingly consent to him. For [Cyril of Alexandria](#c-24d7488f80e06c43), Scripture also calls someone father of those who are conformed to his character, so the holy may call God Father, and the wicked have the wicked one as theirs.
+
+**A slur on Jesus' birth.** [Origen](#c-0d1786b9e24a6c57) asks whether the speakers, stung at being told they are not Abraham's children, are hinting that Jesus was born of fornication, because they do not accept the virgin birth. [Origen](#c-cbcddf81fa76e37c) also thinks it likely that "one Father" continues the taunt: they, rather than he, have God as Father, and they do not deny having a human father too. [Cyril of Alexandria](#c-3865cf0fdb57ec43) paraphrases them: "Two fathers hast Thou, neither wert Thou born of honourable marriage, WE One, God."
+
+**Fornication as idolatry.** [Augustine](#c-0bf04d0f78b78930) says they had begun to realize that Jesus meant their manner of life, not bodily descent, and Scripture calls the soul's subjection to many false gods fornication. [Bonaventure](#c-dab7bee6bca65082) agrees that they are claiming to worship God and not idols, but replies with Malachi: "If I am a Father, where is my honor?" [Aquinas](#c-c3a69130707d42fb) reports Origen's reading but prefers this one, since God is the soul's spouse. They mean that, though their mother the synagogue may at times have gone after idols, they have not.
+
+**From Abraham to God.** [Augustine](#c-0bf04d0f78b78930) believes they dropped Abraham because naming him kept bringing the demand to imitate him. To [Cyril of Alexandria](#c-3865cf0fdb57ec43) it seems that they wanted one Father to set against the two they imputed to Jesus, and that to say "one father Abraham" would have looked like denying Isaac, Jacob and the twelve. [Chrysostom](#c-3944c89e65db4279) says that, shown unworthy of Abraham and reproached with murder, they mounted higher, making it a kind of excuse that they were avenging God; in claiming him as Father they prided themselves "on their honor, not their righteous deeds". [Chrysostom](#c-85ccbc7aa6690c51) also points out that they blame Christ for calling God his Father, yet claim the same. [Theophylact](#c-b3aa984342bbe1d3) calls it arrogance, probably drawn from God's words calling Israel his firstborn son, and answers with God's complaint in Isaiah that his children rebelled.
+
+**What Jesus leaves unsaid.** [Chrysostom](#c-3944c89e65db4279), followed by [Theophylact](#c-b3aa984342bbe1d3), remarks that many of them were in fact born of fornication, yet Jesus does not expose this. Theophylact's reason is that he wanted chiefly to prove them base in soul, not ignoble in body.
+'''

@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "129583860cc192e5"
+covering_hash = "361562d51f5b6804"
+input_count = 12
+text = '''
+Two questions run through these commentaries: how the Son has "seen" what he speaks, and who the hearers' "father" is. [Augustine](#c-feed41a0e0dc6a40) takes the second father to be the devil, whom Jesus does not yet name. [Origen](#c-361c79870026920c) and [Cyril](#c-af9246f772280018), whose text runs "do" what you "heard from the Father", hear instead a command to obey God.
+
+**What the Son has seen.** For [Augustine](#c-feed41a0e0dc6a40), the Son is himself the Truth of the Father, so in speaking the truth he saw with the Father "He has seen Himself-He speaks Himself". [Theophylact](#c-b8293a2ae1601e37) warns against thinking of bodily vision: the word means "natural, true, and most certain knowledge". [Aquinas](#c-8eac1e9180396dac) also speaks of most certain knowledge, because the Son knows the Father as he knows himself; and he sets Christ above the other prophets, who spoke what they had heard, while he speaks what he has seen.
+
+**"Your father" as the devil.** [Augustine](#c-feed41a0e0dc6a40) argues that they never saw with Abraham the wish to kill Jesus. The devil neither begat nor created them; they are his children "in as far as they were evil, not in as far as they were men", by imitating him. An excerpt that Aquinas's catena gives to [Origen](#c-1e44fd0ff0fa761b) reads the verse in the same way, unlike the passages of his commentary discussed below. [Theophylact](#c-b8293a2ae1601e37) sees a parallel: Christ's proclamation reveals his Father, and their deeds reveal theirs.
+
+**How they "saw" him.** [Ambrose](#c-f5bc811f50bd90d0) uses the verse against Arians who take things "in carnal fashion": the Jews are reproved not for seeing the devil's work but for doing his will, since the devil, unseen, works out sin in them "in accordance with their own wickedness". [Bonaventure](#c-d0431049c68beb23) asks how they could have seen the devil, and whether they could not sin by themselves. He grants that man can know sin by himself, but says there are few or no sins in which the devil does not play a part by suggestion; people see his works when they see his suggestions in their heart and carry them out.
+
+**"The Father" as God.** [Origen](#c-361c79870026920c) says that the Jews who believed had not seen the things with the Father, as the Savior had, but had heard from him through Moses and the prophets. The saying therefore serves to show that Christ's Father is the God who gave the Law and the Prophets. [Origen](#c-38bef4c6ed33b5ba) also turns it against those who hold that people differ by nature: if some are unfit in essence for Christ's word, how have they heard from the Father? [Cyril](#c-af9246f772280018) thinks Jesus is answering an unspoken charge that his word is at odds with God. He offers two senses of the command: keep the Father's law against slaying the innocent, and so stop seeking to kill me; or obey the prophets, and receive the one they foretold.
+
+**Abraham.** [Aquinas](#c-8eac1e9180396dac), who himself takes the father to be the devil, reports that Chrysostom uses another text, "What you see with your father, do it": they are to reveal Abraham, the father of their origin, by their deeds. In the homily passage given here, [Chrysostom](#c-246675bbc7ac6fa9) himself does not name their father: as Christ declares the Father by his words and by the truth, so they declare theirs by their actions. He adds that Christ has not only the same Substance as the Father but also the same Truth.
+'''

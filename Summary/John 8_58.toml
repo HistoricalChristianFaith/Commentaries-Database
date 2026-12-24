@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "69a4afc7e3c00ac7"
+covering_hash = "69a4afc7e3c00ac7"
+input_count = 28
+text = '''
+Much of the comment here turns on the grammar: why "I am" and not "I was"? [Chrysostom](#c-eeeef67c9173c252) answers that Christ uses the Father's own expression, which "signifieth continuous Being, irrespective of all time". [Gregory](#c-148a37121f162128) notes that "before" belongs to the past and "I am" to the present: since the Divinity has neither past nor future but always is, Christ did not say "I was". For [Augustine](#c-795c161c1e072675) the contrast is also between creature and Creator: "was made" refers to Abraham's human formation, "am" to the divine essence, and Abraham was not made except by the one speaking. [Aquinas](#c-b27e365960dd7c85) takes up both points, from Gregory and Augustine, as telling against the Arians: the Son is eternal, and he was begotten, not made as a creature is.
+
+**The words to Moses.** Several, [Gregory](#c-148a37121f162128) among them, set the saying beside the words to Moses, "I am who am". [Cassian](#c-c0cf45960ed1447b) says Christ was repeating what he himself had once spoken to Moses; [Theophylact](#c-1d39e89ab1e11cb4) says the Father there spoke so of himself. [Lewis](#c-084e9d00cdc7c54b), in the 20th century, recalls that "I am" was in Hebrew the name of God, "which it was death to utter".
+
+**"Before Abraham".** [Cyril of Alexandria](#c-f64aa6db7cc695c4) denies that Christ claims only to be somewhat older than Abraham. It is as if the number 100 said it was greater than 10: it would not mean that it came next after ten. Abraham is named only because the comparison with him was at hand. Cyril adds that what was made from nothing is subject to decay, while he who ever is cannot pass into non-being. [Ambrose](#c-03770d48f4879f70) argues that "before" reaches back without limit, so the saying need not mean "after Adam"; all things are included in Christ's existence, not his in anyone's.
+
+**More than a man.** [Novatian](#c-90c2f381e0acb002), whom a council condemned, poses a dilemma: no mere man can precede the ancestor he comes from, so either Christ deceives or he is also God. [Ambrosiaster](#c-1a3376873666a9e3) turns the verse on Photinus, who denied that Christ existed before Mary: asked about time, Christ did not say "I am better" but declared that he existed earlier than the Jews supposed.
+
+**Who is speaking?** [Athanasius](#c-140dcb3d22303ef1) opposes those who call the man whom the Word bore, and not the Word, the Son: it is absurd that one born of Abraham's seed forty-two generations later should, as man, exist before him. [Cyril](#c-f5687bc5e885c8c5), writing against Nestorius, insists that the one who says this is no other than Jesus Christ: one and the same, before Abraham as God, and later made man.
+
+**Abraham's day.** [Ephrem](#c-5d2079b0a1b4a9a0) joins the saying to the sacrifice of Isaac: Christ already existed then, but was concealed, and "his sign was seen in the lamb".
+
+**The hearers.** [Chrysostom](#c-8b75c548c24339aa) says Christ was leading them "by degrees to an exalted notion of Him", but they grew furious, as though their noble descent were being debased. In another homily, [John Chrysostom](#c-92f127508e4f1b41) uses their uproar to show one reason why Christ often spoke in lowly terms: his hearers were too weak for loftier ones. [Chesterton](#c-6ae22d7f36fbb603), in the 20th century, thinks "Stark staring incredulity" a far more loyal tribute to the truth about Christ than a modernist metaphysic that would make it "merely a matter of degree". [Lewis](#c-084e9d00cdc7c54b) holds that only God or "a complete lunatic" could say such a thing, never a mere moral teacher, and [Tolkien](#c-646b47ab4a8d7a0a) that nobody in the world at that time could have invented it.
+'''

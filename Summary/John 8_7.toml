@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "9e3cf04cf51caa84"
+covering_hash = "67436f7bc2358085"
+input_count = 12
+text = '''
+[Augustine](#c-14bf4b3545fe4c05) hears both justice and gentleness in this answer. Had Jesus said not to stone her, he would have seemed to speak against the law; had he said to stone her, he would not have appeared gentle. Instead he sent the accusers "unto themselves": "Let her, the sinner, be punished, but not by sinners: let the law be fulfilled, but not by the transgressors of the law." So they must either let her go or receive the law's penalty together with her. [Aquinas](#c-05d558297883c4dd) explains the sentence in nearly the same words, adding Paul's "When you judge another you condemn yourself."
+
+**Judging oneself first.** [Ambrose](#c-00afb19fed0c9b95) asks what could be "more Divine" than that the one who punishes sins should himself be free from sin, since a man who condemns in another what he commits himself pronounces his own condemnation. [Gregory](#c-7bdc14c74cdd8abd) says the accusers had left their own sins behind to punish another's, and are called back to conscience to "first correct their own faults, and then reprove those of others." [Bonaventure](#c-57da3cde3f757341) sees Jesus bending down through mercy and rising through justice, and compares the beam and the speck of Matthew 7.
+
+**May a sinner ever accuse or judge?** [Bonaventure](#c-57da3cde3f757341) raises the objection that, if no one is without sin, crimes would go unpunished. His answer concerns accusers in mortal sin. One who is notorious for the same kind of sin sins doubly, by scandal and by contempt. A hidden sinner who knows his own sin, but neglects it while he judges his brother's, is guilty of contempt, not for accusing but for failing to examine himself. [Aquinas](#c-05d558297883c4dd) asks the same of a judge guilty of the same sin. A public sinner who passes sentence, he grants, sins by giving scandal. One who has repented can pass sentence without sinning. One still determined to sin does not sin in passing sentence as a minister of the law, though he does sin by doing the very things that deserve a similar sentence. If he passes sentence on his own authority he sins, from "some evil root"; otherwise he would first punish in himself what he notices in someone else.
+
+**Turned on later accusers.** [Ambrose](#c-2b9aeb41dd0e8799) brings the story against bishops who accuse criminals before public tribunals, some even urging capital punishment: Christ "would not permit one woman to be punished according to the Law; they assert that too small a number has been punished." In his defence of David, [Ambrose](#c-10fd9d194175adc2) draws from the Gospel reading that judgment should be sober even when the sin is evident, and that no one should condemn lesser errors when he has committed graver ones. [Augustine](#c-c938bed6d5f68961) applies the saying to men displeased by the Lord's treatment of the adulteress: her accusers at least departed, terrified by their consciences, but these, adulterers themselves, "censure the physician".
+
+**Another wording.** [Papias](#c-fc37c34685e47652), as Agapius reports him, has Jesus address whoever "knows that he is innocent of what she has done", and invite him to testify against her rather than to cast a stone.
+'''

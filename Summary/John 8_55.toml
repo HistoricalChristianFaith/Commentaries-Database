@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "5ce85d152950d485"
+covering_hash = "98960eb971181ca1"
+input_count = 13
+text = '''
+Jesus tells people who call God their own that they do not know him. [Cyril of Alexandria](#c-72e2fc118f2bd78d) explains how that can be: knowing that God exists is not yet knowing him, since the devils believe that too. One must also think of him rightly, and had they understood that the Father is eternal, they would not have supposed that the Son begotten of him could die.
+
+**"Ye have not known him."** [Chrysostom](#c-beee208338e4c258) says Christ meant to show that they knew not only not his Father, but not God; he leaves them their boast in words, which makes the charge heavier. [Theodore](#c-1e39fca37ff200d3) finds the reason in their not obeying God's words, and [Alcuin](#c-2252af3641a84eb4) in a carnal service of God for temporal rewards. [Augustine](#c-c8126999518fe1ce) turns the words against the Manicheans and Marcionites: the God whom the Jews called theirs, and did not know, is the very one Christ calls his Father.
+
+**Did they not know God at all?** [Bonaventure](#c-5671541fdad10c45) answers that they knew God as "Father" in the sense that belongs to the whole Trinity in relation to creation, but not as Father of the Son. [Aquinas](#c-ecf65f83b439b8b0) likewise says he was known to them as God but not as the Father, or alternatively that they did not know him "with affection", since they adored him in a bodily way and not spiritually, and were reluctant to keep his commandments.
+
+**"I shall be a liar like unto you."** [Augustine](#c-c8126999518fe1ce) draws a rule: "Let not, then, self-assumption be so guarded against as to cause the relinquishment of truth." [Bonaventure](#c-5671541fdad10c45) and [Aquinas](#c-ecf65f83b439b8b0) both cite him for it. Aquinas adds that the likeness lies only in the lying: they claim to know one they do not know, while Christ would be denying one he does know. The conditional is true, he says, though Christ could not have willed a falsehood. [Cyril](#c-f6ce08bd5a9cea09) also hears a defence of Christ's promise that whoever keeps his word will not see death: to deny his own life-giving power and eternity would be to speak as if he did not know the Father, whose properties he has. Cyril allows a simpler reading as well, that Christ would lie by denying his knowledge as they lie by claiming it.
+
+**"I know him, and keep his saying."** [Cyril](#c-f8890c49b4d6f7d7) first takes Christ to be speaking as man, and gently rebuking: as a sober man says to a drunkard that he has never been drunk, he says of himself the reverse of what they are. Looking "more subtilly", Cyril takes "word" (*logos*) as "definition": the Son knows the Father from being begotten of him, and keeps the definition of the Father's essence whole in himself, as his Image. [Theophylact](#c-d9d587b2e9366c08) first gives a plainer reading: keeping the Father's commandments is Christ's proof that he knows him, as their breaking them shows that they do not. He then reports from "others" a reading like Cyril's second, and adds that "and" here means "for": I know him, for I keep his word. For [Aquinas](#c-ecf65f83b439b8b0) the two phrases name two kinds of knowledge, of the intellect and of a will that consents to the Father; Christ's knowledge is perfect and comprehensive, and all of ours derives from him as the Word.
+'''

@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "63782a663cf4e505"
+covering_hash = "63782a663cf4e505"
+input_count = 12
+text = '''
+Some of these commentators hear in "I am from above" a statement of Christ's divine origin; others hear a contrast between his mind and that of worldly hearers. [Aquinas](#c-1f23d74d8d3b8e46) holds both: as Son of God, Christ came forth from the Father; as human, he is from above because his affections were set on higher realities and not on worldly things.
+
+**"I am from above"**: [Augustine](#c-6401c14370f55660) asks how far above, and passes beyond air, sky and angels, and everything else that is made: "Of what, then, above is Christ? Of the Father Himself." [Cyril](#c-535b6a9c6707d425) argues that the words cannot mean merely "from heaven", since angels also descend from there; they signify that the Son is begotten of the Father's very essence, not created. [Novatian](#c-f5ef7e2f73f89121), whom a council condemned, reasons that one who is not of this world cannot be man only. Yet Christ is of this world "according to the frailty of the body"; he passes over that here because his hearers saw only the flesh.
+
+**"Ye are of this world"**: For [Augustine](#c-747f53e4262d0eda) this means that they were sinners and unbelieving. The apostles too were of the world by birth from Adam, but were chosen out of it; so no one should say "I am not of this world" of himself: as man he is of it, but the world's Maker came to deliver him from it. [Bonaventure](#c-7a172b99e15e4a8d) says they cling to the world through love, and so cannot follow where Christ ascends.
+
+**An answer to "Will he kill himself?"**: [Chrysostom](#c-72792c4bcc1684e4), followed by [Theophylact](#c-81814c2f35fb0f51), takes the verse as a reply to that suspicion: such thoughts are natural to carnal people, but Christ would do nothing of the kind.
+
+**Did he have an earthly body?** [Chrysostom](#c-72792c4bcc1684e4) says that "not of this world" does not deny that Christ took flesh, but means he was far from their wickedness; the disciples are also called "not of the world", "yet they had flesh." [Theophylact](#c-81814c2f35fb0f51) turns the same comparison against Apollinarius, and [Aquinas](#c-1f23d74d8d3b8e46) uses it against the Manicheans and Valentine, who denied that Christ's body was of this world.
+
+**Is there another world?** [Origen](#c-296b78fd148eb0dc) thinks the Saviour points to a more excellent world, at which believers should aim. It is not a world existing only in the imagination; whether it is separate from this one, or superior but within its limits (which he finds more probable), he leaves uncertain. [Cyril](#c-ff52cf72575b287d) denies that "this" necessarily implies another world, or does so here. He is answering opponents who used the word to place the Son in a created, spiritual world; for him "world" here means everything created, from which Christ sets himself apart as God.
+'''

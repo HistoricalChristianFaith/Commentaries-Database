@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "944d0b43a4f77fd4"
+covering_hash = "c139e1b9e280fe5c"
+input_count = 17
+text = '''
+Jesus cites the law's rule of two witnesses and then names himself and his Father. [Tertullian](#c-b982759cf45f5010) takes this as proof that Father and Son are two, yet inseparable: if he were both at once, he would not have cited a law that "requires not the testimony of one, but of two." For [Chrysostom](#c-b2c7e2d3e0bb7af5) the point is not only that they are two, but that they are "of the same Substance."
+
+**Two, but not two Gods.** [Ambrose](#c-8b7b2fb5619c8482) hears a contrast. The law speaks of "two men", who share no indivisible substance; but of himself and his Father Jesus does not say "it is the testimony of two Gods." He indicates both without implying plurality or dividing their unity. [Theophylact](#c-2eb1a8a0109afb73) argues against the Arians and Eunomians from the rule itself: two witnesses whose testimony is true have equal credibility, so the Son's testimony is in no way inferior to the Father's.
+
+**Does the rule fit?** [Chrysostom](#c-a26db08d057f01f4) says that, taken as a legal argument, it "doth not even hold good": among men, two witnesses speak about someone else's matter, and one who testifies for himself does not make a second. So he concludes that Jesus said it only to show that he is of the Father's substance and needs no other witness. [Aquinas](#c-5a935aee0445edf7) repeats this reason from Chrysostom, but first answers that Christ argues from the lesser to the greater: those who believe men should believe God much more. [Alcuin](#c-eb905c4b9bee56e4), as Aquinas quotes him, argues similarly from men "who may be deceived." [Theodore of Mopsuestia](#c-9fc53c52268c824a) finds the rule kept: it needs two witnesses besides the person concerned, and the Father and the Son, as divinity, testify in favor of Christ's human nature. [Bonaventure](#c-9e1bb15801317965) defends the argument on the ground that Christ, being light, can bear witness to himself, so that one more witness suffices. A close relative is barred because he may incline to falsehood, which the Father cannot do; and the two are one in essence but distinct in person.
+
+**Can two witnesses lie?** [Augustine](#c-d762ae53fd386e82) says they can: two accused Susanna falsely, and a whole people lied against Christ. He therefore takes the "two or three witnesses" of the law as a mysterious sign of the Trinity, in which truth is always stable. Against Faustus, [Augustine](#c-738d269e0b38d20f) adds that the number was fixed as a prophecy, so that by citing it Christ implied that Moses wrote of him. [Aquinas](#c-7c937affed75e35f) reports Augustine's difficulty and his Trinitarian reading, but also explains the rule as law: such testimony "should be regarded as true when giving a verdict", because certainty about human acts is out of reach and one person is more likely to lie than many. In the Summa, [Aquinas](#c-fb23726af9f6f80f) adds that the law had witnesses carefully examined and false ones severely punished.
+
+**"Your law."** [Augustine](#c-07f6b48359e4c8ba) warns against inferring that this was not God's law: it means the law given to you, and given by God, just as we say "Our daily bread" and yet ask to be given it. For [Cyril of Alexandria](#c-5ccad963d649ea7e) the words press the Pharisees: either they accept this pair of witnesses, or out of envy they fail to keep "even the Law that ye admire."
+'''

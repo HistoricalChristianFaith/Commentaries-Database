@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a1390e14f82d5a5e"
+covering_hash = "a1390e14f82d5a5e"
+input_count = 15
+text = '''
+Jesus has just cited the law's rule that the testimony of two men is true, and now names himself and the Father as the witnesses. Some of the commentaries, such as [Tertullian](#c-b982759cf45f5010)'s, ask what this says about the Son's relation to the Father; some, such as [Chrysostom](#c-a26db08d057f01f4)'s, also ask whether someone speaking in his own cause can count as one of the two.
+
+**Two, yet not two Gods.** [Tertullian](#c-b982759cf45f5010) argues that if Christ were one being, at once Son and Father, he would not have appealed to a law that requires the testimony of two; the two are nevertheless inseparable. [Ambrose](#c-8b7b2fb5619c8482) notes what Christ does not say: that "it is the testimony of two Gods". He indicates both Father and Son without implying plurality or severing the unity of their substance.
+
+**"I am one that bear witness of myself."** [Chrysostom](#c-103ef4db9b52414d) observes that a man who needs another's witness in his own cause is not trustworthy in it, yet Christ, speaking in his own cause, asserts that he is, and even puts himself first. This shows his independence and that he is not of inferior substance. [Theophylact](#c-aa5e88d994a23450) likewise sees equality here: a slave would have called a fellow slave, such as John or Moses, as co-witness. Where Christ does cite them, it is in accommodation to hearers who thought them greater than he.
+
+**Is the law's rule met?** [Chrysostom](#c-a26db08d057f01f4) says that among men it would not be, since two witnesses must speak about someone else's matter; Christ said this only to show that he is of the same substance, needs no other witness and is not inferior to the Father. [Theodore](#c-9fc53c52268c824a) finds the rule respected if Father and Son, as divinity, testify in favor of the Lord's human nature. [Bonaventure](#c-9e1bb15801317965) answers that Christ, being light, can bear witness of himself, so one further witness suffices. That witness may be his Father, who cannot incline toward falsehood as a human relative can; and the two are one in essence but distinct in persons. [Aquinas](#c-5a935aee0445edf7) takes it as an argument from the lesser to the greater: those who believe men's testimony should much more believe God's. He adds Chrysostom's explanation as well.
+
+**"The Father that sent me beareth witness of me."** [Bede](#c-654e3e098deea901) points to Psalm 2, "This day have I begotten Thee", and to "This is My beloved Son" in Matthew. [Cyril](#c-5ccad963d649ea7e) links the Father's witness to his working with the Son: Christ is witnessed to by the nature of the one who begat him, having the Father in himself by sameness of nature. The Father does not supply a power the Son lacks, for their works are one. [Ambrose](#c-0d12240f521e6dcd), in another chapter, asks how Christ could elsewhere say that his own witness is not true. He said that as man, Ambrose answers, and the words about the Father's witness prove it; his testimony as God is true.
+
+**A hint of the Trinity.** Since even two witnesses, or a whole people, may lie, [Augustine](#c-d762ae53fd386e82) thinks the law's "two or three witnesses" mysteriously sets forth the Trinity, in which truth is perpetually stable. He hears a warning in Christ's words: "receive our witness, lest ye feel our judgment". Against Faustus, [Augustine](#c-738d269e0b38d20f) argues that the number was fixed prophetically to prefigure the revelation of Father and Son, whose spirit is the Holy Spirit, so that Christ's answer implies that Moses prophesied of him.
+'''
