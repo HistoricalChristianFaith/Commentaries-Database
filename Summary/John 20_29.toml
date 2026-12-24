@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "17ef674b7bd6871d"
+covering_hash = "17ef674b7bd6871d"
+input_count = 32
+text = '''
+Jesus' reply to Thomas raises two questions here: how sight and faith are related, and whether those who believe without seeing are better off than those who saw. [Augustine](#c-9073ef9deedd967b) hears in it a consolation for people who cannot touch Christ now that he is in heaven, "but only reach Him with faith": "We are here described."
+
+**"Because thou hast seen me, thou hast believed."** If faith concerns things not seen (Hebrews 11:1), how could Thomas believe what he saw? [Augustine](#c-0bd0d933cf9be50c) answers that "he saw one thing, and believed another": he saw a man and believed him to be God. [Gregory](#c-5aa821dc5e6e2b11) and [Aquinas](#c-2279b3f747ddda53) give the same answer. For [Hilary](#c-7a3b35a6f7cd19da), these words show that Thomas's confession was an act of faith, not mere reverence, and that Jesus accepts the name of God as his own.
+
+**Why "seen" and not "touched"?** [Augustine](#c-4f9b38398d60ce16) explains that "see" can stand for any of the senses, though he allows that Thomas may not have dared to touch.
+
+**Who are "they that have not seen"?** [Chrysostom](#c-a720ac152bbd444f), followed by [Theophylact](#c-b2ae8244405d9c25), includes the other disciples as well as later believers; Chrysostom says they accepted the resurrection from the evidence of the napkins, before they saw the body. [Augustine](#c-4f9b38398d60ce16) finds the faith of the Gentiles commended, and takes the past tense as spoken by one who already knew the future. [Gregory](#c-97d177b3258893df) says the words mark us out, "but only if we follow our faith with works."
+
+**Are they more blessed?** [Origen](#c-365c114f0c9d28ee) denies that the verse says so. To rank later believers above the apostles is foolish, he argues; this is the "inferior beatitude", and the eyes Jesus called blessed for what they saw are much more blessed. [Theophylact](#c-b2ae8244405d9c25) instead finds "greater blessedness in not seeing and yet believing", though without depriving Thomas of blessedness. [Bonaventure](#c-79704be9ea7d37ad) says that faith which comes through hearing is preferred to Thomas's because it has greater freedom. [Aquinas](#c-2279b3f747ddda53) distinguishes two kinds of blessedness: in the reward itself, whoever sees better is happier; in the blessedness hoped for, which rests on merit, one who believes without seeing merits more. Elsewhere [Thomas Aquinas](#c-91915caac8807565) adds that believing the unseen because of visible signs does not entirely take away faith's merit, though the faith that needs no such help is more perfect.
+
+**Why faith without sight?** [Cyril](#c-a7fe4133aa50c7e3) thinks Jesus was guarding later generations, who might copy Thomas and demand the same proof once Christ had ascended. What lies before our eyes leaves no room for doubt, he says, but whoever accepts the apostles' word honours Christ "with praiseworthy faith". [Leo](#c-7109ef129ff1c635) says the Ascension made us capable of this blessedness: "sight gave way to doctrine", so that faith might be stronger. [Augustine](#c-4538f5f74ee5e480) looks ahead to a sight still to come, having Jesus praise those who believe unseeing "because when they see, they will rejoice."
+
+**Later echoes.** [John of Karpathos](#c-eb8079d670b00278) calls blessed those who, when grace is withdrawn, find only tribulation and darkness, yet endure in faith, convinced that they do see the invisible one. [Chesterton](#c-dc7de29bd36dd53c), in the 20th century, turns the saying around: when everything is denied, even grass and sky will have to be defended as a creed, by "those who have seen and yet have believed."
+'''

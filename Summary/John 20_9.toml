@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3102ee315aac751c"
+covering_hash = "94aec4433247fccf"
+input_count = 11
+text = '''
+The main question here is what this verse says about the one before it, where the other disciple "saw, and believed." For [Augustine](#c-b4b9b6191a2f5ca3) it settles the matter: John could not have believed that Jesus had risen "when he did not know that it behoved Him to rise again", so he believed only the woman's report that the body had been taken away. [Theophylact](#c-434c8c464d8fd156) likewise says they believed Mary because they did not yet know the Scripture.
+
+**The other reading.** [Aquinas](#c-f9832a91c30d5787) gives Augustine's explanation, then offers as an alternative what he reports as Chrysostom's: John believed "with a true faith" that Christ had risen, and this verse describes his state before he saw the linen cloths. [Bonaventure](#c-8e87968fea392939) also sets the two side by side; on Chrysostom's exposition, he says, John "then for the first time he believed from seeing, because before he did not believe", and this verse gives the reason: he did not yet know the Scripture. [Cyril of Alexandria](#c-a0d0b1dc2c76a041) too holds that Peter and John came to believe in the resurrection at the tomb: they inferred it from the linen clothes, and their faith was firmly grounded once they looked at events in the light of the prophecies.
+
+**Why they did not know.** Jesus had foretold his rising in the plainest terms, but [Augustine](#c-b4b9b6191a2f5ca3) explains that the disciples, used to hearing him speak in parables, thought he meant something else. [Aquinas](#c-f9832a91c30d5787) says the same, and adds that the meaning of the Scripture had not yet been opened to them. In a sermon [Augustine](#c-e679189650e56c54) is sharper: "He spoke to deaf people", and the faith Peter had confessed was overwhelmed when he saw Christ crucified, dead and buried. [Chrysostom](#c-bb003191c6560df4) sets the verse beside Peter's earlier protest when Jesus spoke of the cross and resurrection: both show that the disciples knew nothing clear even about the resurrection, and so were far more ignorant of the kingdom above and the ascension.
+
+**What the delay was for.** [Gregory](#c-1cd0cafc42c1650f) sees divine providence in it. The disciples' hearts were kindled to seek yet delayed from finding, so that the soul, tormented by its sorrow, might become purer for finding and hold more firmly what it found late. [Augustine](#c-692f84165afab165) says that what John believed at the tomb was false, but that the Lord afterwards appeared to him and, "dispelling error, implanted truth."
+'''

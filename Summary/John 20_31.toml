@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "4be304ab7701dea7"
+covering_hash = "4be304ab7701dea7"
+input_count = 12
+text = '''
+John here states why he wrote, and several of these commentators argue from his words about who Christ is. [Tertullian](#c-48ea561e68acb031) argues that anyone who uses its statements to prove the Father and the Son identical is "contending against the definite purpose of the Gospel", since it was written so that we may believe Jesus Christ to be the Son, not the Father.
+
+**"The Son of God".** [Hilary](#c-7f1fffe8ad1d306e) asks why John adds these words, if believing that Jesus is the Christ were enough for salvation. His answer is that the name is no "customary appendage due to adoption": if salvation lies in confessing it, it must express the truth, and the Son cannot be called a creature.
+
+**One Christ, not two.** [Irenaeus](#c-6ea435875bf68fde) says John wrote this foreseeing systems that "divide the Lord, as far as lies in their power", by saying he was formed of two different substances; the Gospel knows no Christ who flew away from Jesus before the passion, but one Jesus Christ who was born, suffered and rose. [Cyril](#c-cab28e875f46be36) turns the verse against those who teach two Christs. The flesh is different from God the Word, he grants, but the Word is one with his own flesh without being changed into it, much as soul and body, though distinct, make one human being.
+
+**"These are written".** [Cyril](#c-cab28e875f46be36) has John say that he put in only the signs he thought best able to convince, leaving the other disciples to publish what they remembered if they chose. [Augustine](#c-f5f9761b1d746250) notes that these words seem to end the book, yet the appearance at the sea of Tiberias follows. He thinks this interposed ending also serves as a kind of preface, giving that narrative greater prominence.
+
+**"Ye might have life".** [Chrysostom](#c-61df2fa6aebdace0) stresses that the favor is bestowed on us, not on the one believed in. [Theophylact](#c-3a8210cd869ba7d0) agrees that our faith brings Christ no benefit, and ties the life to the resurrection: by believing that he is risen and alive we prepare life for ourselves, while whoever thinks him still dead affirms his own destruction. For [Bonaventure](#c-cd20b3d301be9c6c), faith is ordered to a further end, life, because "there is no standing still in faith". [Aquinas](#c-dca915f93077da1f) finds two stages in that life: righteousness now, given by faith, and vision in the future, given by glory.
+
+**"Through his name".** [Chrysostom](#c-61df2fa6aebdace0) takes this as "through Him", since Christ is the Life; [Bonaventure](#c-cd20b3d301be9c6c) as "in the faith of his name".
+'''
