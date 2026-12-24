@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "fcf25cacfc48a681"
+covering_hash = "fcf25cacfc48a681"
+input_count = 3
+text = '''
+[Theodoret](#c-60400ff653cb8e13) appeals to Paul's reasoning at Athens to judge a later attack on a pagan temple. Writing of Abdas, a bishop in Persia who "with undue zeal" destroyed a temple of the sacred fire, he judges the act "wrong and inexpedient": Paul too saw a city given to idols, yet destroyed none of its altars, but "convicted them of their ignorance by his arguments, and made manifest the truth." But he greatly praises Abdas for refusing to rebuild the temple and choosing death instead, since building a shrine to the fire seems to him equivalent to adoring it.
+
+[Chrysostom](#c-302e3918386375d8) looks instead at Paul's hearers in the synagogue. He points out that Paul is again reasoning with Jews, and explains the "devout persons" as proselytes. The Jews, he says, had been dispersed everywhere before Christ's coming and were teaching people religion, even as the Law was, "so to say, in process of dissolution." Yet they "prevailed nothing, save only that they got witnesses of their own calamities."
+'''

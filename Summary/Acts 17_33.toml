@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "be8db03c03d9c664"
+covering_hash = "d6d3e2b71960cb78"
+input_count = 3
+text = '''
+[Chrysostom](#c-59dabd5dbf02e74f) asks why Paul hurries away from Athens when some had said they would hear him again and no danger threatened. He answers that Paul "probably" knew he would do them no great good, and that he was also led by the Spirit to Corinth, where he was to stay. The Athenians were fond of hearing strange things, but they did not attend to him, since they cared only "to be always having something to say". Still, the visit was not fruitless: Dionysius the Areopagite and some others were converted, for those who were careful about right living "quickly received the word", but the others did not. It seemed enough to Paul "to have cast the seeds of the doctrines".
+
+Returning to the verse in his recapitulation, [Chrysostom](#c-095fe746b9376678) asks how Paul went out, and answers: "Having persuaded some; derided by others." [Theophylact](#c-63c2fc55ddaedc2d) later gives the same question and answer.
+'''

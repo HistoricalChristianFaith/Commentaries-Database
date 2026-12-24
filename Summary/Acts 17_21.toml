@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "5ee8b4a53146df38"
-covering_hash = "5ee8b4a53146df38"
+covering_hash = "ea92bdc3f3bd535c"
 input_count = 6
 text = '''
-Luke's aside on the Athenians' appetite for novelty is read by these commentators as a point about Paul's message and as a warning about idle curiosity. "It was a city of talkers, that city of theirs," says [Chrysostom](#c-47530e8f07854026).
+[Chrysostom](#c-96a6700faf89e6f7) notes something odd in this aside about Athens: its people were "ever occupied only in this telling and hearing," yet Paul's message still struck them as strange, a thing they had never heard. [Basil](#c-443d57c9cd844fd0) draws a warning from the way they spent their leisure, while [Theophylact](#c-16dffff3cb60e4d7) and [Chesterton](#c-9f613630a40412c7) take up the newness of what Paul preached.
 
-**Novel even to novelty-seekers.** [Chrysostom](#c-96a6700faf89e6f7) notes that "though ever occupied only in this telling and hearing," they still thought Paul's teaching strange, things "which they had never heard." [Theophylact](#c-16dffff3cb60e4d7) follows him and adds the reason: had Paul preached "that a man was crucified, his word would not have been a novelty, but since he was saying that God was crucified and rose again, he was indeed saying something new." [Chesterton](#c-9f613630a40412c7), in the 20th century, likewise says the Greeks rightly found the faith new "because it was a new thing," and asks why it remains "as new to the last of the converts as it was to the first of the shepherds."
+**A misused leisure.** [Basil](#c-443d57c9cd844fd0) does not condemn leisure itself, which is good when its quiet serves for learning "salutary doctrines." The leisure of the Athenians was evil because it went on telling or hearing something new, and he says some in his own day imitate them, looking for "some newer teaching." Such leisure is dear to unclean spirits, like the one in the Gospel that returns to find its house unoccupied. He urges his hearers to occupy the house within beforehand, with Christ dwelling there through the Spirit.
 
-**Leisure and talk.** [Basil](#c-443d57c9cd844fd0) turns the verse into a moral lesson: leisure is good when it serves "the acquisition of salutary doctrines," but "the leisure of the Athenians was evil." Those who still misuse leisure hunting "some newer teaching" make it a time for the adversary, like the unclean spirit who finds his old house "unoccupied and swept"; instead Christ should dwell in us "through the Spirit." [Tertullian](#c-4a2f841f97beb48c) traces Paul's warning against false philosophy to his stay in Athens, where he "had become acquainted with that loquacious city" and its "huckstering wiseacres and talkers."
+**A city of talkers.** The phrase comes from [John Chrysostom](#c-47530e8f07854026). [Tertullian](#c-4a2f841f97beb48c) connects Paul's warning against false philosophy with his visit to "that loquacious city," where he had a taste of its "huckstering wiseacres and talkers." The apostle, he says, foresaw that philosophy would do violent injury to the truth.
+
+**Was the gospel "some new thing"?** [Theophylact](#c-16dffff3cb60e4d7) makes Chrysostom's observation, but of the philosophers who took Paul to the Areopagus, and adds a reason: to preach that a man was crucified would have been no novelty, but Paul was saying "that God was crucified and rose again." [Chrysostom](#c-47530e8f07854026) also draws attention to how Paul answers their talk of a "new doctrine." By pointing to their altar to an unknown God, Paul shows that they had already received the God he declares, so that he brings in "nothing new." [Chesterton](#c-9f613630a40412c7), in the 20th century, says the Greeks regarded it as a new thing "because it was a new thing"; what he finds harder to explain is why it is still as new to the last of the converts as to the first of the shepherds.
 '''

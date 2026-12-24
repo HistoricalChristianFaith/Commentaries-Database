@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "d688cd56c616bea9"
 covering_hash = "d1325fb8037e8615"
 input_count = 4
 text = '''
-[Chrysostom](#c-05589555a984eb31) explains that because the apostles had broken no decree and stirred no commotion, their accusers "bring them under a different charge," another king, Jesus; elsewhere [Chrysostom](#c-2093b1c894a2bec9) exclaims at it: "again they get up a charge of treason against them." [Ammonius](#c-ac221ca00c414b2c), followed closely by [Theophylact](#c-2a52a272a7108315), sets the charge beside the one their fathers brought against Jesus for calling himself king. That charge was at least plausible, since the accused was alive; but these accusers held Jesus to be dead, so how could they hide their lie? Ammonius draws the point out: the charge could hold only if Jesus was alive though not visible, and the kings of the earth never had cause to fear such a one unless they saw him; yet the apostles, proclaiming the truth, knew that though unseen he "was still truly king, and of his kingdom there shall be no end."
+[Chrysostom](#c-05589555a984eb31) explains why the accusers speak of "another king": the apostles had said nothing against what had been decreed and had made no commotion in the city, so their enemies "bring them under a different charge". [Chrysostom](#c-2093b1c894a2bec9) calls it "a charge of treason", got up against them once again, and admires Jason, who "put himself into danger, and sent them away from it."
+
+[Ammonius](#c-ac221ca00c414b2c), closely followed by [Theophylact](#c-2a52a272a7108315), compares the charge with the one brought against Jesus himself, whom the accusers' fathers had also accused of calling himself king. That earlier charge had some surface plausibility, because the accused was then alive. This one does not, since the accusers themselves held that Jesus was dead. [Theophylact](#c-2a52a272a7108315) adds that earthly kings had nothing more to fear from him, since they saw that he no longer appeared at all. [Chrysostom](#c-05589555a984eb31) likewise asks: "And what are ye afraid of, seeing He is dead?"
+
+[Ammonius](#c-ac221ca00c414b2c) alone goes on to say what is true in the words "another king". The accusers could not hide their lie unless Jesus "was alive but was not visible", and such a king earthly rulers never needed to fear, unless they should see him when entirely visible. But from the apostles' proclamation of the truth, he says, it seems they knew that even though Jesus was not visible, "he was still truly king, and of his kingdom there shall be no end."
 '''

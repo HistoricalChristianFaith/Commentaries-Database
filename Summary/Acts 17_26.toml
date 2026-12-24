@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "842ea05c54a6e325"
-covering_hash = "e99c549e387b201c"
-input_count = 10
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "da5b7d4c7535abf9"
+covering_hash = "3e70b344da29b42e"
+input_count = 14
 text = '''
-The commentators take up two things here: the making of all men from one, and the "times" and "bounds" God appointed. [Irenaeus](#c-8382325443e1d97c) reads the verse with Moses' words that the Most High "set the bounds of the nations after the number of the angels of God", adding that the people which believes "is not now under the power of angels, but under the Lord's [rule]".
+[Chrysostom](#c-d1f120c14a9f3a50) says that giving life to all and making all nations of one blood is "peculiar to God", and he asks his hearers to consider whether the same may not be said of the Son. [Chrysostom](#c-926cbe98b0c090d6) also finds it marvellous that God made so many from one, and that, having made them, he also sustains them in being. For [Theophylact](#c-2b0829af545caef2), Paul is speaking primarily against the Epicureans, who said that everything exists without divine providence: that God set the times and boundaries of human habitation proves that providence.
 
-**"Of one blood all nations"** For [Chrysostom](#c-d1f120c14a9f3a50) this "is peculiar to God": Paul declares mankind, as well as creation, to be God's work. Elsewhere he calls it an "impeachment both of the atoms and of matter", and wonders at it: "Marvellous is this also—of one, to have made so many" ([Chrysostom](#c-926cbe98b0c090d6)). [Bede](#c-eca08bd8e87f55ec) explains that "from one" means from one human being, and that the fuller Greek "from one blood" means the same: blood signifies "the propagation of the flesh", and flesh, as in "All flesh will come to you", the whole human being.
+**"Of one blood"**: [Bede](#c-eca08bd8e87f55ec), who knows the verse as "from one", notes that the Greek has the fuller "from one blood" and says the meaning is the same, from one human being. Blood indicates the propagation of the flesh, and Scripture often says "flesh" for the human being, as in "All flesh will come to you".
 
-**The origin of the soul** [Augustine](#c-ca96f47d976caadc) reports an opponent who argued that because Paul says "of one blood" and not "of one soul", souls are not handed down from parents. Augustine answers that "Constantly does Holy Scripture indicate the whole by a part, and a part by the whole": "of one blood" may mean "of one man", soul included, so the text can be claimed by either side, and passages "such as admit of no ambiguity" must be sought instead. He makes the same point against the same opponent's reading of verses 25-26 together ([Augustine](#c-26232654ac30379f)).
+**Does the soul also come from the first man?** [Augustine](#c-26232654ac30379f) answers a writer who argued from this verse that only the body is passed on by propagation, while soul and spirit have their origin from the Creator. The verse does not prove it, he replies, since "blood" may be a part standing for the whole person, soul included. But he does not claim that it proves the opposite. [Augustine](#c-ca96f47d976caadc) says again that Scripture puts both the part for the whole and the whole for the part, so such texts can neither establish nor demolish the theory that souls are propagated; passages that "admit of no ambiguity" must be sought.
 
-**"The times before appointed, and the bounds of their habitation"** [Chrysostom](#c-dbb9789c3a12e252) offers two readings: either God "did not compel them to go about and seek God", but let them seek within the bounds of their habitation, or he appointed their seeking for "certain appointed times", not continually. [Oecumenius](#c-507ee7e73d136803) and [Theophylact](#c-29e8df3b30956f7c) give only the second. Chrysostom adds that since the heaven stands in every place and every time, "both at every "time" and at every "bound" it was possible to find Him" ([Chrysostom](#c-af27938e385399bd)); Oecumenius, "so that he might be hindered neither by place nor by time", and Theophylact, "at every time and in every place one can find the Lord", follow him.
+**The times and the bounds**: [Chrysostom](#c-dbb9789c3a12e252) offers two readings, both tied to the seeking of God in the next verse. Either God did not compel people to go about in search of him, but let them seek according to the bounds of their habitation; or he appointed certain times for seeking him, not a continual search. [Oecumenius](#c-507ee7e73d136803), in an excerpt his catena gives to Chrysostom, and [Theophylact](#c-29e8df3b30956f7c) have only the second. Yet no time or place shuts anyone out, [Chrysostom](#c-af27938e385399bd) adds, followed by both: the heaven is in every place and stands in all time, so God could be found at every "time" and every "bound".
+
+**The bounds of the nations**: [Irenaeus](#c-8382325443e1d97c) sets beside the verse Moses' words that God fixed the bounds of the nations "after the number of the angels of God". God made one race to dwell upon all the earth, but the people that believes in him is now under the Lord, not under the power of angels.
+
+**One race and local loves**: [Chesterton](#c-ea932b3885606fbc), in the 20th century, says that for a Catholic love of country follows from the brotherhood of all men, since what all men love is "their lands, their lawful boundaries, the memories of their fathers". [Chesterton](#c-946b852710150307) also writes that we make our friends and enemies, but "God makes our next-door neighbour", whom we must love simply "because he is there", as the sample of humanity actually given us.
 '''

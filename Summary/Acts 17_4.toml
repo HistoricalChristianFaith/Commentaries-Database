@@ -1,17 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "fb77e935b4640b85"
-covering_hash = "fb77e935b4640b85"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c8723261257e09ab"
+covering_hash = "c8723261257e09ab"
+input_count = 5
 text = '''
-[Chrysostom](#c-4a8670372e1e3ad9) reads the mixed response to Paul at Thessalonica as God's doing; [Oecumenius](#c-c5fe58afe5519e8f), [Theophylact](#c-12e47a60867f23b8) and [Bede](#c-766601a92490eb2c) ask who the "devout Greeks" were.
+Who were the "devout Greeks" who joined Paul and Silas? [Oecumenius](#c-c5fe58afe5519e8f), closely followed by [Theophylact](#c-12e47a60867f23b8), leaves two possibilities open: they were Jews who spoke Greek, or else they were proselytes to Judaism from among the Greeks. Theophylact says they are called worshippers of God "because they observed the Law"; Oecumenius gives that reason when speaking of the Greek-speaking Jews. [Bede](#c-766601a92490eb2c) includes people whom neither of them mentions: the "worshipers and Gentiles", many of whom were joined to Christ, were both those who had exchanged their gentile rites for Judaism and "those who had remained entirely Gentiles."
 
-**Success as God's doing**: [Chrysostom](#c-4a8670372e1e3ad9) takes the outcome, some persuaded and a great multitude of Greeks and chief women while the other Jews were "moved with envy," as arranged so that the apostles would not think they did it all by their own strength: since the calling was "a matter of God's fore-ordering," "they neither thought great things of themselves as if the triumph were their own, nor were terrified as being responsible." [Cassiodorus](#c-dc30ab8116a68407) simply records that "many among the people and several noble women" believed and joined the apostles' faith.
-
-**"Of the devout Greeks"**: [Oecumenius](#c-c5fe58afe5519e8f) offers two readings: Jews who spoke Greek, called devout "because they observed the law," or "proselytes of the Jews who were from the Greeks." [Theophylact](#c-12e47a60867f23b8) gives the same pair of readings. [Bede](#c-766601a92490eb2c), whose text reads "worshipers and Gentiles," takes it of two groups: "both those who had exchanged their gentile rites for Judaism and those who had remained entirely Gentiles," many of whom were joined to Christ.
-
-**Luke's brevity**: In a separate note [Chrysostom](#c-11271b2cbe04ad01) observes that "the writer mentions only the sum and substance of the discoursing": Luke "is not given to redundancy, and does not on every occasion report the sermons."
+**"Some of them believed":** [Chrysostom](#c-4a8670372e1e3ad9) looks at what the mixed response did for the apostles themselves. Some were persuaded, with many devout Greeks and leading women, while others did the contrary, moved with envy (v. 5). This kept the apostles from thinking that they did it all by their own strength, rather than by God's permission. And because being called was itself something God had ordered beforehand, they "neither thought great things of themselves as if the triumph were their own, nor were terrified as being responsible (for all)."
 '''

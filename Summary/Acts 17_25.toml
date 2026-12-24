@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "4fdef65b53a522b6"
-covering_hash = "b0bd243a34980752"
-input_count = 11
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "63e3c90d4fc6ed96"
+covering_hash = "827450b608d4450f"
+input_count = 12
 text = '''
-Chrysostom reads the verse as part of Paul's careful pedagogy. In a homily on Genesis he counts "nor is he served by the hands of men" among the teaching drawn from visible things that Paul knew "was suited to them" ([Chrysostom](#c-c288bbbf6a7a06ef)); in his Acts homilies he observes how "little by little, he brings in the philosophy" and ridicules heathen error ([Chrysostom](#c-d1f120c14a9f3a50)), and how Paul, speaking "as unto children", holds back the great doctrines while declaring "Creation, Lordship, the having need of naught, authorship of all good" ([Chrysostom](#c-926cbe98b0c090d6)). The giver is God, not "the partial" deities, and having made men he also sustains them in being.
+[Chrysostom](#c-ab1f9a73f3b2c922), followed by [Theophylact](#c-830e86b27cec7173), finds in this verse two proofs that God is God: he needs nothing, and he supplies all things to all. For Chrysostom the first is divine but not enough by itself; the second must be added to it. [Augustine](#c-f269ae2f9968283e) takes up a different question, what "giveth" can and cannot prove about where souls come from.
 
-**"Neither is worshipped with men's hands"** Was God not served by hands among the Jews? [Chrysostom](#c-ab1f9a73f3b2c922) answers: "Not by hands, but by the understanding", citing the psalm "Shall I eat the flesh of bulls...?" [Oecumenius](#c-bc00d468c52ac1eb) and [Theophylact](#c-56239205da63c9d4) follow him, with the same psalm. [Bede](#c-0653021e15e6b858) puts it briefly: "the giver of all benefits does not need the blood of sacrifices".
+**"Neither is worshipped with men's hands":** The words raise an objection: did the Jews not worship God with their hands? [Chrysostom](#c-ab1f9a73f3b2c922) answers, "Not by hands, but by the understanding." God did not seek even those acts of worship out of need, for he asks in the Psalm whether he eats the flesh of bulls or drinks the blood of goats. [Oecumenius](#c-bc00d468c52ac1eb) and [Theophylact](#c-56239205da63c9d4) give the same answer with the same Psalm. [Bede](#c-0653021e15e6b858) takes the verse as part of Paul's reasoned case against idols: the giver of all benefits "does not need the blood of sacrifices."
 
-**"As though he needed any thing ... he giveth"** [Chrysostom](#c-ab1f9a73f3b2c922) finds here "Two proofs of Godhead: Himself to have need of naught, and to supply all things to all men", beside which Plato and Epicurus are "but trifling"; [Theophylact](#c-830e86b27cec7173) repeats the two proofs. In his homilies on the Statues [Chrysostom](#c-8eac0edbba6cc91b) uses the verse to show that God "must be independent", setting it beside Isaiah and David.
+**"He giveth to all":** [Chrysostom](#c-926cbe98b0c090d6) marvels that God not only made so many from one but also sustains in being what he made. [Theophylact](#c-2b0829af545caef2) thinks Paul is speaking mainly against the Epicureans, who said that everything exists without divine providence; God's giving life and breath, together with his fixing of times and boundaries in the next verse, proves that providence.
 
-**"Life, and breath"** [Chrysostom](#c-ab1f9a73f3b2c922) says Paul makes God "the Creator of the soul also, not its begetter", overthrowing the doctrine of matter; [Theophylact](#c-830e86b27cec7173) says the same. [Augustine](#c-f269ae2f9968283e) reports an opponent who argued from the present tense "giveth" that God forever gives fresh souls, not by propagation; he replies that after the resurrection no more souls will be given, and that God also gives bodies, though through propagation. Answering the same opponent's claim that the verse refers the soul to the Creator and the body to propagation, [Augustine](#c-26232654ac30379f) writes: "No doubt "He giveth;" the fact is not in dispute; our question is, How does He give it?" Whether souls are propagated he leaves open: "a position which I neither maintain nor refute" ([Augustine](#c-f269ae2f9968283e)).
+**"Life, and breath" and the soul:** [Chrysostom](#c-ab1f9a73f3b2c922) concludes that God is the soul's Creator, "not its begetter," and [Theophylact](#c-830e86b27cec7173) repeats the point. [Augustine](#c-f269ae2f9968283e) answers a writer who argued from the present tense, "giveth," that God is forever giving souls, and so does not give them by propagation from parents. Augustine replies that no one will be born after the resurrection, so the giving will end. Nor does the word rule out propagation, since God himself gives us our limbs and senses, though by that means. That souls are given by propagation is a position which, he says, "I neither maintain nor refute." That God gives, [Augustine](#c-26232654ac30379f) adds later in the work, is not in dispute; the question is how, "By fresh inbreathing in every instance, or by propagation?"
+
+**A lesson fitted to its hearers:** [Chrysostom](#c-c288bbbf6a7a06ef) says elsewhere that Paul, guided by the Spirit, began from visible things because this teaching suited the Athenians. In a homily on Acts, [Chrysostom](#c-926cbe98b0c090d6) says that Paul speaks to them "as unto children," declaring that God needs nothing and is the author of all good, but leaving how God is to be worshipped for a later time.
 '''

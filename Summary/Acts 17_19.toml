@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "c8947ee50037e82a"
-covering_hash = "c8947ee50037e82a"
+covering_hash = "c2c121ac2c2b08f2"
 input_count = 6
 text = '''
-The commentaries on this verse ask why the Athenians brought Paul to the Areopagus, where [Chrysostom](#c-9628887bda03498d) and [Theophylact](#c-16dffff3cb60e4d7) differ sharply, and what the place and its name were.
+The main question here is why Paul was taken to the Areopagus, a court that tried cases of murder. [Chrysostom](#c-9628887bda03498d) says it was "not to punish, but in order to learn", and takes the words "May we know" as asked in hope of learning. Later in the same homily [Chrysostom](#c-4b7ccd22c9999b51) asks again why they brought him there, noting that the Athenians no longer had their own laws but were subject to the Romans. This time he answers that they meant to overawe him.
 
-**Why they brought him.** Chrysostom answers both ways in his homily. In one passage they bring him there "not to punish, but in order to learn" ([Chrysostom](#c-9628887bda03498d)); in another he notes that the Athenians "no longer enjoyed their own laws, but were become subject to the Romans," and says they haled him there "Meaning to overawe him" ([Chrysostom](#c-4b7ccd22c9999b51)). [Oecumenius](#c-418b2b1d5169d06e) takes the harsher view: "not so much to learn, but so that he might be punished." [Theophylact](#c-16dffff3cb60e4d7) puts it more flatly still: "Not in order to learn from him, but in order to punish him." [Cassiodorus](#c-589026cad63b10f7), paraphrasing, sees a more open hearing: citizens brought him "to the Areopagus, where a gathering of philosophers was assembled," and the wise "desired to hear the doctrine that he was spreading far and wide."
+[Theophylact](#c-16dffff3cb60e4d7) says the reverse of that first answer: they led Paul there to punish him, not to learn from him. [Oecumenius](#c-418b2b1d5169d06e), in an excerpt his catena gives to a letter of Isidore of Pelusium, is a little less absolute: "not so much to learn, but so that he might be punished". [Cassiodorus](#c-589026cad63b10f7) says nothing of a court or of punishment. In his retelling some citizens seized Paul and brought him to the Areopagus, where philosophers were gathered, and the wise set him in the middle and wished to hear his doctrine.
 
-**The Areopagus.** Chrysostom, Oecumenius and Theophylact each call it the court where murder or homicide was tried. [Oecumenius](#c-418b2b1d5169d06e), whose passage is credited to a letter of Isidore of Pelusium, says it was named for Ares, who "as they say, there administered justice concerning adultery"; [Theophylact](#c-16dffff3cb60e4d7) says instead that "Ares (or Mars) was punished for adultery" there. Both explain *pagos* as a high place, since the tribunal stood on a hill. [Jerome](#c-c70c0215feaec8b9), in his book of name meanings, rejects the gloss "a first solemnity" as forced, "since it is the name of the Athenian court, which received its name from Mars."
+**"This new doctrine"**: [Theophylact](#c-16dffff3cb60e4d7) remarks that these philosophers spent all their time talking and listening to others, yet considered what Paul told them a novelty they had not heard before. A crucified man would have been no novelty, he explains, but Paul was saying "that God was crucified and rose again", and that was indeed new.
+
+**"Areopagus"**: The name is explained as the hill of Ares, or Mars, but with different stories. In the excerpt in [Oecumenius](#c-418b2b1d5169d06e), Ares is said to have administered justice there concerning adultery; in [Theophylact](#c-16dffff3cb60e4d7), he was himself punished there for adultery. [Jerome](#c-c70c0215feaec8b9), in his book on Hebrew names, gives the meaning "a first solemnity", but calls it forced, since this is the name of the Athenian court and comes from Mars.
 '''
