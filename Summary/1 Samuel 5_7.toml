@@ -1,13 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "1ccfdf9085d53c66"
 covering_hash = "1ccfdf9085d53c66"
 input_count = 3
 text = '''
-[Gregory](#c-3963e67fbe3e5dcb) reads the Ashdodites' complaint as the Gentiles' response to the coming of the faith: when they saw "temples destroyed, sacrifices ceasing," and husbands, wives, parents and children separated by conversion, "what else could they think but that the hand of the Lord was heavy both upon them and upon their superstition?" In an alternative reading, [Gregory](#c-91822eec2ba35b48) takes "Let the ark not remain among us" to signify those Gentiles who heard the word but, "being by no means predestined to eternal life, refused to believe."
+[Bede](#c-7de659cd4d20e05e) takes the men of Ashdod as idol worshippers who feel the power of Christ against their gods, yet refuse his faith for fear of having to renounce those gods. False Christians, he says, do something similar: seeing that faith in Christ forbids the sins they love, they detest it as much as they can, lest they be told to extinguish "the desires which they serve in place of God." People like the men of Ashdod also refuse to know the Scriptures, so as not to have to act on what they learn. They lean on the Lord's sentence that those ignorant of his will receive fewer stripes, but miss the "great difference between being simply ignorant and refusing to know what ought to be learned." So, feeling this as harsh to their own wills, they push "the ark of heavenly knowledge" away from themselves.
 
-[Bede](#c-7de659cd4d20e05e) applies the refusal two ways: idol worshippers who feel Christ's power against their gods reject his faith lest they have to renounce them, and false Christians detest the faith because it forbids the sins they love. Such people refuse to know the Scriptures so as not to be bound to act on them, counting on the lighter stripes promised to the ignorant, and miss the "great difference between being simply ignorant and refusing to know what ought to be learned"; so "they impudently repel the ark of heavenly knowledge from themselves."
+[Gregory the Dialogist](#c-3963e67fbe3e5dcb) reads the complaint that God's hand is upon both them and Dagon as that of people who saw temples destroyed, sacrifices ceasing, and husbands and wives, parents and children separated from one another. What else could they think, he asks, but that the Lord's hand was heavy "both upon them and upon their superstition"? In a further passage [Gregory](#c-91822eec2ba35b48) says that their words, "Let the ark not remain among us," can signify the perversity of those Gentiles who heard the word of faith and refused to believe, "being by no means predestined to eternal life." The ark's being led around then means that the holy preachers withdrew the word of truth from them and revealed the mysteries of faith to those who were worthy.
 '''

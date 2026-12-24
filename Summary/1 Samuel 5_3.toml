@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "954487ebc02b0de1"
 covering_hash = "954487ebc02b0de1"
 input_count = 7
 text = '''
-The fall of Dagon is read as a lesson to the Philistines ([Origen](#c-d8df0d96eb568790), [Chrysostom](#c-5dcd80057c02ca93), [Theodoret](#c-e37deade54aade07)) and, by [Gregory](#c-9619ff1b3d46b67f) and [Bede](#c-b5ac153cd881484f), as idolatry giving way before the preaching of the faith. Gregory and Bede take Dagon's re-erection in opposite senses.
+Dagon's fall is read here in two ways: by [Origen](#c-d8df0d96eb568790), [Chrysostom](#c-5dcd80057c02ca93) and [Theodoret](#c-e37deade54aade07) as God's answer to the Philistines who had captured his ark, and by [Gregory](#c-9619ff1b3d46b67f) and [Bede](#c-b5ac153cd881484f) as a figure of idolatry losing its hold when the faith was preached.
 
-**Why Dagon fell.** [Origen](#c-d8df0d96eb568790) says it showed the foreigners that God had not been defeated: "the sins and impieties of the Jews had brought about the defeat." Dagon fell before the ark "not in order to worship — for he was not worthy — but in order to be crushed." [Chrysostom](#c-5dcd80057c02ca93) makes the same point, "the defeat was not due to God's weakness but to the transgressions of those who worshipped him," and adds that the ark attacked the temple rather than making it holy. For [Theodoret](#c-e37deade54aade07), God staged "a spectacle for the spectators, so that the Philistines might perceive the difference between false god and true God."
+**Why Dagon fell.** For [Origen](#c-d8df0d96eb568790), the foreigners were to learn that they had not conquered God by their own power: the sins of his people had brought about the defeat. The idol did not go down before the ark in worship, "for he was not worthy", but "in order to be crushed", as then happened. [Chrysostom](#c-5dcd80057c02ca93) also says that God was teaching the enemy that the defeat came from his worshippers' transgressions, not from his weakness. But he tells the story to answer those who think a place holy because the Law and the prophets are kept there: the ark did not make Dagon's temple holy, but "openly attacked it".
 
-**Face down.** [Gregory](#c-9619ff1b3d46b67f) makes the first day the hearing of the preaching and the second the knowledge of faith, in which idolatry "lost its standing." The idol's face stands for its show of reason, so lying face down is "to be utterly unable to deceive with the frauds of its simulation those who now know the truth." [Bede](#c-b5ac153cd881484f) sees idolatry falling away, through miracles worked by the heralds of the faith, "among those who were able to be converted to Christ."
+**"Set him in his place again."** [Chrysostom](#c-2c3ffb5dd1729f80), in his discourse on Babylas, says that they put the statue back because they did not grasp God's power from this first fall; the next day they found it broken. [Theodoret](#c-e37deade54aade07) sees a spectacle staged by God to show them "the difference between false god and true God". Raising the idol was folly, but experience taught them in the end, and they returned the ark with offerings.
 
-**"Set him in his place again."** For [Chrysostom](#c-2c3ffb5dd1729f80) and [Theodoret](#c-e37deade54aade07) the Philistines raised the idol again because they did not grasp God's power ("In their folly," Theodoret says). Gregory gives the act a good sense: the Gentiles examined their faith and their old custom more closely. In [Gregory](#c-21d17974aa157d5c)'s words, it means "to examine the state of idolatry with subtle consideration," and "the more subtly the error of idolatry is examined, the more truly it is condemned." [Bede](#c-b5ac153cd881484f), by contrast, sees idolatry recovered "among those who moved the weapons of perfidy against the truth."
+**A figure of the Gentiles' conversion.** For [Gregory](#c-9619ff1b3d46b67f), Dagon's temple is the unbelieving soul once polluted by idolatry, and the ark brought into it is the mysteries of faith impressed on Gentile hearts. The first day is the hearing of the preaching; the next is the knowledge of faith, in which idolatry falls. Dagon lies on his face because an idol's face stands for its pretense of reason, which can no longer deceive those who know the truth. [Bede](#c-b5ac153cd881484f) likewise sees idolatry falling away, as miracles shone out through the heralds of faith, among those able to be converted.
+
+On Dagon's being set up again the two differ. [Gregory](#c-21d17974aa157d5c) takes it as the Gentiles examining idolatry closely in the light of the truth they already know, and the more closely its error is examined, "the more truly it is condemned". For [Bede](#c-b5ac153cd881484f) it is idolatry, though already exposed as vanity, being recovered among those who took up "the weapons of perfidy against the truth".
 '''
