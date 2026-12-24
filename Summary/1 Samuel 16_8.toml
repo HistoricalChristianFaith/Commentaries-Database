@@ -3,13 +3,13 @@
 [summary]
 generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "3d301ed7a6556606"
-covering_hash = "3d301ed7a6556606"
-input_count = 3
+input_hash = "834346ed0a255ba0"
+covering_hash = "834346ed0a255ba0"
+input_count = 4
 text = '''
-[Gregory the Dialogist](#c-ed2e39a8e177bf58) reads the rejection of Abinadab through his name, which he takes to mean "urbane." The urbane, he says, are those who set aside their focus on heavenly things and strive to show themselves vigorous in outward pursuits. God therefore passes this son over by deliberate counsel, because the church does not choose for the governance of souls "one who is vigorous in secular affairs, but one who is distinguished in spiritual conduct." A faithful pastor ought to provide his flock with heavenly and eternal things, not earthly and fleeting ones.
+Only [Gregory the Dialogist](#c-ed2e39a8e177bf58) takes up Abinadab himself, whom he calls Aminadab, and he reads the rejection through the name, which he says means "urbane." The urbane, he explains, are those who have set aside their focus on heavenly things and strive to show themselves vigorous in outward pursuits. So the son is rightly passed over, because the church chooses for the governance of souls "one who is distinguished in spiritual conduct," not one vigorous in secular affairs. A faithful pastor ought to provide his flock with heavenly and eternal things, not earthly and fleeting ones.
 
-[Bede](#c-8a60d3aa21a430d2) takes the first three sons together, as figures of those who came from the Synagogue. None of them is found worthy to be anointed because, though the Synagogue produced "doctors of the law, prophets, and psalmists," these are all only "participants," and in none of them is "the author of human salvation found."
+The others take this refusal together with those of his brothers. [Bede](#c-8a60d3aa21a430d2) reads the first three sons, none of whom is found worthy to be anointed, as a figure of the Synagogue: it produced doctors of the law, prophets, and psalmists, but these are only "participants," and "in none of them is the author of human salvation found." [Jerome](#c-717b0f676643827d) looks instead at Samuel, who takes every son in turn for the one the Lord was looking for and is reproved each time, which he counts as evidence of "the weakness of the human mind."
 
-[Jerome](#c-717b0f676643827d) looks instead at the one doing the choosing. He says that Samuel supposed each son of Jesse in turn to be the one the Lord was looking for, and was reproved each time, which gives evidence of "the weakness of the human mind."
+[Theodoret of Cyrus](#c-1f833ae027399a42) recalls the scene to explain a verse of the Psalms, "I am young and held in contempt." All the other sons were rejected "though they were adorned with strength and power and beauty of body," while the lad tending the flocks, whom Jesse thought unsuited to be king, was anointed. Theodoret hears the psalmist remembering this gift and, because of it, aiming to keep God's decrees eagerly.
 '''

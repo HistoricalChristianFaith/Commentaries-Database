@@ -3,13 +3,13 @@
 [summary]
 generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "9a2cdc6cff0ba3f3"
-covering_hash = "9a2cdc6cff0ba3f3"
-input_count = 3
+input_hash = "95b9361af7840586"
+covering_hash = "95b9361af7840586"
+input_count = 4
 text = '''
-[Jerome](#c-717b0f676643827d) takes Samuel's words as a plain error: the prophet considers each of Jesse's sons in turn to be the one the Lord wants and is corrected each time, "giving evidence of the weakness of the human mind."
+[Jerome](#c-717b0f676643827d) takes Samuel's words about Eliab as a plain mistake. The prophet supposes each son of Jesse in turn to be the one the Lord is looking for, and is corrected each time, "giving evidence of the weakness of the human mind."
 
-[Gregory](#c-c90b88277f282050) reads the scene as a lesson in choosing bishops, and in his text Samuel's words are a question: "Is this the Lord's anointed before Him?" Samuel's seeing Eliab is the pastor recognizing as worthy to lead a man who has both good works and knowledge of the truth. His asking is the chief teacher who, though he recognizes the candidate's life and understanding, "still inquires about the virtue of humility." Eliab stands for those who "do good and are learned, yet are arrogant." Gregory finds this in his name, interpreted as "my God is father": such people call God father as "mine" rather than "ours", boasting that they became sons of God by singular merit. Eliab is therefore rejected, since neither works nor learning are commended in the Church without humility.
+[Gregory the Dialogist](#c-c90b88277f282050), whose text has Samuel ask, "Is this the Lord's anointed before Him?", reads the scene as a lesson in choosing bishops. Samuel sees Eliab as a pastor sees a candidate who has both good works and knowledge of the truth, and so seems worthy to lead. The question is a careful one: the chief teacher already recognizes the man's life and understanding, "but still inquires about the virtue of humility." Eliab stands for those who "do good and are learned, yet are arrogant." Gregory finds this in his name, interpreted as "my God is father": such people boast that they have become sons of God by a merit all their own, where the humble would call him our Father, together with the rest of the elect. Eliab is therefore rejected, since neither works nor learning are commended in the Church without humility.
 
-[Bede](#c-8a60d3aa21a430d2) looks instead to Christ. The first three sons brought in, Eliab among them, are the doctors of the law, prophets and psalmists whom the Synagogue produced. None is found worthy to be anointed, because all these are "participants", and "in none of them is the author of human salvation found."
+[Bede](#c-8a60d3aa21a430d2) reads Jesse's first three sons, Eliab among them, in the light of what the Synagogue produced: doctors of the law, prophets and psalmists. None of the three sons is found worthy to be anointed, because all those whom the Synagogue produced "are participants," but in none of them "is the author of human salvation found."
 '''

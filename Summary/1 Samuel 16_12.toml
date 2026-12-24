@@ -3,13 +3,19 @@
 [summary]
 generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "27802b788806f048"
-covering_hash = "27802b788806f048"
-input_count = 4
+input_hash = "9e7c72fec1210c03"
+covering_hash = "9e7c72fec1210c03"
+input_count = 5
 text = '''
-David's looks are read here as signs: of his own discernment, of Christ, and of what a pastor should be. [Origen](#c-7b574825b293d67a) sets him beside Esau, who was also ruddy, but with "the deadness that comes from sin" and a thirst for Jacob's murder. David's ruddiness comes with beauty of eyes, which indicates his "power of discernment."
+David's looks are read here as a sign of his own discernment ([Origen](#c-7b574825b293d67a)), as a portrait of the good pastor ([Gregory](#c-66bcc007bd6d700f)), and as a figure of Christ ([Gregory](#c-c6bb767249d7a15e) again, and [Bede](#c-0be3f10fcaef9a3d)).
 
-[Gregory](#c-c6bb767249d7a15e) and [Bede](#c-0be3f10fcaef9a3d) both see Christ in David, ruddy with the blood of his Passion. For Bede his beauty is his sinlessness, so that he is "white in action, ruddy in blood"; and David, rejected by his brothers and anointed alone, signifies Christ as the beloved "Chosen from thousands" in the Song of Solomon. Gregory takes the beautiful appearance as the immortality Christ put on in rising again, and the fair face as his eternal divinity, now believed but not yet seen. He also finds the three in Christ's life on earth: he loved ardently, knew all things, and did all things well.
+**The boy brought in.** [Theodoret](#c-1f833ae027399a42) hears David recalling this day in the psalm verse "I am young and held in contempt": though his parents thought him worthless, God made him "at once prophet and king", and for this he is eager to keep God's decrees.
 
-[Gregory](#c-66bcc007bd6d700f) also applies the description to the Church's teacher, who must be ruddy with ardent love, handsome in contemplation, and fair of face in upright conduct. In a second reading the redness is the labor of good work and the fair face is perfect charity, without which he is not worthy of the office. "Arise, anoint him" then warns those who ordain: they must first perceive the candidate's high merits, whereas undiscerning pastors who knowingly promote the negligent "anoint but do not arise." Where David signifies Christ, [Gregory](#c-c6bb767249d7a15e) takes anointing as preaching him: the preacher must rise in work, contemplation, wisdom of the word and charity.
+**"Ruddy".** [Origen](#c-7b574825b293d67a) contrasts David with Esau, who was also ruddy, but with the deadness of sin and a thirst for Jacob's murder. David's ruddiness came with beauty of eyes, which indicates his "power of discernment".
+
+**A portrait of the pastor.** For [Gregory](#c-66bcc007bd6d700f), the teacher set over others must be ruddy with the fervor of charity, or with the labor of pious work; handsome in appearance through contemplation; and fair of face, first in visible uprightness of life, then in charity itself. Charity is the "face" by which a person is recognized, and so the bridegroom does not know the foolish virgins, for all their labor. The order matters: no one reaches contemplation without first laboring in good works, and without perfect charity even the contemplative is not worthy of the office.
+
+**A figure of Christ.** [Gregory](#c-c6bb767249d7a15e) elsewhere sees Christ reddened by his Passion, beautiful in the immortality of his resurrection, and fair of face in the splendor of his divinity, which is now believed and will then be seen. The same three also fit his life on earth: he loved ardently, knew all things and did all things well. [Bede](#c-0be3f10fcaef9a3d) too sees the blood of the Passion in the redness, and finds the beauty in Christ's sinlessness. He compares the bride's words, "My beloved is white and ruddy", which he explains as "white in action, ruddy in blood". For him David's being brought in answers to the Lord's coming in the flesh, which Simeon and other saints had desired.
+
+**"Arise, anoint him".** [Gregory](#c-66bcc007bd6d700f) applies this to those who ordain: they must rise in contemplation to perceive the candidate's merits. Pastors who knowingly promote the negligent "anoint but do not arise". Where David signifies Christ, [Gregory](#c-c6bb767249d7a15e) takes the anointing as preaching: whoever would proclaim the Lord must first rise in work, contemplation, wisdom and charity.
 '''

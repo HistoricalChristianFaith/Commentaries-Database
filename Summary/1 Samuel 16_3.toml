@@ -3,15 +3,19 @@
 [summary]
 generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "fca754483076f554"
-covering_hash = "fca754483076f554"
-input_count = 4
+input_hash = "87fd30a7425850e3"
+covering_hash = "87fd30a7425850e3"
+input_count = 5
 text = '''
-[Gregory the Dialogist](#c-615077a6ffc6de71) reads the verse as a rule for choosing the Church's pastors. Jesse is called first, he says, "perhaps" to suggest that subjects should not be promoted without the knowledge of their superiors; without the master's will, nothing is to be done about the subject. "You shall anoint the one whom I shall show you" then leaves ordainers nothing of their own judgment: "it is God's part to show the person; it is the ordainer's part to provide the anointing." Those who promote out of favoritism anoint people God has not shown. God shows his choice through the Scriptures, which record what kind of person a teacher of the Church ought to be.
+[Gregory the Dialogist](#c-615077a6ffc6de71) finds in God's instructions to Samuel a rule for choosing the Church's pastors, and [Gregory](#c-78bea760db83c30e) also reads the anointing of David as the preaching of Christ. [Bede](#c-5ea0d76c3776c1b6) hears God's answer to prophets and apostles who expect to be killed for their message.
 
-In a second reading, [Gregory](#c-78bea760db83c30e) takes David as the Redeemer and Samuel as the new preachers, for whom to anoint Christ is to preach his holiness to those who do not know it. The one to be anointed must be shown by the Father, as Peter was told that the Father, not flesh and blood, had revealed Christ to him.
+**"Call Jesse to the sacrifice."** [Gregory](#c-615077a6ffc6de71) suggests, with a "perhaps", that Jesse is called first because subjects should not be promoted without the knowledge of their superiors. For [Bede](#c-5ea0d76c3776c1b6), the call to the sacrifice means inflaming one's listeners to accept martyrdom. He also applies it specially to John the Baptist, who called his hearers to the baptism of repentance.
 
-[Bede](#c-5ea0d76c3776c1b6) hears God answering prophets and apostles who fear being killed for their preaching. Calling to the sacrifice means stirring their listeners to martyrdom, and God promises to show them by his Spirit, not through men, what to say or do, and who Christ is and where and when he will come. He adds that this can be understood especially of John the Baptist, who called his listeners to the baptism of repentance and was shown by God, through the sign of the Holy Spirit, to whom he should bear witness.
+**A sacrifice that hides an anointing.** [Gregory](#c-848f829647dfdab4) says the cruelty of tyrants must sometimes be eluded by "pious deception", but in such a way that the guilt of lying is avoided. What is said must really take place, though part of it is kept silent: Samuel does sacrifice, and he conceals only the anointing.
 
-On the literal level, [Gregory](#c-848f829647dfdab4) defends the plan of going to sacrifice while keeping the anointing hidden. A tyrant's cruelty may be eluded in this way only if the guilt of lying is avoided, and Samuel spoke the truth, since the sacrifice really took place.
+**"I will shew thee what thou shalt do."** In [Bede](#c-5ea0d76c3776c1b6), God promises to teach his prophets by his Spirit, not by men, what to say and do, and "who, where, or when Christ will come." So too God himself, by the sign of the Holy Spirit, showed John to whom he should bear witness.
+
+**"Him whom I name unto thee."** [Gregory](#c-615077a6ffc6de71) concludes that those who ordain are left nothing of their own judgment: "it is God's part to show the person; it is the ordainer's part to provide the anointing." Those who favor persons over merits anoint kings whom God has not shown. The one God shows is the one commended by the Scriptures, which record what a teacher of the Church ought to be.
+
+Where David stands for the Redeemer, [Gregory](#c-78bea760db83c30e) takes Samuel as the order of new preachers, and anointing as making Christ's holiness known to those ignorant of it. The Father must point him out, since no one comes to Christ unless the Father draws him; so Peter, taught by the Father and not by flesh and blood, anointed, as it were, one who had been shown to him.
 '''

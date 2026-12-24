@@ -3,13 +3,17 @@
 [summary]
 generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "51e57e91d825843f"
-covering_hash = "51e57e91d825843f"
-input_count = 4
+input_hash = "e0ccca8f6a2e5bdb"
+covering_hash = "e0ccca8f6a2e5bdb"
+input_count = 5
 text = '''
-Why were seven sons brought forward and none chosen? [Gregory the Dialogist](#c-47bbf4c7ffe1dd8b) sees a puzzle in the number: seven usually signifies perfection, as in the gifts of the Holy Spirit in Isaiah 11, yet here it marks men who are turned away. His answer is that many receive the Spirit's grace for living well but not for teaching. They govern themselves strongly, but cannot protect others through doctrine, and so are not chosen for "the governance of souls". He draws a rule for those who ordain: do not rush, and never set the unworthy over others by any dispensation, but keep seeking as Samuel did, since the fit are often hidden and are not shown unless they are long sought.
+Why were seven sons brought forward and none of them chosen? [Gregory the Dialogist](#c-47bbf4c7ffe1dd8b) answers in two ways: the seven are good people who are not fit to teach and govern others, and, as [Gregory](#c-96ac79bc04e68cda) says in another passage, they are the perfect ones of the Synagogue, none of whom is the Redeemer. [Bede](#c-c7c194729c2417e2) takes them as those perfect according to the law, who cannot save the world, while [Jerome](#c-717b0f676643827d) looks at Samuel's own mistakes.
 
-In another passage [Gregory](#c-96ac79bc04e68cda) reads the scene of Christ. The seven are "all the perfect ones of the Synagogue", and none of them is the Redeemer. They are brought forward so that, when great men are compared with him, his surpassing dignity may be seen; he is not found among them because they are "mere men". [Bede](#c-c7c194729c2417e2) reaches a similar point from the number itself: seven suits the law because of the sabbath, as eight suits the Gospel because of the resurrection, so none of those perfect according to the law, however high in merits, can suffice to save the world.
+**Good, but not fit to govern souls.** Seven usually signifies perfection, says [Gregory](#c-47bbf4c7ffe1dd8b), pointing to the gifts of the Spirit in Isaiah, so it seems strange that the rejected should be seven. His answer is that many receive the Spirit's grace "for living well" but not for teaching: they govern themselves strongly, yet cannot protect others through doctrine. Those who ordain should therefore not be hasty, but keep seeking as Samuel did after so many were rejected. Suitable pastors are often hidden, and though only God can reveal them, they are not shown unless they are sought for a long time. No dispensation should put the unworthy over others.
 
-[Jerome](#c-717b0f676643827d) looks instead at Samuel, who took each son in turn for the one the Lord wanted and was reproved each time, which shows "the weakness of the human mind".
+**None of them the Redeemer.** Elsewhere [Gregory](#c-96ac79bc04e68cda) takes the seven as "all the perfect ones of the Synagogue". They are brought forward so that, by comparison with great men, we may see how far the Redeemer's dignity surpasses theirs; he is not found among them "because they are mere men". [Bede](#c-c7c194729c2417e2) explains the number by the sabbath: seven fits the law, as eight fits the Gospel because of the resurrection. Those perfect according to the law, however high in merits and strong in virtues, cannot "suffice to save the world".
+
+**Samuel's judgment.** For [Jerome](#c-717b0f676643827d), Samuel supposes each son in turn to be the one the Lord wants and is reproved each time, which shows "the weakness of the human mind".
+
+**The brothers and David.** [Theodoret](#c-1f833ae027399a42) notes that the others were rejected "though they were adorned with strength and power and beauty of body". He hears David recalling the gift of his own anointing in the psalm, "I am young and held in contempt": considered worthless by his parents, he was made prophet and king by God, and so is eager to keep God's decrees.
 '''
