@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "62c564c502ac225e"
-covering_hash = "42707ac61a460e13"
+covering_hash = "8750ba13628ca01b"
 input_count = 5
 text = '''
-[Chrysostom](#c-59a52c2dea0cdf2e) sees a purpose in Rhoda's failure to open "for joy": it was "well done", so that the household would not be amazed at seeing Peter at once but would doubt, and "their minds may be exercised". Her running in is the natural eagerness of someone who has news: "she was eager to be herself the bringer of the good tidings". [Theophylact](#c-cbdd95dfd210688c) follows him. He begins "Notice the reverence of the servant girl" and says the delay "turned out beautifully", since the others, startled by a sudden appearance, might not have believed it was Peter, "since even as it was they did not want to believe." In another short remark [Chrysostom](#c-44cc8500fce2dc70) takes Rhoda as an example: "Mark even the servant-girls, how full of piety they are".
+Rhoda leaves Peter standing outside, yet [Chrysostom](#c-59a52c2dea0cdf2e) and [Theophylact](#c-cbdd95dfd210688c) find no fault in her: her joy does her credit, and the delay it caused turned out well. [Arator](#c-4663ae6e0dbab7e0) sees in her an echo of the women who saw the risen Christ.
 
-[Jerome](#c-f9400807e51860d7) mentions the scene only in passing: Rhoda "announced Peter, and told the Apostles", who suspected a phantom.
+**"For gladness."** [Chrysostom](#c-44cc8500fce2dc70) stops at these words to say, "Mark even the servant-girls, how full of piety they are", and [Theophylact](#c-cbdd95dfd210688c) likewise points to the girl's "reverence". In another passage [Chrysostom](#c-59a52c2dea0cdf2e) remarks that even the servant-girls were now "upon an equality" with the other believers. She ran in, he says, "just as we are wont to do", eager "to be herself the bringer of the good tidings".
 
-[Arator](#c-4663ae6e0dbab7e0) reads the girl as a figure. The first to see Peter returned "from the darkness", she recalls how "the Lord himself, rising [from the dead], approached the sight of women"; "the glory of his returning flesh spoke to the sex that his mother has."
+**The unopened gate.** Both think it good that the household heard of Peter before seeing him, but they explain it differently. For [Chrysostom](#c-59a52c2dea0cdf2e), it spared them the amazement of seeing him at once, and it also left them incredulous, so that "their minds may be exercised". [Theophylact](#c-cbdd95dfd210688c) reasons that, astonished by a sudden appearance, they "would perhaps not have believed that it was he", since even as it was they did not want to believe.
+
+**Her news.** [Jerome](#c-f9400807e51860d7) explains why her report was not believed: the danger had been so great that the apostles did not think Peter had escaped, and "suspected it was a phantom".
+
+**A girl as first witness.** For [Arator](#c-4663ae6e0dbab7e0), the girl shows that Peter "has come back from the darkness". Christ's grace allowed something similar to his own rising, when he "approached the sight of women" and the glory of his returning flesh spoke to the sex his mother has. Arator also sees here the church, "which must carry unrestrained gladness to every flock", recognizing Peter.
 '''

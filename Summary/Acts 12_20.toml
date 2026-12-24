@@ -1,17 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "089e6798797875a4"
 covering_hash = "089e6798797875a4"
 input_count = 6
 text = '''
-The commentators ask why Luke tells this political episode at all, and what lay behind the quarrel with Tyre and Sidon. [Chrysostom](#c-385f62fcbc1539ca) puts the question bluntly: "Say, what has it to do with the Gospel, that Herod is incensed with the Tyrians and Sidonians?" His answer is that it shows "how immediately justice seized him", though for his arrogant speaking rather than for Peter's sake; [Theophylact](#c-537ff91feac89a97) gives the same reason, that the story shows "how immediately punishment overtook Herod."
+What has Herod's quarrel with Tyre and Sidon to do with the Gospel? [Chrysostom](#c-385f62fcbc1539ca) raises the question himself and answers that the story leads to something that is "not a small matter": "how immediately justice seized him", though for his arrogant speaking and not because of Peter. [Theophylact](#c-537ff91feac89a97) likewise says that the story Luke mentions makes evident how immediately punishment overtook Herod. [Chrysostom](#c-f43e8350249e716f) also thinks Luke gives the names here to show that he "keeps to the truth in all things", since he is about to relate a matter of history.
 
-**Luke's accuracy.** In another passage [Chrysostom](#c-f43e8350249e716f) says Luke adds the names of the cities and of Blastus "that it may be shown how he keeps to the truth in all things." He guesses at the cause of their suit ("For probably there was a famine") and suggests Herod withdrew from Jerusalem partly to bring the men of Tyre and Sidon to apologize.
+**"Their country was nourished by the king's country."** [Chrysostom](#c-f43e8350249e716f) supposes that there was probably a famine. [Bede](#c-1b4fbc9cf61ee968) looks to geography: the region of Tyre and Sidon was very narrow, pressed by the boundaries of Galilee and Damascus, and so needed the neighboring king's friendship. Even Tyre, he adds, the "emporium of the whole world", drew less of its wealth from its own land than from its ships.
 
-**"Their country was nourished by the king's country."** [Bede](#c-1b4fbc9cf61ee968) explains the dependence from geography: they needed the neighboring king's friendship "because their region was very narrow and was pressed by the boundaries of Galilee and Damascus," so that Tyre owed its wealth less to its own land than to its ships, and to its purple dye and shellfish.
-
-**Herod and Blastus.** [Cassiodorus](#c-71069c8a32f574c9) simply notes that the people placated the angry king "with great supplication," winning over Blastus. [Chrysostom](#c-e900a2a297dce512) draws a moral portrait from the same detail: Herod was "easily talked over even by Blastus, like a poor creature, soon incensed and again pacified," a slave of the populace with nothing free about him.
+**Herod's anger and the plea for peace.** [Chrysostom](#c-f43e8350249e716f) says that Herod left Judea at a loss and ashamed, but supposes that he also withdrew to bring the Tyrians and Sidonians to apologize. He sees vainglory in the way Herod makes a harangue of granting their request. That Herod was "easily talked over even by Blastus" shows [Chrysostom](#c-e900a2a297dce512) a man "soon incensed and again pacified", a slave of the populace with nothing free about him. [Chrysostom](#c-f43e8350249e716f) also contrasts the flatterers with the high spirit of the Apostles, who held in contempt "the man whom the whole nation so courted".
 '''

@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "b4618925339786b2"
-covering_hash = "b7cf4bb4b57c153d"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "4fb374d3da248271"
+covering_hash = "371ada38276a05b3"
+input_count = 9
 text = '''
-[Chrysostom](#c-4b037899da8b1562) draws three things from this verse: what Peter "considered" before leaving, the identity of John Mark, and the church's night prayer. [Oecumenius](#c-16f7189a399c04a9) and [Theophylact](#c-6e683617019be924) take up the first two, and differ from him on the second.
+Freed from prison, Peter goes to his friends before he goes into hiding. [Chrysostom](#c-d5b01c7432267fed) points out that Peter "does not immediately withdraw, but first brings the good tidings to his friends", and dwells on what affliction had made of the people praying there. Chrysostom, Oecumenius and Theophylact differ over which John is meant.
 
-**"When he had considered the thing."** [Chrysostom](#c-4b037899da8b1562) offers two meanings: "where he was, or, that he must not without more ado depart but requite his Benefactor." [Oecumenius](#c-8a0b0eb2ec3529af), marking the gloss as Chrysostom's, gives the second: "one must not merely depart, but repay the benefactor"; [Theophylact](#c-6e683617019be924) likewise has Peter "give thanks to the Benefactor." Peter "does not immediately withdraw, but first brings the good tidings to his friends" ([Chrysostom](#c-d5b01c7432267fed)), and for this he is "worthy of more admiration" than for choosing bonds; so "let us not hide God's marvels," but display them "for the edifying of the others" ([Chrysostom](#c-4b6b4179c6ed6eeb)).
+**"When he had considered the thing"**: [Chrysostom](#c-4b037899da8b1562) offers two explanations: Peter considered where he was, or that he must not simply leave "but requite his Benefactor". [Theophylact](#c-6e683617019be924) gives only the second, as a duty to "give thanks to the Benefactor".
 
-**"John, whose surname was Mark."** Chrysostom, Oecumenius and Theophylact each say the surname is added to distinguish this John, but they disagree about which John he is. [Chrysostom](#c-4b037899da8b1562) thinks him "Probably he that was always with them." [Oecumenius](#c-16f7189a399c04a9) says the name shows "he does not mean John, who was always with them": this is "the same who wrote the Gospel according to Mark, the nephew of Barnabas," whom Paul asks for in 2 Timothy 4:11. [Theophylact](#c-6e683617019be924) agrees, more tentatively: "Perhaps this is Mark the Evangelist, through whom, they say, Peter transmitted his Gospel," since the apostles spent much time at his house.
+**Why he went to the house**: [Chrysostom](#c-4b6b4179c6ed6eeb) draws a lesson from the visit: we should not hide God's marvels but make them known, for our own good and to edify others. He finds Peter admirable for choosing to be put in bonds, and more so for not withdrawing until he had told his friends everything. [Theodoret](#c-3db075873742bcca) cites Peter's conduct, after Christ's own avoidance of violence, to show that the Lord "does not wish us to throw ourselves into obvious peril". Peter relieved his friends' anxiety by his visit, told them to keep silent, and then moved to another house to hide himself better.
 
-**"Many were gathered together praying."** [Cassiodorus](#c-2caf1310d19d4acd) notes that "a multitude of faithful were praying for him." For [Chrysostom](#c-4b037899da8b1562) the night prayer shows "what a good thing affliction is; how wakeful it made them!" God shows the greatness of the Gospel not by avenging wrongs but by showing "what a mighty thing the afflictions in themselves are." He sets this church against those who sleep the whole night through: "With women, and children, and maid-servants, they sang hymns to God, made purer than the sky by affliction," and urges, "Let us imitate these, let us emulate them" ([Chrysostom](#c-c840f311b5888c98)).
+**"John, whose surname was Mark"**: [Chrysostom](#c-4b037899da8b1562) thinks this is "probably" the John who was always with them, and that this is why the surname is added. [Oecumenius](#c-16f7189a399c04a9) takes the surname, and the naming of his mother, to show the reverse: this is not that John, but the Mark who wrote the Gospel, Barnabas's nephew, whom Paul calls useful for ministry (2 Tim. 4:11). [Theophylact](#c-6e683617019be924) is more cautious. This is "perhaps" not the John who stayed with the apostles, and perhaps it is the Evangelist, through whom, "they say", Peter transmitted his Gospel. He finds support for this in the time Peter and the other apostles spent at his house.
+
+**"Gathered together praying"**: [Chrysostom](#c-4b037899da8b1562) notes that they prayed at night, and exclaims of affliction, "how wakeful it made them!" God shows the greatness of the Gospel here not by taking vengeance on those who wronged them, but by showing, without any harm to the wrongdoers, how mighty a thing afflictions are in themselves, so that we should seek neither deliverance from them nor revenge for our wrongs. In a further passage [Chrysostom](#c-c840f311b5888c98) praises affliction that is "not above measure": with women, children and maidservants, the believers sang hymns to God, "made purer than the sky by affliction". He sets them against those who sleep the whole night through, laments that now we fall back if we see a little danger, and urges his hearers to imitate that Church.
 '''

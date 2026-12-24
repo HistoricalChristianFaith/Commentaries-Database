@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "80035d2c811c7743"
-covering_hash = "fa621f728e3a71b0"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f79b260f5e43dd3d"
+covering_hash = "3ecd25f73847d965"
+input_count = 11
 text = '''
-The commentaries on this verse dwell on the church's prayer for the imprisoned Peter. [Chrysostom](#c-3a4c1d6f3a01175c) sets the two side by side: "They, being at large, were at prayer: he, bound, was in sleep." [Ambrose](#c-7b0e27f5757f723f) draws the same contrast, "The Church prayed for him, but the Apostle slept in prison," and takes Peter's sleep as "a proof that he was not in fear." [Cassiodorus](#c-2caf1310d19d4acd) simply notes that prayer "was being incessantly poured out for him throughout the church."
+The church's prayer for Peter draws most of the comment here: why it was so earnest, and what it achieved. [Chrysostom](#c-ffa249a90afac42d) explains that the contest "was now for life and death": the killing of one apostle and the imprisonment of the other had made the believers afraid. In another passage [Chrysostom](#c-b2e7bf77cdba3545) calls it a prayer of affection, made as if for a gentle father. They did not ask who they were, poor and insignificant, to pray for such a man, because love gave no thought to that.
 
-**Why the church prayed.** In one passage [Chrysostom](#c-ffa249a90afac42d) explains the urgency: "the contest was now for life and death," since "the slaying of the one made them fearful, and the casting of the other into prison." In another, [Chrysostom](#c-b2e7bf77cdba3545) says the prison was "all the better for Peter," who was "thereby made more approved." The church's earnest prayer was "the prayer of (filial) affection: it was for a father they asked, a father mild." There were "No factions, no perturbation": they took refuge in prayer, "that alliance which is indeed invincible," and none thought himself too insignificant to pray for an apostle. The trials came during the feast "that their worth might be the more approved." [Theophylact](#c-eaec966111148c52) keeps Chrysostom's point: "they did not revolt, they did not rebel, but turned to the true ally — prayer."
+**Prayer as refuge.** [Chrysostom](#c-b2e7bf77cdba3545), followed by [Theophylact](#c-eaec966111148c52), points to how they acted for their teachers: they made no disturbance, but turned to prayer as their ally. Chrysostom calls that alliance "indeed invincible".
 
-**Applications.** [Philoxenus](#c-0d75b81eb5a6478f) cites the whole church praying for Simon in prison among the places where the apostles "fasted and prayed," as an example of fasting and abstinence. [Severus](#c-c7078859be0a7815) uses the verse to ask his hearers for prayers: "the shared sufferings of the church call for shared prayers." If Peter, "the head of the apostles," needed the church's prayers, how much more do "we, the uninitiated and brood of sin."
+**What the prayer did.** [Chrysostom](#c-e619aa74efa16927), preaching on 2 Corinthians, says it had such power that it led Peter out despite shut doors, chains and guards. He takes this as proof that the number of those praying has power, but only "when there is virtue withal"; joined to wickedness, numbers gain nothing. Elsewhere [Chrysostom](#c-f50ad70dddd66308) turns it on his hearers: if the church's prayer brought "that pillar" out of prison, what defense is there for despising its power?
+
+**The church's prayer as an example.** [Severus of Antioch](#c-c7078859be0a7815) begs the faithful to pray for him, since "the shared sufferings of the church call for shared prayers". If prayers were offered for an apostle, he argues, how much more must he, a sinner, ask for them. [Philoxenus](#c-0d75b81eb5a6478f) cites the whole church's prayer when Peter was bound, alongside the apostles' fasting and praying, in arguing that they kept up the service of fasting and abstinence even after receiving the Spirit.
+
+**Peter in prison.** [Chrysostom](#c-b2e7bf77cdba3545) says imprisonment was "all the better for Peter", since it proved him and showed his courage. [Chrysostom](#c-3a4c1d6f3a01175c) also sets the two scenes side by side: those at liberty were praying, while the man in chains slept. For [Ambrose](#c-7b0e27f5757f723f), that sleep while the church prayed is proof that Peter was not afraid; he had not run away, but stood firm. Comparing him with Paul and Silas in their prison, [Chrysostom](#c-ea76d5cd75214fbd) judges Peter's danger the greater: he had not been scourged, but their punishment was already over and his was still to come.
 '''

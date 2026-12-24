@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "2824c7dd8d4f4e3f"
-covering_hash = "4457e1efbb81fcda"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ee26d4bb7c72b0c9"
+covering_hash = "09404e08ab687bb3"
+input_count = 12
 text = '''
-The commentaries read Peter's sleep on his last night as freedom from fear. [Chrysostom](#c-69a3b7715ba951e0) exclaims, "See Peter sleeping, and not in distress or fear!" On the very night before he was to be brought forth, "he slept, having cast all upon God." The catena version of [Chrysostom](#c-448ee0589b406eda) has him sleeping "leaving everything to God." [Oecumenius](#c-cd83ae0072eeded7), citing Chrysostom, says he slept "having cast everything upon the Lord," and [Theophylact](#c-dbc2755cea01fd29) that he slept "having entrusted everything to the will of the Lord." [Ambrose](#c-7b0e27f5757f723f) calls the sleep "a proof that he was not in fear," and in another passage [Chrysostom](#c-3a4c1d6f3a01175c) sets it against the church's prayer: "They, being at large, were at prayer: he, bound, was in sleep."
+What draws most comment here is that Peter sleeps on the very night before Herod means to bring him out. [Chrysostom](#c-69a3b7715ba951e0), followed by [Theophylact](#c-dbc2755cea01fd29), takes the sleep as trust: Peter is not afraid, because he has "cast all upon God." [Oecumenius](#c-cd83ae0072eeded7) has the same reading in an excerpt his catena gives to Chrysostom.
 
-**"Between two soldiers, bound with two chains."** [Chrysostom](#c-69a3b7715ba951e0) points to the guard: "Mark, how strict the ward!" [Theophylact](#c-dbc2755cea01fd29) makes the same observation, "how thorough the guard was," adding that "the guards slept with him as well."
+**"Peter was sleeping."** [Ambrose](#c-7b0e27f5757f723f) makes the sleep evidence of courage: Peter had not got away but "stood firm," and that he slept in prison while the Church prayed is "a proof that he was not in fear." In a homily on Ephesians, [Chrysostom](#c-2a21ef41a72d6527) argues that so deep a sleep would have been impossible "had he been in any great anxiety." He adds that he would rather be Peter in those chains than the angel who struck him, since it was for Peter's sake that the angel came. Elsewhere [Chrysostom](#c-9c996547bdbce827) finds God's ordering in it. Peter slept because "it behooved that none should see what happened" when the angel came, whereas Paul was awake at Philippi so that his jailer might be kept from killing himself. The homily is comparing Paul's night in prison with its hearers' own nights, spent in revelling or in lying awake over money and revenge, when it bids them mark how Peter slept.
 
-**"The same night."** [Chrysostom](#c-ade2d79b7f4bdd6d) notes that "In that night He delivered him," and that even with the light Peter thought his deliverance a fancy, "so prepared was he for death." [Cassiodorus](#c-2caf1310d19d4acd) likewise places the angel's visit "On the night before the day appointed for his trial," when Peter was freed "both from the bonds of chains and from the dangers of guards."
+**The night before he was to be brought out.** Comparing the two imprisonments, [Chrysostom](#c-ea76d5cd75214fbd) says Peter had not been scourged, yet his peril was greater: Paul and Silas had already undergone their punishment, while his was still to come. This is also why Peter was led out by an angel and they were not: their captors intended to release them, but Peter's meant to take him to execution. Why, then, did God not wait until Peter was in Herod's hands and rescue him there? [Chrysostom](#c-ade2d79b7f4bdd6d) answers that this would have astonished people, "whereas this was credible"; after the other kind of rescue the apostles "would not even have been thought human beings."
+
+**The soldiers and the chains.** [Theophylact](#c-dbc2755cea01fd29) sees how thorough the guard was in the fact that the guards even slept beside Peter. For [Chrysostom](#c-e619aa74efa16927), preaching on 2 Corinthians, the shut doors, the chains and the keepers on either side show how much the Church's prayer could do, since it brought Peter out past them all. Numbers have such power, he says, only where there is virtue; joined to wickedness, they profit nothing.
 '''

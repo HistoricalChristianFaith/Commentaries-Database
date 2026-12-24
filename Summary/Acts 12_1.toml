@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "30f04c9b13b2bd1e"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "9c5947aadd6c1ab5"
 covering_hash = "9c5947aadd6c1ab5"
-input_count = 7
+input_count = 8
 text = '''
-The commentators on this verse mostly ask two historical questions: when "about that time" was, and which Herod is meant. [Chrysostom](#c-378327ef1f229fed) also reflects on the new kind of persecution it begins.
+This Herod is not the one of Christ's passion, [Chrysostom](#c-378327ef1f229fed) and [Bede](#c-aafb24698a27aeed) both say. Bede identifies him as the king whom Josephus calls Agrippa. For Chrysostom the verse also marks a new and harsher kind of trial, in a history where "rest and trouble alternate".
 
-**"About that time"**: [Eusebius](#c-490d4ef665853e03) links it to the famine relief sent by Paul and Barnabas: "it is clear that he means the time of Claudius". [Oecumenius](#c-dcd68e8eccb41c5a) and [Theophylact](#c-6324e3129a5ef053) also place it under Claudius. [Chrysostom](#c-378327ef1f229fed) takes it as "the time immediately following", which he calls the custom of Scripture. [Bede](#c-aafb24698a27aeed) denies that it was the time of the famine, which he puts in Claudius's fourth year, since Herod died in the third; it was rather when the offerings were being carried to Jerusalem.
+**"About that time".** [Eusebius](#c-490d4ef665853e03) takes the phrase to mean the time of Claudius, since Luke has just mentioned the famine under that emperor. [Bede](#c-aafb24698a27aeed) is more exact: it cannot be the time of the famine itself, which the histories put in Claudius's fourth year, because Herod died in the third. It is the time when the offerings were being carried to Jerusalem. [Chrysostom](#c-378327ef1f229fed) understands "the time immediately following", as is Scripture's custom.
 
-**"Herod the king"**: [Chrysostom](#c-378327ef1f229fed) notes that this "was not he of Christ's time." [Oecumenius](#c-dcd68e8eccb41c5a), citing Josephus and Eusebius, explains that Gaius made Agrippa king of Judea and banished Herod with Herodias to Lugdunum; so "Herod is put for Agrippa", either by a scribal slip or because he had two names. [Theophylact](#c-6324e3129a5ef053) gives the same explanation, though he has Claudius appoint Agrippa. [Bede](#c-aafb24698a27aeed), also drawing on Josephus, identifies him as Herod son of Aristobulus, whom Josephus calls Agrippa, and distinguishes him from the Herod involved in John's death or the Passion, who was exiled; this Herod, struck by an angel, left the kingdom to his son Agrippa.
+**Which Herod?** [Bede](#c-aafb24698a27aeed), following Josephus, says that Caius gave this Herod, the son of Aristobulus, rule over the Jews, and sent the Herod involved in John's death or the Lord's passion into perpetual exile. [Oecumenius](#c-dcd68e8eccb41c5a), in an excerpt his catena gives to Eusebius, notes that the passage puts "Herod" for Agrippa, though both the time and the actions point to Agrippa. It was probably a scribal error, the excerpt says, or else the king had two names. [Theophylact](#c-6324e3129a5ef053) offers the same two explanations without preferring either, but has Claudius, not Gaius, appoint Agrippa.
 
-**The persecution**: For [Chrysostom](#c-378327ef1f229fed) this is "a different sort of trial": "not now the Jews, nor the Sanhedrim, but the king. Greater the power, the warfare more severe". In his recapitulation [Chrysostom](#c-348a0201414ccdf9) says Herod, "Like a wild beast, he attacked all indiscriminately", fulfilling Christ's word about drinking his cup. [Cassiodorus](#c-2caf1310d19d4acd) speaks of Herod's "wicked presumption." [Theophylact](#c-6324e3129a5ef053) notes that Luke "calls the faithful men and the society composed of them the church."
+**"Stretched forth his hands to vex".** The attacker now is neither the Jews nor the Sanhedrin but the king, [Chrysostom](#c-378327ef1f229fed) observes: the greater his power, the more severe the warfare, and it was done to win favor with the Jews. In his recapitulation [Chrysostom](#c-348a0201414ccdf9) compares Herod to a wild beast attacking "indiscriminately and without consideration", and sees here what Christ foretold: "My cup indeed ye shall drink". [Macarius Magnes](#c-65981dc6e29011f9) says that Herod, having killed James, wanted out of hostility to Christ to take public vengeance on Peter too. Defending Peter over his escape and the soldiers' deaths, he insists that Herod's savagery was his own and not owed to Peter.
+
+**"The church".** [Theophylact](#c-6324e3129a5ef053) notes that Luke gives this name to the faithful and to the society they make up.
 '''

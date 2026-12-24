@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "21ba248b3a4eb418"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d47fd756a4d5de10"
 covering_hash = "d47fd756a4d5de10"
-input_count = 9
+input_count = 10
 text = '''
-[Chrysostom](#c-be1731b9d90e1eac) and others ask why God let James die; [Chrysostom](#c-467fee68c68dfa33) also asks why Luke calls him "the brother of John", while [Tertullian](#c-88e27841d7b2f357), [Gregory of Nyssa](#c-cbb0f492ab2c325a) and [Bede](#c-82277908c7ee4c5e) dwell on his martyrdom.
+The verse reports James's death in a single line, and [Chrysostom](#c-be1731b9d90e1eac) asks the question it raises: why did God permit it? Others dwell on what James's death shows about him as a martyr, or on the guilt of Herod.
 
-**Why God permitted it**: [Chrysostom](#c-be1731b9d90e1eac) answers that "it was for the sake of these (Jews) themselves": to convince them that the apostles prevail even when slain, as with Stephen; to let them recover from their madness once their rage was sated; and to show that it happened by God's permission. In another passage [Chrysostom](#c-b3b0de71f0d7a1c7) says God permits "chief men too, Stephen and James" to be killed, so that none may say the apostles brave death only because they are sure of rescue. [Oecumenius](#c-dbc9f5e3bc44bba3), citing Chrysostom, repeats this second point, as does [Theophylact](#c-53fe725aa8cf9ba5), who adds: "Of the twelve disciples of the Lord, James was the first to suffer."
+**Why God permitted it.** [Chrysostom](#c-be1731b9d90e1eac) says that Herod took James "at random and without selection", and that God allowed it for the sake of the Jews themselves. It convinced them that the apostles prevail even when slain, as with Stephen; it gave them an opportunity, once their rage was sated, "to recover from their madness"; and it showed them that this was done by God's permission. Later in the homily [Chrysostom](#c-b3b0de71f0d7a1c7) adds a reason that concerns the apostles' courage. No one could say that they braved death only because they were sure God would deliver them, since he let even "chief men", Stephen and James, be killed. Their slayers learned that "not even these things make them fall away". [Oecumenius](#c-dbc9f5e3bc44bba3) gives this second argument in an excerpt under Chrysostom's name, and [Theophylact](#c-53fe725aa8cf9ba5) also answers the charge that the apostles were fearless because God snatched them from death.
 
-**"The brother of John"**: [Chrysostom](#c-467fee68c68dfa33) says the phrase distinguishes him from "another James, the brother of the Lord", and observes that "the sum of affairs rested in these three, especially Peter and James." [Chrysostom](#c-be1731b9d90e1eac) also says Herod took him "at random and without selection." [Cassiodorus](#c-2caf1310d19d4acd) adds that James "was preaching the word of the Lord."
+**"James the brother of John."** [Chrysostom](#c-467fee68c68dfa33) explains that the words distinguish him from the other James, the brother of the Lord. [Theophylact](#c-53fe725aa8cf9ba5) notes that he was the first of the twelve to suffer.
 
-**Martyrdom**: [Tertullian](#c-88e27841d7b2f357) lists James, "slain as is a victim at the altar", among the apostles' deaths "written in their own blood." [Gregory of Nyssa](#c-cbb0f492ab2c325a) reads the sword symbolically: James, "under pressure to cut off Christ, his true head," was beheaded, yet Christ remains the head of every person and of the whole church. [Bede](#c-82277908c7ee4c5e) retells a story reported by Clement of Alexandria: the man who brought James to the judge was moved, confessed himself a Christian, and on the way asked forgiveness; James said "Peace be with you" and kissed him, "And thus they were both beheaded together."
+**His martyrdom.** [Tertullian](#c-88e27841d7b2f357) sets James, slain "as is a victim at the altar", beside Peter, Stephen and Paul: what all four suffered is "written in their own blood". [Gregory of Nyssa](#c-cbb0f492ab2c325a) plays on the beheading: pressed to cut off Christ, "his true head", James lost his bodily head instead, yet the true head of every person, and of the whole church, is Christ. [Bede](#c-82277908c7ee4c5e) passes on a story from Clement of Alexandria: the man who had brought James to the judge was moved and confessed himself a Christian too. On the way to punishment he asked James's forgiveness; James, "after hesitating a little", said "Peace be with you" and kissed him, and the two were beheaded together.
+
+**Herod's guilt.** [Cassiodorus](#c-2caf1310d19d4acd) calls the killing a murder done "with wicked presumption" on a man who was preaching the word of the Lord. For [Theophylact](#c-53fe725aa8cf9ba5), Herod should have put an end to the impulse of those whom the murder pleased, but he incited them, "like an executioner of the sick rather than their physician".
 '''

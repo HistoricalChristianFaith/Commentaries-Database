@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "9061f13c4c96205f"
-covering_hash = "a8228d0c762aa467"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "9286a1dc4d9f97f8"
+covering_hash = "9286a1dc4d9f97f8"
+input_count = 10
 text = '''
-Chrysostom's homily reads the escape step by step, Bede finds a figure in the iron gate, and Athanasius cites it as a precedent. Passing "the first and the second ward," says [Chrysostom](#c-d5e1cbc8a11be167), shows "how strong the guard was." The gate opening of its own accord is "a second miracle" ([Chrysostom](#c-de3963c44937630b)); yet [Chrysostom](#c-e4ffc1a0e43f760e) also judges that the things done within the prison "were more marvellous: but this was now more after the manner of man." The angel leaves at the right moment: "When there was no hindrance, then the Angel departed," since Peter could not have gone on past so many hindrances alone. Only then did Peter grasp what had happened: "When the angel departed, then Peter understood" ([Chrysostom](#c-8cd68227071b7943)).
+[Chrysostom](#c-e4ffc1a0e43f760e) follows the escape step by step, explaining why the angel left when he did, why Peter understood only afterwards, and why he was freed in this way. [Bede](#c-d066132e1877d4f9) sees in the iron gate the entrance to the heavenly Jerusalem. Others take up whether Peter's escape deserves blame or showed fear.
 
-[Bede](#c-d066132e1877d4f9) reads the iron gate that leads to the city as the gate of heaven: "Narrow indeed and made of iron was the gate that leads to the heavenly Jerusalem," but it is now passable "by the footsteps of the apostles, who conquered the iron door with their own blood." He adds Arator's verse: "Why is it surprising if iron doors yield to Peter?"
+**The iron gate.** [Chrysostom](#c-de3963c44937630b) calls its opening "a second miracle", though [Chrysostom](#c-e4ffc1a0e43f760e) also says that what had happened inside the prison was "more marvellous", and this "more after the manner of man". For [Bede](#c-d066132e1877d4f9) the gate to the heavenly city was also of iron, and narrow, but has now been made passable to us by the footsteps of the apostles, "who conquered the iron door with their own blood". He quotes Arator: it is no surprise that iron doors yield to Peter, whom God makes guardian of heaven's hall and head of his Church, and commands "to overcome Hell".
 
-[Athanasius](#c-2b2289c50d94470c), in the defence of his own flight, points to Peter, who "had gone forth from the prison and escaped in safety," to justify fleeing persecutors.
+**"Forthwith the angel departed from him."** The angel left, says [Chrysostom](#c-e4ffc1a0e43f760e), when no hindrance remained; with so many in the way, Peter would not have gone along. Only then did Peter understand. The Lord, [Chrysostom](#c-8cd68227071b7943) explains, wanted the pleasure to come to him all at once, so that he should be free first and aware of it afterwards.
+
+**Why an angel, and why not as with Paul?** By rescuing the apostles through his angels, [Chrysostom](#c-d5e1cbc8a11be167) says, the Lord honors them. Paul's case differed because his jailer was to be converted, whereas here the apostle had only to be released. In his homily on Ephesians [Chrysostom](#c-ea76d5cd75214fbd) gives another reason: Paul and Silas's captors already intended to release them, but Peter's meant to lead him out to execution.
+
+**Was it flight?** [Athanasius](#c-2b2289c50d94470c), defending his own escape, argues that whoever blames him must also blame Peter, who followed the angel out and did not return to surrender himself, although he heard what Herod had done. [Ambrose](#c-7b0e27f5757f723f) stresses that Peter had not got away when Herod sought him, but stood firm and slept in prison without fear; led out by the angel, he "escaped death for a time". [Macarius Magnes](#c-65981dc6e29011f9) denies that he fled in fear: he was waiting to preach Christ in Rome and then welcome the cross, and it was not fit that Herod's malice should hinder this. [Chrysostom](#c-8cd68227071b7943) finds in the chains that fell from Peter's hands a strong argument that he had not fled.
 '''
