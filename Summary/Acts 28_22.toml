@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "b71d3e36dca3cbab"
-covering_hash = "2f867328359af7c7"
+covering_hash = "105b622628ca768c"
 input_count = 7
 text = '''
-The Roman Jews' words are read two ways: as an unwitting testimony to the spread of the gospel, and as the result of a campaign against it run from Jerusalem. [Cassiodorus](#c-aa29967a76ab8889) simply paraphrases the request: "they asked him, instead, to let them know what he had preached in other places."
+The Jews of Rome ask to hear Paul for themselves, though they know his "sect" is opposed everywhere. [Chrysostom](#c-282f7c13f719d11a) attends to the mildness of their words, [Ammonius](#c-e29236897158307d) finds in them the Jews' own testimony that Christ is preached everywhere, and an excerpt in [Oecumenius](#c-017bf62c2723ffd5) tells how the opposition was spread.
 
-**"this sect"**: [Ammonius](#c-e29236897158307d) notes that the Jews "call the faith in Christ a heresy," yet by saying it is everywhere spoken against "the Jews themselves testify that Christ is preached everywhere," even though not all receive it. He adds that "it was necessary that there be heresies, so that the elected might appear," fulfilling Simeon's word about a child "destined for the falling and the rising of many in Israel, and to be a sign that will be opposed." [Theophylact](#c-ee347114079264ac) closely follows the first point: "even they testify that Christ is preached everywhere."
+**"We desire to hear of thee"**: [Chrysostom](#c-282f7c13f719d11a) observes that they speak "more mildly" to Paul and wish to excuse the Jews of Jerusalem, whom they ought to accuse; yet "by the very fact of their exonerating them, they do in fact accuse them." In [Cassiodorus](#c-aa29967a76ab8889)'s paraphrase, they ask Paul to tell them what he had preached in other places.
 
-**"we desire to hear of thee"**: [Chrysostom](#c-f38ba376116d2b87) observes that they ask to hear Paul "and then forestalled him by showing their own sentiments," though guardedly, saying not "we speak against it" but "it is spoken against." Elsewhere [Chrysostom](#c-282f7c13f719d11a) answers their claim: "True, but (people) are also everywhere persuaded," as happens here when some believe.
+**"Every where it is spoken against"**: [Chrysostom](#c-f38ba376116d2b87) notes that they make their own sentiments known before Paul can speak, but say only that the sect "is spoken against", not that they themselves speak against it. To the charge itself [Chrysostom](#c-282f7c13f719d11a) answers that it is true, but that people are also everywhere persuaded, as some were here.
 
-**"every where it is spoken against"**: [Oecumenius](#c-017bf62c2723ffd5), in a passage marked as from Eusebius, explains why: before Paul reached Rome, "the priests and scribes and elders dwelling in Jerusalem, having written letters, sent them throughout the nations to the Jews everywhere," rejecting the teaching about Christ "as foreign to God." He suggests that Isaiah 18:1-2, with its "clay letters upon the water," seems to mean this, and notes that the Jews still call such circular letters "apostles." [Theophylact](#c-9fdbf32f141304ea) follows him closely and adds that the "swift messengers" of the same prophecy are the Savior's disciples, "proclaimers of good tidings to all people."
+**A testimony that Christ is preached**: [Ammonius](#c-e29236897158307d), followed by [Theophylact](#c-ee347114079264ac), says that the Jews call faith in Christ a heresy, yet themselves testify that he is preached everywhere, even though not all accept the preaching and some oppose it. Ammonius adds that heresies were necessary, so that the elect might appear and Simeon's prophecy be fulfilled, that the child would be "a sign that will be opposed."
+
+**How the opposition spread**: [Oecumenius](#c-017bf62c2723ffd5), in an excerpt his catena gives to Eusebius, and [Theophylact](#c-9fdbf32f141304ea), who gives the same account, report from ancient books that the priests, scribes and elders in Jerusalem had sent letters to Jews in every land, condemning the teaching about Christ as alien to God and telling them not to accept it. So before Paul arrived the Jews of Rome had already been commanded, as Oecumenius's excerpt puts it, or persuaded, as Theophylact does, not to accept it. Both think that Isaiah 18:1-2, on messengers sent by sea, seems to point to this. [Theophylact](#c-9fdbf32f141304ea) also takes the "swift messengers" in the next part of the prophecy as Christ's disciples, in contrast to the Jewish envoys, because they proclaim good tidings to all people.
 '''

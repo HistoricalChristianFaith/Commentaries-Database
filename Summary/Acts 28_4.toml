@@ -1,19 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "b37c7eab3288399c"
-covering_hash = "134450e5e4bb4072"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "9d473771a63db898"
+covering_hash = "3a78c18a396729d8"
+input_count = 9
 text = '''
-[Chrysostom](#c-cae6ddb4acc45066) gives this verse the most attention, and his passages judge the barbarians' verdict in different ways.
+The islanders' verdict on Paul was mistaken, yet [Chrysostom](#c-dce2ef5beb9e6fdb), preaching on Acts, finds much to admire in it; in his commentary on Job, [Chrysostom](#c-6dc40036d142b978) uses the same words as an example of how badly people judge. Others look at the viper itself, and at why it could not harm the apostle.
 
-In his homily on Acts, [Chrysostom](#c-cae6ddb4acc45066) sees providence in the episode: "Well also was this permitted, that they should both see the thing and utter the thought, in order that, when the result ensued, there might be no disbelieving the miracle." He also praises the islanders. They show "good feeling" by speaking among themselves rather than aloud, and there is "the natural judgment clearly expressed even among barbarians," since they "do not condemn without assigning a reason." [Theophylact](#c-f25a26cb6767ec5d), following him, writes that "natural judgment is full of truthfulness" and that they confer "with a feeling of compassion."
+**"Vengeance suffereth not to live":** [Chrysostom](#c-dce2ef5beb9e6fdb) hears in these words a belief in Providence. The barbarians were "far more philosophic than the philosophers" who do not let Providence reach to things "below the moon", for they suppose that God is present everywhere and that a guilty man, though he escapes many dangers, "will not escape in the end". It was Paul's bonds, he says, that led them to suspect a murderer.
 
-Another passage of the same homily finds a doctrine of providence in "vengeance suffereth not to live." Here [Chrysostom](#c-dce2ef5beb9e6fdb) says "these barbarians were far more philosophic than the philosophers" who deny that providence reaches below the moon. The barbarians hold that a guilty man may escape many dangers but "will not escape in the end." Chrysostom adds that Paul's bonds led them to suspect murder.
+**"They said among themselves":** [Chrysostom](#c-cae6ddb4acc45066) sees good feeling in their not saying it aloud, and natural judgment in their not condemning without giving a reason. [Theophylact](#c-f25a26cb6767ec5d) follows him closely: they "do not simply condemn", but confer with compassion. [Chrysostom](#c-cae6ddb4acc45066) adds that they were allowed to see the viper and voice their thought so that, when the outcome came, the miracle could not be disbelieved.
 
-His Commentary on Job takes a less favourable view. There [Chrysostom](#c-6dc40036d142b978) cites the barbarians' words as an example of how the common crowd judges: they "do not cast their verdicts from what each has done, but from the punishments and the chastisements."
+**Judging by misfortune:** On Job, [Chrysostom](#c-6dc40036d142b978) compares the barbarians' words about Paul with the way people, "especially the common crowd", judge at random: they reach their verdicts not from what a person has done but from the punishments that person suffers.
 
-[Cassiodorus](#c-b3269583d23f326b) simply notes that the islanders "first thought he was a murderer," pointing ahead to their change of mind.
+**The viper on his hand:** [Theodoret](#c-1cede26af7e80d69) says the viper found no "entry of sin" in Paul, let go at once and threw itself into the fire, punishing itself for attacking "an impenetrable body". His lesson is that we should fear the beasts if we lack "the full armor of virtue". [Oecumenius](#c-5a297560eed473fa) gives a version of this passage under Theodoret's name, and [Theophylact](#c-1eb5ec0f85cbe391) has much the same, adding that Paul was unharmed because he "was a practitioner of faith"; in both, the closing words say that we do fear wild beasts, since we lack that armor.
+
+**The old serpent:** [Arator](#c-81d7dd16277a70a6) addresses the snake as the "lover of death" renewing its warfare on the redeemed. It comes as a plunderer and lies there as plunder: having brought death from a tree, it is destroyed by "the branches of a second tree", and since the cross of Christ death is its own portion of the wood.
 '''

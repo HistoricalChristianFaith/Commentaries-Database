@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "cfe23627b76710ff"
-covering_hash = "05cdfea56b975627"
+covering_hash = "6780683651cc8053"
 input_count = 8
 text = '''
-The commentaries on this verse look at two things. [Chrysostom](#c-2f0b1b245cfee219) and [Bede](#c-b206e70538321034) dwell on Paul's gathering of the sticks; [Theodoret](#c-1cede26af7e80d69), [Bede](#c-0429fb47ec734f48) and [Arator](#c-81d7dd16277a70a6) on the viper that fastens on his hand.
+[Chrysostom](#c-2f0b1b245cfee219) looks at Paul gathering wood, and [Theodoret](#c-1cede26af7e80d69) at why the viper could not harm him. [Bede](#c-b206e70538321034) reads the fire and the sticks as figures of Paul's teaching, while [Arator](#c-81d7dd16277a70a6) sees in the snake the old enemy, defeated by the cross.
 
-**"Paul had gathered a bundle of sticks"**: [Chrysostom](#c-2f0b1b245cfee219) remarks, "See how active he is," and draws a rule from it: "we nowhere find him doing miracles for the sake of doing them, but only upon emergency." Just as he prophesied in the storm only when there was cause, here he lays on brushwood, "nothing for vain display," so that the others might be warmed. [Cassiodorus](#c-b3269583d23f326b) simply retells the event. [Bede](#c-b206e70538321034) reads it allegorically: the Apostle, come out of the sea, "warmed the hearts of those he had rescued from the tempests by his teaching with the ardor of love," and the sticks are exhortations "capable of kindling charity," cut from the Scriptures "like branches cut with leaves."
+**The bundle of sticks.** [Chrysostom](#c-2f0b1b245cfee219) points out how active Paul is, and that he is nowhere found doing miracles for their own sake, "but only upon emergency." He prophesied in the storm because there was cause; here he first simply lays on brushwood, not for display but so that the company may be kept alive and have some warmth. For [Bede](#c-b206e70538321034), the fire lit against the cold matches the way Paul warmed the hearts of those he had rescued "from the tempests by his teaching with the ardor of love." The sticks are exhortations able to kindle charity, cut from the Scriptures like leafy branches from a tree.
 
-**"Fastened on his hand"**: [Theodoret](#c-1cede26af7e80d69), followed closely by Oecumenius and Theophylact, explains why the bite did not take: the viper "did not find any entry of sin in him." [Oecumenius](#c-5a297560eed473fa) speaks of it "not finding the cavity of sin," and [Theophylact](#c-1eb5ec0f85cbe391) of "finding no sinful wound," adding that it did no harm "because the holy man was a practitioner of faith."
+**The viper that found no sin.** [Theodoret](#c-1cede26af7e80d69) says that the viper drove its teeth into Paul's hand but found no "entry of sin in him," so it let go at once and threw itself into the fire, punishing itself for attacking "an impenetrable body." He draws a warning: we should fear the beasts if we lack "the full armor of virtue." [Oecumenius](#c-5a297560eed473fa) has much the same passage in an excerpt his catena gives to Theodoret, but there the close is a plain statement: we do fear wild beasts, since we lack that armor. [Theophylact](#c-1eb5ec0f85cbe391) gives the same explanation with that same close, and adds that Paul was unharmed because he "was a practitioner of faith."
 
-**The viper as the enemy**: For [Bede](#c-0429fb47ec734f48) the viper is "the unclean spirit, repelled by the flame of virtues from the heart of the faithful," which tries to inject "the poison of persecutions into the teachers of truth." The hand it strikes is "the work of spiritual doctrine." [Arator](#c-81d7dd16277a70a6) addresses the serpent directly as the parent of death: "why do you renew your warfare upon the redeemed?" He foretells its defeat in the same breath: "You come as a plunderer, but you lie there as plunder."
+**The viper as the evil one.** In a second comment, [Bede](#c-0429fb47ec734f48) takes the viper driven out by the heat as the unclean spirit, repelled from the hearts of the faithful by "the flame of virtues." It then tries to inject "the poison of persecutions" into those who teach the truth. The hand it attacks is their work of spiritual doctrine, which it wants to impede. [Arator](#c-81d7dd16277a70a6) addresses the serpent directly, asking why it renews its war on the redeemed. It comes as a plunderer and ends as plunder: having brought death from a tree, it is destroyed "by the branches of a second tree," and since the cross of Christ, death is its "portion of the wood."
 '''

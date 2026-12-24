@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "f207142c3ac1873d"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "885862e52a50f22f"
 covering_hash = "885862e52a50f22f"
-input_count = 6
+input_count = 7
 text = '''
-[Chrysostom](#c-9b73f8f6a4b4d1ea) dwells on Paul's freedom to preach in Rome, [Eusebius](#c-d7d1f2befc8cd80b) and [Bede](#c-6a3f82f131a5dfa6) on how long that freedom lasted and what followed, and [Cassiodorus](#c-aa29967a76ab8889) on what he preached while in chains.
+Acts closes with Paul a prisoner, yet preaching freely. [Chrysostom](#c-bd3f2865e55a6dce) stresses the contrast: Paul is "without hindrance in Rome, he who had been hindered in Judea". [Eusebius](#c-d7d1f2befc8cd80b) and [Bede](#c-6a3f82f131a5dfa6) ask what happened next, and both hold that Paul was not martyred during this stay but preached further and died later under Nero.
 
-**"No man forbidding him."** [Chrysostom](#c-bd3f2865e55a6dce) sees in the verse "the freedom he had now: without hindrance in Rome, he who had been hindered in Judea." In another passage [Chrysostom](#c-9b73f8f6a4b4d1ea) separates the two terms: "it is possible to speak with boldness, yet hindered," but Paul's boldness nothing checked, and he also spoke unhindered.
+**"With all confidence, no man forbidding him."** [Chrysostom](#c-9b73f8f6a4b4d1ea) treats these as two separate things, since "it is possible to speak with boldness, yet hindered"; Paul was both bold and unhindered. He also notes the subject of the preaching, the kingdom of God: "nothing of the things of sense, nothing of the things present."
 
-**How long the freedom lasted.** [Eusebius](#c-d7d1f2befc8cd80b) says Paul "preached the word of God without restraint," and thinks it probable that Nero, "more disposed to mildness in the beginning," received his defense more easily before turning on the apostles. [Bede](#c-6a3f82f131a5dfa6) goes further: Paul was not only unhindered in Rome but, before Nero's crimes broke out, "was sent to preach the Gospel of Christ also in the regions of the West," as Romans shows of his plan to go to Spain; in Nero's last year he was detained and martyred. Eusebius and Bede both read the rescue "from the lion" in 2 Timothy 4 as Nero, Eusebius "as is probable on account of the latter's cruelty," Bede "very clearly" "because of his cruelty," and both take the same letter as foretelling Paul's martyrdom.
+**The prisoner who frees others.** [Cassiodorus](#c-aa29967a76ab8889) says that Paul, "though bound with iron chains", daily loosed believers from the bonds of their sins. [Bede](#c-196f974b3f52394b) quotes a similar thought from Jerome: Paul enters Rome in chains "to free those chained by errors of superstition". By this exposition, Bede says, Jerome taught that the other things written in Acts, about Paul or about others, also hold a spiritual sense beneath the letter for anyone who understands them perfectly.
 
-**The kingdom and Christ.** Chrysostom notes that he discoursed of the kingdom of God: "nothing of the things of sense, nothing of the things present." [Bede](#c-61d7537f57263a34) says he preached Christ "to all, not only to the Jews but also to the Gentiles." [Cassiodorus](#c-aa29967a76ab8889) says he continually instructed those who came "about the kingdom of the Lord Jesus Christ," and that "though bound with iron chains, he daily loosed believers' bonds of sins."
+**After the two years.** [Eusebius](#c-d7d1f2befc8cd80b) reports that Paul, "it is said", was sent out to preach again after making his defense, and was martyred on coming to Rome a second time. He argues from 2 Timothy, where Paul recalls a first defense and being delivered from the lion's mouth (probably Nero, Eusebius says), but now expects to die. Luke was with Paul when that letter was written but not at the first defense, so Eusebius thinks it probable that Luke wrote Acts at that time, carrying the history down to the period when he was with Paul. He also thinks it probable that Paul's defense was more easily received because Nero was milder at first. [Bede](#c-6a3f82f131a5dfa6) argues from the same letter, and likewise notes that Nero's crimes had not yet broken out so fully. He adds where Paul went: to preach in the regions of the West, as his words to the Romans about going to Spain indicate, before his martyrdom in Nero's last year.
 '''

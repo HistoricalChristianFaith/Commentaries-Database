@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "596164c669c0d1f6"
+covering_hash = "c34cdeb86c544209"
+input_count = 3
+text = '''
+[Chrysostom](#c-12e7123d10a6d07f) reads the verse as Paul's answer to a question his hearers might well ask: how is it reasonable that the Jews should deliver him up "without a cause"? Paul points to his judges: "The Roman governors ... bear me witness, who wished to let me go." Why, then, did they not let him go? Because, as the next verse says, the Jews spoke against it. Chrysostom remarks how mildly Paul puts this, when he could have pressed their charges so as to bear harder upon them. Returning to the verse later in the homily, [Chrysostom](#c-0d00a25f21cb94c4) sets the finding of Paul's examiners beside the conduct of his own people: those who ought to have rescued him handed him over to the Romans.
+
+[Theophylact](#c-1eb0827428cb95cd) also says that the authorities wanted to release Paul and did not because the Jews opposed it, but he draws out what this means for the appeal to Caesar. Paul did not make it of his own will. The Jews gave him reason to, since they would neither judge him according to "the law of the Church" (apparently meaning their own religious law) nor "submit to the lawful opinion of the authorities." He appealed to escape danger, not to accuse them.
+'''

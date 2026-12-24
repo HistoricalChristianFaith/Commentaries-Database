@@ -1,17 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "78151bd2124222af"
-covering_hash = "78151bd2124222af"
+covering_hash = "2ef1bce60c05b090"
 input_count = 6
 text = '''
-[Chrysostom](#c-4b0a04a7d7cf0901) and [Cassiodorus](#c-ba79293da3dfe81f) read the verse for what it shows about the Roman brethren, [Chrysostom](#c-02ccceb8b4430727) and [Theophylact](#c-06341377eb955bda) for what it shows about Paul, and [Oecumenius](#c-2959b816d7b31b73) and Theophylact explain its place names.
+[Chrysostom](#c-02ccceb8b4430727), followed by [Theophylact](#c-06341377eb955bda), dwells on the courage Paul took from seeing the brethren: he had worked so many miracles, and still the mere sight of them made him bolder. Both conclude that Paul received comfort, and also its contrary, in a human way.
 
-**"They came to meet us."** [Chrysostom](#c-4b0a04a7d7cf0901) sees courage in the brethren's coming out to Appii Forum and the Three Taverns: they came "not fearing the danger." In another passage of the same homily he stresses their eagerness: "it nothing disconcerted them, that Paul was in bonds" ([Chrysostom](#c-e678f57caa7249ad)). [Cassiodorus](#c-ba79293da3dfe81f), retelling the voyage from Syracuse, has Paul go on foot to the Three Taverns, "where Paul was gladly received by the brethren and entered Rome led by them."
+**"They came to meet us."** [Chrysostom](#c-e678f57caa7249ad) admires the eagerness of the brethren, who were not at all disconcerted that Paul was in bonds. [Chrysostom](#c-4b0a04a7d7cf0901) adds that they came "not fearing the danger." [Cassiodorus](#c-ba79293da3dfe81f), retelling the journey, has Paul gladly received by them at the Three Taverns, which he reached on foot, and then led by them into Rome.
 
-**"He thanked God, and took courage."** [Chrysostom](#c-02ccceb8b4430727) draws a lesson from Paul's encouragement: although he "had worked so many miracles," the mere sight of the brethren strengthened him, which shows "that he was both comforted after the manner of men, and the contrary." [Theophylact](#c-06341377eb955bda) follows him closely: Paul "gained greater boldness from seeing the brethren," receiving consolation and adversity "in a human manner."
-
-**Appii Forum and the Three Taverns.** [Oecumenius](#c-2959b816d7b31b73), in an excerpt his catena gives to Isidore, places both outside Rome: Appii Forum was said, "with some probability," to have a statue of Appius, and the taverns were "inns or shelters" named in the Roman language. [Theophylact](#c-06341377eb955bda) likewise explains that the Appian Forum was a locality "where a statue of Appius stood" and probably took its name from it.
+**"Appiiforum, and The three taverns".** [Theophylact](#c-06341377eb955bda) explains that these are localities before Rome, and that the first probably took its name from a statue of Appius that stood there. [Oecumenius](#c-2959b816d7b31b73), in an excerpt his catena gives to Isidore, reports that one of the places is said, with some probability, to have a statue of Appius and to be called his "tribute", just as the images of kings among the Romans were still called "tributes" in the writer's day. The taverns he connects with inns or shelters, or with the use of taverns, so named in the Roman language.
 '''

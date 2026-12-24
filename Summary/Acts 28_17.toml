@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "a54ba706406ecf29"
-covering_hash = "b4d19343e7f98265"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "b4d19343e7f98265"
+covering_hash = "2d3e007e908c2d77"
+input_count = 6
 text = '''
-[Chrysostom](#c-4382052793438e18) explains why Paul summoned the Jewish leaders after three days, [Cassiodorus](#c-ba79293da3dfe81f) describes the meeting, and [Chrysostom](#c-12e7123d10a6d07f) and [Oecumenius](#c-7b60574f116dd64f) why he opens with a defence of himself.
+Why does Paul, newly arrived in Rome, send for the leading Jews and open with a defence of himself? [Chrysostom](#c-12e7123d10a6d07f) hears a speech meant to clear two parties at once: Paul himself, so that his hearers would not accuse him and so hurt themselves, and the others, so that the whole affair might not seem their doing. It was likely, he says, that a report was about that the Jews had delivered Paul up, and this was enough to alarm those he had called.
 
-**"After three days."** [Chrysostom](#c-4382052793438e18) says Paul called them early "that their ears might not be preoccupied"; they were not likely to accuse him, but "it was for the teaching that he was concerned," that what he had to say might not offend them. [Cassiodorus](#c-ba79293da3dfe81f) has him gather "the ancients in the synagogue" after the third day and explain why centurions had brought him, showing them "the glorious chain with which he was bound for the sake of Israel's salvation."
+**"After three days"**: [Chrysostom](#c-4382052793438e18) explains that Paul called them so soon "that their ears might not be preoccupied." Yet what he cared about was not the risk of accusation but the teaching, and that what he had to say might not offend them.
 
-**"I have committed nothing."** For [Chrysostom](#c-12e7123d10a6d07f), Paul "wished to exculpate both himself and others": himself, so that they would not accuse him and hurt themselves by it, and the others, so that the whole affair would not seem their doing. A report that the Jews had delivered him up was probably current, and "this was enough to alarm them," so Paul defends his own conduct. [Oecumenius](#c-7b60574f116dd64f) gives the reason differently: knowing it improper to be tried, "especially before unbelievers," Paul defends himself on both counts "so that their reports might not be anticipated."
+**"Delivered prisoner"**: Paul's words raise an obvious question, which [Chrysostom](#c-12e7123d10a6d07f) puts in the hearers' mouths: is it reasonable that they should hand him over without a cause? The answer comes in the next verses, where the Roman governors who wished to release him are his witnesses. In his recapitulation [Chrysostom](#c-0d00a25f21cb94c4) calls it "the main point" of the speech to show that the Jews handed Paul over as a prisoner to the Romans when it was for them to condemn him. Yet he notes that Paul does not make his speech offensive, though he had suffered so many evils at their hands.
 
-**"Delivered prisoner... into the hands of the Romans."** [Chrysostom](#c-0d00a25f21cb94c4) points out that the very people who "ought to have rescued" him handed him over instead, because they "had not power to condemn" him themselves.
+**Tried before unbelievers**: [Oecumenius](#c-7b60574f116dd64f) adds that Paul knew it was "altogether inappropriate to be tried, and especially before unbelievers." So he defends himself about both matters, and tells those he has called that he wished them to see him so that no one might accuse him falsely.
 '''

@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "92dddad4f2531738"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "0254ee6276d109b3"
 covering_hash = "9061a7c7f4d35cac"
 input_count = 6
 text = '''
-The comments centre on the ship's emblem, "Castor and Pollux": [Chrysostom](#c-a49052b4affaf435) and [Cyril](#c-c808314629f56cb5), with those who follow Cyril, read it as a mark of idolatry (Cyril concludes that the ship's master was an idolater), while [Bede](#c-5b0c85722bfdb4a3) examines the name itself.
+The ship's sign draws most of the comment on this verse. [Chrysostom](#c-a49052b4affaf435) thinks Castor and Pollux were probably painted on the ship, and sees in it the paganism of the time: "so addicted were they to their idols."
 
-**The emblem as a mark of idolatry**: [Chrysostom](#c-a49052b4affaf435) supposes the sign was painted on the ship: "so addicted were they to their idols." [Cyril](#c-c808314629f56cb5) explains that Alexandrian ships customarily bore such inscriptions on both sides of the prow, and since idolatry then prevailed, "it therefore follows that the master of the ship was a foreigner, that is, an idolater." [Theophylact](#c-196cdc8372d0387b) follows Cyril closely, concluding that "the shipmaster on it was a foreigner and an idolater." [Oecumenius](#c-2dadde4e99df00cc) reproduces the comment under Cyril's name, but applies "foreign, that is, idolaters" to those on the ship generally, and joins it to Isaiah's "They shall be cast forth in a foreign ship."
+**What the sign says about the ship.** [Cyril of Alexandria](#c-c808314629f56cb5), closely followed by [Theophylact](#c-196cdc8372d0387b), explains that ships, especially Alexandrian ones, customarily bore such devices on the right and left of the prow. Since idolatry prevailed then and the Dioscuri (Castor and Pollux) were likely shown on this ship, he infers that its master was "a foreigner, that is, an idolater." [Oecumenius](#c-2dadde4e99df00cc), in an excerpt his catena gives to Cyril, describes the same custom, but does not mention the master: it concludes that "they were considered foreign, that is, idolaters," and joins to this a saying of Isaiah: "They shall be cast forth in a foreign ship; they shall take up their habitation over the sea."
 
-**The Twins**: [Bede](#c-5b0c85722bfdb4a3) handles the name as a scholar. He thinks the text first read "the insignia of Castor" and that scribes added letters, since the Greek has διοσκούροις, the twin Castors, Castor and Pollux. He explains why "the pagans invoke them as gods at sea": to sailors, single stars on a ship or its masts are dangerous, twin stars "harbingers of a prosperous voyage." He also notes another translation, "bearing the emblem of Jupiter's sons," and recounts the fable of their birth from Leda.
+**Why sailors looked to Castor and Pollux.** [Bede](#c-5b0c85722bfdb4a3) explains that pagans call on the twins as gods at sea because of an omen: single stars appearing on the ship or its masts are dangerous, but twin stars are "harbingers of a prosperous voyage," and are said to drive away the dreadful star called Helen. He also looks at the wording. He believes that copyists added letters to the Latin name of the sign by mistake, and he compares it with the Greek, which has the Dioscuri, the twins Castor and Pollux. Another translation he has seen reads "bearing the emblem of Jupiter's sons," which he explains from the fables about Jupiter and Leda.
 
-[Cassiodorus](#c-ba79293da3dfe81f) only paraphrases the departure, "going on board a ship of Alexandria" after three months, on the way to Syracuse, Rhegium and Puteoli.
+**Why such details matter.** [Irenaeus](#c-4266d3ea417e2263) counts "the signs of the ships" among the many particulars of Paul's journey that Luke, being present, carefully wrote down. Taken together, he argues, they clear Luke of falsehood or boastfulness, and show that he was senior to those who now teach otherwise and was not ignorant of the truth.
 '''
