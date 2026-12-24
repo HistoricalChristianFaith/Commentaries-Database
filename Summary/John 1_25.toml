@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "32d3af02344b3495"
+covering_hash = "32d3af02344b3495"
+input_count = 17
+text = '''
+Why ask John this at all? [Origen](#c-dfda4c417814fc64) thinks the question was put "scarcely for the sake of information" but to stop John baptizing, [Gregory](#c-831e55d855dbaeb8) puts it down to malicious rivalry, and [Chrysostom](#c-c78802ef430f916a) hears a trap sprung in frustration. Other comments take up the assumption behind it: that only the Christ, Elijah or the prophet might baptize.
+
+**Who is asking.** [Origen](#c-dfda4c417814fc64) distinguishes two embassies. The priests and Levites from Jerusalem asked gently and raised no difficulty about John's replies; the Pharisees' envoys attack him with "arrogant and unsympathetic words". [Chrysostom](#c-c78802ef430f916a) instead sees the same men throughout, who now "cast aside the mask": having failed to trip John by flattery, they try by accusation to make him call himself the Christ. [Chrysostom](#c-fa6ba05e62c8a205) explains the snare elsewhere: the Christ was to come from David's village and John was of the tribe of Levi, so such a claim would have let them come upon him.
+
+**Envy.** [Theophylact](#c-ad8e79a5788bac6f) first gives the reading that they meant to frighten John into declaring himself the Christ, then calls another "closer to the truth": they envied his glory and did not want most people to accept him as the Christ. For [Aquinas](#c-03759d20383aff78), the envy came from seeing crowds drawn to a new rite, foreign to the Pharisees and to the law. [Cyril](#c-79c2cf09c0b1849a) finds here the Pharisees' habit of disparaging one already come while pretending to honour one to come, so that they alone might have honour and income. [Gregory](#c-831e55d855dbaeb8) draws a lesson from John's reply: a holy person, even when questioned with a perverse mind, is not turned from pursuing goodness.
+
+**"Why baptizest thou then"** [Augustine](#c-aa157028d9857d57) paraphrases the question as "in what character baptizest thou?", as if baptizing seemed to them audacity. [Origen](#c-de9b0887dc8b846d) challenges its premise: Jesus did not himself baptize with water, but his disciples did, and Elijah left it to the priests to drench the wood on the altar, so why suppose that he will baptize when he comes? He also refutes Heracleon, who held that the office belonged to the Christ, Elijah and every prophet, though he agrees with him that the question was malicious. [Apollinaris](#c-e516e7ddb95cc8bf), whom a council condemned, uses the same two examples.
+
+**"Neither that prophet"** [Cyril](#c-4bb8eedadbf74efd) says that the Pharisees looked for three figures where only two were expected, Elijah and the Prophet of the Law, who is Christ. [Theophylact](#c-ad8e79a5788bac6f) also faults them for separating the prophet from the Christ. [Aquinas](#c-03759d20383aff78), however, identifies the prophet here as Elisha, who made a dry passage through the Jordan, and counts him with the Christ and Elijah as the three in whom baptism was prefigured. [Augustine](#c-aa157028d9857d57) turns to John himself: he was not a prophet but greater than one, since the prophets foretold Christ long before and John pointed him out as present.
+
+**What the Pharisees did next.** [Origen](#c-b61da965cd92b1aa) places this enquiry before the scene in Matthew where John calls the Pharisees and Sadducees who come to his baptism "generations of vipers", since they would naturally ask first and come afterwards. [Origen](#c-6adbab20893f6735) adds that the Pharisees came without believing in John, probably because they feared the multitudes.
+'''

@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c15a7a9dfd3319de"
+covering_hash = "c15a7a9dfd3319de"
+input_count = 33
+text = '''
+Two main readings of "grace for grace" stand side by side here. For [Chrysostom](#c-8f18ef03b22ed727) it is the new grace given for the old, the reality for the type. For [Augustine](#c-3810a9b757ae3fe0) it is eternal life given for faith, one free gift upon another. These commentaries also ask who speaks the verse, how Christ can give without loss, and whether "all" includes those who lived before he came.
+
+**Who is speaking?** [Origen](#c-4807713f449496bf) gives the words to the Baptist, since handing them to the disciple breaks his speech off abruptly: the Baptist is proving that Christ was before him, because he and the prophets received from him. [Chrysostom](#c-8f18ef03b22ed727) gives them to the disciple, who joins his own testimony to the Baptist's. [Aquinas](#c-f8b997c8030b92ef) sets out both views and names Augustine beside Chrysostom, though [Augustine](#c-068ec4833145e992) in his work on grace and free will has the Baptist say them.
+
+**"Of his fulness"** Christ does not hold the gift by participation, says [Chrysostom](#c-8f18ef03b22ed727), but is its very fountain, and loses nothing by giving, as a fire is no less after kindling ten thousand lamps. [Cyril of Alexandria](#c-10f2aa5539dc6343) draws from this the Son's superiority by nature: he supplies, the creature is supplied. To say that all receive from him, [Augustine](#c-4e43eb1ccfda3b29) argues, "is to confess Him to be God". [Theodore](#c-e85d463bdf16ab8c) of Mopsuestia speaks instead of Christ's human nature, in which is every grace: we take a part of his spiritual grace and share with him in adoption, though far below his dignity. For [Aquinas](#c-f8b997c8030b92ef), only Christ has a fullness that overflows as the author of grace; "of" can also mean that we receive a portion, or point to the Holy Spirit, one and the same in him and in us. [Maximus](#c-874ff627928e3057) adds that we receive "always in proportion to our progress".
+
+**"All we"** [Clement](#c-1c52f7ec89be7b63) applies the words to the prophets: what they had came from Christ, so they are not among the "thieves and robbers", a name he lets fall on the Greek philosophers who took fragments of truth from them and claimed these as their own. [Origen](#c-70638895207483a3) goes further: those prophets who were made perfect knew no less than the Apostles, though the Apostles saw the promises accomplished. [Bonaventure](#c-a61d473731b3e256) asks how people who lived before Christ could receive from him, and answers that he is head of all the just from Abel onward, present to them by faith though he came later in body.
+
+**"Grace for grace": the new for the old** [Chrysostom](#c-8f18ef03b22ed727) pairs adoption with adoption, covenant with covenant, the first as types, the second as realities. Yet the law too, he says, was given out of grace, and Israel was chosen by grace. [Theophylact](#c-62de84c7e350679f) also takes the exchange as the New Testament for the Law, and calls the Old a grace because the Jews too were accepted by grace. [Cyril](#c-2784deb20d70c443) finds the first grace in the exodus, the manna and the Jordan; Christ gives its likeness spiritually, and so gives something better. [Origen](#c-70638895207483a3) sees the exchange already in the prophets, who advanced from types "to the vision of truth".
+
+**"Grace for grace": eternal life for faith** [Augustine](#c-3810a9b757ae3fe0) says the first grace is faith and the forgiveness of sins, given to people who deserved punishment. Eternal life follows as if it were wages, but since faith is itself a gift, God "crowns His own gifts, not thy merits", on condition that we persevere. [Bonaventure](#c-a61d473731b3e256) follows him, and allows the reverse order too: justification given for the sake of the reward.
+
+**A lesson in humility** Preaching on the Baptist, [Augustine](#c-2004f247c92c634a) hears in the verse a lamp confessing that it was lit at Christ's light, and taking refuge at his feet lest it "be extinguished by the wind of pride".
+'''

@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6e044a6a86a9b182"
+covering_hash = "6e044a6a86a9b182"
+input_count = 13
+text = '''
+A bare note of place raises three questions here: whether the name should be Bethabara or Bethany, why the evangelist gives it at all, and what the Jordan means. [Origen](#c-2527963d62b34ec7) treats the first and last at greatest length, holding that whoever wants a complete understanding of Scripture "must not neglect the careful examination of the proper names in it."
+
+**Bethabara or Bethany?** [Origen](#c-2527963d62b34ec7) admits that almost all the copies read "Bethany", but rejects it. He has visited the places: the Bethany of Lazarus, Martha and Mary is near Jerusalem, far from the river, and he finds no other of that name near the Jordan, while Bethabara is pointed out on its banks. [Chrysostom](#c-49bb151c4c7ff8b8), followed by [Theophylact](#c-29719ab0cf148f31), also prefers "Bethabara", but as the reading of the more accurate copies, adding that Bethany is not beyond the Jordan but near Jerusalem. The [Glossa](#c-d2cfa8140ca0de95) offers another solution, two Bethanies, one of them across the Jordan. [Aquinas](#c-37983bb6470f662f) prefers this to the view he reports from Origen and Chrysostom, because both the Greek and Latin versions have "Bethany".
+
+**What the names mean.** For [Origen](#c-2527963d62b34ec7), Bethabara means "House of preparation", the fitting place for the messenger sent to prepare Christ's way; Bethany, "House of obedience", suits the home of Mary, Martha and Lazarus. [Alcuin](#c-f34e8fc866bd87a7) applies "house of obedience" to baptism itself, which all must approach "through the obedience of faith." [Aquinas](#c-37983bb6470f662f) gives a sense for either name: one comes to baptism through obedience to the faith, or is prepared by baptism for eternal life.
+
+**Why the place is mentioned.** [Chrysostom](#c-49bb151c4c7ff8b8) says it shows John's boldness: he confessed Christ "not in a house, not in a corner, not in the wilderness, but in the midst of the multitude". It also calls as witnesses those who had been present, since the events were recent. [Bonaventure](#c-8253a9406e24cb93) sees the renown of a testimony given in public, where a great crowd was gathering. For [Cyril](#c-baeb6fd1afd0a4ab) it is a sign of careful narration.
+
+**The Jordan.** [Origen](#c-6395962e455c7fce) takes the name to mean "their going down" and understands by the river the Word of God who became flesh, to whom one must come to be purified. [Origen](#c-f023124c6c31a575) then reads Israel's crossing under Joshua, a type of Jesus Christ, as a baptism in "sweet and drinkable water", in many ways superior to the one in the Red Sea. Naaman, [Origen](#c-35bea94a8e560992) adds, was angry, not seeing that the Jordan, not the prophet, is what cleanses. [Aquinas](#c-37983bb6470f662f), who cites Origen for the river as Christ, also makes it a figure of baptism: as the Jews had to cross it to enter the promised land, so one must pass through baptism to enter the heavenly land.
+
+**"Beyond Jordan".** [Origen](#c-6395962e455c7fce) notes that John baptizes in regions on the outer edge of Judaea, as forerunner of the one who came to call sinners, not the righteous. [Aquinas](#c-37983bb6470f662f) likewise takes the far side to show that John preached the baptism of repentance even to sinners and those who transgressed the law.
+'''

@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8dad53a010bfd45f"
+covering_hash = "c329ab76b302160b"
+input_count = 10
+text = '''
+John has now denied being the Christ, Elijah or the prophet, and [Origen](#c-e33ada24a73f140b) explains that his questioners "have no longer any name to give the personage whose advent they expected." So they ask him to say for himself who he is, to baptize as he does. The commentaries differ over the spirit in which they ask, and two of them dwell on what John leaves out of his answer.
+
+**Sincere or hostile?** [Origen](#c-dfda4c417814fc64) hears "nothing harsh or arrogant" in any of these men's questions, this one included. They suit the character of priests and Levites, showing gentleness and a willingness to learn, and the men raise no difficulties about John's replies. He sets them apart from a second embassy, sent by the Pharisees, whose "Why then baptizest thou" he finds arrogant and meant to stop John baptizing. [Chrysostom](#c-9eb3184734b7d4f0) hears more pressure here: they urge John "more vehemently" and do not desist, while he kindly removes false opinions about himself before giving the true one. In a homily on Matthew, [Chrysostom](#c-fa6ba05e62c8a205) treats the whole inquiry as a snare of the Pharisees. John was of the tribe of Levi, while the Christ was to come from David's village, so they could seize on any claim he made to be the Christ. The multitudes, he adds, had the same suspicion about John, but in simplicity.
+
+**"What sayest thou of thyself?"** For [Chrysostom](#c-f132dac7accfcf43), sending to ask John about himself shows how far they trusted him, since we believe people about themselves only when we think them more truthful than others. That leaves them without excuse for not believing what he said of Christ.
+
+**"That we may give an answer"** [Bonaventure](#c-1147fabcc6d32fb5) explains their insistence: it seemed foolish to them to go back without a definite answer, for bringing one is the mark of a wise messenger.
+
+**What John does not say.** [Aquinas](#c-2a0e6e280fa8b1df) sees John's devotion in the reply that follows. He does not call himself the son of Zachary, but tells only "the way in which he followed Christ," as one who could already say with Paul that Christ lives in him. [Augustine](#c-f63eba57e3e6b228) notes that he does not say "I am John" either, nor Elias, nor a prophet; by naming himself the voice foretold by Isaiah, he says in effect, "I am the prophecy itself."
+'''

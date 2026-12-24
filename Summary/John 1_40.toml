@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f8e7e00d02d09f5a"
+covering_hash = "f8e7e00d02d09f5a"
+input_count = 9
+text = '''
+Two disciples followed Jesus, but the verse names only one. Much of the comment here asks who the other was and why Andrew is singled out. [Aquinas](#c-6c64132fd7475b5e) reads the naming as a mark of privilege: Andrew was the first to be perfectly converted to Christ, and he also preached him, so that "as Stephen was the first martyr after Christ, so Andrew was the first Christian."
+
+**The unnamed disciple.** [Theodore of Mopsuestia](#c-b81bffc6746bb5b4) thinks it is evidently John himself, who always passes over in silence what concerns him. [Chrysostom](#c-71b1af147bbb22fc), followed by [Theophylact](#c-248d8070514df67b), reports two opinions, that it was the writer or that it was someone not distinguished, and says that knowing the name would bring us no benefit. [Alcuin](#c-60515239cace66dd), as Aquinas quotes him, says it would seem to be Philip. [Aquinas](#c-6c64132fd7475b5e) sets out all three possibilities without choosing. If it was John, he says, the silence was humility; for Philip, he points out that the Evangelist turns to him directly after Andrew.
+
+**Why Andrew is named.** For [Chrysostom](#c-71b1af147bbb22fc), it prepares us for Simon's later readiness: when he hears the promise "I will make you fishers of men" and is not perplexed, we know that his brother had already laid in him "the beginnings of the faith." [Bonaventure](#c-2bc6cdc621a559a9) gives two reasons: Andrew was the more distinguished of the two, for which he cites Chrysostom, and the Evangelist wanted to show that Peter was called through him. He sees in this "a wonderful dispensation": the greater and elder is called through the lesser, Peter through Andrew, and the wise through the simple, Nathanael through Philip.
+
+**"Followed him."** [Origen](#c-d50e588a5294d933), commenting on Matthew, finds here a pattern for the more genuine hearers of Jesus: they first follow him, then ask about his abode, and are permitted to see it and stay. Andrew is named, in his view, to explain that the more eminent of those so admitted also becomes an apostle.
+
+**Was this Andrew's final call?** [Augustine](#c-0982b93021e753b9) asks how this meeting near the Jordan fits with the other Gospels, where Jesus calls the brothers from their fishing in Galilee. His answer is that at the Jordan they did not yet gain such a view of Jesus as would attach them to him for ever. They came to know who he was, wondered at him, and went back to their work.
+'''

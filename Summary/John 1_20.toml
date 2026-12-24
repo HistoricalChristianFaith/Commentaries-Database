@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a0d28b4066a1b768"
+covering_hash = "f8bd49e8e1d27b79"
+input_count = 15
+text = '''
+Asked who he is, John says who he is not. [Origen](#c-e387723f4b3386aa) and [Chrysostom](#c-20e46a967c129697) both explain that he was answering the thought behind the question, but they judge that thought very differently. For [Augustine](#c-5f87d84a070b8661) the confession is "the chief point" of the passage and a proof of humility, since John could have been believed to be the Christ.
+
+**Why this answer?** The direct reply, [Origen](#c-e387723f4b3386aa) notes, would have been "I am the voice of one crying in the wilderness." He suggests that John probably discerned "a cautious reverence" in the priests and Levites: they thought he might be the Christ but held back from saying so openly, and he first removes that false impression. [Chrysostom](#c-20e46a967c129697) sees ill intent instead: they hoped to win John over by flattery, whereas the multitudes who took him for the Christ did so from simplicity. [Aquinas](#c-bded249190aa86ec) sets out both explanations, naming Origen and Chrysostom, without choosing between them.
+
+**What the questioners wanted.** In his homily on Matthew, [Chrysostom](#c-fa6ba05e62c8a205) calls the question a snare: Christ was to come from David's village and John was of the tribe of Levi, so a claim to be the Christ would have let them "quickly come upon him." [Theophylact](#c-d0491779ad7a2f0a) says they used flattery to get John to declare himself the Christ, and also sought in his testimony a pretext for not believing in Jesus, should John not declare Him to be the Christ. It turned against them, because the man they trusted testified in Christ's favor. [Chrysostom](#c-f132dac7accfcf43) likewise holds that, having trusted John to speak truly even about himself, they were left without excuse for their unbelief.
+
+**"Confessed, and denied not."** [Origen](#c-b0e0678be9da35dd) says the words only look like a negation: "it is no negation to say, in the honour of Christ, that one is not Christ." [Aquinas](#c-bded249190aa86ec) raises the same difficulty and answers that John did not deny the truth, because in truth he was not the Messiah. [Gregory](#c-18d73158524520c8) distinguishes: John "plainly denied what he was not, but did not deny what he was." [Bonaventure](#c-0a0a6ede19b162a3) finds steadfastness here: the questioners' authority did not frighten John from a true confession, and he persevered in it. For [Cyril of Alexandria](#c-8c52c8ee87dc153d), the Evangelist reports the confession to bear out his own earlier statement that John "was not the Light."
+
+**An honor refused.** John had no need to persuade anyone, [Augustine](#c-b24269878aeab12b) observes; a proud man could simply have accepted the people's mistake and gained by it. In another sermon [Augustine](#c-2004f247c92c634a) adds that without John's own testimony the error would have continued. [Gregory](#c-18d73158524520c8) draws out the paradox: because John would not grasp at the name of Christ, "he became a member of Christ."
+
+**What it says of Christ.** [Hippolytus](#c-e4d458c49430699d) expands the words into a speech by John to those coming for baptism: "I am the servant, and not the lord," "I am a man, and not God," bound by sins where Christ removes them. [Chrysostom](#c-f132dac7accfcf43) argues from John's refusal to Christ's divinity: John might have declined the honor as too great for his own nature, but he would not have assigned it to a nature beneath his own.
+'''

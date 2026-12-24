@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8116a5874613b2b5"
+covering_hash = "8116a5874613b2b5"
+input_count = 33
+text = '''
+The verse sets Moses beside Christ, and the comments ask what the difference amounts to. [Chrysostom](#c-2d0fdaef27105c85) finds it in the bare words: "grace and truth" stands against "law", and "came" against "was given". [Augustine](#c-2a4fc157eb84746c) finds it in what each does for the guilty: the law, given by a servant, "made men guilty", while pardon, given by an Emperor, set them free.
+
+**"Was given" and "came."** [Clement](#c-28de6f7277904e7f) stresses that the law was given *through* Moses, not *by* him but by the Word; it is "ancient grace", yet only temporary, while truth is "the eternal work of the Word" and so is not said to be given. For [Chrysostom](#c-2d0fdaef27105c85), followed by [Theophylact](#c-daaff4b1b303230c), "was given" suits a servant passing on what he received, and "came" suits one who acts with his own authority; Chrysostom pictures a king forgiving offenses and "himself furnishing the gift". [Cassian](#c-850b8901ac240802) argues from the verse against an opponent who sees only a man in Christ: no one can give what he does not have, so Christ, who gave divine grace, already possessed it.
+
+**Was there no truth in the law?** [Ambrose](#c-911a7081c46d1434) presses the word "but": had truth been in the law, it would not have been made through Christ. [Ambrosiaster](#c-ced16369c5dc2994) distinguishes. Commandments such as "You shall not kill" are true, but the history Moses wrote lay under a veil until Christ showed, for example, who had been seen in the bush; and the promise to Abraham became truth when it was fulfilled. [Ambrose](#c-c8a99de344490756) elsewhere has three stages, the shadow in the Law, the image in the Gospel and "the truth in the judgment", though all of them are Christ's.
+
+**Law and grace.** [Augustine](#c-2a4fc157eb84746c) compares the law to a physician's servant sent ahead to bind a sick man who boasted that he was well: it "commanded, did not heal", but prepared the way for the Physician. [Ambrosiaster](#c-8a877ca1b44b9d23) thinks the order necessary, since there could be no pardon unless the law had first made people guilty. [Cyril of Alexandria](#c-a92e8593db974b3b) says that the law condemned, yet also "used to give grace", calling people from idols to the knowledge of God and teaching what is good, usefully if not perfectly. [Cyril of Alexandria](#c-2784deb20d70c443) elsewhere sees two graces: what Israel received in the flesh, such as rescue from slavery, manna and the promised land, Christ gives spiritually. [Bonaventure](#c-ee30ae390cc37182) likens someone with the law but without grace to a bird that can see heaven but has no power in its wings.
+
+**Fulfilled, not destroyed.** Answering Faustus, [Augustine](#c-1a5eda543603caac) says that the law itself, "by being fulfilled, becomes grace and truth": grace in the love that keeps its precepts, truth in the accomplishment of its prophecies. [Augustine of Hippo](#c-830e2cd7698b5587) also says that the two Testaments have for the most part the same commandments, but different sacraments and promises. [Leo](#c-00d7777ca098d983) holds that Christ changed the symbolic rites because he accomplished what they promised, while no moral precept is rejected and many are amplified.
+
+**How can truth "come" through him who is the Truth?** [Origen](#c-ece495038c6fa827) raises the difficulty, since no one comes into existence through himself. He answers that the essential truth was not made through anyone, but by God; what came through Jesus Christ is the truth found in human beings, as in Paul and the Apostles. [Aquinas](#c-a3baaa57af5048a2) replies that Christ is by essence the uncreated Truth, begotten of the Father, and that all created truths were made through him as reflections of it. Apart from this difficulty, he also offers the reading that the truth which came is the wisdom hidden for centuries, which Christ openly taught.
+
+**Whose words are these?** [Origen](#c-7d0608064265c4bd) gives them to John the Baptist, as part of his testimony, and reports that some assign them to the Apostle. [Chrysostom](#c-2d0fdaef27105c85) does take them as the Evangelist's: the Baptist had compared Christ with himself, and the disciple goes further by comparing him with Moses, whom the Jews revered more.
+'''
