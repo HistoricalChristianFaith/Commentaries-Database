@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "2c4ec32b183b7367"
-covering_hash = "2c4ec32b183b7367"
+covering_hash = "4da5b52027b7a193"
 input_count = 5
 text = '''
-Paul's appeal to eat on the fourteenth day draws literal comment on the long fast, chiefly from [Chrysostom](#c-3ad5afd6a2438f75), and allegorical readings of the food from [Arator](#c-99470dad911cbcb4) and [Bede](#c-2f29e70d71ca2151).
+[Chrysostom](#c-3ad5afd6a2438f75) asks how the ship's company could have gone so long without food, and describes how Paul persuaded them to eat. Two others look for a further meaning in the meal: [Arator](#c-99470dad911cbcb4) connects the fourteenth day with the Passover lamb, and [Bede](#c-2f29e70d71ca2151) takes the food as the bread of life needed to come through the storms of this age.
 
-**The fourteen-day fast.** [Chrysostom](#c-951b58e3fc29b0c8) notes that it was the fourteenth day without food. In a longer passage, [Chrysostom](#c-3ad5afd6a2438f75) asks how they could bear it, and answers that "their fear possessed them, and did not let them fall into a desire of food," since they were in extreme danger. He adds that Paul eats first, persuading them "not by word, but also by act" that the storm had done them no harm but had benefited their souls. [Cassiodorus](#c-c995c3a0756a59fa) records that after fourteen days of storm Paul urged them to eat, since not a hair of the 276 men had been lost.
+**"Continued fasting."** [Chrysostom](#c-3ad5afd6a2438f75) explains that fear "did not let them fall into a desire of food", since they were in extreme danger. In [Chrysostom](#c-951b58e3fc29b0c8)'s other comment, Paul urges them to eat "lest ye perish of hunger".
 
-**The food as a figure.** [Arator](#c-99470dad911cbcb4) links the fourteenth day with the Passover lamb eaten on the fourteenth of the first month: as Moses' people tasted it and escaped Egypt, so "Paul at a similar interval persuades those whom he wishes to take out of the sea of the world to feast with him and to taste sacred food." In both, "Christ is the Lamb, [and] Christ too is considered the Bread from heaven," and whoever has consumed Jesus is free from the Enemy. [Bede](#c-2f29e70d71ca2151) also calls the passage an allegory: Paul urges those he promised would be saved to eat, "for no one escapes the tempests of this age unless he is fed with the bread of life."
+**"Paul besought them all."** Paul eats first, says [Chrysostom](#c-3ad5afd6a2438f75), to persuade them "not by word, but also by act" that the storm had done them no harm but had rather benefited their souls. [Cassiodorus](#c-c995c3a0756a59fa) also says that he ate to encourage the others by his example, and gives as the ground of his appeal that, after fourteen days of storm, not a hair of the 276 men had been lost.
+
+**"The fourteenth day."** [Arator](#c-99470dad911cbcb4) sets this day beside the fourteenth of the first month, when the people were told to eat the lamb and, having tasted it, were freed from Egypt. Paul follows Moses' footsteps, inviting those he wishes to take "out of the sea of the world" to taste sacred food. The two acts differ in place but are alike in cause, for Christ is both the Lamb and the Bread from heaven. Whoever has consumed him is free from the Enemy, whose weapons are sunk in the waters from which the captive "is reborn as a child".
+
+**"While the day was coming on."** [Bede](#c-2f29e70d71ca2151) finds an allegory in Paul's urging food on those he had promised would be saved, and in their making for the shore at daybreak: "no one escapes the tempests of this age unless he is fed with the bread of life". Recalling the four anchors that held them in the night, he says that whoever leans with all his might on wisdom, fortitude, temperance and justice in the night of present troubles soon reaches the haven of safety, as the Lord's help shines forth, "so long as he seeks only the flame of love to warm his heart".
 '''

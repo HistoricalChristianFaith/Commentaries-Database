@@ -1,13 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "178ead15dce140c0"
-covering_hash = "178ead15dce140c0"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8c2811a18446125a"
+covering_hash = "8c2811a18446125a"
+input_count = 6
 text = '''
-[Cassiodorus](#c-c995c3a0756a59fa) notes that "while the ship was lost, everyone quickly reached the wished-for land unhurt." [Chrysostom](#c-1d62600f4f586ab3) sees the prophecy fulfilled: though not spoken years in advance, it was a true prophecy, "for all was beyond the reach of hope," and by being saved the men "learnt who Paul was." Why was the ship not saved? "That they might perceive how great a danger they had escaped," and that their rescue depended "not on the help of man, but on God's hand." Righteous men in a tempest suffer nothing dreadful, "but even save others together with themselves."
+[Chrysostom](#c-1d62600f4f586ab3) sees Paul's prophecy fulfilled here, as some swim ashore, others are carried on boards, and all are saved. It was a true prophecy, he says, even though it was given only shortly before, because "all was beyond the reach of hope"; and by being saved the others learned who Paul was.
 
-Chrysostom then applies the scene ([Chrysostom](#c-759ca93f3de79bcc)). If prisoners were saved for Paul's sake, "consider what a thing it is to have a holy man in a house"; in our own, more grievous tempests we too can be delivered "if only we obey holy men." The free centurion needed his bound prisoner, and the skilful pilot needed Paul, "the true pilot," who steered "the Church of the whole world... not by the art of man, but by the wisdom of the Spirit."
+**Why the ship was lost.** [Chrysostom](#c-1d62600f4f586ab3) raises the question of why Paul did not save the ship as well. His answer is that they were to see how great a danger they had escaped, and that everything depended not on human help but on "God's hand saving them independently of a ship."
+
+**Saved for Paul's sake.** From this [Chrysostom](#c-1d62600f4f586ab3) concludes that the righteous, even in a tempest, "suffer nothing dreadful, but even save others together with themselves." In [Chrysostom](#c-759ca93f3de79bcc)'s application, a holy man in a house is a great thing, since far more grievous tempests assail us; God can deliver us from these too, if we obey holy men as those in the ship did.
+
+**One escape, unequal merit.** [Jerome](#c-4add257f66f7e954) argues that sharing the same rescue does not make people equal. Paul and his keepers endured the same storm and "escaped together to the shore", yet the prisoner and his guards were of unequal merit: Paul said that those with him had been given to him by the Lord, and he to whom they were given cannot be ranked with those who were given.
+
+**The broken pieces.** [Bede](#c-fbfa28afeec7ca51) reads the wreck as the fate of a soul given to this world: it fixes "the prow of its intention" deep in the earth, and the waves of cares break up its subsequent works. Those who reach land on the fragments are like people who "act more cautiously by the examples of those perishing."
+
+**Luke's record.** [Irenaeus](#c-4266d3ea417e2263) counts the shipwreck and the island on which they escaped among the details that Luke, who was present, carefully wrote down, so that he "cannot be convicted of falsehood or boastfulness": such particulars proved that he was senior to all who "now teach otherwise" and was not ignorant of the truth.
 '''

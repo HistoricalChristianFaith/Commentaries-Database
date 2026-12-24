@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "9c2f4bf1bfb39623"
-covering_hash = "56d1f1da19cfb0f4"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "56d1f1da19cfb0f4"
+covering_hash = "099935ecbf0f06a6"
+input_count = 6
 text = '''
-These comments explain the sailors' measures and the danger they feared. [Cassiodorus](#c-d3b0e45112d3b26f) says simply that, "undergirding the ship with ropes, they tried to save it," and [Bede](#c-717e702bc0ab6734), in one comment, that once the boat was taken up "they used auxiliary ropes."
+[Bede](#c-44dbd0a1d7a72b81) gives the fullest account here of the seamanship: what the crew did with the boat, the ropes and the sail, and why they feared the "quicksands", which he and [Jerome](#c-83e5a6147edf98aa) call by the name Syrtes. He compares his text with another translation.
 
-**"Fearing lest they should fall into the quicksands."** Bede's fuller comment reads the verse as lowering anchors: ropes from the middle of the ship's sides were let down around the bow, attached to towed anchors, "to retard the ship's progress, so that it might not rush into the Syrtes." He compares the British practice of placing millstones under the stern to slow a ship ([Bede](#c-44dbd0a1d7a72b81)).
+**"They used helps, undergirding the ship"**: [Cassiodorus](#c-d3b0e45112d3b26f), retelling the voyage, has the sailors undergird the ship with ropes in an attempt to save it. [Bede](#c-717e702bc0ab6734) explains that the boat was a light craft "made of wicker and covered with rawhide", launched to help the larger ship. The seething waves meant they could scarcely keep hold of it.
 
-**The name Syrtis.** [Jerome](#c-83e5a6147edf98aa) gives its meaning as "narrowness, or tribulation," but adds that Sallust better derives the name from dragging. Bede likewise cites Sallust for that derivation, describing the Syrtes as "terrifying even to hear about, which draw everything to them" ([Bede](#c-44dbd0a1d7a72b81)).
+**"Strake sail, and so were driven"**: The text [Bede](#c-e717926681502c41) follows has them carried "under control with a newly lowered sail", but he notes another translation in which "they loosened the ropes". Elsewhere [Bede](#c-44dbd0a1d7a72b81) cites a translation in which they lowered anchors for fear of running aground. He takes this to mean anchors towed on ropes from both sides of the ship to slow it, so that it would not rush into the Syrtes. He compares the custom in the British sea of placing millstones under a ship's stern.
 
-**"Strake sail, and so were driven."** In a third comment Bede says they were carried "under control with a newly lowered sail," and notes another translation: "Fearing that they might fall into the Syrtic, they loosened the ropes and thus were being carried" ([Bede](#c-e717926681502c41)).
+**"The quicksands"**: [Jerome](#c-83e5a6147edf98aa), explaining the name Syrtis, gives "narrowness, or tribulation", but thinks Sallust's explanation better: that it comes "from the dragging". [Bede](#c-44dbd0a1d7a72b81) also cites Sallust, and gives the reason: the Syrtes, "terrifying even to hear about", "draw everything to them".
+
+**The storm itself**: [Chrysostom](#c-4019c98668d44cee) speaks of the storm as a whole rather than of these measures. He says that it and the darkness "contributed not a little" to Paul's obtaining a hearing.
 '''

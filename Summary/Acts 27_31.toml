@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "6482430ca8e0b376"
-covering_hash = "f5b05387200b63f8"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3ce8389af796fd5f"
+covering_hash = "220a5aed8ea2ee8a"
 input_count = 5
 text = '''
-Comment on Paul's warning to the centurion that the soldiers "cannot be saved" unless the sailors stay on board asks why he said it, which [Chrysostom](#c-ac8d2cc3be78c745) and [Bede](#c-7d8708d1179ad3fd) answer differently, and why the soldiers listened, which [Ammonius](#c-ddbd660b69c24567) ties to fate.
+[Chrysostom](#c-ac8d2cc3be78c745) explains Paul's warning by its purpose: he said "ye cannot be saved" to the centurion "not on this account, but that he might restrain them," the sailors about to escape, and so that "the prophecy might not fall to the ground." [Oecumenius](#c-c1cd5fe228e8df79), in an excerpt his catena gives to Ammonius, likewise says that Paul "spoke wisely, so as to hold them and not let the prophecy fail." [Bede](#c-7d8708d1179ad3fd) gives a practical reason why the sailors were needed: in danger of shipwreck, the knowledge of men experienced in the sea "was more beneficial than the weapons of soldiers."
 
-**Why Paul said it.** [Chrysostom](#c-ac8d2cc3be78c745) says Paul spoke "not on this account, but that he might restrain them, and the prophecy might not fall to the ground." He notes that the centurion now believes Paul, and that Paul was disbelieved at first by providential ordering, "that after proof of the facts, he might be believed." [Oecumenius](#c-c1cd5fe228e8df79), in an excerpt his catena gives to Ammonius, likewise says "Paul spoke wisely, so as to hold them and not let the prophecy fail." [Bede](#c-7d8708d1179ad3fd) gives a practical reason: in danger of shipwreck "the knowledge of sailors who were experienced in the sea was more beneficial than the weapons of soldiers," so the soldiers did better to control the boat than to let the sailors get away. [Cassiodorus](#c-d3b0e45112d3b26f) simply retells the warning.
+**Who believed Paul.** [Chrysostom](#c-ac8d2cc3be78c745) contrasts the sailors, who try to escape because they have no faith in what was said, with the centurion, who believes Paul. He sees providence even in the disbelief: Paul is disbelieved so that, "after proof of the facts, he might be believed." Elsewhere in the homily [Chrysostom](#c-d0dea7d00459ec53) notes that the centurion obeyed to the point of letting the boat go, and that the sailors, "a reckless sort of people," did not yet comply but did so afterwards.
 
-**Belief, not fate.** [Ammonius](#c-ddbd660b69c24567) says that once the voyagers saw their bad will had brought them into danger, they judged "the appropriate words of the righteous were more effective for their salvation than the fate in danger." Had they believed in fate, they would have let the sailors go, saying "This has nothing to do with our salvation"; so "many must reject their opinion about fate and fortune." The excerpt in [Oecumenius](#c-c1cd5fe228e8df79)'s catena makes the same point: had they trusted fate, they would have let the sailors depart.
+**Not left to fate.** [Ammonius](#c-ddbd660b69c24567) finds in the response to Paul an argument against belief in fate. Those who heeded him had learned from the dangers their own bad will had brought on them, and began to think a righteous man's words did more for their safety than fate. Had they believed in fate, he reasons, they would have despised Paul's words and let the sailors go, saying, "This has nothing to do with our salvation." He concludes that many must reject their opinion about "fate and fortune."
 '''
