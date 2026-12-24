@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "d2ebb6e6443f0521"
-covering_hash = "d2ebb6e6443f0521"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3e214c82c3d3812a"
+covering_hash = "3e214c82c3d3812a"
+input_count = 8
 text = '''
-The commentaries on Paul's night vision ask two questions: why God called him by a dream, and who the man of Macedonia was. [Cassiodorus](#c-b585b1dab3bafe87) simply retells it: at Troas "Paul saw in a dream a Macedonian saying" that he should cross over and help.
+Two questions stand out in these commentaries: why Paul was guided this time by a vision in the night, and who the "man of Macedonia" was. [Chrysostom](#c-01530e8b1c34b6db) takes the dream as the more human kind of guidance, enough for a man who only needed urging to preach. [Origen](#c-ba56ab730bc89117) and [Bede](#c-74af0d932fd82ead) connect the Macedonian with an angel of that nation.
 
-**Why a dream?** [Chrysostom](#c-01530e8b1c34b6db) notes the call comes "Not now by Angels, as to Philip, as to Cornelius," but by a vision, "in more human sort," and gives the rule: "where the compliance is more easy, it is done in more human sort; but where great force was needed, there in more divine." Paul was glad to preach, so a dream sufficed; to keep him from preaching (verses 6-7) the Holy Spirit had to intervene. Joseph, readily obedient, was likewise taught in dreams. Chrysostom adds that the Macedonian does not command but beseeches, and comes from the very people in need of cure. In another passage [Chrysostom](#c-8fd1d88e016327a4) asks, "Why a vision, and not the Holy Ghost? because He forbade the other," and says God draws Paul over "that the preaching may be extended," which is why he was hurried on from other cities. [Oecumenius](#c-7d76b7bbfe7f0571) (in a passage his catena marks as Ammonius) and [Theophylact](#c-19ab694216222d42) repeat the contrast almost word for word. Oecumenius says the vision appears "more humanly" than an angel, "For there persuasion is easy, more human"; Theophylact likewise: "Where it is easy to persuade, there it is in a more human manner."
+**Why a vision?** [Chrysostom](#c-01530e8b1c34b6db) says that God guides "in more human sort" where compliance is easy, and in a more divine manner where great force is needed. Paul "could not readily endure" being told not to preach, so the Holy Spirit himself had forbidden it; but when he was only being urged to preach, "even a dream sufficed him." Joseph too, Chrysostom adds, was easily moved and so was shown things in a dream. [Theophylact](#c-19ab694216222d42) repeats the general rule, and [Oecumenius](#c-7d76b7bbfe7f0571), in an excerpt his catena gives to Ammonius, also applies it to Paul's being sent to preach.
 
-**The man of Macedonia.** Seeking "a more hidden understanding," [Origen](#c-ba56ab730bc89117) makes him one of the angel-shepherds who governed the nations and could no longer bear the labor: "there was a certain shepherd of Macedonia; this one had need of the Lord's help." The plea, he says, was addressed "not to Paul, but to him who was in Paul," for the shepherds need the presence of Christ. [Bede](#c-74af0d932fd82ead) also takes the "legate from Macedonia" to be "an angel of that nation," asking to be offered "crumbs of the Lord's bread."
+**Why Macedonia?** Elsewhere [Chrysostom](#c-8fd1d88e016327a4) says that Christ was drawing Paul there "that the preaching may be extended." This, he says, is why Paul was not allowed to stay long in the other cities: they were to have John for a long time and "perhaps did not extremely need him," but to Macedonia he had to go.
+
+**"A man of Macedonia."** [Origen](#c-ba56ab730bc89117), speaking of the shepherds at Christ's birth, says that if one ought to seek "a more hidden understanding," he would take them as angels who governed the nations entrusted to them and could no longer bear the labor. Macedonia had such a shepherd, who needed the Lord's help, and "therefore" the man appeared to Paul. The words, he adds, were spoken not to Paul but to "him who was in Paul," and so these shepherds need the presence of Christ. [Bede](#c-74af0d932fd82ead) calls the man a legate "whom we believe to be an angel of that nation," asking for "crumbs of the Lord's bread."
+
+**"And prayed him."** [Chrysostom](#c-01530e8b1c34b6db) notices that the man does not simply command but beseeches, and that the appeal comes "from the very persons in need of (spiritual) cure."
 '''

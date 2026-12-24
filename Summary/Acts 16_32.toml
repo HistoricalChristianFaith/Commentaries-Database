@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "c0357138ef7da6c0"
-covering_hash = "707691df6e077001"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8712ae699409c5e5"
+covering_hash = "8712ae699409c5e5"
+input_count = 5
 text = '''
-[Chrysostom](#c-5b084068def12ff0) makes the jailer his answer to a heathen objection, which he states and then refutes: that the faith persuaded only people "easily brought over to anything", "a tanner, a purple-seller, an eunuch, slaves, and women". Besides pointing to converts of rank, from the centurion and proconsul to the emperors, he argues that persuading the humble is the greater wonder. Paul spoke to the jailer not only of resurrection and a kingdom but of a way of life, to be temperate, "superior to money", merciful and generous, and he persuaded at the hearer's own peril.
+What did Paul tell the jailer that night? [Chrysostom](#c-5b084068def12ff0) puts the question in answer to pagans who sneered that the jailer was a wretched creature, "easily brought over to anything", like the tanner, the slaves and the women who believed. Grant, he says, that Paul taught that Christ rose and that there is a resurrection and a kingdom, and that simple people were readier to receive such doctrines. But did he say nothing of how to live: "that he must be temperate, that he must be superior to money, that he must not be unmerciful, that he must impart of his good things to others"? To be brought to all this, he answers, "required a great soul"; and those who were persuaded believed at their own peril. So the less learned the hearer, the greater the wonder, since even philosophers could not persuade one another of these things.
 
-To accept "such a virtuous, self-denying rule of life", [Chrysostom](#c-5b084068def12ff0) argues, cannot come from want of understanding: women and slaves were persuaded of truths of which "the Platos and all the rest of them" never persuaded anyone, not even themselves, as he shows from Plato's wealth and Socrates' eye to fame.
+**The word as a kindness.** Going through the story verse by verse, [Chrysostom](#c-e51c1b2a2898cced) sees in the apostles' speaking to the jailer and all his house an immediate "proof of their kindness towards him"; the jailer then washed their stripes and was himself baptized with his house.
 
-[Cassiodorus](#c-08438ce981dacc65) says that hearing the word of the Lord he believed and was baptized with his entire household. [Ammonius](#c-0f9d96e08db842b0) identifies the jailer as "Stephen whom Paul mentions in the first letter to the Corinthians".
+**Hearing and believing.** [Cassiodorus](#c-08438ce981dacc65), retelling the episode, sets the word between the jailer's plea to be saved and his baptism: "Hearing the word of the Lord, he believed". [Ammonius](#c-9574d712f2da0ca3) finds in the event proof that faith is something in people's own power, since only the jailer believed. The other prisoners saw their own chains break, yet spoke to nobody about it; had they heard the reason from the jailer or from Paul's companions, "they would perhaps have been converted". He thinks something similar happened when Christ descended into hell: whoever went to meet him and believed "was saved like the jailer and his house", and whoever rejected him stayed there.
+
+**Who he was.** A one-line note by [Ammonius](#c-0f9d96e08db842b0), apparently about the jailer, says that this is the Stephen whom Paul mentions in First Corinthians.
 '''

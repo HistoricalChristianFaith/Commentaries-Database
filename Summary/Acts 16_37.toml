@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "f17508ce8d3562ac"
-covering_hash = "f17508ce8d3562ac"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "80ac2bb241f7bf63"
+covering_hash = "80ac2bb241f7bf63"
 input_count = 6
 text = '''
-These commentaries ask why Paul, freed by the magistrates, refused to leave quietly, and why he pleaded his Roman citizenship. [Chrysostom](#c-6c337f7314ef69fa) says Paul spoke "that he may not seem to be receiving his liberty as one condemned, and as one that has done wrong", and so that his release would not be "matter of grace on their part"; the apostles also wished to keep the jailer from being called to account later. [Oecumenius](#c-9828a8e4ab2f0bad), in a passage marked as from Chrysostom, gives the same reasons: Paul "often frames human reasons with indulgence" so as not to appear condemned or a sinner, nor have the matter "ascribed to their favor". [Theophylact](#c-495f56a467cee1c0) likewise says Paul spoke so that he would not seem released "as a harmful person accused of something".
+Why does Paul refuse to leave when he is free to go? [Chrysostom](#c-6c337f7314ef69fa) answers that he does not want to seem to receive his liberty "as one condemned, and as one that has done wrong", or to have his release count as a favor from the magistrates. [Oecumenius](#c-9828a8e4ab2f0bad) gives the same two reasons in an excerpt his catena assigns to Chrysostom, and [Theophylact](#c-93962bdcdb0fe87e) repeats the first.
 
-**For Lydia and the brethren.** [Chrysostom](#c-780c5940df2a9c72) says Paul put the magistrates in fear "for the sake both of Lydia and the rest", so that the apostles would not seem to have come out on their own request, and to embolden the rest. [Theophylact](#c-495f56a467cee1c0) follows him, speaking of "the edification of Lydia".
+**For the sake of others.** [Chrysostom](#c-780c5940df2a9c72), followed by [Theophylact](#c-93962bdcdb0fe87e), says that Paul frightens the magistrates for the good of Lydia and the rest. Chrysostom explains that this was to put the others "in a posture of boldness", and so that no one would suppose the apostles had come out at their own request. [Chrysostom](#c-6c337f7314ef69fa) adds that they also wanted to protect the jailer from being called to account afterwards.
 
-**"Uncondemned, being Romans".** [Chrysostom](#c-6c337f7314ef69fa) notes that Paul did not appeal to his miracles, which the magistrates had not heeded, but to what was "most effectual to shake their minds"; for [Chrysostom](#c-780c5940df2a9c72) "The impeachment was twofold", and [Oecumenius](#c-9828a8e4ab2f0bad) too speaks of "a twofold protest". [Cassiodorus](#c-08438ce981dacc65) paraphrases Paul: as innocent Romans in prison "we cannot come out secretly" unless those who commanded the injustice come themselves. In another passage marked as from Ammonius, [Oecumenius](#c-07a69a2cf620a036) explains that Paul called himself a Roman "knowing also that it is right to be subject to princes and powers", since the emperor perhaps held even Judea and the Jews paid tribute to Caesar, some while denying the name.
+**"Uncondemned, being Romans."** [Chrysostom](#c-6c337f7314ef69fa) notices what Paul leaves out: he does not complain that they beat men who had worked miracles, since the magistrates paid no heed to these, but says what would most shake them. Elsewhere [Chrysostom](#c-780c5940df2a9c72) names the twofold charge, that they were Romans and that they were uncondemned, and remarks that in many things the apostles "took their measures as men"; [Theophylact](#c-93962bdcdb0fe87e) likewise says that they often acted as ordinary people do. [Chrysostom](#c-6c337f7314ef69fa) also compares this release with Peter's, as an example of "how diversely grace manages things".
 
-**Grace and human measures.** [Chrysostom](#c-780c5940df2a9c72) remarks that "in many things they took their measures as men", as [Theophylact](#c-495f56a467cee1c0) also says, and [Chrysostom](#c-6c337f7314ef69fa) observes "how diversely grace manages things": Peter and Paul, both apostles, left prison differently.
+**Calling himself a Roman.** [Oecumenius](#c-07a69a2cf620a036), in an excerpt his catena gives to Ammonius, takes the name as an acknowledgment of rulers: Paul knew "that it is right to be subject to princes and powers", and perhaps the emperor held even Judea. Ammonius contrasts him with other Jews who said that God alone was the true King, and so denied Roman rule in name while in fact being subject to it and paying tribute.
 '''

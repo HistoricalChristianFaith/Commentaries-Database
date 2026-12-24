@@ -1,19 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "0a0f7637bde57a50"
-covering_hash = "657b0172c6a26af5"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1c03315bde46a5d6"
+covering_hash = "1d0dddba35c3d3bf"
+input_count = 11
 text = '''
-These commentaries mostly ask what the "spirit of Python" (the KJV's "spirit of divination") was. [Cassiodorus](#c-65d28f2d1576a1f1) simply retells the scene: as they went to prayer a girl with "a pythonical spirit" met them, who made her masters rich "by selling divination to the people".
+The first question here is what the spirit was. [Chrysostom](#c-1c8a90d04e29a836), whose text has a spirit "of Python" for the "spirit of divination", answers that Python is a so-called god named from his place, and draws the conclusion: "Do you mark that Apollo also is a demon?" [Augustine](#c-a79ca6418baf716d) and an excerpt in [Oecumenius](#c-a5f3d852e00865d9) turn to the testimony the spirit gave to the apostles, which did not save it from being cast out.
 
-**The god of the place.** [Chrysostom](#c-1c8a90d04e29a836) says the spirit is the god Python, named "from the place", and draws the point: "Do you mark that Apollo also is a demon?" [Theophylact](#c-d8081495383ef6d1) repeats that it is named "after the place" and adds that it "wanted to lead the apostles into temptation".
+**"A spirit of divination"**: [Theophylact](#c-d8081495383ef6d1) also says the god is named after the place, and adds that he wanted to lead the apostles into temptation. He then gives another account: this is the Pythia, the woman said to sit on Apollo's tripod until an evil spirit rose from beneath, entered her and drove her into a raving frenzy. [Oecumenius](#c-a5f3d852e00865d9), in an excerpt his catena gives to Chrysostom, has the same story of the tripod. [Bede](#c-247893a8eef15ed1) says this kind of magic was discovered by Apollo Pythius and named after him, and explains it by the witch who, at Saul's request, called up either Samuel's soul "or rather an unclean spirit in his stead".
 
-**The Pythia.** [Oecumenius](#c-a5f3d852e00865d9), in an excerpt his catena gives to Chrysostom, explains the name from the woman "who used to sit upon the tripod of Apollo", filled by "a corrupt spirit from below" until she raved and foamed at the mouth. [Theophylact](#c-d8081495383ef6d1) offers the same description as an alternative account.
+**The name in Hebrew**: [Jerome](#c-737ea4f38b9ba035) explains the word as "mouth of the abyss". [Bede](#c-247893a8eef15ed1) in his commentary thought that this meaning fitted too, but in his later Retractions [Bede](#c-e68f2c8a0b7b3d9b) warns that the name is Greek and only "forcibly interpreted" as Hebrew, as Jerome himself had acknowledged.
 
-**Pythonic divination.** [Bede](#c-247893a8eef15ed1), in his commentary, finds its working shown in the book of Kings, where a witch summoned for Saul "either the soul of Samuel or rather an unclean spirit in his stead". He traces the name to Apollo Pythius, adding that the Hebrew sense also fits.
+**A true word from an evil spirit**: [Augustine](#c-a79ca6418baf716d) uses the girl to show that divination is to be shunned even when what it says is true: she "bore true testimony to the apostles", yet Paul "did not spare the evil spirit on that account", but cast it out and made her clean. The excerpt in [Oecumenius](#c-a5f3d852e00865d9) explains the danger: the demon wanted to be believed in future, and had Paul accepted its testimony it would have deceived many, even believers. [Chrysostom](#c-459e04c066caa737), preaching on Ephesians, takes Paul's refusal of its flattery as an example of rightly being "high-minded" against an evil spirit.
 
-**"Mouth of the abyss".** That Hebrew sense comes from [Jerome](#c-737ea4f38b9ba035), whose book of Hebrew names glosses Python as "mouth of the abyss". In his Retractions [Bede](#c-e68f2c8a0b7b3d9b) corrects himself: the name is Greek and "forcibly interpreted according to the Hebrew language", which Jerome himself did not hide. Bede also notes that the Greek for "met us" is ὑπαντῆσαι, which gave its Greek name to the feast of the Presentation of the Lord, when Simeon, Anna and the faithful came to meet Him in the temple.
+**Prophecy and its counterfeit**: [Irenaeus](#c-4952b3861c120a0e), writing not of this girl but of Marcus the magician, who bade women prophesy, says that true prophets speak "where and when God pleases"; spirits that speak at a man's command are weak and sent by Satan.
+
+**The girl and her masters**: [Cassiodorus](#c-65d28f2d1576a1f1) notes that her madness was "a source of profit" to her masters, who stirred up the magistrates and people against Paul once he had commanded the spirit to leave her. [Bede](#c-e68f2c8a0b7b3d9b) sets her beside Lydia: God mercifully gathered the believing seller of purple into the Church, and soon afterward strictly judged and removed the "wicked art" from the pythoness, who was proclaiming God's great deeds "with an unclean mouth". This Bede connects with the apostles' power to bind and loose. [Theodoret](#c-695f5e3fd62c322a) recalls the scene in telling how Egyptian monks were exiled to a pagan island: a demon cried out through the priest's daughter as at Philippi, the demons fled, and the monks' prayer restored her to her right mind.
 '''
