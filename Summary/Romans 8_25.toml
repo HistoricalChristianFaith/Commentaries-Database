@@ -1,21 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "6297ed104467fccc"
-covering_hash = "ec28468130f234c5"
-input_count = 18
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8245cb2da6aa6c20"
+covering_hash = "8245cb2da6aa6c20"
+input_count = 25
 text = '''
-Paul concludes that unseen hope means waiting with patience, and the commentators ask why patience is needed and what it earns. [Aquinas](#c-4edd296286f06dfd) calls the verse the conclusion of Paul's argument.
+These commentaries ask why hope for unseen things calls for patience, and what is still being waited for. [Origen](#c-831ddb532b0eb496) answers that the things hoped for are so great that they are obtained "only through many labors and many tribulations and dangers". [Augustine](#c-0777c9403585e5c1) stresses that salvation, and happiness with it, is ours for now in hope and not yet in possession.
 
-**Why patience.** For [Origen](#c-831ddb532b0eb496), what we hope for is so great that it comes "only through many labors and many tribulations and dangers". In another passage [Origen](#c-cd613e6ea5abdb39) says the body must be made spiritual to enjoy these invisible goods. [Augustine](#c-0777c9403585e5c1) says we are "encompassed with evils, which we ought patiently to endure" until we reach unmixed good. [Theodoret](#c-818a67f888e69fa6) tells the distressed not to be cast down but to "never throw away the anchor of hope." [Chrysostom](#c-84e17736f64fc60c) says the goods are too great to be received "in this transitory life".
+**"With patience."** For [Chrysostom](#c-13440583687e76a6), hope is "feeling confidence in things to come", and it is the one thing God asks us to contribute toward our salvation, since he gives the blessings from his own stores. Yet God crowns the one who hopes as he crowns the one who toils, because the word patience belongs to "hard work and much endurance". [Ambrosiaster](#c-447e84fc9326fec9) places patience in longing for God's kingdom day by day without doubting because it is delayed. [Aquinas](#c-4edd296286f06dfd) finds two senses here: bearing tribulation with an even mind, which is patience properly speaking, and waiting calmly for a good that is postponed, which belongs more to long-suffering. The apostles, he says, did both.
 
-**What patience means.** [Chrysostom](#c-13440583687e76a6) says "the name of patience belongs to hard work and much endurance", and [Theophylact](#c-320822b5f69e7ab7) follows him: patience means "struggles and strenuous labors." [Aquinas](#c-4edd296286f06dfd) distinguishes patience proper, bearing tribulation "with a certain evenness of mind", from long-suffering, waiting for delayed goods, and says the apostles needed both. [Ambrose](#c-11bfddd74a368205) joins the verse to the Psalms' "I waited patiently for the Lord".
+**"That we see not."** [Origen](#c-cd613e6ea5abdb39) concludes that nothing now visible, not even this heaven and earth, is to be hoped for in the age to come. The body itself will be restored as spiritual, so that it can enjoy invisible goods. [Ambrose](#c-11bfddd74a368205) turns the point against trusting in riches, power or the stars: hope belongs to the one who sets it on the Lord Jesus, "Who stands in the midst of us, yet is not seen". [Theodoret](#c-818a67f888e69fa6) hears reassurance for people in distress: the promises were not false, for good things already seen would no longer be awaited.
 
-**Patience rewarded.** [Chrysostom](#c-13440583687e76a6) says God asks only hope of us, "that thou too mayest have somewhat of thine own to contribute toward thy salvation", and crowns the one who hopes as he crowns the one who toils. [Ambrosiaster](#c-447e84fc9326fec9) calls this expectation a patience "which merits much from God", a daily longing for the kingdom that does not doubt because of delay. [Pelagius](#c-38c246d987880785), whom a council condemned, says "The reward for faith with patience is great."
+**Saved, but still waiting.** [Augustine](#c-39321cebe407dc16) affirms from another text that baptism saves, by remitting sins, but uses this passage to show that it has not yet saved us "absolutely in every way", since a salvation in which we cannot sin at all is still to come. In [Augustine](#c-0777c9403585e5c1)'s *City of God* it answers philosophers who, not seeing future happiness, refuse to believe in it and try to make their own in this life. In a sermon [Augustine](#c-ed19832edcfe16da) compares this hope to an egg: the chick is hidden by the shell, so it must be waited for and kept warm until it comes to life. [Bede](#c-15407df7c560f262) also sees hope in the egg, where the bird to come is not yet discernible.
 
-**Completing what has begun.** [Cyprian](#c-097625f81ee59cb0) says patient waiting is needed "that we may fulfill what we have begun to be". [Augustine](#c-39321cebe407dc16) says the final regeneration, adoption and redemption is what we must "patiently" await. Augustine also likens hope to an egg: "let it feel the warmth, that it may come to life" ([Augustine](#c-ed19832edcfe16da)). [Bede](#c-15407df7c560f262) uses the same image.
+**Living by it.** [Cyprian](#c-f3fa714813bb216b) urges Christians to persevere to the end, since hope and faith need patience to "attain to their result". [Clement](#c-ed4b40dd2497a032) offers these words to anyone who would be a martyr for the sake of reward, having spoken of martyrdom for love. [Pelagius](#c-38c246d987880785), whom a council condemned, says that we are as sure of what we have not yet received as if we already had it.
 
-**Applications.** [Clement](#c-ed4b40dd2497a032) cites the verse to one who would be a martyr for reward. [Lewis](#c-188c533d45df044a), in the 20th century, says boarding school taught him "not to take present things at their face value."
+**Modern voices.** Neither of two 20th-century writers quotes the verse. [Chesterton](#c-5936af53e85ac64d) holds that hope as a virtue, unlike the hope that goes with bright prospects, exists only when circumstances are desperate. [Lewis](#c-188c533d45df044a) recalls that at boarding school the holidays seemed as unreal as heaven, yet they always came, as did the next term. Those memories, he thinks, made the life of faith easier, teaching him "not to take present things at their face value".
 '''
