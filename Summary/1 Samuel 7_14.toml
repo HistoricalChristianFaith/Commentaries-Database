@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "a28249bfd8f6d677"
 covering_hash = "a28249bfd8f6d677"
 input_count = 3
 text = '''
-[Gregory](#c-6da1cc18896fb94b) and [Bede](#c-b5df369a9c9493a3) both read "from Ekron even unto Gath" through the names: Ekron means barren, Gath a winepress. For Gregory the restored cities are first the ruined ranks of angels, made up from elect humanity, then sinners won back by repentance: Ekron is those who do no good works, Gath those whose worldly desire is pressed out into sin like wine, so that "not only those who neglect to do good, but even those who abundantly commit iniquity, are saved through repentance." Bede makes the cities souls brought back to the Church; his winepress is the persecutors of the good, who crush the fruitful and are at last burned like a worn-out press. Sergius Paulus and Dionysius the Areopagite were Ekronites; the young man who threatened Christ's disciples, turned "from being a persecutor even to the grace of apostleship," was a Gathite.
+[Gregory](#c-6da1cc18896fb94b) and [Bede](#c-b5df369a9c9493a3) both read the restored cities as lost souls brought back, and both draw on the names: Ekron means barrenness, Gath a winepress. Gregory first offers another sense: the cities are the ruined multitudes of angels, whose loss is made up from elect human beings. But the cities can also be sinners who return through repentance. The barren are those who neglect good works; the winepress suggests those who boldly sin, for worldly desire is the grape, and the fervor of sinning is the wine that makes the sinner's mind "forgetful of eternal goods". From Ekron to Gath, then, repentance saves both those who neglect good and those who boldly do evil.
 
-The peace with the Amorites [Gregory](#c-6da1cc18896fb94b) takes as Christ, "our peace," the Amorite being the reprobate: the saints so agree with God's justice that "they are moved by no compassion at the sight of the punishment of the reprobate." [Bede](#c-2456f1825d6c4e85) sees the peace Christ made after the ascension between believing Jews and Gentiles, and morally the true Israelite's peace with the "former bitter enemy" once conquered vices serve virtue.
+For [Bede](#c-b5df369a9c9493a3) the winepress is instead the persecutor, fruitless himself and crushing the fruitful, as a press sends the wine to the cellar and is itself burned in the end. Yet some even of these are reclaimed through Christ's mercy. His examples are Sergius Paulus and Dionysius the Areopagite for Ekron, and for Gath the young man who threatened Christ's disciples and came "even to the grace of apostleship".
+
+They differ over the peace with the Amorites. [Bede](#c-2456f1825d6c4e85) sees Christ making one people of believing Jews and Gentiles, and also a peace within the person who has conquered his vices and made them serve virtue. He adds that no one can be completely free from sin, but as long as the grace of Christ, the true Samuel, reigns in the mind, what filthy thoughts take away is recovered with his daily help. [Gregory](#c-6da1cc18896fb94b) takes the Amorites as the reprobate and Israel as the elect at the judgment. The peace is no good that the two share: it belongs to the saints, who agree so fully with God's justice that the punishment of the lost does not trouble them with compassion.
 '''

@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "00c110f56eaee02e"
 covering_hash = "00c110f56eaee02e"
 input_count = 2
 text = '''
-[Gregory](#c-5454228720a55f54) applies the verse to the preacher. Ramah, "consummated vision," is the heavenly city: "Samuel returns to Ramah when the mind of the preacher is refreshed through love of heavenly things," without which he would collapse under his office. He judges Israel there by impressing that city's pattern on his hearers, and has his house only there: Bethel, Gilgal and Mizpah are aids for the journey, not what he loves. The altar is the just man's heart, built up as desire grows, where "holocausts of love" are offered; or it is the souls the teacher wins, sent up "as stones for the construction of the heavenly altar."
+[Gregory](#c-5454228720a55f54) and [Bede](#c-38771af4f166a2ab) each read Ramah as a figure of heaven, but Samuel's return there is for Gregory the preacher's and for Bede Christ's.
 
-[Bede](#c-38771af4f166a2ab) reads Samuel as Christ. Ramah, "his height," is heaven, to which the Lord returned bodily once at the ascension and returns daily by his divine presence. There he judges the Church, chastising those still wandering on earth and assigning seats by merit to those already with him, and builds an altar of the heavenly citizens' hearts from which everlasting praise rises to the Father. Bede closes his first book here, on the change from the old priesthood to the new prefigured in Eli and Samuel.
+[Gregory](#c-5454228720a55f54) interprets Ramah as "consummated vision", the blessed society above. Preachers would collapse under the burdens of their office if they did not return to it through love and hope. They judge Israel there because they draw from that perfect city the pattern they impress on their hearers, and try to cut away whatever is unworthy of it. Samuel has a house in Ramah, but none in Bethel, Gilgal or Mizpah: what teachers receive from the examples of the elect, from Scripture or from revelation is "an aid for the journey", while their home is where they dwell by loving. He takes the altar in two ways. It is the heart of the just, built higher as heavenly zeal grows, where "holocausts of love" are offered; or it is built in heaven from the souls a teacher gains, who are sent up like stones. A teacher's zeal is therefore idle if it adds nothing to that building.
+
+For [Bede](#c-38771af4f166a2ab), the Lord returned to heaven once in body, at his ascension, and returns daily in his divine presence. His house there is the eternal one promised to us. From there he judges the Church, chastising those still wandering on earth until he leads them to heaven, and giving seats according to merit to those already with him. The altar he builds to the Father is for the hearts of heaven's citizens: from it, as the fire of his charity is lit, everlasting praise rises like incense, in "Holy, holy, holy" and other such songs.
 '''

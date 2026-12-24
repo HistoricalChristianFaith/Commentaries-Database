@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "96816f894c1a09a8"
 covering_hash = "96816f894c1a09a8"
 input_count = 3
 text = '''
-[Gregory](#c-4c5522f8bc5ab54c) takes Samuel as the Church's preachers. The "foreign gods" are demons living in idols, so Gentile converts must condemn their old superstition, and a believer who acts wickedly still obeys demons. Morally, "our midst" is the heart. Impure thoughts go out first; then the heart is prepared with holy thoughts as a temple of God; then they "serve God alone," for "he alone serves the Lord who does not mix wicked things with good works." The promised rescue from the Philistines is freedom from the power of demons at death, given by grace and not by our merit.
+[Gregory](#c-4c5522f8bc5ab54c) hears in Samuel the Church's preachers calling people to conversion, while [Bede](#c-6e186701d4bc6bf6) hears Christ himself teaching his Church.
 
-[Bede](#c-673ee2edd600b753) sees Samuel, who took the priesthood after Eli died, as a figure of the Lord, who "made not only the Jews but also the Gentiles partakers of His mercy." On "prepare your hearts," a second block by [Bede](#c-6e186701d4bc6bf6) has Christ, author of the priesthood after Melchizedek's order, teach the Church to drop the Pharisees' traditions. Beyond the works the law taught, they are "to prepare their hearts themselves to serve the Lord alone" ("You have heard... But I say to you"), and so be freed from all enemies in the life to come.
+For [Gregory](#c-4c5522f8bc5ab54c), the strange gods are demons, which dwell in handmade idols. Gentiles coming to the faith had to condemn their old superstition as well as profess the truth; but a believer who detests idols and lives wickedly still obeys demons, and must put them away too. The words also reach those who do good works while harboring impure thoughts, since what is in our "midst" is the heart. He finds a deliberate order in the commands: a person "should first reject what is wicked, and then draw near to almighty God", preparing the heart as a temple of God with holy thoughts and virtues, and then show that resolve in good works. To serve God only is not to mix evil with the good one does. The Philistines are malignant spirits, and their hand is the power by which they lead souls dead in sin to eternal torments. Christ alone was free of it; we are delivered "contrary to our own merit", so as to pass safely at death to eternal joys. Yet Gregory urges those who desire this to prepare for it here by living well.
+
+[Bede](#c-673ee2edd600b753) takes Samuel's address, made once he had received the priesthood after Eli's death, as a figure of how the Lord, by his teaching, miracles, suffering, resurrection, ascension and sending of the Spirit, made Gentiles as well as Jews sharers in his mercy. On the call to prepare the heart, [Bede](#c-6e186701d4bc6bf6) has Christ, author of the new priesthood according to the order of Melchizedek, tell the Church to put away the traditions of the Pharisees and to make ready not only works, which the law also taught, but also their hearts to serve the Lord alone, as in his "But I say to you". So they can be freed from all enemies in the life to come.
 '''

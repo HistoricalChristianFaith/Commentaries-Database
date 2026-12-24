@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "358967ee7ad9c2cd"
 covering_hash = "358967ee7ad9c2cd"
 input_count = 3
 text = '''
-[Ambrosiaster](#c-4ee096c3fb195b38) answers objectors who argue from this verse that Samuel, though not of Aaron's line, acted in the stead of a priest. He grants that "Samuel indeed offered a sacrifice to God, but from this it is not shown that he acted in the position of a priest": a man is said to offer when a priest lays his gifts on the altar, as Saul, David and Solomon offered. Only Aaron's seed could act as priests (Korah, Uzziah), and Samuel, praised by God, would not do what he knew was forbidden; he was a Levite and a prophet.
+[Gregory](#c-e95092dff7abbafe) and [Bede](#c-1769d89db38e541d) both see Christ in the lamb, but they read the one who offers it differently. For [Bede](#c-1769d89db38e541d) Samuel's act is the Lord's own: he offers on "the altar of the cross" the innocent humanity he had put on, a whole burnt offering because his conception, birth and life were without sin. Samuel's cry is Christ's prayer that his faithful should not lose their faith and that his persecutors be forgiven what they did unknowingly, and the Father heard him by strengthening those who had almost lost their faith and calling to belief those who had none.
 
-[Gregory](#c-e95092dff7abbafe) reads Samuel's cry as "the great power of desire in the supplication of the priest" and the lamb as Christ: innocent, suckling for his assumed humanity, one for "the singularity of his power," whole for the soundness of the catholic faith. He also applies it to Christ's imitator, who offers a whole lamb by joining purity of mind to bodily continence, and adds that only one not hateful to God is heard when praying for others. [Bede](#c-1769d89db38e541d) makes the offerer Christ himself, offering his innocent humanity "as a whole burnt offering on the altar of the cross to the Father"; Samuel's cry is Christ praying for his faithful and for his persecutors, and the Father heard him.
+For [Gregory](#c-e95092dff7abbafe) Samuel shows what good pastors give their afflicted people: sacrifice as well as prayer. His cry is the force of desire in a priest's prayer, just as the Lord asked Moses, whose lips were silent, "Why do you cry out to me". The lamb is whole because the faith must be sound, and whoever is cut off from it by error as it were divides the lamb. Gregory also allows the words to be referred to Christ's imitator, who offers a whole lamb only by joining purity of mind to continence of body. One who prays for others can be heard, he adds, if he is not himself hateful to God.
+
+[Ambrosiaster](#c-4ee096c3fb195b38) takes up a different question: does this sacrifice make Samuel a priest? He grants that Samuel offered it, but denies that he did so as a priest or in a priest's place, since only Aaron's sons could be priests under the Old Law and Samuel was a Levite and prophet. A man is "said to offer", he argues, when the gifts are his and a priest lays them on the altar, as with Saul, David and Solomon.
 '''

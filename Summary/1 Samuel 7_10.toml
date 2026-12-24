@@ -1,11 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "5f08c6071dcb0dc2"
-covering_hash = "5f08c6071dcb0dc2"
-input_count = 2
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6ffba7a443eb5eb0"
+covering_hash = "6ffba7a443eb5eb0"
+input_count = 3
 text = '''
-For [Gregory](#c-54375411ddf30e7d) the Philistines attacking during the sacrifice are evil spirits, who "stir up graver temptations" when pastors stand firmer. Thunder comes from clouds, which are souls raised by heavenly desire, and the "great crash" is "the perfect desire of each one of the elect," since imperfect desires do not frighten demons. The order of the verse teaches grace and effort: the enemies are first terrified, then slain, "for they are terrified by the devotion of the elect, they are slain by their works"; God supplies good desires, and free will advances them to victory. [Bede](#c-c6556a1494c680b1) reads the scene as Christ's sacrifice: his persecutors mocked him and tried to block his resurrection, but the earthquake, split rocks and opened tombs terrified and scattered them; and at Pentecost "the Lord thundered from above, and through the apostles, his own clouds, echoed the heavenly words," confounding the enemies of the faith.
+[Gregory](#c-54375411ddf30e7d) reads the battle as the soul's warfare, and [Bede](#c-c6556a1494c680b1) as the Passion of Christ and its aftermath.
+
+For [Gregory](#c-54375411ddf30e7d), the Philistines attack during the offering because evil spirits stir up graver temptations against the faithful when they see pastors standing more firmly against them. The clouds are souls raised up by heavenly desire, and the thunder is that desire, which God's grace pours into them and which puts the tempters to flight. The thunder is "great" because only perfect desire frightens demons; imperfect desires do not. He also finds meaning in the order of events: the Philistines are first terrified and then slain, because devotion comes before works. And it is the Lord who terrifies but Israel who slays, because "good desires are supplied to us through divine grace, but we advance the gifts of grace through the effort of free will to the victories of the virtues."
+
+For [Bede](#c-c6556a1494c680b1), the burnt offering is the Lord offering himself, while his persecutors mock him on the cross and, after his burial, try to obstruct his resurrection. The signs around the cross and tomb, such as the earthquake and the opened tombs, terrified and scattered them. Likewise at Pentecost the Lord thundered from above and echoed the heavenly words through the apostles, "his own clouds," and the enemies of the faith were confounded, some of them crushed by their own impenitence and denial.
+
+[Theodoret](#c-1282a315a8250c21) makes a simpler use of the victory in a letter: Samuel was an old man when he put the foreigners to flight, and so, like Abraham and Moses, he is a model for the aged correspondent whom Theodoret praises for championing the gospel's doctrines.
 '''
