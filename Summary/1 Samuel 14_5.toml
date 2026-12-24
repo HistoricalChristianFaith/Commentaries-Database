@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c3f09d1e8851ccb8"
+covering_hash = "0e2ebc7be5bbef78"
+input_count = 2
+text = '''
+[Gregory the Dialogist](#c-5d8ddb0443b411dc) and [Bede](#c-07c7a703b2cad14c) both read the position of the two rocks as an allegory of the spiritual life. For both, Michmash means humility and Gibeah means a hill, but they explain the rocks differently.
+
+For [Gregory the Dialogist](#c-5d8ddb0443b411dc), the rocks are concupiscence and sin. The first juts out to the north because concupiscence extinguishes the fervor of charity, the second to the south because sinning inflames concupiscence further; so it is a poor cure to look for rest from desire by satisfying it in sin. The first faces Michmash because "Concupiscence stands directly opposite to humility": whoever desires what is forbidden despises the one who commands it. The second faces Gibeah because the enticement of sin opposes heavenly conduct. Yet such people too are led to eternal life by the preaching of the saints, whose zeal he goes on to consider in Jonathan's deed.
+
+For [Bede](#c-07c7a703b2cad14c), the rocks are obstacles that the ancient enemy sets against those who ascend. Humility is learned and proven in the cold of temptations, and perfected in the light of the Spirit's grace. The enemy tries to take humility away in adversity and to hinder virtue, whose height Gibeah represents, in its prosperous course. But when the Lord acts for His own, these efforts soon fail, for, as Jonathan says, "it is not difficult for the Lord to save, whether by many or by few."
+'''

@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "7cf25143beffa8f7"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "66060112aa5e0f83"
 covering_hash = "66060112aa5e0f83"
-input_count = 5
+input_count = 6
 text = '''
-[Tertullian](#c-6ccc6cb0fb22aedd) and [Jerome](#c-ec6ed375c6dcb88f) cite the lot as proof of how binding Saul's fast was; [Gregory](#c-068b2dbeff7935d1) and [Bede](#c-e33dffc9185019b8) read the casting of lots spiritually.
+[Tertullian](#c-6ccc6cb0fb22aedd) and [Jerome](#c-ec6ed375c6dcb88f) see in the lot that fell on Jonathan, who had sinned in ignorance, how binding the fast was. [Chrysostom](#c-b59d43d6b36b1966) looks at Saul's anguish, [Gregory](#c-068b2dbeff7935d1) finds in the lots a figure of how a teacher discerns hidden faults, and [Bede](#c-e33dffc9185019b8) reads the episode as a figure of the failings of good leaders.
 
-**The lot as sanction of the fast.** [Tertullian](#c-6ccc6cb0fb22aedd) says God gave the edict so solemn a sanction that Jonathan, though he had tasted honey in ignorance, "was both presently convicted, by lot," and escaped punishment only through the people's prayer, "for he had been convicted of gluttony, although of a simple kind." [Jerome](#c-ec6ed375c6dcb88f), in Against Jovinianus, makes a similar point: so binding was a proclaimed fast that Jonathan, "to whom the victory was due, was taken by lot," and could not escape the charge of sinning in ignorance. In Against the Pelagians [Jerome](#c-99832b452f5a7150) stresses God's anger instead: "the Lord was so angered that the lot disclosed him hiding," and Jonathan confessed.
+**"Jonathan was taken."** For [Tertullian](#c-6ccc6cb0fb22aedd), the lot shows how solemn a sanction God gave to Saul's edict of fasting. Jonathan tasted the honey in ignorance, yet he was convicted, and of gluttony, "although of a simple kind"; the people's prayer only with difficulty spared him punishment. [Jerome](#c-ec6ed375c6dcb88f) argues in much the same way that a fast once proclaimed to the Lord was so binding that even Jonathan, "to whom the victory was due," could not escape "the charge of sinning in ignorance." In another work [Jerome](#c-99832b452f5a7150) dwells on the ignorance itself: Jonathan's life was in danger because of what he did unknowingly, and the Lord was so angered that "the lot disclosed him hiding."
 
-**Spiritual lots.** [Gregory](#c-068b2dbeff7935d1) explains that lots discover hidden things through conjectures drawn from visible ones, as with Jonah and Matthias: "We therefore cast spiritual lots when, through the outward signs of works, we arrive at knowledge of hidden things." Each person's lot is his manner of life, so a teacher who knows the strengths and weaknesses of his people can compare a known crime with the life of the negligent person most inclined to it. Such conjecture is held only "for the purpose of investigating the truth, not for the certainty of an established case."
+**Saul's anguish.** [Chrysostom](#c-b59d43d6b36b1966) looks at the father once the lot has fallen and Jonathan has answered him. Jonathan's words would move anyone to pity, he says, and Saul was torn with anguish, with a "profound precipice appearing on either hand."
 
-**The cause found.** [Bede](#c-e33dffc9185019b8) applies the episode to good leaders who long to root out the snares of demons but receive no answer from Scripture that it can be done; seeking the cause, "they hear nothing more than that human frailty and ignorance are to blame," for even the most eminent teachers offend in many ways. Yet they are spared eternal death, helped by their good deeds and by the prayers of the Churches they strengthened.
+**"Cast lots."** [Gregory](#c-068b2dbeff7935d1) reads the lots spiritually. Each person's lot is his manner of life, and a teacher casts lots, as it were, when he reasons from outward works to hidden things. If a fault is known but not who committed it, he compares the nature of the fault with the lives of those in his care, and so must know both their strengths and their weaknesses. But Gregory sets a limit: such conjecture serves "for the purpose of investigating the truth, not for the certainty of an established case."
+
+**The faults of good leaders.** [Bede](#c-e33dffc9185019b8) takes the whole episode, in which Saul seeks the cause of the sin and finds it by lot, as a figure of good leaders who long to clear the world of evil. Asking why this is not granted, they learn only that human frailty and ignorance are to blame, since even the most eminent teachers "offend in many ways." Yet, lest they suffer eternal death for these faults, they are helped by the merits of their good deeds and by the prayers of the Churches they fought to strengthen.
 '''

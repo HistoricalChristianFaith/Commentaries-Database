@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "405946b9c290923e"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "00d993373d738e07"
 covering_hash = "00d993373d738e07"
-input_count = 3
+input_count = 5
 text = '''
-[Chrysostom](#c-cc4ba3e906ed659a) condemns Saul's oath as rash; [Gregory](#c-b094125c081b53b9), in the historical sense, praises the zeal behind it.
+Saul swears that whoever is guilty shall die, even his own son. [Chrysostom](#c-cc4ba3e906ed659a) condemns the oath as rash, a sentence passed before any enquiry. [Gregory](#c-b094125c081b53b9) finds in Saul's words the right order of judgment, though he also takes the episode as a warning against excessive punishment.
 
-For [Chrysostom](#c-cc4ba3e906ed659a), "Perceiving that his first oath had been transgressed, he does not even then learn self-control, but adds again a second." The devil, knowing that the sight of the son might make the father relent, held Saul by "a kind of double bond," so that he passed sentence before the culprit was found. In the next section [Chrysostom](#c-5a029dbcdc51f942) reads the people's silence as fear: the threat defeated its own aim, since people less afraid would more readily have brought the offender to light.
+**The oath.** For [Chrysostom](#c-cc4ba3e906ed659a), Saul sees that his first oath has been broken and, instead of learning self-control, adds a second. Behind this he sees the devil, who knew that the sight of a guilty son can make a father relent, and so bound Saul beforehand by "a kind of double bond". [Gregory](#c-b094125c081b53b9) notes that Saul first calls for the sin to be found and only then speaks of punishment: long deliberation should come before the finding, and swift action after it.
 
-[Gregory](#c-b094125c081b53b9) reads "he shall die without reconsideration" morally: a fault must be sought with long deliberation, but once found, no one may be left to live in it. Historically the oath shows that "the ancient fathers, in order to please God, did not spare even their sons from death," as Moses had the Levites slay the idolaters, against today's lukewarmness. Yet not all faults call for sharp punishment, and prelates often grow more heated than is just. That no one contradicted Saul teaches that superiors' threats are to be borne humbly, while their excess is curbed by the counsel of the devout, as the people later delivered Jonathan.
+**"Though it be in Jonathan my son."** [Gregory](#c-b094125c081b53b9) contrasts the fervor of the ancients, who to please God did not spare even their sons, with our reluctance to rebuke those we love. For those now living under grace, he says, even if bodily death is not decreed, "the life of sin ought not to be prolonged". But not every fault is to be struck sharply, and even serious ones call for a severity suited to the offender's strength.
+
+**"Not a man... answered him."** [Chrysostom](#c-5a029dbcdc51f942) describes a people in terror, and says the threat defeated its own purpose: had they been less afraid, they might more readily have brought the offender to light. [Gregory](#c-b094125c081b53b9) reads the silence as humble endurance of a superior's threats. When Saul later tries to carry out the sentence, the people's outcry shows that such excess is to be restrained by good counsel.
+
+**Jonathan's danger.** [Jerome](#c-ec6ed375c6dcb88f) uses the episode to show how binding a proclaimed fast was: even Jonathan, to whom the victory was due, was charged with a sin of ignorance and scarcely saved by the people's prayers. [Bede](#c-e33dffc9185019b8) draws from the whole episode a lesson about eminent teachers and leaders: even in their good works they are not immune to sin, but the merits of their good deeds and the prayers of the Churches help them, lest they suffer eternal death.
 '''

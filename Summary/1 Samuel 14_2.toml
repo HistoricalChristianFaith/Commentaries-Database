@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "05ff18cc13737174"
 covering_hash = "03130c3445d79e07"
 input_count = 3
 text = '''
-Gregory and Bede both find Christ's shelter in the pomegranate tree, but weigh Saul's position differently. For [Gregory](#c-1672588876ddded3), Gibeah ("hill") is the preachers' height, outward in works and inward in contemplation, and "the preacher has rest in the shadow of the Redeemer." Migron, "from the throat," is the sweetness of the Gospel on which he feeds, and the many seeds in one rind are the many virtues he contemplates in the Redeemer. The six hundred are those strong in good work, in harmony with their teacher's life.
+Gregory the Dialogist and Bede both read Saul's camp as a picture of the spiritual life, with Gibeah, "hill", as its height, but they part over what it means that he stays at the edge. For [Gregory](#c-1672588876ddded3) the king is the exalted preacher. The outer part of his height is his works, seen by others as an example; the inner part is contemplation, which joins him to the Creator. For [Bede](#c-266bbd3075657a98) the hill is the height of virtues, and dwelling there is a sign of virtue, but staying at its edge marks "a still imperfect mind", one that has not yet fully reached the heights it desires.
 
-[Bede](#c-266bbd3075657a98) grants that the hill, the tree (the protection of the Lord's cross) and the six hundred signify virtue, but reads the "uttermost part" and Migron as signs of a still imperfect mind, one that "holds the mystery of the Lord's Passion in speech, but cannot yet imitate it"; the older reading Magdon ("tempting") agrees. Elsewhere for [Bede](#c-0c1600924326eed9) the pomegranate is the cross, which "encompasses many grains of believers as if with one rind of charity and hope," and resting at Gibeah's far end is the believer not yet perfected who laments, with Paul, the law in his members. Both tie this to Jonathan's secrecy, for different reasons: for Gregory, subordinates hide their good even from great men, lest pride arise; for Bede, the perfect hide their secret battles from such imperfect comrades.
+The pomegranate tree is for [Gregory](#c-1672588876ddded3) the shadow of the Redeemer, where the preacher, wearied by labor, rests. Migron, "from the throat", is the sweetness of the Gospel: the teacher who feeds others is himself fed by meditating on Christ's words. [Bede](#c-266bbd3075657a98) sees in the tree the protection of the Lord's cross, but takes Migron, "in the throat", as a sign of one who holds the mystery of the Passion in speech but "cannot yet imitate it". If the name is read as Magdon, "tempting", as ancient interpreters have it, he finds the same sense: some with right faith and good desires still battle tempting vices. In another passage [Bede](#c-0c1600924326eed9) explains the image: the fruit of the cross, red with the Lord's blood, holds many believers like grains "as if with one rind of charity and hope". Whoever rests under it at the far end of the hill, not yet made perfect, laments with Paul the law of sin warring in his members (Romans 7).
+
+The six hundred men are for [Gregory](#c-1672588876ddded3) those strong in good work, whose zeal is in harmony with their teacher's life; for [Bede](#c-266bbd3075657a98) they are those perfect in hope and action.
+
+Both also connect Saul's place with Jonathan's silence toward him. In [Gregory](#c-1672588876ddded3) the weakness lies with the one who hides: some chosen subordinates, fearing their own weakness, conceal their good deeds even from great teachers, because good from which pride can arise should be hidden "as long as we cannot perfectly guard against pride". In [Bede](#c-266bbd3075657a98) it lies with those kept in the dark: Christ's perfect athletes hide certain secrets of their warfare from comrades who have right faith and good desires but still endure the battles of tempting vices.
 '''

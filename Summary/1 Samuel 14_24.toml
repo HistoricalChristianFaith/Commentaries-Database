@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "d390fff9fd46826f"
 covering_hash = "d390fff9fd46826f"
 input_count = 6
 text = '''
-Saul's curse on anyone who eats before evening draws opposite judgments: [Tertullian](#c-6ccc6cb0fb22aedd), [Jerome](#c-ec6ed375c6dcb88f) and [Maximus](#c-234e26889d2f5cf8) cite it as a fast, [Chrysostom](#c-8fe309ac117e4c49) calls the oath senseless, and [Gregory](#c-59f2d850786ef696) and [Bede](#c-268032dfe6aa07f9) read the day allegorically.
+Saul's order is judged in opposite ways. [Chrysostom](#c-8fe309ac117e4c49) calls it a senseless oath that worked against Saul's own aim, while [Maximus of Turin](#c-234e26889d2f5cf8) sees in it the devotion of "a good king". [Gregory](#c-59f2d850786ef696) reads it as a figure of the preacher who forbids his people to feed on praise before the end of life.
 
-**A fast enjoined in war.** [Tertullian](#c-6ccc6cb0fb22aedd) uses the verse to show that a station, a fast kept till evening, was "clearly enjoined" even in battle: Saul's company did not taste food, "and (yet) the whole earth was breakfasting!" [Jerome](#c-ec6ed375c6dcb88f) cites it to show how binding "a solemn fast" was "once it was proclaimed to the Lord": even Jonathan, "to whom the victory was due," was taken by lot. [Maximus of Turin](#c-234e26889d2f5cf8) praises Saul as "a good king, who overcame his enemies not so much by arms as by devotion".
+**A rash oath.** [Chrysostom](#c-8fe309ac117e4c49) says Saul wanted to rouse the army to finish off the enemy, but did the reverse: when he should have refreshed exhausted men, he handed them over to hunger. To swear about one's own affairs is dangerous, he says, but to bind others by one's oath is much more so, above all a whole army, where at least one was likely to transgress. By swearing so carelessly Saul "opened such a door for the devil" that the devil soon framed many perjuries out of the one oath.
 
-**A rash oath.** [Chrysostom](#c-8fe309ac117e4c49) asks what "could have been more senseless": Saul should have refreshed his exhausted soldiers, but by his oath delivered them over to excessive hunger. Binding "an unlimited multitude" of soldiers, who "know nothing of ruling the belly", made a transgression likely, and so "he opened such a door for the devil" that many perjuries followed. Like one who twists a skein once someone holds the end, the devil goes on weaving "from a single oath a thousand perjuries".
+**A binding fast.** [Tertullian](#c-6ccc6cb0fb22aedd) takes the curse as Saul enjoining the duty of fasting until evening, and argues that God himself upheld the edict: Jonathan, who tasted honey without knowing of the fast, was still convicted by lot, and the people's prayer spared him only with difficulty. [Jerome](#c-ec6ed375c6dcb88f) draws a similar lesson, that a solemn fast is binding "once it was proclaimed to the Lord". [Maximus](#c-234e26889d2f5cf8) adds that Saul used to win less by his soldiers' might than by their abstinence, so that when one man broke the fast the whole army weakened. If Jonathan was condemned for breaking his father's fast unwittingly, he asks, what would someone deserve who knowingly breaks the one proclaimed by Christ?
 
-**Allegory.** [Gregory](#c-59f2d850786ef696) notes that Saul spoke after the enemies were already defeated: for victors, eating is to "receive the food of vain praise" from a finished work of virtue. The people must not eat before evening, the end of life, when the Judge gives eternal praise and the enemies, the unclean spirits, trouble them no more. His text also reads "every man of Israel was joined together on that day", which he takes of converts from every condition of men, who must be strong. [Bede](#c-268032dfe6aa07f9) reads the same phrase of the Church, scattered through the whole world, rejoicing "with one and the same love of brotherhood".
+**No food until evening.** For [Gregory](#c-59f2d850786ef696) the enemies are unclean spirits, and to eat after a victory is to enjoy "the food of vain praise" for a good work. Evening is the end of life. Those who disdain praise until then will "eat" at evening, receiving eternal praise from Christ the judge, and then too they are avenged on their enemies, because the demons' temptations can no longer harm them.
+
+**"The men of Israel were distressed."** Two of the texts comment on a different wording here, in which Israel was "joined" that day. [Gregory](#c-59f2d850786ef696) applies it to converts of every condition who are joined to the preacher, and who are called men because they must do the brave deeds he praises. [Bede](#c-268032dfe6aa07f9) applies it to the Church, which, with its enemies scattered, is divided throughout the whole world yet always rejoices with "one and the same love of brotherhood".
 '''

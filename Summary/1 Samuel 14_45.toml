@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "43aff79520ce934e"
-covering_hash = "43aff79520ce934e"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "48e75c47e5271a90"
+covering_hash = "48e75c47e5271a90"
+input_count = 8
 text = '''
-The people's rescue of Jonathan is read as evidence of how serious his fault was ([Tertullian](#c-6ccc6cb0fb22aedd), [Jerome](#c-ec6ed375c6dcb88f)), as a clash of oaths ([Chrysostom](#c-4bd9cc15d06df05d), [Gregory](#c-8ed99fee39b983d3)), and as a lesson in weighing merits ([Gregory](#c-7b1fd4a2a7c360c7), [Bede](#c-e33dffc9185019b8)).
+The people save Jonathan from his father's sentence. [Gregory](#c-7b1fd4a2a7c360c7) finds in their words a rule for judging those who have done great good; [Chrysostom](#c-4bd9cc15d06df05d) looks at their oath, sworn against the king's, and counts the perjuries that followed.
 
-**Scarcely saved.** [Tertullian](#c-6ccc6cb0fb22aedd) and [Jerome](#c-ec6ed375c6dcb88f) cite the rescue to show how solemn the proclaimed fast was. Jonathan, though ignorant of it, "with difficulty was exempted from punishment through the prayer of the people", Tertullian writes, "for he had been convicted of gluttony, although of a simple kind"; in Jerome's words "the prayers of the people scarce availed to save him." In Against the Pelagians [Jerome](#c-99832b452f5a7150) again says he was "delivered through the intercession and prayers of the people".
+**"Who hath wrought this great salvation."** For [Gregory](#c-7b1fd4a2a7c360c7) the people's question implies that another man would have died for the same fault. Judgment must weigh "the merits of persons" as well as the causes of faults, and Jonathan is spared "not because he was the son of the king, but because he had wrought great salvation in Israel." So when great men fall, their earlier works deserve that the gravity of their later faults be lightened, but by regard for their past life, never by favouritism or natural affection.
 
-**Oath against oath.** [Chrysostom](#c-4bd9cc15d06df05d) notes that "the people also swore, and swore contrary to the king." Two oaths straining opposite ways had to break; had Saul resisted, rebellion and civil war would have followed, and though the people seemed to keep their oath, they too became liable to perjury, since "they compelled the father of Jonathan to perjure himself". [Gregory](#c-8ed99fee39b983d3) judges Saul's yielding more kindly: an oath to do evil must be abandoned, and "to desist from a resolution in this way is not the vice of fickleness, but the virtue of discernment."
+**The clashing oaths.** [Chrysostom](#c-4bd9cc15d06df05d) sees father and people pulling an oath in opposite directions, so that it had to break. The people prevailed and seemed to have kept their oath, yet on close examination they too were liable to perjury, since "they compelled the father of Jonathan to perjure himself." That no civil war or parricide came of it matters less to him than that such things were in the nature of the case. [Gregory](#c-8ed99fee39b983d3) draws a double lesson from Saul's unkept oath: be cautious about swearing at all, and if you have sworn to do wrong, abandon the oath. Even then "guilt is not entirely avoided, but the lesser evil is chosen."
 
-**"Who hath wrought this great salvation."** In a further passage of the same commentary [Gregory](#c-7b1fd4a2a7c360c7) asks what "Shall Jonathan then die" means, unless that another would have died for the same fault: Jonathan is spared "not because he was the son of the king, but because he had wrought great salvation in Israel." In the judgment of the elect, merits and prior life are weighed along with faults, without respect of persons; Solomon spared for David's sake, Sodom, and Eli are his further examples. [Bede](#c-e33dffc9185019b8) applies the scene to the Church's leaders: even eminent teachers offend in many ways, but lest they suffer eternal death "they are helped by the merits of the good deeds they have done and by the prayers of the Churches they fought to strengthen."
+**Restraining a superior.** Elsewhere [Gregory](#c-b094125c081b53b9) applies the scene to prelates who grow more heated over faults than is just: their threats are to be humbly endured, but their excess is to be restrained by the counsel of the devout, as when the people cry out here.
+
+**The people's prayer.** [Tertullian](#c-6ccc6cb0fb22aedd) and [Jerome](#c-ec6ed375c6dcb88f) use the narrow escape to show how binding a proclaimed fast was: though Jonathan had acted in ignorance, the people's prayer saved him only with difficulty. Against the Pelagians, [Jerome](#c-99832b452f5a7150) says that his life was in danger "because he acted through ignorance": he did not know of his father's order, yet the Lord was so angered that the lot disclosed him, and he was then delivered through the people's intercession and prayers.
+
+**A figure of the Church's leaders.** [Bede](#c-e33dffc9185019b8) reads Jonathan as the most eminent teachers of the faithful, who even in their good works are not immune to the suggestions of sin. Lest they suffer eternal death, they are helped by the merits of their good deeds and by the prayers of the Churches they fought to strengthen.
 '''

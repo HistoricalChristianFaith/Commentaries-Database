@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "47e5fd05683b1d5d"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d648751cfeb4eae6"
 covering_hash = "d648751cfeb4eae6"
-input_count = 5
+input_count = 8
 text = '''
-Saul's oath against his son draws two kinds of comment: [Chrysostom](#c-4bd9cc15d06df05d) and [Gregory](#c-8ed99fee39b983d3) treat it as a warning against rash oaths, while [Jerome](#c-ec6ed375c6dcb88f), [Maximus of Turin](#c-234e26889d2f5cf8) and [Gregory](#c-c424ab9da02957c9) again, in the Morals, take it as proof of how gravely the broken fast weighed.
+Saul's oath to put his own son to death is judged in opposite ways. [Chrysostom](#c-4bd9cc15d06df05d) sees the devil driving Saul to an "impious murder"; [Maximus of Turin](#c-234e26889d2f5cf8) sees a religious king, ready to appease the offended Lord "even by the slaying of his kin".
 
-**A rash oath.** [Chrysostom](#c-4bd9cc15d06df05d) counts it as Saul's third oath, "one with a very narrow limit as to time": by saying "this day" Saul left no room for delay to correct the sentence, because "the devil was hurrying, hurrying him on". Set against the people's contrary oath, it was like a cord pulled two ways that must break; it threatened rebellion, child-murder or parricide, and in the end Saul himself broke his second and third oaths. [Gregory](#c-8ed99fee39b983d3), in his Commentary on 1 Kings, notes that Saul swore and did not keep it, and draws two lessons: be cautious not to swear, and discerning enough to abandon an oath to do evil, since "it is more just that the oath be abandoned than that the crimes which are sworn be carried out." Herod, who kept his wicked oath, is his counter-example; yet such oaths are to be dreaded, because breaking them only chooses "the lesser evil".
+**The oath.** [Chrysostom](#c-4bd9cc15d06df05d), who reads the verse with the words "this day", counts this as Saul's third oath and notes its narrow time limit: the devil allowed no later day, lest delay should bring a correction of the evil. The people then swore the contrary, so some oath had to be broken. He asks his hearers not to consider that the worst did not happen, but that the case by its nature led to it: had the king insisted, or the son thrown himself into the hands of the army, there would have been rebellion, child-murder, parricide and civil war. In the end, he says, Saul was perjured, and the people too were open to the charge, since they compelled him to it.
 
-**The weight of the fast.** Others take the sentence as a measure of Jonathan's fault. [Jerome](#c-ec6ed375c6dcb88f) cites it to show how binding a proclaimed fast was: "his father's hand was raised against him." Where Chrysostom and Gregory fault the oath, [Maximus of Turin](#c-234e26889d2f5cf8) praises Saul: "See how religious was the behavior of Saul the king, who desired to pacify the offended Lord even by the slaying of his kin!" If the unwitting Jonathan was handed over to death, he asks, what does one deserve who knowingly breaks the fast proclaimed by Christ? In the Morals, [Gregory](#c-c424ab9da02957c9) gives Jonathan as an instance of gluttony that anticipates the appointed time: he "deserved in truth the sentence of death from the mouth of his father".
+**Should Saul have kept it?** [Gregory](#c-8ed99fee39b983d3) draws two lessons from the king's unkept oath: be cautious, so as not to swear; and be discerning, if one has sworn to do wrong. It is "more just that the oath be abandoned" than that the crime be carried out, as Herod carried out his. Yet such an oath is still to be dreaded, because in breaking it "guilt is not entirely avoided, but the lesser evil is chosen."
+
+**What Jonathan had done.** Elsewhere [Gregory](#c-c424ab9da02957c9) says that Jonathan "deserved in truth the sentence of death", because he took the honey before the time fixed for eating, which is one of the ways gluttony tempts us. [Tertullian](#c-6ccc6cb0fb22aedd) also calls it gluttony, "although of a simple kind", and takes the episode as proof of how solemnly God sanctioned the fast. [Jerome](#c-ec6ed375c6dcb88f) likewise uses it to show how binding a proclaimed fast was. Both note that Jonathan acted in ignorance. In another work [Jerome](#c-99832b452f5a7150) says that his life was in danger because he acted through ignorance: Scripture testifies that he did not know of his father's order, yet the Lord was so angered that the lot disclosed him. [Maximus](#c-234e26889d2f5cf8) turns this into a warning: if the unwitting Jonathan is given over to death for breaking his father's fast, what would someone deserve who knowingly breaks the fast proclaimed by Christ?
+
+**An allegory of the Church's leaders.** For [Bede](#c-e33dffc9185019b8), Jonathan sentenced and then rescued shows that even the most eminent teachers offend in many ways, but are helped, lest they suffer eternal death, by the merits of their good deeds and by the prayers of the Churches they fought to strengthen.
 '''

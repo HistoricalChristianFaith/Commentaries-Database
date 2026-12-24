@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "b585b641d8590520"
-covering_hash = "b585b641d8590520"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "36622ff344dd15ca"
+covering_hash = "36622ff344dd15ca"
+input_count = 4
 text = '''
-[Jerome](#c-bb082d98207c3aa7) only glosses one name, Michal: "all water, or from all."
+Gregory and Bede both read Saul's children as figures, and find support in the meanings of their names. For [Gregory](#c-00abb14424e9160a) the three sons are the Church's teachers, three because they preach the faith of the Trinity, or because of their virtues, such as "Mortification of the body, watchfulness of the mind, and simplicity of intention". Jonathan, "gift of the dove", points to their gifts of the Holy Spirit; Ishui, "plain" or "my desire", to their humility and their ardent seeking of eternal things on behalf of their people; Melchi-shua, "my king is salvation", to the preacher whose integrity can drive away the people's sickness. The name says "my king", not "our king", because he should be so familiar to all that each one feels him to be their own.
 
-[Gregory](#c-00abb14424e9160a) makes Saul's three sons the Church's teachers, three "because they defend the faith of the holy Trinity by preaching it," or for three virtues (mortification of the body, watchfulness of mind, simplicity of intention; or strength of action, charity, grace of preaching). Their names fit them: Jonathan "gift of the dove," Ishvi "plain" or "my desire," Malchishua "my king is salvation." The daughters are the active life (Merab, "from the multitude") and the contemplative (Michal, "from all," since no one reaches contemplation except from good works), or the reverse. In a digression, David receiving Michal but never the promised Merab shows that one who rules souls is not allowed to withdraw into contemplative rest. The two lives agree in loving eternal things but differ, "because one does more, the other sees more."
+[Bede](#c-81f2c547d84818ed) likewise sees in the sons great leaders of the faith that proclaims one God in three persons, and explains the three names in turn: they are what they are by God's grace, they desire the eternal vision of their Creator, and they trust to be saved and to reign through Christ, "the true King and Savior". So in Melchi-shua's name the king is for him Christ, where Gregory has the preacher. [Jerome](#c-54b20a4ede5a15d4), in his book of Hebrew names, allows Melchi-shua a darker sense as well: "my king salvation, or my king a tyrant."
 
-[Bede](#c-81f2c547d84818ed) also takes the sons as "great leaders of the Catholic faith, which proclaims one God in three persons," with similar meanings for their names. The daughters are weaker members of the faithful, or the elder is the Synagogue, gathered "from the multitude" of Israel alone, and the younger the Church, called to faith "from all" nations.
+On the daughters the two readings part. [Gregory](#c-00abb14424e9160a) takes them as the active and the contemplative life. Merab, "from the multitude", is the active life, named either for its many good works or for the many who follow it; Michal, "from all", is the contemplative, which no one reaches without first laboring in good works. She is younger because she comes later in time, not because she is lower in dignity. He also lets the figures be reversed: Merab is then contemplation, which leaves the crowd behind, and Michal the active life, which contains all. On that reading David, promised Merab but given Michal, shows that whoever takes up the care of souls may not abandon the flock for a life of retirement.
+
+[Bede](#c-81f2c547d84818ed) sees in the daughters either weaker members of the faithful, devoted to God in body and mind, or the synagogue and the Church: the elder "from the multitude" of Israel's lineage alone, the younger "from all" nations. [Jerome](#c-bb082d98207c3aa7) also gives "from all" for Michal, with "all water" as another possibility.
 '''

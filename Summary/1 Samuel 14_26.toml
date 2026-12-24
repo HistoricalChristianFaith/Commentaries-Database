@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "02d3194cdafa2056"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f1670371f76a75b9"
 covering_hash = "f1670371f76a75b9"
-input_count = 2
+input_count = 5
 text = '''
-[Chrysostom](#c-ba0fea774f3eefc4) praises the people's restraint: with honey before them, easy to take in secret, they did not say, "He may pay the penalty of his inconsiderate oath", but "religiously passed on". His text has them going on "talking", which he explains as talking with one another to soothe their pain.
+[Chrysostom](#c-ba0fea774f3eefc4) dwells on how strongly the hungry soldiers were tempted, and praises them for holding back. [Gregory the Dialogist](#c-81abacbc01d511e0) reads the scene as an allegory: the honey is the praise that good people's works win from the worldly, and they must not feed on it.
 
-[Gregory](#c-81abacbc01d511e0) reads the dropping honey as "the sweet fame of the saints". No one bringing his hand to his mouth means the saints do not take pleasure in praise of their own work: "To bring one's hand with honey to the mouth is to receive with pleasure the praise of one's own work." The oath they fear is the King's: "Everyone who exalts himself will be humbled", and his word on hypocrites, "they have received their reward". So they refuse temporal praise lest they lose eternal rewards.
+**"The honey dropped."** For [Chrysostom](#c-ba0fea774f3eefc4) the honey is a snare set for the oath, "a table ready spread." Hunger, fatigue and the hour pressed the men to transgress. Meat would have tempted them less, since cooking it takes time and risks discovery; honey needed only the dip of a fingertip, in secret. Yet they did not tell themselves that the oath was Saul's and no concern of theirs, but "religiously passed on." His text adds that they went along talking, which he explains as soothing their pain with conversation.
+
+**The hand kept from the mouth.** In the allegory of [Gregory the Dialogist](#c-81abacbc01d511e0) the forest is the uncultivated heart of worldly people, and those who enter it are religious and simple men, whose example awakens devotion and admiration there. The honey flows because the fame of the saints spreads, and it may "satisfy others"; but to bring it to one's own mouth is "to receive with pleasure the praise of one's own work." One may rejoice that God is glorified in his work, but not be exalted by it. The oath the people fear is the King's word that whoever exalts himself will be humbled, and his saying that hypocrites have already received their reward: they decline temporal praise so as not to lose eternal rewards.
+
+**A fast to be kept.** [Tertullian](#c-6ccc6cb0fb22aedd) and [Jerome](#c-ec6ed375c6dcb88f) take the army's abstinence as a solemn fast, so binding that even Jonathan, who broke it in ignorance, barely escaped punishment through the people's prayers. [Maximus of Turin](#c-234e26889d2f5cf8) says Saul overcame his enemies less by his soldiers' might than by their abstinence, and urges Christians to keep their own appointed fast and not "turn away for a honeycomb." The honeycomb, for him, is the pleasure and vices of the world, sweet for a time but in the end "more bitter than gall."
 '''

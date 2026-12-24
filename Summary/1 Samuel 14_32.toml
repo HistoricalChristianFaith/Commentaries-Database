@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "186477e47b8bc087"
-covering_hash = "7625cba3c8508497"
-input_count = 2
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "41a616c8a52df341"
+covering_hash = "180c273250149794"
+input_count = 3
 text = '''
-[Gregory](#c-05335d29fe2eec8e) reads the plunder as pride feeding on its own virtues. The sheep are the proud man's innocence, the oxen his labours in preaching, the calves his mastered lusts, all recalled to puff himself up. Slaying them "on the ground" is exulting "with base and carnal joy" over virtues instead of raising them to heaven with thanks (Hosea 5:2). "To eat with the blood is to take the joy of good works mixed with the intention of vanity": praise is the proud man's food when others offer it, and when no one does he seizes it "as if by plunder."
+[Bede](#c-4b8f92dbc1e2e3eb) first settles what happened: the people did not eat raw, bloody flesh, which belongs to beasts, but cooked or roasted the animals before the blood had fully drained, and then ate. He also sees gluttony at work in two ways that day: it led Jonathan to eat before the allotted time, and the people to eat "less lawful things even within the allotted time."
 
-[Bede](#c-4b8f92dbc1e2e3eb) first explains the literal sense: not raw flesh but meat cooked before the blood was drained. He takes it to signify lazy teachers who hurry converts into the Church while they are still bound to vices. They imitate "Kill and eat" (Acts 10) without following Peter, who ate what God had purified. Bede also notes gluttony's double victory: it led Jonathan to eat before the appointed time, and the people to eat unlawful things within it.
+Figuratively, [Bede](#c-4b8f92dbc1e2e3eb) takes the weary people as lazy teachers who, worn out by the long labor of catechizing, hurry converts into the Church while they are still used to vices and not yet practicing virtues. To kill on the ground and eat with the blood is to detach people only imperfectly from earthly senses and "the allurements of flesh and blood," whether the fault lies in the teaching or in the teacher's own life. In a second passage [Bede](#c-a231da188e1e1dda) turns the image on readers of Scripture: those who seek refreshment in the words and deeds of the men of old, but perceive only the letter, eat with the blood, because they handle heavenly things "with a carnal and earthly eye." Whoever sees that all is summed up spiritually in Christ and the Church kills and feasts without harm.
+
+[Gregory](#c-05335d29fe2eec8e) reads the verse of the proud who feed on their own virtues. The sheep are their innocence, the oxen their labors in preaching, the calves their mastery of lust. To slaughter these "on the ground" is to exult in them with base joy, bending virtues toward vain praise instead of raising them to heaven in thanksgiving. Since the mind's food is its inner joy, eating with the blood is taking "the joy of good works mixed with the intention of vanity." Joy in good works is not itself the fault: the blood is cast away when the mind rejoices because those works bring it nearer to heavenly things, and for now shrinks from being seen in them. And the people seize plunder because the proud, when no one praises them, take by force "what no one freely gives."
 '''

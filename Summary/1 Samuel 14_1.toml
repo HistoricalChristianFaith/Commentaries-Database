@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "bc487c10d7735dc4"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "dc3640d3b87625cb"
 covering_hash = "dc3640d3b87625cb"
-input_count = 4
+input_count = 5
 text = '''
-Gregory and Bede both read Jonathan as the teacher and his armour-bearer as the disciple. For [Gregory](#c-0301a4edb3c27e71), the armour-bearer carries arms "with which not he himself but another fights": the newly instructed know the art of interior combat by hearing, and good teachers draw them into battle. Jonathan says "Come, let us cross over," not "Go," because good pastors attempt the contest first; crossing "that place" is leaving the protected life of lawful marriage and possessions for the open warfare of poverty and chastity. [Bede](#c-0af3487041fa0ace) takes Jonathan ("gift of the dove") as the Spirit-graced teacher and the "certain day" as a sudden heavenly inspiration stirring helpers against the vices.
+[Gregory the Dialogist](#c-0301a4edb3c27e71) and [Bede](#c-0af3487041fa0ace) both read Jonathan's raid as spiritual warfare: Jonathan is the teacher, his armour-bearer the disciple, and the Philistines the enemy who tempts. They part over Saul, and so over why Jonathan "told not his father".
 
-Both also explain why Jonathan "told not his father." [Gregory](#c-0301a4edb3c27e71) says great deeds are sometimes laudably concealed from superiors out of humility, but only by those able to judge rightly that what they do is good; elsewhere [Gregory](#c-1672588876ddded3) adds that "the good from which it can arise ought to be hidden from all" while we cannot fully guard against pride. [Bede](#c-27217d21516a364c) distinguishes the spiritual, whose counsel should always be used, from the carnal, whose fear, rash imitation or praise could spoil the purpose.
+**"Come, and let us go over"**: For [Gregory](#c-0301a4edb3c27e71), the armour-bearer carries arms with which another fights. He stands for the newly instructed, who have on their lips the virtues they hear of from their teachers but do not yet practise them. Good teachers therefore draw them into the battle as well as teaching them its art. Jonathan says "Come", not "Go", because such teachers enter first the contests to which they rouse others, while lax pastors do not care to undertake the battles urged upon them. [Bede](#c-0af3487041fa0ace) dwells on the "day": it is the sudden light from heaven by which a master is moved to stir his helpers against the assaults of vices.
+
+**"On the other side"**: [Gregory](#c-0301a4edb3c27e71) takes the near side as a sheltered place within the Church, that of lawful possessions, marriage and children. Whoever desires a better life and crosses beyond it, to poverty and chastity, must be ready for the gravest battles.
+
+**"But he told not his father"**: To [Gregory](#c-0301a4edb3c27e71), Saul represents great preachers, and the silence is humility: good deeds are sometimes rightly hidden even from superiors who could have helped, for fear of pride. He sets limits. Showing them for God's glory is sometimes no fault, and only those who can rightly recognize the good they do may conceal it; the too simple may be hiding a vice they take for a virtue. For [Bede](#c-27217d21516a364c), Saul and his people have not yet advanced in virtue. The counsel of the spiritual is always fitting, he says, but it is sometimes useful to hide greater undertakings from the carnal, whose fear might break our resolve, who might attempt what is still beyond them, or whose praise might corrupt our purpose.
 '''

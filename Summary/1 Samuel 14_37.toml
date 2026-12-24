@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "5e573637781a6b55"
 covering_hash = "5c4ecdfe7058eeba"
 input_count = 4
 text = '''
-[Chrysostom](#c-b9c746d34acbe158) sees in God's silence his mildness: he sent no thunderbolt and shook no earth, but did as friends do when treated contemptuously: "He only received him silently, speaking by His silence, and by it giving utterance to all His wrath."
+God's silence toward Saul is what these commentaries try to explain. [Chrysostom](#c-b9c746d34acbe158) hears both mildness and anger in it. God sent no thunderbolt or earthquake, but did what friends do when friends treat them with contempt: he received Saul silently, "speaking by His silence, and by it giving utterance to all His wrath."
 
-[Gregory](#c-8728bfb5e9d1e7f3) offers three readings. The "day" is a thought that seems good but is not, and God does not answer it, "because the word of God cannot agree with evil deliberation." Or: no one is granted so complete a victory in time that he need not fight further, so God lets the elect conquer but leaves their enemies alive. Or, since Jonathan's fault lies hidden, the sins of subjects harm their superiors and community too. [Maximus](#c-234e26889d2f5cf8) draws a point close to Gregory's third: Saul used to conquer by "the abstinence of his soldiers" rather than their might, and when the fast was broken, "by the sin of one person guilt is laid upon all." [Bede](#c-e33dffc9185019b8) is close to the second: leaders who want the world wholly cleansed "receive no answer from the Lord through the Scriptures that this can be done," because of human frailty.
+[Maximus of Turin](#c-234e26889d2f5cf8) traces the missing answer to the fast Saul had proclaimed, which Jonathan broke without knowing of the command. God was offended, the victory was delayed, and one person's sin laid guilt on all. If even the unwitting Jonathan was delivered over to death, he asks, what would someone deserve who knowingly broke the fast proclaimed by Christ?
+
+[Gregory](#c-8728bfb5e9d1e7f3) offers several readings. The "day" may be a thought that only pretends to be good, and God, who is found in the brightness of truth, does not answer in its feigned light. Or, since Saul wanted no Philistine left able to fight, the silence means that God lets the elect conquer but leaves them enemies "against whom they must always fight." If instead the cause is Jonathan's hidden fault, it should frighten those in authority, for the sins of subjects harm their superiors and their community as well as themselves.
+
+[Bede](#c-e33dffc9185019b8) sees in Saul's plan the wish of good leaders to root out every snare of demons and all the tares from the field of this world. They receive no answer through the Scriptures that this can be done, and when they ask why, they learn only that human frailty and ignorance are to blame, since even the most eminent teachers and leaders are not immune to the suggestions of sin in their good works, but "all offend in many ways." Yet, lest they suffer eternal death for this, they are helped by the merits of their good deeds and by the prayers of the Churches they fought to strengthen.
 '''

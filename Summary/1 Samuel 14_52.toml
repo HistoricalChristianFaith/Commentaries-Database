@@ -1,13 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "280860265960cd09"
 covering_hash = "280860265960cd09"
 input_count = 2
 text = '''
-[Gregory](#c-fc49766c74569713) reads the verse of the Church's teachers. The war is "powerful" when teachers join knowledge with good works; fighting "all the days of Saul" means that one "puts forth nothing in his teaching except what first shines forth in his own work," or else signifies the constant urgency of spiritual combat. Saul taking strong men fit for battle shows the teacher choosing Christ's soldiers with discernment: men both willing and skilled. He rejects the skilled but reprobate, who destroy by example what they teach, and the worldly strong who cannot perform "the light and gentle tasks of Christ," and chooses men able to fight lust.
+Both commentators connect the "sore war" with Saul's recruiting, but in different ways. For [Bede](#c-12a9f2882b0b06f7), Saul's gathering of strong men was the primary cause of the war: without such an army Saul would not have alarmed his neighbours, and Israel would have gone on serving them as before. So too in the Church, he says, those who are idle in good works simply pay the enemy tribute by their sins, but when we recover from that servitude the enemy attacks with "more frequent and sharper stings of temptations", to win us back or, failing that, at least to avenge the contempt we have shown him. He then reads the verse of Christ in the Church's beginnings: the more strong men he gathered for spiritual battle, the more souls were taken from unclean spirits, and the greater the struggles of martyrdom that had to be endured.
 
-[Bede](#c-12a9f2882b0b06f7) first gives the literal cause: gathering strong men made Saul formidable to the neighbouring enemies whom Israel had served. Morally, while we are idle we pay the enemy tribute, but when we recover from sin he attacks us with "more frequent and sharper stings of temptations." Allegorically, the more strong men Christ gathered in the early Church, the more souls they took from unclean spirits and the greater the martyrdom they endured.
+[Gregory](#c-fc49766c74569713) takes Saul here as a figure of the Church's teacher, who wages war by the tongue and can do so powerfully because he never stops gathering forces. The "days of Saul" are "works of light": he fights all his days who preaches only what first shines in his own conduct. Alternatively, Gregory says, the phrase may signify the urgency of spiritual combat. In the men Saul chose, he takes strength as the will to fight and fitness as the knowledge of how. Those who know but are unwilling destroy others by their example, while some who bear the world's burdens bravely do not know how to turn that strength to God's service. No one, then, should be admitted to Christ's service "before we know them to be both fit through knowledge and strong through good will". He adds that the chosen men can also be called strong and fit because they war against lusts.
 '''
