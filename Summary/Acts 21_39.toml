@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "057878de66ddf63c"
-covering_hash = "057878de66ddf63c"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "04867ad56fd30ac7"
+covering_hash = "272d940b48413b2d"
 input_count = 6
 text = '''
-Paul's answer to the tribune is read in three ways: as a self-defence that clears him of the charge of being the Egyptian, as a statement of what "a Jew" means for a Christian, and as a note on the place he calls home. [Cassiodorus](#c-c8bbc6c512491242) simply paraphrases: "the bound apostle asked the tribune to permit him to speak to the people."
+Paul's reply first clears him of being the Egyptian rebel the tribune took him for, as [Chrysostom](#c-8c8ff4df6b46cd94) and [Theophylact](#c-9b2d5805bad1c23d) both note. Chrysostom adds that Paul, speaking to outsiders, does not refuse the help the laws afford: he "awes the tribune by the name of his city."
 
-**"I am a Jew"**: [Chrysostom](#c-8c8ff4df6b46cd94) notes that Paul is willing to use the protection of the laws, awing the tribune "by the name of his city" and drawing him off the suspicion about the Egyptian. "I am a Jew" refers to his religion, and it is no denial of Christ, "for he was both a Jew and a Christian, observing what things he ought," as he calls himself "Under the law to Christ." The catena excerpt of Chrysostom in [Oecumenius](#c-5c4c0719c352ebeb) makes the same point, and says the devil wanted to make Paul a sharer in the Egyptian's crimes. [Theophylact](#c-9b2d5805bad1c23d) follows Chrysostom and adds that Christians are "the true Jews," since "Judah" means "confession."
+**"A Jew"**: For [Chrysostom](#c-8c8ff4df6b46cd94), Paul says this at once so as not to seem to deny his nation, and he means his religion. That is no denial of being a Christian: "he was both a Jew and a Christian," obeying the law as one "Under the law to Christ," which Chrysostom explains as one who believes in Christ. [Theophylact](#c-9b2d5805bad1c23d) also says that Paul was both and that he is declaring his faith, but gives a different reason: so that the tribune would not think him a Jew by origin. Christians, he says, are "the true Jews," since they profess the true faith and "Judah" means "confession."
 
-**"Suffer me to speak unto the people"**: For [Chrysostom](#c-8c8ff4df6b46cd94), followed by [Theophylact](#c-9b2d5805bad1c23d), Paul's readiness to defend himself before the Jews is a very strong argument that he is guilty of no crime; Chrysostom also points to how mildly he speaks.
+**"Of Tarsus"**: [Bede](#c-b33321ec261ab7e2) says Paul was born at Giscala in Galilee and moved with his parents to Tarsus when the Romans captured the town. It is no wonder that he names the city where he was raised, since the Lord, though born in Bethlehem, is called a Nazarene.
 
-**"A citizen of no mean city"**: [Bede](#c-b33321ec261ab7e2) says Paul was born at Giscala in Galilee and moved with his parents to Tarsus, so "he calls himself not a citizen but a townsman" of the territory where he was raised, and is called a Tarsian just as the Lord, born in Bethlehem, is called a Nazarene. In his Retractions [Bede](#c-575492a2ec1a300f) notes that some codices read "municipate" for "citizen," both rendering the Greek πολίτης, and compares Philippians 3, where some render "our conversation is in heaven" as "our citizenship," citing Jerome.
+**"A citizen"**: In the same commentary [Bede](#c-b33321ec261ab7e2) holds that Paul calls himself "not a citizen but a townsman," from the territory belonging to the city. In his Retractions, [Bede](#c-575492a2ec1a300f) gives "citizen" and notes the other term as the reading of some manuscripts, both rendering one Greek word derived from the word for "city."
+
+**Tarsian and Roman**: [Oecumenius](#c-2b7ff77587edd721) asks how Paul can say this and shortly after call himself a Roman. He answers that saying both to the same hearers shows he spoke the truth: had he told some one thing and others another, the Roman claim might reasonably have been suspected. A false claim would also have made his punishment worse, and the tribune would not have stopped the whipping unless convinced.
+
+**"Suffer me to speak"**: [Chrysostom](#c-8c8ff4df6b46cd94), followed by [Theophylact](#c-9b2d5805bad1c23d), finds in Paul's readiness to defend himself and address the Jewish people a very strong proof that he was guilty of nothing. Chrysostom also points to how mildly he speaks.
 '''

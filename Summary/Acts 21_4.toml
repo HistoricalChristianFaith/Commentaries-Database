@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "72b2892f7f5363fb"
 covering_hash = "72b2892f7f5363fb"
 input_count = 5
 text = '''
-At Tyre the disciples tell Paul "through the Spirit" not to go up to Jerusalem, and he goes anyway. [Chrysostom](#c-e471dcd6b5bf2d70) asks whether Paul then resisted the Spirit, and answers that the Spirit revealed the dangers while the plea to stay away was the disciples' own.
+If the disciples at Tyre spoke "through the Spirit", why did Paul go up to Jerusalem anyway? [Chrysostom](#c-e471dcd6b5bf2d70) answers by separating what they knew from what they urged. By the Spirit they knew what would follow, but "it does not mean that the exhortation they made was by the Spirit": besides foretelling the dangers, they told him not to go up, "sparing him". [Oecumenius](#c-8de0e2565ad2df7e) gives the same answer in an excerpt under Chrysostom's name. [Theophylact](#c-3687f907b953f613) also holds that their knowledge of the dangers came from the Spirit and their plea from a wish to spare Paul, but he says that they "did not directly predict the dangers awaiting him" and simply told him not to go.
 
-**Why the warning was given.** [Chrysostom](#c-772bcd6cf57eb540) says the Tyrian disciples "too prophesy of the afflictions," and that this was so ordered "that none might imagine that Paul said those things without cause, and only by way of boasting." [Cassiodorus](#c-5bc1421553c6376a) paraphrases: "Warned by the power of foreknowledge," they told Paul not to hasten to Jerusalem, "as a grievous storm awaited him there."
+[Chrysostom](#c-e471dcd6b5bf2d70) also contrasts this refusal with Paul's earlier conduct, observing that "when the Spirit does not forbid, he complies". When he was urged not to venture into the theatre he complied, and he once escaped by a window; now, though people at Tyre and Caesarea beseech him with tears, he will not give way. In another passage [Chrysostom](#c-772bcd6cf57eb540) explains why these disciples too were given to prophesy the afflictions: so that no one might imagine that Paul had spoken of them "without cause, and only by way of boasting".
 
-**"Through the Spirit."** In another passage [Chrysostom](#c-e471dcd6b5bf2d70) notes that Paul usually complied when warned (he kept out of the theatre at Ephesus and escaped by a window), yet here he refuses, though many weep and beseech him. If the Spirit bade, "why did he gainsay?" His answer: the disciples knew the dangers "by the Spirit," but "of course it does not mean that the exhortation they made was by the Spirit"; the plea not to go up they added of themselves, "sparing him." A Chrysostom excerpt gathered by [Oecumenius](#c-8de0e2565ad2df7e) puts the same point briefly: "He does not say that he made the urging through the Spirit, but that, being guided by the Spirit, they knew." [Theophylact](#c-3687f907b953f613) follows this reading: the disciples spoke "knowing from the Spirit about the dangers threatening him," but their urging him not to go to Jerusalem came from sparing him.
+[Cassiodorus](#c-5bc1421553c6376a), retelling the journey, says that the disciples were "Warned by the power of foreknowledge" and told Paul not to hasten to Jerusalem because "a grievous storm awaited him there".
 '''

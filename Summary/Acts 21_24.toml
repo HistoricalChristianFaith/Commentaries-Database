@@ -1,13 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "df303af0c919c1ef"
-covering_hash = "0db8e05c0fde8d8a"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "775d76b8bff14d31"
+covering_hash = "775d76b8bff14d31"
+input_count = 13
 text = '''
-[Chrysostom](#c-919e0590f9256bb4) reads the elders' plan as a defence made by action: "Make thy defence in act, not in word." He observes that they say not "teachest" but, "of superabundance," "that thou thyself also keepest the law", because what mattered most was whether he himself observed it. In the same homily [Chrysostom](#c-4919901fdaa59154) has them say that not having preached against the law is not enough, "there was need also to do something more"; the affair "is one of condescension, be not alarmed." [Oecumenius](#c-e0c33c3827de2c17) gathers Chrysostom's words in his catena: by paying for the legal offerings Paul removes suspicion. [Theophylact](#c-bd3305dd0c50fbee) follows: "Defend yourself, it is said, by deed, not by word." He adds that those under a vow shaved their heads after purification and made offerings for seven days, as Aquila and Priscilla did. [Cassiodorus](#c-d5b02464e6f67319) paraphrases that the Jews would then believe Paul said nothing against the law of Moses.
+The advice given to Paul raises a hard question: when he joined in these rites, was he pretending? [Jerome](#c-76f56504df22d1ea) says that he was, and that James and the elders taught him to. [Augustine](#c-d43b9423e317b1e6) answers from the verse itself that he was not.
 
-**"All may know."** [Augustine](#c-d43b9423e317b1e6) builds on the wording. Had Paul really condemned the rites and kept them only to disguise his views, "James would not have said to him, "and all shall know," but, "all shall think"." He adds that the apostles had decreed that no one should compel the Gentiles to adopt Jewish ceremonies, but not that Jews should be prevented from living by their customs. [Bede](#c-bc2c3e3b7fce0168) makes the same argument in almost the same words: the apostles had decreed "that no one should compel the Gentiles to Judaize," though Christian doctrine no longer compelled the Jews either.
+**A pretence for others' good.** [Jerome](#c-76f56504df22d1ea) puts it to Paul directly: "To gain the Jews, you pretended to be a Jew". He adds that it did not spare Paul, who was soon nearly killed in a tumult. In the Conference of Abbot Joseph by [John Cassian](#c-d8bb8381076decaa) the act is a "good and salutary hypocrisy": it kept Paul alive to preach, and it met the weakness of those still bound to the law. The wrong of a lie, it says, may be accepted when telling the truth would do a greater harm that its good cannot outweigh.
+
+**"All may know".** If Paul had really condemned the rites and was hiding it, [Augustine](#c-d43b9423e317b1e6) argues, James would have said "all shall think", not "all shall know". Paul was accused of treating what God gave through Moses as profane. By keeping the rites he showed that Jews were not to be barred from them as unlawful, nor Gentiles compelled to them as necessary; they were not a means of salvation. [Bede](#c-63f817e39d6f158f) follows him closely, and [Bede](#c-bc2c3e3b7fce0168) also repeats the point about "know" and "think". [Augustine](#c-4975729c5d45c99b) elsewhere compares the rites to a body carried honourably to the grave: Paul honoured them sincerely, but a Christian who took them up now would be violating the tomb.
+
+**A concession, not a principle.** [Chrysostom](#c-919e0590f9256bb4) notes that the elders advise and do not command, and puts their advice in these words: "Make thy defence in act, not in word". The act was not necessary on principle, [Chrysostom](#c-4919901fdaa59154) says, but "economy and condescension". He has the elders add that it can be borne in Jerusalem, and that doing it there will leave Paul free to do otherwise abroad. In another work [Chrysostom](#c-96b696bae512c444) comes nearer to the first view: he gives Paul's submission to the law as an example of how "great is the value of deceit", provided no mischievous intention lies behind it, though he would rather call such action "a kind of good management" than deceit.
+
+**"Be at charges with them".** [Theophylact](#c-bd3305dd0c50fbee) explains that Paul was to pay for the sacrifices the law required of the four men, to destroy every suspicion. Those under a vow, he says, customarily cut their hair after purification and made offerings for seven days. [Oecumenius](#c-458c89336a39e974), in an excerpt his catena gives to Ammonius, says that Paul was persuaded, shaved himself and fulfilled all the Jewish rites.
 '''

@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6a30de599562b7f4"
+covering_hash = "6a30de599562b7f4"
+input_count = 7
+text = '''
+The elders foresee that the crowd will hear of Paul's arrival. Some of the comments here turn on the danger or suspicion he faced, others on whether the remedy urged on him was honest. [Cassian](#c-d8bb8381076decaa), in a conference he gives to Abbot Joseph, takes the crowd as a danger to Paul: James and the elders feared that he "might be attacked by the multitude of Jewish believers, or rather of Judaizing Christians", who had received the faith while still bound to the legal rites. [Cassiodorus](#c-d5b02464e6f67319) says they warned Paul to be careful because he was suspected of teaching, against the law of Moses, that circumcision should be abolished.
+
+**What they had heard.** [Augustine](#c-d43b9423e317b1e6) separates those who heard the report from those who spread it. James wanted its falsity known to believing Jews who were jealous for the law's honour and would not have Moses' institutions thought profane. The accusers were people who held that there was no salvation without these rites, and who resented Paul's preaching of grace. [Bede](#c-63f817e39d6f158f) follows him closely on the accusers, and on why Paul's best answer was to keep the rites himself: it showed that Jews at that time were not to be barred from them as impious, nor Gentiles compelled to them as necessary.
+
+**Was it a pretence?** [Jerome](#c-76f56504df22d1ea) says it was: to avoid offending the believing Jews, Paul "pretended to be a Jew", and the elders taught him "this dissimulation", yet it did not spare him the tumult. [Cassian](#c-d8bb8381076decaa)'s Joseph defends a "good and salutary hypocrisy" that saved Paul for preaching, since his speedy death would have been a loss to all nations; but he pardons such a lie only when telling the truth would do the greater harm. [Chrysostom](#c-96b696bae512c444) cites Paul's submission to the law among the means by which he attracted multitudes of Jews; where there is no mischievous intention, he would call this not deceit but "a kind of good management".
+
+[Augustine](#c-d43b9423e317b1e6) denies any pretence: had Paul been hiding his real sentiments, James would have said that all "shall think", not "shall know", that the report was nothing. [Augustine](#c-4975729c5d45c99b) elsewhere argues that Paul sincerely honoured rites whose office had ended with the coming of faith, as kindred carry a body honourably to the grave. But a Christian who took them up in Augustine's own day, in imitation of the apostles, would be "impiously violating the sepulchre".
+'''

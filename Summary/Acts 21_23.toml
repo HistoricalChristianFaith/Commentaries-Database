@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "2f3d8e24d1d8b394"
-covering_hash = "e6b03241b1e6a029"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "4020c7c2976518a1"
+covering_hash = "4020c7c2976518a1"
+input_count = 10
 text = '''
-The elders' counsel to take the four men under a vow raises the question of what kind of act they were asking Paul to perform. [Chrysostom](#c-919e0590f9256bb4) notes that they speak "as advising, not as commanding." In the same homily [Chrysostom](#c-4919901fdaa59154) calls the act "economy and condescension," not something done on principle: the elders first set out the economy and the gain before advising, and they reason that doing this in Jerusalem "is a thing to be borne" so that Paul may act otherwise abroad. [Cassiodorus](#c-d5b02464e6f67319) paraphrases that they advised him to take the four men and enter the synagogue with them once they had shaved their heads.
+The elders' request raises a hard question: was Paul, by joining these four men, feigning a Judaism he had left, or honestly honouring the law? [Jerome](#c-76f56504df22d1ea) and [Cassian](#c-d8bb8381076decaa) speak of pretence, though Cassian defends it; [Augustine](#c-d43b9423e317b1e6) argues that there was none.
 
-**Pretence or genuine observance.** [Jerome](#c-76f56504df22d1ea), addressing Paul, puts it bluntly: "To gain the Jews, you pretended to be a Jew; and James and all the other elders taught you this dissimulation." [Cassian](#c-d8bb8381076decaa) likewise says James and the leading men urged Paul "to condescend to a fictitious arrangement" for the sake of the weak and of Judaizing Christians, judging the present harm of the hypocrisy slight beside the gain of his preaching. That "good and salutary hypocrisy" saved him from a speedy death. [Augustine](#c-d43b9423e317b1e6) reads the advice differently: James gave it so "that the falsity of what they had heard concerning him might be known" to believing Jews jealous for the law. By celebrating the rites himself, Paul would show that Jews were not to be barred from them and that Gentiles were not to be compelled to keep them.
+**"Do therefore this"**: [Chrysostom](#c-919e0590f9256bb4) hears the elders "advising, not as commanding": Paul is to make his defence "in act, not in word", by showing that he himself keeps the law. Recapitulating, [Chrysostom](#c-4919901fdaa59154) adds that this was not necessary on principle, but was "economy and condescension", meant to persuade the Jewish believers. He has the elders say that it can be borne in Jerusalem, so that Paul may be free to do otherwise abroad.
 
-**The vow.** [Theophylact](#c-5d1bb79d9efedcb5) lists the kinds of vows (sacrifices, money, oneself, abstaining from wine and haircuts for set days) and places these men in the last. He adds: "The hair was a symbol of mortification, because it, like the dead, does not feel pain."
+**The four men's vow**: [Theophylact](#c-5d1bb79d9efedcb5) explains that vows were of many kinds: sacrifices, money, oneself, or abstaining from wine and from cutting the hair for a set number of days. These men had made the last kind. Hair, he says, was a symbol of mortification, because like the dead it feels no pain.
+
+**A useful pretence?** [Jerome](#c-76f56504df22d1ea) questions Paul directly, expecting the answer that he acted to avoid offending the Jews who had believed. To gain the Jews, Jerome tells him, "you pretended to be a Jew", and James and the elders "taught you this dissimulation"; yet it did not spare him the tumult in which he was nearly killed. [Cassian](#c-d8bb8381076decaa), in a conference of Abbot Joseph, calls it a "good and salutary hypocrisy": it made allowance for the weak and preserved Paul's life for preaching. A lie is pardonable, on this account, when telling the truth would do greater harm than the good it brings. [Chrysostom](#c-96b696bae512c444), in his treatise on the priesthood, counts Paul's submission to the law among the uses of deceit, which is of great value if there is no mischievous intention, and is better called "good management".
+
+**Or a sincere act?** For [Augustine](#c-d43b9423e317b1e6), followed by [Bede](#c-63f817e39d6f158f), Paul was falsely accused of condemning the rites of Moses as sacrilege. By celebrating them he showed that Jews were not then to be barred from them as impious, nor Gentiles compelled to them as necessary; they did not give salvation, which was in Christ. Had Paul been hiding his real opinion, Augustine argues, James would have said "all shall think", not "all shall know". [Augustine](#c-4975729c5d45c99b) also compares such observance to carrying the dead honourably to the grave: the rites had finished their office, and were owed a respectful farewell. But a Christian of Augustine's own day, even a convert from Judaism, who proposed to imitate the apostles in this would be "impiously violating the sepulchre".
 '''

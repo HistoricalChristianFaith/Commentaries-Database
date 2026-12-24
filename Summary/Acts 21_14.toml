@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "20256764c70f6e3d"
-covering_hash = "20256764c70f6e3d"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "79b520f71c98ac59"
+covering_hash = "3c3c0abcbc79395c"
+input_count = 4
 text = '''
-[Chrysostom](#c-5818aa9ea474f075) and [Theophylact](#c-872870842ada708d) read the disciples' silence as more than defeat: they ceased because they saw God's will in Paul's resolve.
+[Chrysostom](#c-5818aa9ea474f075) hears both resignation and affection in the friends' silence. He takes their words to mean that the Lord "Himself will do that which is pleasing in his sight", and says they had perceived that Paul's going was God's will: otherwise Paul, who on other occasions got himself out of dangers, would not have been so bent on it. [Theophylact](#c-872870842ada708d) likewise says they fell silent because they recognized the will of God. In another passage [Chrysostom](#c-8eaff73fc19114f4) ties the moment they ceased to Paul's words about breaking his heart: he was weeping for them, not over his own sufferings.
 
-In his homily [Chrysostom](#c-5818aa9ea474f075) asks the reader to "mark the resignation" and "the affection": unable to persuade him, they held their peace, saying in effect that the Lord will do what pleases him. "For they perceived that it was the will of God"; otherwise Paul, who on other occasions delivers himself out of dangers, would not have been so bent on going. The catena excerpt of [Chrysostom](#c-49121993f5be97fc) gives the same reasoning in another translation ("They realized it was God's will"). Elsewhere in the homily [Chrysostom](#c-8eaff73fc19114f4) ties their stopping to Paul's words in the previous verse: "Then they ceased, when he said, "to break my heart."" [Cassiodorus](#c-d5b02464e6f67319) simply paraphrases: they said "The will of the Lord be done" because "they could not detain him".
+Why would Paul not be persuaded, if the disciples spoke "by the Spirit"? [Chrysostom](#c-c3a5190106697f67) answers that they knew by the Spirit what would happen to him, but that the plea not to go up was their own addition, made to spare him. He notes that Paul did comply with such appeals at other times, when the Spirit did not forbid it, as when he was kept from entering the theatre.
 
-[Theophylact](#c-872870842ada708d) also says they fell silent because they recognized God's will, and draws a lesson: "one ought to restrain those who hinder someone from doing a noble deed, even if they weep." Their tears, he says, moved even Paul and weakened his resolve, which is why Paul rebukes them.
+[Theophylact](#c-872870842ada708d) also draws a rule from the scene: those who hinder someone from a noble deed should be restrained, "even if they weep". The tears, he says, moved even Paul and weakened his resolve, and that is why he rebukes them.
 '''

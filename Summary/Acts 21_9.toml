@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "e3b9ac3cc2509678"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d7d7b4bed3c92e33"
 covering_hash = "e3b9ac3cc2509678"
-input_count = 8
+input_count = 7
 text = '''
-Luke's note that Philip had four virgin daughters who prophesied is read as a witness to prophecy in the apostolic Church, as praise of virginity by [Jerome](#c-9873feeb23de4093) and others, and by [Lewis](#c-302301596a50b882) as evidence about women's ministry.
+[Jerome](#c-9873feeb23de4093), [Theophylact](#c-8a8e64e257ec26d7) and an excerpt in [Oecumenius](#c-b72d57e9011ac852) each connect the prophesying of Philip's daughters with the kind of life they led, though Jerome explains the link in his own way. [Chrysostom](#c-58b2a78233cff81f), in his homily, notices something else: although they were prophetesses, it is not they who foretell to Paul what is coming, but Agabus.
 
-**Prophetesses.** [Eusebius](#c-4653a1a89915ea4a) cites Luke's words for the daughters who were at Caesarea with their father "and were honored with the gift of prophecy." The [Apostolic Constitutions](#c-cfbddbfd4c8e73c8) name "the daughters of Philip" as prophetesses of the apostles' own time, and [Cassiodorus](#c-5bc1421553c6376a) paraphrases that they "prophesized the words of the Lord." [Chrysostom](#c-58b2a78233cff81f) observes that "it is not these that foretell to Paul, though they were prophetesses; it is Agabus."
+**"Virgins, which did prophesy."** [Oecumenius](#c-b72d57e9011ac852), in an excerpt his catena gives to Chrysostom, says that the daughters practiced virginity "more out of holiness, so that they were deemed worthy of prophecy." The excerpt infers that virginity was a matter of great importance to them, since otherwise the author would not have added that they were virgins. [Theophylact](#c-8a8e64e257ec26d7) similarly says that it was through piety above all that they were deemed worthy of the gift, and that the writer would not have added that they were virgins if this were not worthy of attention. The excerpt in [Oecumenius](#c-b72d57e9011ac852) also draws a point from the deacon Philip's having daughters: "it is possible for one who partakes in service to minister in marriages", which seems to mean that a married man may serve as a deacon.
 
-**"Virgins."** A Chrysostom excerpt gathered by [Oecumenius](#c-b72d57e9011ac852) argues that "if it had not been a matter of great importance, the author would not have added that they were also virgins," and that they were deemed worthy of prophecy for their holiness; it also infers from the deacon's daughters that one who serves may be married. [Theophylact](#c-8a8e64e257ec26d7) makes the same argument from Luke's added word, saying they "attained through piety" to the gift of prophecy. [Jerome](#c-9873feeb23de4093) sees a design: one house produced four virgins so that Caesarea, where the Gentile Church began in Cornelius, "might afford an illustration of virginity." Though "The law and the prophets were until John," they "because they were virgins are related to have prophesied even after John," not being bound by the Old Testament law.
+**Prophecy after John.** [Jerome](#c-9873feeb23de4093) sets the verse beside Christ's saying, "The law and the prophets were until John." The daughters, he says, "because they were virgins are related to have prophesied even after John", for the law of the Old Testament could not bind those who "had shone with the brightness of virginity." He also sees a purpose in the place: Caesarea, where the Gentile Church had been consecrated in the person of Cornelius, was to have an example of virginity too.
 
-**Preachers, not priests.** [Lewis](#c-302301596a50b882), in the 20th century, cites them in arguing against priestesses: "There were female preachers. One man had four daughters who all 'prophesied', i.e. preached." His conclusion: "Prophetesses, not priestesses."
+**Prophetesses and priests.** [Lewis](#c-302301596a50b882), in the 20th century, takes "prophesied" to mean "preached", and uses the verse in discussing priestesses in the Church. In Scripture, he says, Mary is absent from the Last Supper and from the descent of the Spirit at Pentecost. This cannot in his view be put down to local and temporary conditions that kept women silent, because there were female preachers, these four among them, and prophetesses even in Old Testament times: "Prophetesses, not priestesses."
 '''

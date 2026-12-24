@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "73206a01ddc1c9c7"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c346493c4143ca31"
 covering_hash = "c346493c4143ca31"
-input_count = 4
+input_count = 5
 text = '''
-The comment on this verse is about who James was. [Chrysostom](#c-ea682306ffb59b8e) calls him the bishop of Jerusalem and the brother of the Lord, "a great and admirable man", and sees his "unassuming behavior" in the presence of the elders at the meeting. [Theophylact](#c-546a7efe7efb2ba2) repeats the identification and praise. [Bede](#c-3655c8262c89996f) explains "brother of the Lord" as the son of Mary, "the sister of the Lord's mother", and adds that the apostles made him bishop right after the Passion; he ruled the Jerusalem church for thirty years, until the Jews, unable to kill Paul, turned on James and killed him. [Cassiodorus](#c-d5b02464e6f67319) only paraphrases the verse.
+[Chrysostom](#c-ea682306ffb59b8e), followed by [Theophylact](#c-546a7efe7efb2ba2), identifies the James whom Paul visits as the bishop of Jerusalem and the brother of the Lord, a great and admirable man. Chrysostom alone draws a lesson from the words "and all the elders were present": they show the bishop's "unassuming behavior". Both add that Paul's report to them about the Gentiles was not vainglory. Paul wished to show God's mercy, or, in Theophylact's words, "God's love for mankind"; Chrysostom adds that he also wished to fill his hearers with joy.
+
+**Who James was.** [Bede](#c-3655c8262c89996f) explains "brother of the Lord" as a kinship through the Lord's mother: James was the son of her sister, who was also called Mary. He says the apostles appointed James bishop immediately after the Lord's passion, and that he ruled the Church in Jerusalem for thirty years, until the seventh year of Nero. He also ties James's death to Paul's story: when the Jews who were keen to kill Paul could not do so, they turned against James, after Festus had died and before Albinus had arrived. James was buried next to the temple, where he had been cast down.
+
+**What the meeting led to.** [Jerome](#c-76f56504df22d1ea) looks to the advice Paul received there. James and the elders approved his gospel, but then urged him to join four men under a vow and so show that he kept the law. Jerome questions Paul directly about why he complied, and supposes his answer would be, "To avoid giving offense to those of the Jews who had believed." He concludes that Paul "pretended to be a Jew" in order to gain the Jews, and tells him, "James and all the other elders taught you this dissimulation." Yet it did not keep Paul safe, Jerome adds: he was nearly killed in a tumult and had to be rescued by the captain.
 '''
