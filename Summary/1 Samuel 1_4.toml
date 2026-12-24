@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "6d8b2b1b0c674bbb"
 covering_hash = "6d8b2b1b0c674bbb"
 input_count = 5
 text = '''
-[Gregory](#c-b1fbfdcea8845235) and [Bede](#c-498d8500db540a45) read the verse as the coming of a day and the giving of portions.
+[Gregory](#c-b1fbfdcea8845235) and [Bede](#c-498d8500db540a45) both see Christ in Elkanah, but they take the day of his offering differently. Gregory also gives the verse a moral reading, about the soul at prayer.
 
-**"The day came, and he sacrificed"**: For [Gregory](#c-b1fbfdcea8845235) the day is the passion foretold in Isaiah 53:7: "our Redeemer offered himself to the eternal Father in the sacrifice of our absolution through the death of the cross." [Bede](#c-498d8500db540a45) makes it the coming of grace: "The shadow of the law having passed, the light of new grace came," with Christ visible in the flesh, teaching and granting faith, hope and love. In his moral reading, [Gregory](#c-68513f4084e3b72b) notes that Elkanah is said only to sacrifice, not to worship. At times the soul enjoys God's brightness untroubled by fear, like the bride asking for a kiss or Moses speaking with God as with a friend. This day is not one of our days of meditation. It comes when "we are sprinkled with the sudden light of divine grace", though we must prepare for it by meditation, reading and prayer.
+**The day he offered.** For [Gregory](#c-b1fbfdcea8845235) this is the day of the passion, when the Redeemer "offered himself to the eternal Father" on the cross. For [Bede](#c-498d8500db540a45) it is the light of new grace that came when the shadow of the law had passed and Christ became visible in flesh. Christ taught people heavenly things and granted them to love, hope and believe, and "what He grants to His own to do, He Himself is said to do". So Bede understands Elkanah, as he goes up, worships and offers, to be Christ, who teaches the blessed to worship and to persevere in good deeds.
 
-**The portions**: [Gregory](#c-b1fbfdcea8845235) takes them as the joys of paradise given to the elect of Judea whom Christ found in the underworld. Peninnah stands for Judea's teachers, the sons for stronger hearers and the daughters for weaker ones, so the rewards are unequal. For [Bede](#c-fa081bdab55b08f3) they are "various operations of virtues and divisions of graces" given to the Synagogue and to those in it who feared him. Morally, [Gregory](#c-1af544fdc6e9ec41) makes Peninnah's sons the counsels of the holy mind in the active life, and their portions "the preparations for holy works". The higher the mind rises in contemplation, the more devoutly it gives itself to action.
+**The portions to Peninnah and her children.** [Gregory](#c-b1fbfdcea8845235) takes the portions as "the gifts of everlasting joys", given when Christ brought back to paradise the elect of Judea whom he found in the underworld. Peninnah is Judea's teachers, her sons the stronger hearers, her daughters the weaker. They are named separately because their merits, and so their rewards, were unequal. For [Bede](#c-fa081bdab55b08f3) the portions are the various virtues and graces the Lord gave to the Synagogue and to those in it who believed and feared Him, "both small and great", while the Church of the Gentiles, still only a few believers, received for the time being only the gifts of faith.
+
+**The soul's day of grace.** In his moral reading [Gregory](#c-68513f4084e3b72b) notices that Elkanah went up to worship and to sacrifice, but that when the day came he is said only to have sacrificed. Worship here stands for holy fear, sacrifice for the delight of love. The elect soul never stands before God without great veneration, yet at times it so enjoys Him that no fear troubles it. Such a day "came" because it is God's gift and not within our capacity, though we never merit it unless we take care to meditate, read daily and pray.
+
+**Contemplation and good works.** In the same moral reading, [Gregory](#c-1af544fdc6e9ec41) makes Peninnah's sons the holy mind's counsels, which grow through devotion in the active life. The portions of the mother and her sons are "the preparations for holy works": the higher the mind is raised in contemplation, the more devoutly it reaches out in action.
 '''

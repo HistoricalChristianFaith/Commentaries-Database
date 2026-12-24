@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "ecdccaeabeb89e50"
-covering_hash = "e1dcbea9a554ab3e"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "05da73d686fa0159"
+covering_hash = "05da73d686fa0159"
+input_count = 7
 text = '''
-Hannah's weeping and refusal of food are taken as fasting that God rewarded ([Tertullian](#c-36c4bea1166e232b), [Ambrose](#c-86de1efa09abf445)), as patience over many years ([Chrysostom](#c-a81868905d1010b3)), and as figures of the Church ([Gregory](#c-86df43dc1461f613)) and of the contemplative soul ([Gregory](#c-8f9508c3830a3f0c)).
+Hannah's yearly grief is read here in several ways: [Chrysostom](#c-a81868905d1010b3) holds up her patience under a long trial, [Tertullian](#c-36c4bea1166e232b) treats her not eating as a fast that God answered, and [Gregory](#c-86df43dc1461f613) and [Bede](#c-87d1458b1c467af8) find in her tears a figure of the Church or of the Gentiles.
 
-**Fasting.** [Tertullian](#c-36c4bea1166e232b) cites her to show that "a Godward fast is a work of reverential awe": making suit, she "easily obtained from God the filling of her belly, empty of food, with a son, indeed, and a prophet." [Ambrose](#c-86de1efa09abf445), pairing her with Samson's mother, asks "Did not the Lord give heed to Anna when she did not eat, and did not fastings remove her unfruitfulness?"; Samuel, "very religious," seemed "nourished in the bosom of fasting."
+**"Year by year."** [Chrysostom](#c-a81868905d1010b3) dwells on how long the pain lasted: "not two or three days, not twenty or a hundred", but many years. Yet neither the time nor her rival's abuse wore down her virtue, and she kept on praying. God had closed her womb not out of hatred, he says, but to let us see "the riches of her faith"; so those in grief should wait on God, who knows when to remove its cause.
 
-**"Year by year".** [Chrysostom](#c-a81868905d1010b3) dwells on the length: "for many years the woman was grieving and distressed," yet she "showed no impatience" under time or her rival's abuse, but was "unremitting in prayer and supplication." [Bede](#c-87d1458b1c467af8) identifies the house of the Lord as the tabernacle at Shiloh; the years are either the virtues by which the Synagogue advanced while the Gentiles wept, or the long era of the law, when no small crowd of strangers joined Israel but, poor and outcast, could hope only for "the crumbs, like little dogs."
+**"She provoked her."** In a homily on Ephesians, [Chrysostom](#c-081da6f9c8277abd) takes the provoking to mean that the rival "reproached her, insulted over her", and points out that Hannah never retaliated or called for vengeance. God could have given the child unasked, but then her earnestness and virtue would not have been shown, nor would she have gained so great a reward.
 
-**Tears and food.** [Gregory](#c-86df43dc1461f613) reads Hannah's tears as those of the Church, and of Paul in Romans 9, over perishing Judea; she does not eat because "she who grieved over the perishing of Judea did not receive joy from its salvation." Morally, [Gregory](#c-8f9508c3830a3f0c) says "in weeping the burning desire for divine contemplation is shown," and in refusing food "the contempt for passing joy," like the psalmist whose soul "refused to be comforted" and who found his delight in remembering God.
+**"She wept, and did not eat."** For [Tertullian](#c-36c4bea1166e232b), a fast directed to God is "a work of reverential awe", and by it the barren Hannah easily obtained a son and prophet: God filled with a child the belly that was empty of food. [Ambrose](#c-86de1efa09abf445) likewise says that fasting removed her barrenness, and pairs her with Samson's mother, who became fruitful while abstaining from wine.
+
+**Hannah as a figure.** [Gregory](#c-86df43dc1461f613) sees the Church grieving over the perishing of Judea. She goes without food because she lacks the joy that Judea's complete conversion would have given her; but the bridegroom offers her that food by his encouragement, since preaching has its reward even when the hearers reject it. In his moral exposition, [Gregory](#c-8f9508c3830a3f0c) makes her the soul that longs for God: weeping shows its "burning desire for divine contemplation", and refusing food its "contempt for passing joy".
+
+[Bede](#c-87d1458b1c467af8), who explains that the house of the Lord is the tabernacle then at Shiloh, sees in her the Gentiles, moved to tears as the Synagogue advanced in God's house. The years may be the Synagogue's single years or virtues, or else the long age of the law. Through that age, he says, there were always some believing strangers among Israel, but so poor beside the people of the land that, weeping and less fit for "the food of spiritual joy", they had to be content to hope for crumbs from the Lord's table.
 '''

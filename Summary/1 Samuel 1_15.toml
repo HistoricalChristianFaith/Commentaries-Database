@@ -1,15 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "877371436990cf08"
-covering_hash = "eaf711692acff2fb"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "0dede82555e0fe54"
+covering_hash = "6945f80ddce682e4"
+input_count = 5
 text = '''
-[Chrysostom](#c-fc2ed23afdd5d140) takes Hannah's reply, "I am a woman of a hard lot," as a lesson: affliction "is the mother of true philosophy." [Gregory](#c-744a64460b739b02), reading Eli as a carnal superior, sees in it the humble answer of a spiritual subject, who "patiently endured the insults."
+[Chrysostom](#c-4bef0df26d97a1af) takes Hannah's answer as an example of how a person schooled by grief meets an insult. [Gregory the Dialogist](#c-744a64460b739b02) also draws a lesson from her humble reply, but in a longer exposition [Gregory](#c-78052566d3652572) hears in it the Church answering the Jewish priesthood, and [Bede](#c-97b2128f5bfb62a7) hears the Church from the gentiles answering the priest of Judea.
 
-[Gregory](#c-78052566d3652572), in his allegory of the Church, goes phrase by phrase. Calling Eli "lord," she honours the higher order while denying the false charge, read either as heresy or as seeking earthly glory. She is "exceedingly unhappy" because she despises the world's happiness, grieves for her people, or knows heaven is reached only through tribulation. She drank no wine because she sought no temporal gain (or held no heresy), and to pour out her soul before the Lord "is to preach the knowledge of God's word conceived in the mind for the love of the Creator alone."
+**Answering an insult.** [Chrysostom](#c-4bef0df26d97a1af) sees in her reply to Eli the proof of a contrite heart: not being angry with those who revile us, and replying "but in self-defense". Preaching on Acts, [Chrysostom](#c-fc2ed23afdd5d140) attributes the taunt about wine to Eli's servant and asks what could be more insulting; her answer was, "I am a woman of a hard lot." Affliction, he says, is "the mother of true philosophy". He adds that she was just as magnanimous toward her rival, taking refuge with God without even mentioning her in prayer. [Gregory](#c-744a64460b739b02) applies the scene to those drawn to contemplation whose worldly superiors rebuke them harshly. They should calm such superiors with humble reasoning, and honor them for their office even when they go beyond reason, as Hannah not only calmed Eli but turned him to prayer for her.
 
-[Bede](#c-97b2128f5bfb62a7) has the Gentile Church answer the priest of Judea that she is purified by baptism and the body and blood, calling him lord because he "preceded me in a time of such ancient election," and pouring out her soul in tears at Christ's feet.
+**"No, my lord."** For [Gregory](#c-78052566d3652572), "lord" honors the higher order, while the denial contradicts a false charge with truth. [Bede](#c-97b2128f5bfb62a7) has the gentile Church call the priest lord because he came before her in ancient election. What she denies is that she is still burdened by sins, since she has been purified by baptism and by sharing in Christ's body and blood.
+
+**"A woman of a sorrowful spirit."** [Gregory](#c-78052566d3652572), whose text reads "exceedingly unhappy", offers several reasons for the Church's sorrow. Her happiness lies in heaven, so no enticement of this world pleases her; or she grieves over the perdition of her people; or she remembers being expelled from the joys of eternal life through the first sin, to which she can return only through many tribulations.
+
+**"Neither wine nor strong drink."** [Gregory](#c-78052566d3652572) gives two readings. Either the preacher sought no temporal gain from his office and was not overturned into vice by the desires of the flesh; or the Church had no heresy in her teaching and was not swollen with pride, deceived by eloquence.
+
+**"Poured out my soul."** To [Gregory](#c-78052566d3652572) this is preaching: spreading the understanding of God's word for the benefit of hearers, and for love of the Creator alone. Whoever preaches for human favor or earthly gain does not do it "in the sight of the Lord". To [Bede](#c-97b2128f5bfb62a7) it is the Church lying at the feet of Christ, whose grace has delivered her, and pouring out in tears a soul "melted by the fire of love".
 '''

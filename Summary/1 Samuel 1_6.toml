@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "c89626caa8ac7cac"
-covering_hash = "d5e50b3e8005fd14"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f1351d5b82fb8e23"
+covering_hash = "f1351d5b82fb8e23"
+input_count = 7
 text = '''
-[Chrysostom](#c-044fc77d0affce05) looks at how Hannah bore her rival's provocation; [Verecundus](#c-8eb78c94517d3d81), [Gregory](#c-33f1af8002eb3aa8) and [Bede](#c-f7b6abcf7824ab90) at what the rival stands for.
+[Chrysostom](#c-081da6f9c8277abd) reads the verse as the story of a real woman's trial, in which God's delay was kindness. [Gregory](#c-33f1af8002eb3aa8) and [Bede](#c-f7b6abcf7824ab90) see in the rival the synagogue, though they explain the closed womb differently. [Gregory](#c-2e2754af1118401c) also gives a moral reading, in which the two wives are the active and the contemplative life.
 
-**Hannah's restraint.** [Chrysostom](#c-044fc77d0affce05) explains "provoked her sore" as "reproached her, insulted over her," and stresses that Hannah did "never once retaliate, nor utter imprecation against her," nor ask God to avenge her; the trial was God's way to prove her seriousness.
+**"The LORD had shut up her womb."** [Chrysostom](#c-a81868905d1010b3) says God did this not "out of hatred, in fact, or of revulsion", but to show us her virtues and the riches of her faith. Those who suffer should likewise wait on God's providence, since he knows when to take the trouble away. In another homily [Chrysostom](#c-081da6f9c8277abd) adds that God could have given the child without any prayer, but then her earnestness would not have been shown, nor would she have gained so great a reward.
 
-**"Rival".** [Verecundus](#c-8eb78c94517d3d81) distinguishes three senses of the word (to emulate, to envy, to anger) and says that here "The term rival here indicates enmity or envy," with Peninnah playing "the role of the synagogue"; "agitated" means "oppressed," a metaphor from choking on regurgitated meat.
+**"Provoked her sore."** For [Chrysostom](#c-081da6f9c8277abd) this means that the rival "reproached her, insulted over her", yet Hannah never retaliated, cursed her or asked to be avenged. [Verecundus](#c-8eb78c94517d3d81) studies the Latin word for "rival", which can mean to emulate, to envy or to anger; here, he says, it indicates "enmity or envy". He too gives Peninnah the role of the synagogue, but says that it was Hannah, being childless, who envied her.
 
-**The synagogue.** For [Gregory](#c-33f1af8002eb3aa8) the rival is the synagogue, which "raged against her with threats and reproaches" and, going further, struck the Church with blows, so that it is said "to distress her vehemently," as Saul did when "breathing threats and slaughter," and as Paul confesses in Galatians. Her taunt about the closed womb shows Judea so blind that she "insults the good on account of that by which she herself can no longer become good." [Bede](#c-f7b6abcf7824ab90) also makes the rival the Synagogue, but the one afflicted is the Gentiles, reproached "for being neglected by God due to their immense crimes" and lacking God's word and the prophets, so that "the womb of their mind" bore no spiritual offspring.
+**The synagogue as rival.** For [Gregory](#c-33f1af8002eb3aa8), Hannah is the Church, and her womb was closed in that, by God's judgment, she could not bring the Jewish people to birth in faith in Christ. The rival afflicted her with threats and reproaches and distressed her with blows, as Saul did when he persecuted the Church. The taunt shows blindness: the synagogue counts it a great thing that she herself could not be converted, and insults the good for it. In [Bede](#c-f7b6abcf7824ab90) the one taunted is the Gentiles, reproached as neglected by God for their immense crimes and as unable to merit his discourse or the prophets' oracles, so that their mind was left without spiritual seed.
 
-**The active life.** Morally, [Gregory](#c-2e2754af1118401c) makes Peninnah the active life: Hannah is afflicted "when immoderate attention to good work disturbs the quiet of inner vision," and distressed because "to distress is to constrict." Peninnah taunts her as barren because works bear fruit quickly while contemplation seems fruitless to the inexperienced; yet the soul strong in its purpose does not despair. In a related passage [Gregory](#c-aa7055ec452e7682) says the wives' quarrel marks "the imperfection of one still beginning"; the perfect possess both "as if in peace," giving work and contemplation each its time.
+**Action and contemplation.** In his moral reading [Gregory](#c-2e2754af1118401c) takes Peninnah as the active life, which quickly bears good works, and Hannah as contemplation, whose joys come hard. What distresses Hannah is not good work itself but "immoderate" attention to it, which narrows the mind's vision. She is reproached as barren when the inexperienced despair of contemplation ever bearing fruit. This strife, [Gregory](#c-aa7055ec452e7682) says, marks a beginner; the perfect have "both wives as if in peace", giving work and contemplation each its own time.
 '''

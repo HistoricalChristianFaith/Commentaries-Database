@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "d8aee9ed1a334248"
-covering_hash = "ea5eaa763a19ef43"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "65b1c128eca9f8ac"
+covering_hash = "65b1c128eca9f8ac"
+input_count = 7
 text = '''
-[Origen](#c-780b09a4d8883c5f), [Gregory](#c-1d706cfa253444f3) and [Bede](#c-bf5c6f7cec51d48d) read Samuel's presentation spiritually. Origen and Bede stress that the one consecrated must first be weaned from milk, and Gregory and Bede each give the offerings a meaning.
+[Chrysostom](#c-ddcab0318fbe9a16) and [Jerome](#c-7066ed6d60559674) hold up Hannah's gift of her son as an example to imitate. [Origen](#c-780b09a4d8883c5f) reads the weaning as a figure of growth in the Christian life, [Gregory](#c-1d706cfa253444f3) finds such figures in the offerings and the house at Shiloh, and [Bede](#c-bf5c6f7cec51d48d) in both the weaning and the offerings.
 
-**"When she had weaned him."** [Origen](#c-780b09a4d8883c5f) argues that the letter alone makes little sense, since a just-weaned boy would be left with no mother or nurses, and takes it figuratively: "no one can be consecrated to God who is still nourished with milk." He compares Abraham's feast on the day Isaac was weaned. For [Bede](#c-bf5c6f7cec51d48d) the Church brings those she has advanced past milk into the fellowship of God's temple.
+**Hannah's example.** [Chrysostom](#c-ddcab0318fbe9a16) urges anyone to whom a child is born to imitate her. Samuel was her only child, and she did not know whether she would have others, yet she did not wait for him to grow up and taste "the things of this life". Eli, who could not form even his own children, was hardly fit to make Samuel what he became: she put the boy into God's hands, and it was her faith and zeal, he says, that "wrought the whole". [Jerome](#c-7066ed6d60559674) adds that she would not appear before the Lord empty, but first paid what she owed. She never took the boy back, thinking it unbecoming for a future prophet to grow up in the house of a mother who still desired other children.
 
-**Calves, flour and wine.** The readings of the offerings differ. In his moral exposition [Gregory](#c-ad9325984ef7033a) makes the three calves thanks to the Trinity, the "calves of our lips" (Hosea 14:3), and says "the calf, the flour and the wine are the praise of God, the understanding of praise, and the joy of a devout mind." In another passage [Gregory](#c-1d706cfa253444f3) makes them a preacher's threefold purpose (converting sinners, guarding the just, his own contemplation), the flour the preparation of preaching, and the wine the beginning of charity, a jar "and not a cup." [Bede](#c-bf5c6f7cec51d48d) applies the three to the married, the continent and the teachers, the flour to a heart contrite "through the mill of fear and hope," and the amphora to the measure of love.
+**"When she had weaned him."** [Origen](#c-780b09a4d8883c5f) asks what sense it makes, by the letter, to offer a newly weaned boy with no mother or nurse at hand. He takes it as a figure: new converts live on milk, and no one can be consecrated to God or serve as a priest until he leaves childish things for solid food. Hannah is grace, who nourishes him and goes up with him when the time is right. For [Bede](#c-bf5c6f7cec51d48d) she is the Church, bringing those she has raised from milk to more perfect things into the fellowship of God's temple.
 
-**The house of the LORD and the young child.** [Gregory](#c-1d706cfa253444f3) takes the house of the Lord as the Church and Shiloh, where the ark lay, as the Scriptures of the old law in which she is founded, and says the boy had to be led because he was still a little child; in the moral exposition [Gregory](#c-ad9325984ef7033a) has the boy brought when a holy mind's progress is submitted to the Church's teachers, or raised to the house that is the eternal homeland. [Bede](#c-91a2d191659dadc9) sees the people of the nations, recently converted.
+**Bullocks, flour and wine.** [Gregory](#c-1d706cfa253444f3), whose text has three measures of flour, sees here the resolve of someone being trained to preach. The three calves are the purpose of converting sinners, guarding the just and contemplating God. The flour, not yet loaves, is preparation for preaching rather than its benefit, and the jar of wine is the beginning of charity, not its perfection. In a moral reading, [Gregory](#c-ad9325984ef7033a) makes the calves praise of the Trinity, the flour understanding of what one says, and the wine devout joy; to praise with a wandering mind is to offer a calf without flour. [Bede](#c-bf5c6f7cec51d48d) finds in the number three the married, the continent and the teachers, who make up the whole Church.
+
+**Shiloh and the young child.** Because the ark stayed at Shiloh, [Gregory](#c-1d706cfa253444f3) takes the place as the old law, whose letter encloses spiritual knowledge: the house of the Lord there is the Church founded on the Scriptures, outside which virtues cannot reach perfection. He explains the boy's youth simply: had he been older, he could have come by himself. [Bede](#c-91a2d191659dadc9) sees in the little child the nations, only recently converted yet already producing martyrs.
 '''

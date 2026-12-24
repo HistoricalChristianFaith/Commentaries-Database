@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "b2b103b8316f9879"
-covering_hash = "0f96e564fbdb03f5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3ab825235a3c4f63"
+covering_hash = "3755e635b536af91"
 input_count = 4
 text = '''
-[Chrysostom](#c-044fc77d0affce05) finds in Hannah's reply "the proof of a contrite heart": she is not angry with the one who reviles her and answers only in self-defense, for "Nothing renders the heart so wise as affliction." [Gregory](#c-744a64460b739b02), reading Eli as a carnal superior, notes that by declaring herself his handmaid and speaking from grief she calmed his anger.
+[Chrysostom](#c-4bef0df26d97a1af) finds in Hannah's answer to Eli "the proof of a contrite heart": not to be angry with those who revile us, but to reply only in self-defense. He credits her grief for this wisdom, since "Nothing renders the heart so wise as affliction", and holds her up for all to imitate, calling on the barren and on husbands and wives who desire children to listen, because "prayer is able to accomplish great things".
 
-The allegorical readings make Hannah the Church. For [Gregory](#c-b2e4dad242dbb425), she who speaks of eternal goods should not be despised as an idolater; her grief is either persecution endured without giving up preaching or compassion for the perishing Jewish people, which he illustrates from Paul. [Bede](#c-4a0e0e748b87d692) takes "daughter of Belial" as a soul deceived by the devil: the Church has renounced Satan and taken Christ's yoke, which the proud one cast off, "for which he also deserved to be called Belial, meaning without yoke."
+[Gregory the Dialogist](#c-744a64460b739b02) applies the exchange to life under authority. Eli stands for carnal superiors who harshly rebuke those seeking contemplation, Hannah for their spiritual subjects. Such superiors are to be honored for their office even when they are unreasonable, and calmed by humble reasoning. By calling herself his handmaid and speaking truthfully from her grief, she not only quieted Eli's anger but turned him to prayer for what she desired.
+
+[Gregory](#c-b2e4dad242dbb425) also hears in Hannah the holy Church, answering the Jewish priests to whom she preaches. One who speaks of eternal life should not be despised as an idolater, and her perseverance in preaching through persecution shows that she has "nothing from an evil spirit". Her sorrow can also be taken as the Church's compassion for the perishing Jewish people, like Paul's sorrow for his kinsmen, and her grief as the Church's own suffering.
+
+[Bede](#c-4a0e0e748b87d692) makes the words those of a penitent who has renounced Satan and willingly taken up the yoke of Christ. He explains Belial as "without yoke", a name the devil deserved because in his pride he cast that yoke off.
 '''

@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "819025d9bbea22d2"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "9fe0f1ca82fab77e"
 covering_hash = "9fe0f1ca82fab77e"
-input_count = 5
+input_count = 6
 text = '''
-[Origen](#c-780b09a4d8883c5f), [Gregory](#c-f03f4445dabb9932) in three passages and [Bede](#c-ba562151772d3282) all read Hannah's staying home until Samuel is weaned as a picture of spiritual growth: milk for beginners, solid teaching for the mature.
+Hannah's decision to wait until Samuel is weaned is read here chiefly as a figure of spiritual growth. [Origen](#c-780b09a4d8883c5f), [Gregory](#c-838d953e333a7a4e) and [Bede](#c-ba562151772d3282) each take the unweaned child as the believer who still needs milk and is not ready for solid food, but they explain Hannah's staying behind differently. [Jerome](#c-7066ed6d60559674) looks instead at what Hannah herself did, and holds up her faith for imitation.
 
-**Hannah stays behind.** For [Origen](#c-780b09a4d8883c5f) Hannah "is grace, who keeps and guards him and nourishes him, so that at the fitting time she may ascend together with him": a child still on milk cannot go up to the temple or share the priests' sacrifices, so she waits and consecrates him once he takes solid food. [Gregory](#c-f03f4445dabb9932) sees the Church, invited to the "solemn sacrifice" of eternal contemplation, holding back to nurse Christ's little ones, as Paul longed "to be dissolved and to be with Christ" yet judged it necessary to remain in the flesh for his hearers' sake, and gave the Corinthians milk. [Bede](#c-ba562151772d3282) says "the Church still remains at home in those who cannot yet use the solid food of the word," who will grow into the altar and the highest mysteries, as the converted Gentiles once did.
+**"Until the child be weaned."** [Origen](#c-780b09a4d8883c5f) asks what sense it would make, by the letter, to offer to God a little boy just weaned, with no mother or nurse to care for him. The passage teaches figuratively that no one can be consecrated to God, or serve in the priestly ministries, who has not left childish things for solid food. He compares the feast Abraham held when Isaac was weaned, not on his birthday. For [Gregory](#c-1898e4ee639b0884), weaning is growth in both learning and conduct, when believers no longer seek the plainer things of Scripture but its "deep mysteries".
 
-**Weaning and the ascent.** In another passage [Gregory](#c-838d953e333a7a4e) takes the milk as the first three Gospels, which tell of the Lord's humanity; once the people had grown, the Church "ascended" with John's "In the beginning was the Word." Elsewhere [Gregory](#c-1898e4ee639b0884) has the Church guarding her children until she is sure of their perfection, or takes the ascent as lofty preaching.
+**"Hannah went not up."** In [Origen](#c-780b09a4d8883c5f), Hannah is grace: she is able to ascend, but stays to guard and nourish the child until they can go up together. [Bede](#c-ba562151772d3282) sees the Lord ascending with the Church of the perfect, while the Church "still remains at home" in those who are children in understanding; they too will grow, with Christ's grace dwelling in them.
 
-**"Appear before the LORD... for ever."** [Gregory](#c-1898e4ee639b0884) reads appearing as being led to good works and so not being rejected at the judgment, and appearing "continually" as a life without the shadow of sin. In the passage on the three Gospels, [Gregory](#c-838d953e333a7a4e) says the child remains because the knowledge of God must be held "by faith but also by confession."
+[Gregory](#c-f03f4445dabb9932) makes Hannah the Church, which longs for eternal contemplation but "patiently endures the delay of her glory" to nurse Christ's little ones, as Paul desired to be with Christ yet judged it necessary to remain for others' sake. [Gregory](#c-838d953e333a7a4e) also applies her refusal to preaching: the Church held back lofty matters while her hearers could not grasp them, giving them milk through Matthew, Mark and Luke, who treated little of Christ's divinity, until they had grown and John proclaimed the Word who was with God and was God.
+
+**"Appear before the LORD, and there abide for ever."** To appear, says [Gregory](#c-1898e4ee639b0884), is "not only to see but also to be seen": God looks on the humble who despise present things, not on those who want to be seen as exalted in passing honors. To appear there continually is to let no shadow of sin obscure a good life, so the Church wants to be sure of her children's perfection, lest they later fall away. [Gregory](#c-838d953e333a7a4e) elsewhere explains the child's perpetual stay by the duty to hold the knowledge of God not only by faith but also by confession.
+
+[Jerome](#c-7066ed6d60559674) takes the lasting gift literally: Hannah never took Samuel back, thinking it unbecoming for a future prophet to grow up in the house of a mother who still desired other children. Nor, he says, did she venture to come to the temple alone or "to appear before the Lord empty", but first paid what she owed.
 '''

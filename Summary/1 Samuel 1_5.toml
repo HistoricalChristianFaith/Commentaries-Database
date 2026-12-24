@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "b63c852cbe637405"
-covering_hash = "b63c852cbe637405"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2136a92f7dbfd04b"
+covering_hash = "2136a92f7dbfd04b"
 input_count = 6
 text = '''
-[Chrysostom](#c-a81868905d1010b3) asks why the Lord shut Hannah's womb; [Gregory](#c-689728f3c4fa45f2) and [Bede](#c-fa081bdab55b08f3) also ask what the single portion Elkanah gave her signifies, a portion their text says he gave sorrowfully.
+[Chrysostom](#c-a81868905d1010b3) asks why God closed Hannah's womb, and answers that he did it to bring her faith to light. [Gregory](#c-689728f3c4fa45f2) and [Bede](#c-fa081bdab55b08f3) read Hannah as the Church and Elkanah as Christ. Gregory's text of the verse has "one portion" where the KJV has "a worthy portion", and has Elkanah give it sadly; Bede also explains the giver's sorrow.
 
-**The shut womb.** [Chrysostom](#c-a81868905d1010b3) insists that God closed it "not out of hatred, in fact, or of revulsion," but to show the woman's virtues and "the riches of her faith," making her more conspicuous; so those in trouble should wait on God's providence. In another homily [Chrysostom](#c-044fc77d0affce05) says God's intention was "to prove the woman's seriousness." [Gregory](#c-33f1af8002eb3aa8) reads it of the Church, whose womb the Lord closed because, by his judgment, it "could not give birth to the Jewish people in the faith of our Redeemer."
+**"The LORD had shut up her womb."** God did this, says [Chrysostom](#c-a81868905d1010b3), not from hatred or revulsion "but to open to us the doors on the values the woman possessed". Through long years of grief she kept praying without impatience, so those who suffer should not be beside themselves but wait on God, who knows when to remove the trouble. In another homily [Chrysostom](#c-081da6f9c8277abd) says that God could have given the child unasked, but then her earnestness and virtue would not have been shown, nor would she have gained so great a reward. The delay came not from envy or witchcraft but from "providential kindness", and though the other wife had the children, Hannah had her husband's love "to make amends".
 
-**The sorrowful portion.** Allegorically, [Gregory](#c-689728f3c4fa45f2) asks "what is the one portion of Hannah, except the temporal affliction of holy Church?": Christ's sufferings, foretold to the disciples and to Paul, who bore "the marks of Jesus." Christ gave Peninnah's portion gladly, restoring the elect of the synagogue to paradise, but Hannah's sadly, because he suffered with the bride he left "the heir of the cross." "He loved Hannah" explains both the sorrow and the portion: he gives the Church the cross here and "far more excellent gifts of reward in heaven." Morally, [Gregory](#c-1af544fdc6e9ec41) makes Hannah contemplation, which, kept from the heavenly things it loves, "has the food of refreshment only in weeping"; the husband gives sorrowfully because he does not rejoice while delayed from heaven, as in "My tears have been my bread day and night."
+**The portion as the Church's suffering.** For [Gregory](#c-689728f3c4fa45f2), Hannah's one portion is "the temporal affliction of holy Church", the share Christ gave when he told his disciples they would weep, and when he told Ananias how much Paul must suffer for his name. He gives it sadly because he suffers with the Church he leaves as "heir of the cross". His love may explain either the sadness or the gift of the single portion, and Gregory accepts both: Christ laid the labor of the cross on the Church, but established far greater rewards for her in heaven. The closed womb, [Gregory](#c-33f1af8002eb3aa8) continues, means that by God's judgment the Church could not bring the Jewish people to birth in faith in the Redeemer.
 
-**The Gentile Church.** [Bede](#c-fa081bdab55b08f3) makes Hannah the Church of the Gentiles, then only a few believers such as the centurion and the Syrophoenician woman, to whom Christ "bestowed only the gifts of faith," deferring the charismata. The portion was given sorrowfully out of love, as at his passion his soul was "sorrowful even unto death," knowing that his death would bring the Gentiles' salvation.
+**The portion as gifts to the Gentiles.** [Bede](#c-fa081bdab55b08f3) thinks of the few Gentiles who believed during Christ's ministry, such as the centurion and the Syrophoenician woman. The believers of the Synagogue received various virtues and graces; these received "only the gifts of faith", the charismata being deferred for a time. Christ loved this Church though its sacraments were still delayed, and Bede links the sorrow to his words before the passion, "My soul is sorrowful even unto death": not because of death, Bede notes, but only until it, since after death he would rejoice to reach the salvation of the Gentiles.
+
+**The portion as tears.** In his moral exposition [Gregory](#c-1af544fdc6e9ec41) takes Peninnah's portions as the preparations for holy works in the active life, and Hannah as contemplation. While she longs for heavenly joys she cannot yet have, "she has the food of refreshment only in weeping". Her husband is sad in giving it because he too is kept from the heavenly things he loves.
 '''

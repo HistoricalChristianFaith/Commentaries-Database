@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "27899e1f3d2ecc99"
 covering_hash = "70d9e487a0467562"
 input_count = 3
 text = '''
-Gregory and Bede both dwell on Eli's turn from insult to blessing. Morally, [Gregory](#c-744a64460b739b02) sees in Eli and Hannah carnal superiors and spiritual subjects: such superiors rage against those who seek contemplation and must be calmed "by the most humble reasoning." Hannah, calling herself his handmaid, "not only calmed his angry spirit against her, but even turned him to prayer for obtaining the fruit of her desire."
+Eli first insults Hannah, then blesses her. [Gregory](#c-0e02fbf0028de7ea) sees in this the Jewish priesthood's divided response to the preaching Church, which Hannah represents: some of its ministers opposed her and had the apostles flogged, while others "finally consented to the recognized truth of our faith" (Acts 5:40; 6:7). Eli's prayer for Hannah's fruitfulness is the desire of those believing priests that the elect be multiplied through the Church's preaching. His "Go in peace" is the wish that she "obtain the fruit of preaching without the pain of suffering."
 
-Allegorically, [Gregory](#c-0e02fbf0028de7ea) makes Eli the Jewish priesthood, which partly flogged the apostles (Acts 5:40) and partly, in the "great multitude of priests" obedient to the faith (Acts 6:7), prayed that the Church's elect be multiplied; "go in peace" wishes her "the fruit of preaching without the pain of suffering." [Bede](#c-c3ff3ff9478339a9) reads it in a similar way: the envious chief priests mocked the Church's beginnings as drunkenness, yet some of them later came to support the believers, and many who had called the apostles "full of new wine" (Acts 2) came to believe.
+[Bede](#c-c3ff3ff9478339a9) also relates Eli's change to the chief priests, who out of envy scorned the Church's beginnings as like the behavior of drunkards. Some of them later perceived the divine will and began to support the believers. He adds the scene of Acts 2: many who had said the apostles were full of new wine heard "the reason of the truth" and came to believe what they had mocked.
+
+In a second, moral reading, [Gregory](#c-744a64460b739b02) makes Eli a figure of carnal superiors, who resist those seeking contemplation because they do not know its inward sweetness, and Hannah a figure of their spiritual subjects. Such superiors are to be honored even when they go beyond reason, and calmed by humble reasoning. Hannah's patient and truthful answer did more than soothe Eli's anger: it "even turned him to prayer for obtaining the fruit of her desire."
 '''
