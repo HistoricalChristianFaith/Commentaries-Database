@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "470187ae9ba5ce67"
-covering_hash = "261d2e52585085d1"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "85aa8ef2e22b22d8"
+covering_hash = "c4a6f9d25b619f5a"
+input_count = 5
 text = '''
-[Chrysostom](#c-0fb969c79ef82e02) observes that Stephen's death did not quench the persecutors' rage but increased it, and in doing so "scattered wide the teachers, so that the greater became the discipleship." [Chrysostom](#c-4bdc580576dba476) also admires that "even in a season of calamity they neglected not the preaching". [Rabanus](#c-a4840e5c116867b0) says the same: scattered by fear, they still stood firm in preaching.
+[Bede](#c-66a6b39f1fe990c8) hears a sower's image in the word "scattered", which he says is "disseminated" in the Greek. The scattered believers are themselves the seed: the seed the Lord has blessed, of whom Isaiah spoke, and the good seed of the parable, "the sons of the kingdom". They were sown through the regions so that the harvest of faith, begun in Jerusalem, filled first Judea and Samaria, "then the whole world". He adds that these same people later spoke the word to Greeks as well as Jews, and through them the foundations of the church in Antioch were laid.
 
-[Bede](#c-66a6b39f1fe990c8) builds on the word itself: in Greek "scattered" is "disseminated", and he draws out the image of seed: the believers are the seed the Lord blessed (Isaiah) and "the good seed" of the parable, the sons of the kingdom. Sown through the regions, the harvest of faith begun in Jerusalem filled Judea and Samaria, then the world, and reached Greeks as well as Jews at Antioch.
+**Why they were scattered.** [Augustine](#c-2fb3deeb8d1bca94) identifies them with the believers who had sold their goods and held all things in common. He gives their dispersion two ends: that Christ "should be preached more extensively", and that they should follow the patience of their Lord, who had meekly endured them and told them to endure meekly for his sake. [Chrysostom](#c-0fb969c79ef82e02) sees the persecutors' rage working against itself: Stephen's death only increased it, and it "scattered wide the teachers, so that the greater became the discipleship".
+
+**Preaching under pressure.** [Chrysostom](#c-4bdc580576dba476) also asks his hearers to admire how "even in a season of calamity they neglected not the preaching". [Rabanus Maurus](#c-a4840e5c116867b0) grants that it was fear that scattered them, yet says they were firm in preaching the gospel.
 '''

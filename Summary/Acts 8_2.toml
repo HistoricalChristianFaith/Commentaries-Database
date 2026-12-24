@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "7712fc76aab5defb"
-covering_hash = "7712fc76aab5defb"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "009e964eb194ce04"
+covering_hash = "2f4dc468e7fb2cf1"
+input_count = 9
 text = '''
-[Chrysostom](#c-849c09bce45ddc9b), [Oecumenius](#c-fc129c1786baf677) and [Theophylact](#c-de85b4d65e996d51) take up a puzzle: why would "devout" men make great lamentation? Others ask what the lamentation was, or use the burial for an argument of their own.
+If the men who buried Stephen were devout, why did they lament him so greatly? [Chrysostom](#c-849c09bce45ddc9b) answers that they "were not yet perfect", but he also finds the tears natural: their grief, and not their fear alone, shows that they were men, and "Who would not have wept to see that mild, that lamb-like person stoned, and lying dead?" [Jerome](#c-d2225c01abeba4fe) takes the words another way: the "great lamentation" refers "not to the mourners, but to the funeral procession and to the crowds which accompanied it", as with the burial of Jacob and the weeping for Moses and Aaron.
 
-**Why the devout mourned**: [Chrysostom](#c-849c09bce45ddc9b) answers that "They were not yet perfect." Stephen was "gracious and amiable", and their grief shows they were men, as their fear had. Who would not weep to see "that lamb-like person stoned"? The fitting eulogy, he adds, is Stephen's own prayer, "Lay not this sin to their charge." [Oecumenius](#c-fc129c1786baf677) gives two possible answers: either they were not yet perfect, or they had lost "such protection, such teaching, such signs". [Theophylact](#c-de85b4d65e996d51) joins the two: they were not yet perfect, yet who would not weep at losing "such teaching, such defense, and such miracles"?
+**"Great lamentation".** [Theophylact](#c-de85b4d65e996d51) gives Chrysostom's answer, and adds that the mourners had lost Stephen's teaching, defense and miracles. [Oecumenius](#c-fc129c1786baf677) leaves it as a question: was it because they were not yet perfect, or because they were deprived of such protection, teaching and signs, and saw a gentle man crushed by stones? For [Chrysostom](#c-849c09bce45ddc9b), the fit eulogy over the grave is Stephen's own prayer, "Lay not this sin to their charge." [Chrysostom](#c-0fb969c79ef82e02) also sets the lamentation beside the joy that followed in Samaria, since the persecution scattered the teachers and so increased the disciples.
 
-**What the lamentation was**: [Jerome](#c-d2225c01abeba4fe) says the "great lamentation" refers "not to the mourners, but to the funeral procession and to the crowds which accompanied it". He compares Jacob's burial, where the phrase "simply describes the funeral ceremony". [Cassiodorus](#c-04b6d9631bf86b75) says only that the body was buried "with pious lamentation".
+**"Carried Stephen to his burial".** [Theodoret](#c-999ac413f32895d6) uses the verse to explain the angel's words, "Come see the place where the Lord lay". Scripture says that Stephen was buried, though only his body was, and not his soul; so too the angel "spoke of the Lord's body by the Lord's name", without shutting the Godhead in the tomb.
 
-**The burial in argument and in the finding of the relics**: In another letter [Jerome](#c-89a6fb04913ee3c0) asks those who call martyrs' relics unclean why the apostles then walked in the funeral procession "before the body-the unclean body-of Stephen". [Theodoret](#c-a0d9d6cb5256cb5b) notes that only the body was buried, not the soul. Even so, Scripture calls the body by the common name "Stephen", just as Jacob said "Bury me". [Bede](#c-32ee55bc050930e1) links the lamentation to the account of how Stephen's relics were found. In it Gamaliel tells the presbyter Lucian in a vision that beasts never touched the body left outside the city. Gamaliel then had it carried secretly to his village, where "I made lamentation for him for forty-five days".
+**The honor paid to his body.** [Jerome](#c-89a6fb04913ee3c0), in another letter, argues from this funeral that the relics of martyrs are not unclean: if they were, why did the apostles walk in procession before Stephen's body? Here he does speak of grief: the apostles made great lamentation over Stephen, he says, "that their grief might be turned into our joy".
+
+**Who the "devout men" were.** [Bede](#c-32ee55bc050930e1) cites the book of the revelation of Stephen's relics, in which Gamaliel, Paul's teacher, appears in a vision to the presbyter Lucian. Gamaliel says that the body was cast out for wild beasts to consume, but none touched it; that by night he sent believers living in Jerusalem to carry it secretly to his village; and that he lamented Stephen there for forty-five days and laid him in his own new tomb.
 '''

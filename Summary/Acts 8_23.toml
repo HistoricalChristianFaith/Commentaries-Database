@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "5305932645fa879b"
-covering_hash = "9e5243f71608b8c8"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "0590ab15694ef3bc"
+covering_hash = "bf0c2130fc7766fd"
+input_count = 7
 text = '''
-The commentaries ask what Peter saw in Simon and why, having seen it, he stopped at words. [Chrysostom](#c-e95ae0e0e13a1935) calls the verse "Words of exceeding wrath!" yet notes that Peter "did not punish him": so that faith would not be "of compulsion", so that the matter would not seem ruthless, so as to open the way to repentance, or because convicting Simon and exposing his heart was correction enough. [Theophylact](#c-4253cd4d59e9ebc4) follows him on the first two reasons.
+Peter tells Simon, already baptized, what he sees in his heart. [Augustine](#c-eb412358a961752e) and [Bede](#c-528156b3ff9d79f2) take the "gall" as what keeps baptism from doing a man good. [Ambrosiaster](#c-0d3de803ac006cea) finds in the verse the reason Peter spoke so doubtfully of his forgiveness, and [Chrysostom](#c-e95ae0e0e13a1935) asks why Peter went no further than words.
 
-**"The gall of bitterness"**: [Augustine](#c-eb412358a961752e) reads the gall against the dove: "The dove has no gall; Simon had, and for that reason he was separated from the bowels of the dove." Simon's baptism therefore did not profit him, and Augustine warns his hearers not to boast of baptism but to "put away thy gall, come to the dove." [Bede](#c-528156b3ff9d79f2) makes the same contrast: the Spirit came as a dove to teach simplicity, and whoever keeps the gall of bitterness, "however baptized he may seem to be, is not freed from the bonds of his iniquity", but is soon oppressed by a demon seven times more fiercely; with "a raven's mind" he tries in vain to buy the Spirit. [Arator](#c-ac48885e8348ae3f), in verse, pictures Simon seeking what is not his, "swollen as you are with the gall of a bitter heart".
+**"The gall of bitterness".** "The dove has no gall; Simon had," says [Augustine](#c-eb412358a961752e), and so, though baptized, he was cut off from the dove. He was a raven in the Church, seeking his own things and loving the Christians' power more than righteousness. Augustine turns this on his hearer: do not boast of baptism as if it were enough by itself for salvation, but "put away thy gall, come to the dove," where the baptism that did not profit him outside will profit him. For [Bede](#c-528156b3ff9d79f2), the Spirit came down in a dove to teach those who would receive Him to be simple. [Arator](#c-ac48885e8348ae3f), retelling Peter's speech, has him tell Simon that, defiled by his tricks and swollen with the gall of a bitter heart, he cannot come to these things, since the Spirit enters minds "bright with honesty."
 
-**Why Peter spoke doubtfully**: [Ambrosiaster](#c-0d3de803ac006cea), answering Novatian's use of Peter's "if perhaps" (8:22) against penance, explains the doubtful wording by this verse: Peter saw Simon's "old and venomous and intensely bitter hatred", an offense of ill will rather than error. If even so grave a case received a doubtful rather than a closed answer, those who sin from error or necessity can certainly be forgiven after fitting repentance.
+**"The bond of iniquity".** Whoever keeps this gall in his heart, [Bede](#c-528156b3ff9d79f2) says, "however baptized he may seem to be, is not freed from the bonds of his iniquity": he is as if purged for a moment at baptism, then soon oppressed by a demon seven times more fiercely.
+
+**Could he be forgiven?** [Ambrosiaster](#c-0d3de803ac006cea) is answering Novatian, who appealed to Peter's "if perhaps" (verse 22) when he told those guilty of idolatry to repent but would not grant them pardon. Peter answered doubtfully, he replies, because he saw in Simon an old and "intensely bitter hatred"; the answer was given "to ill will, not to error." If even so grave a case, which seems without remedy, was answered in doubtful terms, then there is no doubt that those who sin through some error or necessity can be forgiven, if they repent suitably. [Cassian](#c-8a2e1c18f338e59e) cites Peter's words to show that the will stays free to neglect grace: Simon received saving grace in vain, because he would not obey the command to repent.
+
+**Wrath without punishment.** "Words of exceeding wrath!" says [Chrysostom](#c-e95ae0e0e13a1935), yet Peter does not otherwise punish Simon, so that faith may not afterwards be a matter of compulsion, nor the affair seem ruthless; [Theophylact](#c-4253cd4d59e9ebc4) gives the same two reasons. Chrysostom adds that Peter wished to bring in the subject of repentance, or also that it was correction enough to convict Simon by telling him what was in his heart.
 '''

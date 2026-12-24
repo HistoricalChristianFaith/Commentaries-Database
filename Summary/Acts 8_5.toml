@@ -1,15 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "910215813bd6d0a9"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f9f4a761636521c5"
 covering_hash = "f9f4a761636521c5"
-input_count = 6
+input_count = 7
 text = '''
-[Augustine](#c-eb412358a961752e), [Oecumenius](#c-bf8666afad0419c1) and [Theophylact](#c-ff8c335e51dce236) ask which Philip this was, and the last two ask what his not being an apostle means for the Samaritans' baptism.
+The main question here is which Philip this is: the apostle, or one of the seven chosen with Stephen. In the texts of [Oecumenius](#c-bf8666afad0419c1) and [Theophylact](#c-ff8c335e51dce236) the answer also explains why he baptizes in Samaria, yet Peter and John must come before the Spirit is given.
 
-**Apostle or deacon?** [Augustine](#c-eb412358a961752e) leaves it open: Philip "is understood to have been either one of the apostles or one of the deacons", since a Philip is named among the seven deacons. [Oecumenius](#c-bf8666afad0419c1) is firm that he is not the apostle but one of the seven, chosen with Stephen to serve the widows. He argues from 8:1 that the apostles were the ones not scattered, and that an apostle would have had the authority to give the Spirit, so Peter and John would not have needed to come down: "This one therefore baptizes only as a disciple; the apostles perfect the grace". [Theophylact](#c-ff8c335e51dce236) follows the same argument. He then reports others who say Philip did not give the Spirit because he was only a deacon, and baptized because Samaria had no presbyters, as deacons may when there is need. [Cassiodorus](#c-04b6d9631bf86b75) and [Hugh of Saint-Cher](#c-c006bd646abf3391) also call him a deacon.
+**Which Philip?** [Oecumenius](#c-bf8666afad0419c1), in an excerpt his catena gives to a letter of Isidore, says he is not the apostle but one of the seven, the same man who later baptized the eunuch. Two reasons are given: the apostles stayed in Jerusalem when the rest were scattered, and an apostle could have bestowed the Spirit himself, so that Peter and John "would not have had to come down from Jerusalem". [Theophylact](#c-ff8c335e51dce236) argues closely along the same lines. [Augustine](#c-eb412358a961752e) leaves it open: Philip "is understood to have been either one of the apostles or one of the deacons", since a Philip is named among the seven.
 
-**The gospel reaches Samaria**: For [Bede](#c-f7c1195584d7d70c), Philip was one of the "disseminated ones" who first preached Christ in Samaria. That the work "began through the deacon" fulfils Christ's word to the apostles that they would be his witnesses "in Jerusalem, and in all Judea and Samaria". [Cassiodorus](#c-04b6d9631bf86b75) adds that Philip preached the word earnestly.
+**What a deacon could do.** On Isidore's reading in [Oecumenius](#c-bf8666afad0419c1), Philip "baptizes only as a disciple", while the apostles, who had been given the authority, "perfect the grace". [Theophylact](#c-ff8c335e51dce236) says the same, then reports others who explain that Philip did not bring down the Spirit because he was only a deacon, neither presbyter nor bishop. His text goes on to say that he baptized because Samaria lacked presbyters, and that deacons may do so "in case of necessity, when there is no presbyter".
+
+**"The city of Samaria."** [Bede](#c-f7c1195584d7d70c) sees here the beginning of what Christ had told the apostles, that they would be his witnesses "in Jerusalem, and in all Judea and Samaria": it began through the deacon, one of the scattered believers who first preached Christ there.
+
+**Good out of persecution.** [Chrysostom](#c-0fb969c79ef82e02) answers the objection that the persecution had gained strength. It had, he grants, but it also scattered the teachers, "so that the greater became the discipleship", and it planted the miracles "like a stronghold, in the heart of the enemy's country", bringing deliverance to people who had been possessed.
+
+**Philip's converts.** [Augustine](#c-eb412358a961752e) notes that many Samaritans believed through Philip's preaching, but that Simon Magus was baptized among them and gained nothing by it. He draws a warning: do not boast of baptism "as if that were of itself enough for thy salvation". Simon had baptism but also "gall", and so was separated from the dove; whoever puts away gall and comes to the dove will find that baptism does profit there, though outside it did not and even did harm.
 '''

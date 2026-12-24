@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "446a5008d6245044"
-covering_hash = "5784e2326d43c88b"
-input_count = 7
+input_hash = "a66a56026a8ec9cb"
+covering_hash = "a66a56026a8ec9cb"
+input_count = 17
 text = '''
-These commentaries treat Simon as a magician whose sorcery held Samaria until the gospel came. [Irenaeus](#c-79ceb388368242bf) identifies "Simon the Samaritan" as the magician of whom Luke writes, and says that after Peter's rebuke, not putting faith in God any the more, he set himself to contend against the apostles so as to seem "a wonderful being," and "applied himself with still greater zeal to the study of the whole magic art" to bewilder multitudes. [Hippolytus](#c-e968f66683f8d59f), who makes him a native of Gitta, a village of Samaria, describes his sorceries as partly tricks "according to the art of Thrasymedes" and partly done by "the assistance of demons," by which he "attempted to deify himself"; yet he calls him "a (mere) cheat, and full of folly," whom the apostles reproved in Acts. [Cassiodorus](#c-58a7007f77014392) likewise calls him "a magician altogether famous for devilish crafts."
+Much of the comment here is about who Simon was and what he claimed to be. [Irenaeus](#c-79ceb388368242bf) quotes Luke's words and identifies this Simon with the man who later taught that he was himself "the Father over all". [John Chrysostom](#c-5da9587ac5b00f11) reads the verse within the story: after the joy in the city comes "another trial, this affair of Simon."
 
-**"Bewitched the people"** [Augustine](#c-eb412358a961752e) says that "by his magical arts he had so befooled the people, that they fancied him to be the power of God." [Bede](#c-347dde9eda4ae6a5) explains the verb: the Greek ἐξιστῶν "signifies putting into ecstasy or mental displacement," that is, amazement and awe produced "through the displays of his tricks." [Theophylact](#c-a8e6dae6f24d8a78) speaks of people "deceived by sorceries, until Philip came and led them out of error."
+**"Used sorcery"**: [Justin Martyr](#c-6e95c55cf94a6f4b) says Simon worked by the art of devils operating in him. The evil spirits, [Justin](#c-d355cda39ae0040b) explains elsewhere, put him forward once Christ had appeared, because they knew that Christ was to be believed on by every nation. [Hippolytus](#c-e968f66683f8d59f) allows him the help of demons for part of his sorcery, but calls him a "(mere) cheat, and full of folly" who tried to deify himself. In the Clementine Homilies of [Pseudo-Clement](#c-8d9997469c1d646c), a character named Bernice tells of ghosts in the market-place, moving statues, and shadows that Simon says are the souls of the dead.
 
-**Another trial** [Chrysostom](#c-5da9587ac5b00f11), having quoted 8:4-9, remarks: "Observe another trial, this affair of Simon." [Theophylact](#c-a8e6dae6f24d8a78) similarly points to "another attempt made by Simon."
+**"Bewitched the people"**: [Bede](#c-347dde9eda4ae6a5) notes that the Greek word signifies putting people into ecstasy or displacement of mind, "that is, amazement and awe", through the display of his tricks. [Chrysostom](#c-0fb969c79ef82e02) calls it a malady "of a long time", from which Philip brought deliverance; so the persecution that scattered the teachers did good.
+
+**"Some great one"**: The accounts of his claim differ. According to [Irenaeus](#c-79ceb388368242bf), he taught that he had appeared among the Jews as the Son, in Samaria as the Father, and to other nations as the Holy Spirit. [Theophylact](#c-a8e6dae6f24d8a78) has him tell the Jews "I am the Father" and the Samaritans "I am Christ." [Hippolytus](#c-9ce184c1d50174f4) reports a system in which an indefinite power, which is fire, is the root of the universe, and Simon himself is "He who stood, stands, and will stand", a power above all things. The treatise titled Pseudo-Tertullian, placed here under [Tertullian](#c-913027385ce48a98), says he called himself the Supreme God and held that his angels had originated the universe.
+
+**What became of him and his following**: [Justin](#c-6e95c55cf94a6f4b) says that Simon was honoured as a god at Rome, with a statue, in the reign of Claudius, and that almost all the Samaritans worship him. [Irenaeus](#c-79ceb388368242bf) mentions the statue only as something said. The apocryphal [Acts of Peter](#c-6b3fd072166b58b0) tells of a contest at Rome, where Peter raises the lad whom Simon had killed, and the crowd turns from Simon. [Origen](#c-7833e07873dda8ff), writing later than Justin, supposes that not thirty followers could be found in the entire world. Outside Palestine, he adds, Simon's name is found only where it is quoted from Acts, so that he owes the mention to Christians; and for Origen this outcome proves that he "was in no respect divine." [Eusebius](#c-34861ea2a99a3115) sees a danger still present: as Simon feigned faith and was baptized, so his followers "even to this day" slip into the Church, though most have been expelled when caught.
 '''

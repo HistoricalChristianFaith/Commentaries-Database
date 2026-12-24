@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "00452d73c3f2a2a2"
-covering_hash = "30c5a4b8156089ec"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "fdd2c2978587480e"
+covering_hash = "496fd10f76732cae"
+input_count = 10
 text = '''
-Why did Peter and John have to come and pray for people Philip had already baptized? [Chrysostom](#c-dd4d4a01a9fbb457) sees in the prayer a sign that "it needed great power to give the Holy Ghost": "it is not all one, to obtain remission of sins, and to receive such a power." In another passage [Chrysostom](#c-c5bf9c1eb65ef6cc) meets the objection that great signs had already been done in Samaria: "They had received the Spirit, namely, of remission of sins: but the Spirit of miracles they had not received."
+The Samaritans had already believed and been baptized, so why did Peter and John have to come and pray that they might receive the Holy Ghost? [Chrysostom](#c-c5bf9c1eb65ef6cc) answers that they had received the Spirit "of remission of sins", but not yet "the Spirit of miracles". His proof is Simon, who asked for this power once he had seen the result. "It is not all one", [Chrysostom](#c-dd4d4a01a9fbb457) says, "to obtain remission of sins, and to receive such a power"; to give the Holy Ghost needed great power.
 
-Others read the verse for what it shows about ministry. [Ambrosiaster](#c-09ef8bcd63ad4d4e) takes it as proof of "a great difference between a deacon and a priest": the Samaritans believed Philip, a deacon, but the apostles had to come "and give the Holy Spirit by the laying on of hands to those who believed." [Augustine](#c-e27c388347ec2636) likewise notes that the converts were baptized by Philip, "one of the seven deacons that were first chosen", yet "did not receive the Holy Ghost, though they had been baptized" until the apostles came. For him God first showed that He works through the ministry of men, and afterwards by Himself, "lest men should think, as Simon thought, that it was man's gift, and not God's."
+**Why Philip did not give it.** [Chrysostom](#c-933dce57bf9ea1d5) offers several reasons: Philip kept this honor for the Apostles, or he did not have the gift to impart, or, as Chrysostom prefers, he was one of the Seven, since imparting the Spirit to others was the Apostles' prerogative. [Oecumenius](#c-bf8666afad0419c1), in an excerpt his catena gives to a letter from Isidore, argues that had this Philip been an apostle, Peter and John would not have had to come down: he baptizes "only as a disciple", and the apostles "perfect the grace". [Theophylact](#c-ff8c335e51dce236) says much the same, and reports others who explain it by his being only a deacon, neither presbyter nor bishop. [Ambrosiaster](#c-09ef8bcd63ad4d4e) uses the episode against a man who made deacons equal to presbyters: that Peter and John had to come, though Philip had preached, proves a great difference between deacon and priest.
 
-[Cyprian](#c-0d3b3e740819013f) reports the argument of some that the Samaritans received only the laying on of hands and were not baptized again, and answers that the passage "does not ... touch the present case": Philip's baptism was "legitimate and ecclesiastical", so "only that which was needed was performed by Peter and John", prayer and imposition of hands so that the Spirit "should be invoked and poured out upon them." He adds that this is still done when the baptized are brought to the prelates of the Church.
+**"Prayed for them".** [Augustine](#c-eb412358a961752e) stresses that the Spirit was given when the apostles laid on hands, yet "not that it was given by them, but given in answer to their prayers". In a sermon [Augustine](#c-e27c388347ec2636) says God here showed that he works through the ministry of men, but afterwards showed that he works by himself, lest people think, as Simon did, that the gift was man's. The Spirit was then given visibly, he adds: those who received him spoke in tongues, a sign that the Church would speak in the languages of all nations.
+
+**Completing baptism, not repeating it.** Some pointed out that the Samaritans received only the laying on of hands and were not re-baptized. [Cyprian](#c-0d3b3e740819013f) replies that this does not touch the case he is discussing: they had believed with a true faith and been baptized within the one Church, so only what was lacking was supplied, by prayer and the laying on of hands. The same is done in his own day, he says, when the baptized are brought to the prelates to obtain the Spirit and be "perfected with the Lord's seal". [Theophylact](#c-ff8c335e51dce236) also sees here a rite still observed: after baptism the Spirit descends through the laying on of hands "by virtue of prayer in the name of the Lord Jesus".
 '''

@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "ce1d7c885e9064bf"
-covering_hash = "cf109ee33612d390"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "70fc8c6f393d2fa1"
+covering_hash = "4a69482d00f2c584"
+input_count = 6
 text = '''
-These commentaries ask how the Spirit spoke to Philip and what that shows. [Cyril of Jerusalem](#c-598dfcd84f2e9334) uses the verse to prove that the Holy Spirit is "a Living Spirit... Himself speaking and discoursing": "Seest thou the Spirit talking to one who hears Him?" He sets it beside the Spirit calling Barnabas and Saul and forewarning Paul, as the Spirit "living, separating, calling, and with authority sending forth." In another lecture [Cyril](#c-235f0df0ad625f4d) says Philip "heard distinctly the Spirit Himself" give the command.
+An angel sent Philip to the road; now it is the Spirit who speaks. [Chrysostom](#c-e9248b43b6ec4324) asks why the speaker changes, and how the Spirit spoke. [Cyril of Jerusalem](#c-598dfcd84f2e9334) finds in the command evidence that the Holy Spirit is living and himself speaks. [Tertullian](#c-6e7a818ead630de6) takes it as a sign that God had judged the eunuch worthy of baptism.
 
-[Chrysostom](#c-e9248b43b6ec4324) contrasts this with the angel of 8:26: "Not now the Angel but the Spirit urges him," since the angel is a vision "in grosser form" for those "more of the body," the Spirit for "the more spiritual." He supposes the Spirit spoke by suggestion, and explains that no angel appeared to the eunuch because he would likely have been "rather terrified" than persuaded. [Bede](#c-254d23ec3ff6ec3d) likewise takes the speech as inward: "The Spirit spoke in Philip's heart," prompting "with a hidden force" what ought to be done.
+**"The Spirit said."** For [Chrysostom](#c-e9248b43b6ec4324), the vision through the angel came "in grosser form", suited to those "that are more of the body, but the Spirit is for the more spiritual." The Spirit spoke, he says, by suggesting the thing to Philip. [Bede](#c-254d23ec3ff6ec3d) places the speech "in Philip's heart": the Spirit of God appears, as it were, to speak words to us, prompting us with "a hidden force" to do what ought to be done.
 
-[Augustine](#c-a50233f56d77d6be) draws a lesson about teaching: the eunuch was not sent to an angel nor "inwardly illuminated by the grace of God without the interposition of man," but "at the suggestion of God, Philip, who did understand the prophet, came to him" and opened the Scriptures "with a human tongue."
+**A living Spirit.** [Cyril](#c-598dfcd84f2e9334) uses the verse to show that the Holy Spirit is not something "pronounced by the tongue" but a living Spirit who speaks and gives wisdom of speech: "Seest thou the Spirit talking to one who hears Him?" He sets it beside the Spirit's words to Ezekiel, his command at Antioch to separate Barnabas and Saul, and his warnings to Paul of what awaited him. In another lecture [Cyril](#c-235f0df0ad625f4d) says that Philip "heard distinctly the Spirit Himself", and that the eunuch he instructed and baptized was sent into Ethiopia as "a herald of Christ".
+
+**Why Philip was sent to the chariot.** [Chrysostom](#c-e9248b43b6ec4324) also asks why the angel did not appear to the eunuch and bring him to Philip: he would probably not have been persuaded, "but rather terrified." [Augustine](#c-a50233f56d77d6be) draws attention to the human teacher. The eunuch was not sent to an angel, taught by one, or enlightened inwardly "without the interposition of man"; at God's suggestion Philip came, sat with him, and opened the Scriptures "in human words".
+
+**No careless baptism.** [Tertullian](#c-6e7a818ead630de6) answers the thought that Philip baptized the man too "easily". The Spirit's command to join the chariot is part of the "manifest and conspicuous evidence that the Lord deemed him worthy", and the eunuch was no one "suddenly seized with an eager desire to be baptized": he had gone up to the temple to pray and was found intent on the Scripture.
 '''

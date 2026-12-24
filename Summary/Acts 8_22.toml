@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "9390a919815683cf"
-covering_hash = "e11ccbd8635a09da"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "674a70d7ac437c13"
+covering_hash = "e66a9526f027dcf5"
+input_count = 9
 text = '''
-The debate here turns on Peter's "if perhaps": does it leave Simon hope of pardon, and what does it imply for sinners after baptism? [Ambrose](#c-d4978972b24c979d) stresses the hope: Peter "did not exclude him from the hope of forgiveness, for he called him to repentance."
+The main question here is why Peter tells Simon to repent and yet says only "if perhaps" he may be forgiven. [Chrysostom](#c-3629af2178832e31) denies that this means Simon would have been refused had he wept: it is the prophets' manner to denounce absolutely, without adding that repentance will bring pardon. [Chrysostom](#c-5fd45c2689168302) also gives a second reason: Peter spoke so "because he knew him to be incorrigible."
 
-**"If perhaps."** [Chrysostom](#c-3629af2178832e31) denies that the doubt means Simon could not have been pardoned "had he wept": it is "the manner of the Prophet also, to denounce absolutely," without adding a condition. Elsewhere [Chrysostom](#c-5fd45c2689168302) notes that Peter bids two things, repent and pray, and says "If haply" because "he knew him to be incorrigible." [Oecumenius](#c-cfbf2b929ba33701) likewise says "Peter foreknew that he would not turn to repentance," adding that those who "sin against the divine gift itself" need great repentance. [Theophylact](#c-7abda1aaa1e08d7b) combines both explanations, the prophetic idiom and Peter's foresight, and judges that Simon's later "pray to the Lord for me" was "only for the sake of appearances," since there was no weeping or confession.
+**"If perhaps."** [Theophylact](#c-7abda1aaa1e08d7b) has both of Chrysostom's reasons, the prophets' way of speaking and Peter's foresight that Simon would not turn to repentance. [Oecumenius](#c-cfbf2b929ba33701) has the foresight too, and adds that the wording shows how hard the matter is: those who sin against the divine gift itself need great repentance.
 
-**Free will.** [Theophylact](#c-7abda1aaa1e08d7b) reports heretics who held that Simon "was created evil" and could not change, so that "repent" was superfluous; he answers that "it was not said in vain," because Simon "too had free will." [John Cassian](#c-8a2e1c18f338e59e) uses Simon to show that grace can be neglected: saving grace "was of no profit to Simon doubtless because he had received it in vain," since he would not obey Peter's command.
+**Can such a sin be forgiven?** [Ambrose](#c-d4978972b24c979d) says that Peter condemns Simon as one who "blasphemes against the Holy Spirit through vain magic", and yet "did not exclude him from the hope of forgiveness, for he called him to repentance." [Ambrosiaster](#c-0d3de803ac006cea) is answering Novatian, who, he says, cited this verse to support urging penance while withholding any assurance of pardon. He replies that Peter worded his answer in doubt because he saw Simon's old and bitter hatred: the answer was "given to ill will, not to error", and such ill will has no remedy, since neither error nor necessity excuses it. If even so grave a case, seemingly without remedy, was answered in doubtful terms, he argues, there is no doubt that those who sin through error or necessity can be forgiven, provided they repent suitably.
 
-**Against Novatian.** [Ambrosiaster](#c-0d3de803ac006cea) reports that Novatian cited the verse to cover his denial of pardon to those who sinned after baptism. He answers that Peter spoke doubtfully because he saw Simon's "old and venomous and intensely bitter hatred": "This answer, then, was given to ill will, not to error." If even so grave a case received a doubtful rather than a closed answer, those who sin "through some error or necessity can be forgiven, if they perform suitable repentance."
+**"Repent."** Theophylact finds free will in the command. Certain heretics held that Simon was created evil and could not change by choice, which would make it pointless to tell him to repent; [Theophylact](#c-7abda1aaa1e08d7b) answers that it was not said in vain, "because he too had free will". [Cassian](#c-8a2e1c18f338e59e) uses the verse to show that the will stays free to neglect grace or delight in it: Simon received saving grace in vain, because he would not obey Peter's command. In his baptismal instructions [Chrysostom](#c-da54b88a6933f72f) presents the command as a cure: Simon came to baptism with an unworthy purpose, lost the gift, and was counseled to heal "the enormity of his crime by repentance."
+
+**Did Simon repent?** [Chrysostom](#c-3629af2178832e31) judges that he asked for prayer only as a form of words, "when he ought to have wept and mourned as a penitent", and [Theophylact](#c-7abda1aaa1e08d7b) that he did so "only for the sake of appearances."
 '''

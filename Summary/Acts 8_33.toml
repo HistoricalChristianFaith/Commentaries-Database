@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "8b259afe6802b70c"
-covering_hash = "c5290aeb6f9d890d"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2bbbbfe42c66312b"
+covering_hash = "d2ee313a0cb108c3"
+input_count = 12
 text = '''
-Oecumenius's catena, which gathers extracts from older writers, and Bede take this verse phrase by phrase; Theophylact repeats several of the catena's readings. [Chrysostom](#c-9581684a2a6bd574) imagines the eunuch, who had likely heard of the crucifixion, now learning "that "His life is taken away from the earth," and the rest", and who He is "Whose generation is unutterable."
+[Irenaeus](#c-bbcda3176f1a1fa7) takes these words, with the rest of the prophecy, as foretelling Christ's passion, his coming in the flesh, and his dishonour by those who did not believe him; Philip easily persuaded the eunuch that this was Jesus, crucified under Pontius Pilate. [Chrysostom](#c-ce368b2ed22734c5) sees providence in the eunuch's reading the very text that held "the Passion and the Resurrection and the Gift."
 
-**"His judgment was taken away"**: [Oecumenius](#c-b9a55e090fc07345), citing Theodore of Heraclea, takes it of "the unlawful judgment that was made against him, the truth of which was hidden", and [Theophylact](#c-997d18cf26a3b262) says the same. [Bede](#c-0bf0038c8215ed28) puts it that "the judge of all did not find truth in judgment", but was condemned without fault by the clamor of the Jews and the voice of Pilate.
+**"His judgment was taken away."** [Bede](#c-0bf0038c8215ed28) explains that the judge of all found no truth in judgment, but was condemned without fault by the clamor of the Jews and the voice of Pilate. [Oecumenius](#c-b9a55e090fc07345), in an excerpt his catena gives to Theodore of Heraclea, likewise sees an unlawful judgment, one whose truth was hidden.
 
-**"Who shall declare his generation?"**: Theodore, in [Oecumenius](#c-2162d4053ec330a9), reads it first of birth: "he was indeed without genealogy as God, and born according to the flesh as one recorded"; then of the worth shown after the resurrection, when by death he gave life to all. [Theophylact](#c-997d18cf26a3b262) keeps only the second sense, "His high dignity revealed after the resurrection." [Bede](#c-ea5fa1162830a610) offers two births: the divine, whose mysteries cannot be known, or the Virgin's, "which can be explained with difficulty", so that only the angel or the evangelist should declare it.
+**"Who shall declare his generation?"** [Bede](#c-ea5fa1162830a610) offers two readings: Christ's divine birth, whose mysteries cannot be known, or his birth from the Virgin, which can be explained only with difficulty. [Chrysostom](#c-9581684a2a6bd574) says simply that his generation is "unutterable." In [Oecumenius](#c-2162d4053ec330a9), Theodore says that Christ is without genealogy as God, though his birth according to the flesh is recorded; he also takes the question to ask who could adequately tell his worth. [Theophylact](#c-997d18cf26a3b262) understands it of the high dignity revealed after the resurrection and proved by what he accomplished: who could put it into words, on considering who and what manner of Person, the Only-Begotten Son of God, "endured all this?"
 
-**"His life is taken from the earth"**: In a passage [Oecumenius](#c-60b114c1fef9ef43) credits to Cyril, his life is lifted above earthly things, or is "the existence of the Only-Begotten" thought of apart from the flesh; [Theophylact](#c-997d18cf26a3b262) gives both. A further extract in [Oecumenius](#c-b773b507525a75a2), from the treatise to Julian, sees his life, "having voluntarily descended unto death", raised above the heavens as King of glory, the dishonor of the passion ascribed to him because of the flesh united to him, while the impassible remained untouched. [Bede](#c-3d7760ea5653557b) says simply, "So that he would live not on earth, but in heaven."
+**"His life is taken from the earth."** For [Bede](#c-3d7760ea5653557b) this means that he would live in heaven, not on earth. [Oecumenius](#c-60b114c1fef9ef43) gives two senses from Cyril: his life is lifted up, higher than the things on earth; and, in another sense, the existence of the Only-Begotten, thought of apart from the flesh, is above all. [Theophylact](#c-997d18cf26a3b262) joins the two in one reading. Another excerpt in [Oecumenius](#c-b773b507525a75a2), from a treatise to Julian, speaks of the life that voluntarily descended to death and then ascended above the heavens. The suffering and its dishonour, it says, may be ascribed to him because of the flesh inseparably united to him, but could not touch what is impassible.
 '''

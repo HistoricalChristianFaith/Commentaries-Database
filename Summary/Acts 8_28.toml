@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "ced8d20806cd82d7"
-covering_hash = "0903b2cdc4b80aba"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a967b0c129ba3125"
+covering_hash = "eb130bc9721dee9c"
+input_count = 11
 text = '''
-These commentaries take the eunuch's reading on the road as a model of zeal for Scripture. [Chrysostom](#c-6408df592b652270) says "Great also is his studiousness," and in another passage of the same homily [Chrysostom](#c-422410abe97cbd6d) adds that "the road was desert, and there was no display in the matter," and that he read "in the most violent heat." [Chrysostom](#c-4ebd49538f6ba464) asks what such a man, who "rested not even on his travels," must have been at home and at night.
+[Chrysostom](#c-620893450721b5a5) treats the eunuch's reading on the road as a lesson for everyone. Rank, wealth and the difficulty of reading on a journey gave him every excuse, and he did not even understand the book, yet he never said, as many do, that reading is useless without a guide. He did what lay in his own power, trusting that help from above would follow, and God, who had waited for him "first to contribute his own part", then sent him a teacher.
 
-**Reading without understanding** [Augustine](#c-b49c428156bf34a7) notes simply that he read Isaiah "and understood it not." [Theophylact](#c-f5c22760ecc56746) stresses that he read "Isaiah, the greatest of the prophets," diligently, though without understanding. In his Genesis homilies [Chrysostom](#c-620893450721b5a5) makes this the point: the eunuch did not say "I do not understand the contents," but, "since he contributed everything on his own part, his zeal, his eagerness, his attention, he obtained one to guide him." He presses it on those who plead wife, military service, children or business: "no occasion becomes a hindrance to the reading of the divine oracles."
+**"Sitting in his chariot read."** From this [Chrysostom](#c-620893450721b5a5) argues that no occasion, whether travel, business or household cares, need hinder the reading of Scripture. In his homily on Acts, [Chrysostom](#c-34800a83adc0b9c6) sees here the fulfilment of Moses' command to remember God sitting, lying down, rising and walking, and adds that lonely roads give opportunity for reflection because no one disturbs us. [Chrysostom](#c-422410abe97cbd6d) also notes that, since the road was desert, there was "no display in the matter", and that he was reading in the most violent heat of the day. If the man allowed himself no rest even while travelling, [Chrysostom](#c-4ebd49538f6ba464) asks, what must he have been at home in his leisure hours?
 
-**Scripture on the road** [Chrysostom](#c-34800a83adc0b9c6) sees fulfilled Moses' command, "Sitting, lying down, rising up, and walking, remember the Lord thy God," for lonely roads "give us opportunity for reflection." [Chrysostom](#c-4ebd49538f6ba464) also says the eunuch needed no miracles: "from the Prophet merely, he believed," and whoever studies the Prophets now "would need no miracles."
+**Reading without understanding.** [Theophylact](#c-f5c22760ecc56746) marks the diligence of a man who read Isaiah, "the greatest of the prophets", without understanding what he read. For [Jerome](#c-e61c90435a9419c7), he was a great lover of the Law who had the Lord's words in his mind and on his lips, yet "still knew not Him, whom-not knowing-he worshipped in the book", until Philip showed him Jesus, "concealed beneath the letter". [Augustine](#c-a50233f56d77d6be) draws a point about teaching: the reader was not enlightened by an angel, nor inwardly by grace "without the interposition of man"; at God's prompting, Philip came and opened the Scriptures to him in human words.
 
-**Prepared for baptism** [Tertullian](#c-af1b2f20740cc4e7), defending Philip's ready baptism of him, says the eunuch "was not found idle," but after praying at the temple was "intently engaged on the divine Scripture" when found; [Tertullian](#c-361fd93157a17a79) adds that "The Scripture which he was reading falls in opportunely with his faith."
+**A reader prepared for baptism.** [Tertullian](#c-6e7a818ead630de6) answers those who might point to how "easily" Philip baptized him. The eunuch was not idle, nor suddenly seized with a wish for baptism; he had gone to the temple to pray and was found intent on Scripture, and this belonged to the clear evidence that the Lord deemed him worthy. [Chrysostom](#c-4ebd49538f6ba464) stresses that he needed no signs or miracles, but believed "from the Prophet merely"; the prophet was not easy, yet it catechized him.
+
+**A type of the Gentiles.** In another letter, [Jerome](#c-c22ff308fa84620c) describes a woman travelling the Gaza road and meditating on the eunuch as a "type of the Gentiles", who "whilst he read the old testament found the fountain of the gospel".
 '''

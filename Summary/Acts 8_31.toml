@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "f85282ee23e5e408"
-covering_hash = "2485fe3db65d5fb2"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2ff36ef4daa4ca4f"
+covering_hash = "7b8acf6fc35e9549"
+input_count = 10
 text = '''
-The eunuch's reply is read chiefly as a model of the humble learner. [Athanasius](#c-b2d505d382bf03cf) says he "was not ashamed to confess his ignorance", and "to him who became a learner, the grace of the Spirit was given." In his homilies on Acts [Chrysostom](#c-9042f4952c2403d0) notes that he looked not to Philip's outward appearance and did not give himself airs: "he confesses his ignorance: wherefore also he learns", fulfilling "He that seeketh, findeth." [Theophylact](#c-5d20d3ee3252b1d2) likewise says he "confesses with complete frankness" and asks Philip to teach him. In another passage [Chrysostom](#c-db397442b18aec64) sees his piety in that "though he did not understand, he read, and then after reading, examines."
+Two things are drawn here from the eunuch's reply and his welcome of Philip: that he learned because he humbly confessed his ignorance, and that Scripture was opened to him through a human teacher. [Chrysostom](#c-9042f4952c2403d0) dwells on the first: the eunuch did not ask "Who art thou?", put on airs or claim to know, but "confesses his ignorance: wherefore also he learns", like a patient who "shows his hurt to the physician".
 
-**"Come up and sit with him"**: [Basil](#c-9894eaf1425b8567) urges his hearers to imitate the eunuch, who did not spurn instruction found on the road: "although he was a rich man, he caused the poor man to mount into his chariot." [Chrysostom](#c-620893450721b5a5), in a homily on Genesis, makes the same contrast between the court official and the man "contemptible to judge from his clothing", and sees fulfilled the saying "If you see a man of understanding, rise early to go to him"; so he obtained a teacher and was enlightened. In the homily on Acts [Chrysostom](#c-9042f4952c2403d0) adds that it was the more respectful that he "did not draw him into his chariot, but besought him." [Cassiodorus](#c-db1e1a91e274f3f8) has him make Philip mount the chariot and "reveal to him the secrets of the Scriptures."
+**"How can I":** [Athanasius](#c-b2d505d382bf03cf) sets the eunuch against those who, when reproved, boasted of being Moses' disciples. He "was not ashamed to confess his ignorance, and implored to be taught", and so, having become a learner, was given the grace of the Spirit. [Chrysostom](#c-620893450721b5a5), preaching on Genesis, contrasts him with people who would rather stay ignorant than admit it to someone able to teach them. Nor does he let the lack of a guide excuse anyone from reading. The eunuch did not say, as "many say now", that reading without a guide is wasted toil; he kept on, and God, who waited for him first to contribute his own part, sent him the teacher.
 
-**"Except some man should guide me"**: [Jerome](#c-e61c90435a9419c7) takes the answer as proof that, though the eunuch had the words on his lips, "he still knew not Him, whom-not knowing-he worshipped in the book", and says he himself is "neither holier nor more diligent than this eunuch." [Augustine](#c-a50233f56d77d6be) stresses that the eunuch was not sent to an angel nor "inwardly illuminated by the grace of God without the interposition of man": Philip sat with him and "in human words, and with a human tongue, opened to him the Scriptures."
+**"Except some man should guide me":** [Jerome](#c-e61c90435a9419c7) applies the answer to himself, being "neither holier nor more diligent than this eunuch". The man loved the Law and had its words on his lips, yet did not know the one he was worshipping in the book until Philip showed him Jesus, "concealed beneath the letter". [Augustine](#c-a50233f56d77d6be) stresses that the guide was a man: no angel explained the passage, nor was the eunuch inwardly enlightened by grace "without the interposition of man". At God's suggestion Philip came, sat with him, and opened the Scriptures "in human words, and with a human tongue".
+
+**"Come up and sit with him":** [Basil](#c-9894eaf1425b8567), urging his hearers to imitate the eunuch, points to the rich courtier who seats beside him a poor man "on whom others would look with contempt", and does not spurn his instruction. [Chrysostom](#c-9042f4952c2403d0) sees eagerness in the invitation, and respect too, since the eunuch "did not draw him into his chariot, but besought him". To the objection that the eunuch should have waited for Philip to speak, Chrysostom answers that he could not tell what Philip would say, and supposed only that he was about to receive some lesson of prophecy.
 '''

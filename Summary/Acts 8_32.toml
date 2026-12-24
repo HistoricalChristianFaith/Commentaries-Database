@@ -1,15 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "8354b89c536c991e"
-covering_hash = "cf88b9959573da7b"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "89873bd1eb9228b3"
+covering_hash = "f186e7f95475a887"
+input_count = 14
 text = '''
-The commentaries read the Isaiah text the eunuch had reached as a prophecy of Christ's willing suffering. [Irenaeus](#c-f3dac0d6358c8bf7) asks whom Philip preached if not the one "led as a sheep to the slaughter", declaring "that this was Jesus, and that the Scripture was fulfilled in Him." [Chrysostom](#c-ce368b2ed22734c5) sees providence at work: the eunuch first reads without understanding, "then he reads the very text in which was the Passion and the Resurrection and the Gift." In another note [Chrysostom](#c-6f9dd0be92a43e6e) takes his having Isaiah in hand, "who is more sublime than all others", as "a token of his elevated mind."
+The passage the eunuch was reading is taken here as a prophecy of Christ's passion. [Irenaeus](#c-f3dac0d6358c8bf7) asks whom Philip preached if not the one the prophet spoke of: Philip declared that this was Jesus, and that the Scripture was fulfilled in him. Others ask what the sheep and the lamb say about how Christ suffered, and why the eunuch had this text before him.
 
-**"As a sheep to the slaughter"**: [Oecumenius](#c-6ae46e615a198964), citing Theodore of Heraclea, reads the image as the Saviour's voluntary act: a sheep, forced and subdued, cannot even moan, but "he was silent willingly in his suffering." [Bede](#c-cf0ae3eb21b99b71) gives the same sense, "Just as a sheep, when led to sacrifice, does not resist, so he suffered of his own free will", and then a higher one: as the lamb was sacrificed at Passover, "so Christ, our Passover, was sacrificed."
+**"Led as a sheep to the slaughter."** [Bede](#c-cf0ae3eb21b99b71) gives two readings. A sheep led to sacrifice does not resist, and so Christ "suffered of his own free will"; in a higher sense, he is our Passover, sacrificed as the lamb used to be at that feast. [Theophylact](#c-77dcd4eaf6fabcda) thinks instead of sheep led away to be shorn, who endure it and do not attack the shearers: so Christ, "enduring reviling, did not repay reviling for reviling."
 
-**"Like a lamb dumb before his shearer"**: For [Theophylact](#c-77dcd4eaf6fabcda) sheep endure shearing without attacking the shearers, and so Christ, "enduring reviling, did not repay reviling for reviling." [Bede](#c-2a2979cc20fba4b9) turns to the wool: the Lamb "not only redeemed us with his blood but also covered us with his wool", so that the baptized put on Christ; he did not open his mouth in that he answered Pilate and the chief priests briefly, "and Herod not at all."
+**"Like a lamb dumb before his shearer."** [Oecumenius](#c-6ae46e615a198964), in an excerpt his catena gives to Theodore of Heraclea, finds the Savior's voluntary act signified here. The lamb being shorn is "forced and subdued" and cannot even moan; Christ "was silent willingly in his suffering." [Bede](#c-2a2979cc20fba4b9) draws a further meaning from the shearing: Christ not only redeemed us with his blood but "covered us with his wool," to warm us as we shivered in unbelief, and Bede connects this garment with Paul's words that those baptized into Christ have put on Christ.
+
+**"So opened he not his mouth."** [Bede](#c-2a2979cc20fba4b9) explains this from the trial: Christ chose to answer Pilate and the chief priests briefly, and Herod not at all.
+
+**Why this text, and this reader.** [Chrysostom](#c-ce368b2ed22734c5) sees providence at work: the eunuch reads without understanding, and then reads "the very text in which was the Passion and the Resurrection and the Gift." That he had Isaiah in hand, a prophet "more sublime than all others," is to [Chrysostom](#c-6f9dd0be92a43e6e) a token of an elevated mind. [Chrysostom](#c-9581684a2a6bd574) also thinks it likely that the eunuch had already heard of the crucifixion, and had seen the split rocks in Jerusalem; Philip spoke of all this, taking his text from the prophet.
+
+**What the eunuch knew, and what he lacked.** For [Irenaeus](#c-bbcda3176f1a1fa7), the eunuch was easily persuaded because the prophets had already taught him about God the Father and the right manner of life; he was ignorant only of the coming of the Son of God. [Jerome](#c-e61c90435a9419c7) dwells on what he still lacked: with the words on his very lips, he did not know the one he worshipped in the book, until Philip showed him Jesus, "concealed beneath the letter."
 '''

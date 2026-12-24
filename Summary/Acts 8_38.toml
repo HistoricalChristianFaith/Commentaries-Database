@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "f993240558db1ab4"
-covering_hash = "ac5ef80be85b6a1c"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "5d19341d1e6224f3"
+covering_hash = "0b8bbfe063be7c74"
+input_count = 12
 text = '''
-On 8:38 [Chrysostom](#c-7a9538b4bfd75ab9), [Jerome](#c-e61c90435a9419c7) and [Tertullian](#c-361fd93157a17a79) stress how quickly the baptism followed, and [Irenaeus](#c-bbcda3176f1a1fa7) and [Tertullian](#c-af1b2f20740cc4e7) explain why it could.
+Much of the comment here turns on how quickly the eunuch was baptized. [Irenaeus](#c-bbcda3176f1a1fa7) explains why nothing more was needed: the prophets had already taught him about God the Father and the right manner of life, and he "was merely ignorant of the advent of the Son of God." Once Philip had made that known, only baptism was lacking.
 
-**The speed of it**: [Chrysostom](#c-7a9538b4bfd75ab9) observes that the eunuch ordered the chariot to stop "at the same moment, before hearing (Philip's answer)." [Augustine](#c-b49c428156bf34a7) has it that "Immediately he went down with him into the water." For [Jerome](#c-e61c90435a9419c7), "In the same hour the eunuch believed and was baptized"; he became a master instead of a pupil, and "found more in the church's font there in the wilderness than he had ever done in the gilded temple of the synagogue." [Tertullian](#c-361fd93157a17a79) sums up the sequence: "faith lingers not; water needs no waiting for; the work is completed".
+**Why so soon?** [Tertullian](#c-6e7a818ead630de6) answers those who might point to how "easily" Philip baptized him: there had first been clear evidence "that the Lord deemed him worthy." The Spirit had directed Philip to him, and the man was no sudden enthusiast, but had gone up to the temple to pray and was intent on the Scripture when he was found.
 
-**Why so quickly?** [Irenaeus](#c-bbcda3176f1a1fa7) says "nothing else [but baptism] was wanting" to a man already taught by the prophets: he knew God the Father and the right manner of life, and was ignorant only of the Son of God's advent. [Tertullian](#c-af1b2f20740cc4e7) answers anyone who would point to Philip baptizing the chamberlain so "easily": "a manifest and conspicuous evidence that the Lord deemed him worthy had been interposed." The Spirit sent Philip to that road, and the eunuch was found not idle but returning from prayer in the temple and reading Scripture, one to whom God had "unasked, sent an apostle".
+**An example not to delay.** [Chrysostom](#c-7a9538b4bfd75ab9) notes that the eunuch ordered the chariot to stop as he spoke, before hearing Philip's answer. [Chrysostom](#c-4ebd49538f6ba464) also holds him up to shame his hearers: though on his way home, he did not put baptism off until he reached his own country, and he believed from the Prophet alone, without miracles. [Basil](#c-9894eaf1425b8567) likewise says "Imitate the eunuch", a rich courtier who seated a poor man beside him, believed with his heart, and "did not delay to receive the seal of the Spirit." Where the desire is sincere, he says, every obstacle vanishes.
+
+**What the baptism gave.** [Augustine](#c-b49c428156bf34a7) sets it beside Philip's earlier baptisms, after which the Holy Ghost did not come until the Apostles laid on their hands. Here the Spirit came at once, without waiting for them, so that the gift should not be thought to be of men, as Simon had supposed. [Cassiodorus](#c-db1e1a91e274f3f8) also says that the Holy Ghost fell upon the eunuch when he had been baptized. For [Jerome](#c-e61c90435a9419c7), he became "no longer a pupil but a master", finding more in "the church's font there in the wilderness" than he ever had in the temple. In another letter [Jerome](#c-c22ff308fa84620c) describes a woman on the old road to Gaza silently meditating on the eunuch as a "type of the Gentiles", who while reading the Old Testament "found the fountain of the gospel."
+
+**Ethiopia's herald.** [Cyril of Jerusalem](#c-235f0df0ad625f4d) says that Philip, by instructing and baptizing him, sent Ethiopia a herald of Christ, in keeping with the words "Ethiopia shall soon stretch out her hand unto God." [Eusebius](#c-9e7db74a0f5ce34f) sees the same prophecy fulfilled through him, and calls him the first among the Gentiles to receive "the mysteries of the divine word."
 '''

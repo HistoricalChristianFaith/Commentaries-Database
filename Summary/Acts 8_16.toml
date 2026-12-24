@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "4c63e29c344850dc"
-covering_hash = "e0ae6611e75d2324"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ef4f08aed745ae16"
+covering_hash = "819c78d7876fc6b1"
+input_count = 12
 text = '''
-The parenthesis raises the question why people baptized "in the name of the Lord Jesus" still lacked the Spirit. [Augustine](#c-e27c388347ec2636) states the puzzle plainly: baptized by Philip, "one of the seven deacons that were first chosen", they "did not receive the Holy Ghost, though they had been baptized." His answer is that God wished to show first "that He worketh by the ministry of men; but afterwards by Himself, lest men should think, as Simon thought, that it was man's gift, and not God's."
+How could the Samaritans be baptized and still not have received the Holy Ghost? [Chrysostom](#c-c5bf9c1eb65ef6cc) answers that they had received "the Spirit, namely, of remission of sins: but the Spirit of miracles they had not received." His proof is Simon, who asked to buy the power only once he had seen the result of the apostles' laying on of hands.
 
-**Why Philip did not give the Spirit.** [Chrysostom](#c-933dce57bf9ea1d5) offers three answers: Philip kept this honor for the Apostles, or he had not the gift, or "he was one of the Seven: which is rather to be said"; for the Seven "had received power to work miracles, but not also to impart the Spirit to others: this was the prerogative of the Apostles." [Oecumenius](#c-b07290eca6d61f0e), in an excerpt his catena gives to Ammonius, gives the same reason, and says that Philip also held back "out of respect to the apostles", and because the converts "were not in a prime condition fit to receive the Spirit."
+**"Fallen upon none of them."** [Augustine](#c-eb412358a961752e) says that none had yet received the Spirit in the manner in which He came at that time, when those on whom He came spoke with tongues as a sign that the nations would believe. The Spirit was then given, he adds, not by the apostles but in answer to their prayers. In a sermon [Augustine](#c-e27c388347ec2636) finds a purpose in the delay: God would first show that He works through the ministry of men, and afterwards by Himself, so that no one should think the gift man's, as Simon did.
 
-**Which Spirit was lacking.** Since they had been baptized and had seen great signs, [Chrysostom](#c-c5bf9c1eb65ef6cc) distinguishes: "They had received the Spirit, namely, of remission of sins: but the Spirit of miracles they had not received." [Oecumenius](#c-08e54a090dd78dc7), in an excerpt his catena gives to Chrysostom, repeats the distinction. In another work [Augustine](#c-eb412358a961752e) explains "as yet": none of them had received the Spirit "in like manner as He at that time descended", with speaking in tongues "for a manifest token that the nations would believe."
+**Why Philip did not give the Spirit.** [Chrysostom](#c-933dce57bf9ea1d5) offers several reasons: Philip kept the honor for the apostles, or lacked the gift, or, as he prefers, was one of the Seven, who could work miracles but not impart the Spirit. [Oecumenius](#c-b07290eca6d61f0e), in an excerpt his catena gives to Ammonius, also has the apostles' privilege and Philip's respect for them, but adds that he did not wish the baptized to have the gift because they were not yet in a fit condition to receive it. [Theophylact](#c-ff8c335e51dce236) argues that an apostle would have had authority to impart the gifts himself; this Philip baptizes "only as a disciple." He also reports others who explain it by Philip's being only a deacon, neither presbyter nor bishop.
 
-**"Only they were baptized."** [Aquinas](#c-f033da0b32f3167a) draws the consequence for the sacraments: since Philip "gave the baptism of Christ", his converts "were not baptized again, but received the imposition of hands by the apostles, just as those who are baptized by priests are confirmed by bishops."
+**Baptized, and not baptized again.** Some pointed out that the Samaritans had hands laid on them but were not re-baptized. [Cyprian](#c-0d3b3e740819013f) replies that this does not touch the case before him: they had believed with a true faith and been baptized within the one Church, so only prayer and the laying on of hands were lacking, as is still done when the baptized are brought to the Church's prelates. [Aquinas](#c-f033da0b32f3167a) gives as the reason that Philip gave Christ's baptism, citing Augustine for the principle that baptism follows the one by whose authority it is given, not the minister. He compares the apostles' act to bishops confirming those whom priests have baptized.
+
+**Deacons and priests.** [Ambrosiaster](#c-09ef8bcd63ad4d4e) turns the episode against a man who made deacons equal to presbyters: that Peter and John had to come and give the Spirit to those who believed Philip's preaching proves "a great difference between a deacon and a priest."
 '''
