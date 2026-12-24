@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-23"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "e67a767fccb40aed"
-covering_hash = "2fcd5a45e5cef3dc"
-input_count = 8
+input_hash = "26fb07b81c331ef1"
+covering_hash = "26fb07b81c331ef1"
+input_count = 10
 text = '''
-Why must the new apostle be a witness of the resurrection in particular? [Chrysostom](#c-25154d158aa20d11), followed by [Theophylact](#c-c77ac785b1b8cfd5), answers that the resurrection took place in secret, while the other events were open to all. Other comments here ask why Judas's place had to be filled at all, and find a meaning in the number twelve.
+Why must the new apostle be a witness of the resurrection in particular? [Chrysostom](#c-25154d158aa20d11), followed by [Theophylact](#c-c77ac785b1b8cfd5), answers that Christ's other deeds were done openly, while the resurrection took place in secret. Other commentaries ask why the number twelve had to be made up again.
 
-**"A witness with us of his resurrection."** For [Chrysostom](#c-25154d158aa20d11), the witness most worthy of belief was one who could declare that the same Christ who ate, drank and was crucified had risen. The apostles do not say that angels told them, but "We have seen." [Theophylact](#c-c77ac785b1b8cfd5) adds that whoever is fit to testify to this can all the more be entrusted with testimony about the other events. [Oecumenius](#c-1abb8660e7269a1a) gives a further reason: the resurrection is "above all the chief point of Jesus' divinity", whereas many, even unbelievers, had seen the miracles before the passion.
+**"A witness with us of his resurrection."** For [Chrysostom](#c-25154d158aa20d11), the witness most worthy of belief is one who can say that the same Christ who ate, drank and was crucified rose again. The apostles' claim rests on sight: "they do not say, Angels have told us; but, We have seen." [Theophylact](#c-c77ac785b1b8cfd5) adds that whoever is worthy to testify to this can all the more be entrusted with testimony about the other events. [Oecumenius](#c-1abb8660e7269a1a) gives a further reason: the resurrection is "above all the chief point of Jesus' divinity", whereas the miracles before the passion had many witnesses, even among unbelievers.
 
-**"Beginning from the baptism of John."** [Chrysostom](#c-cf7300d0de417ff3) notes how much Peter wants eyewitnesses, even though the Spirit would shortly come. The starting point is John's baptism because no one knew at first hand what came before it, "though they did learn it by the Spirit." In another passage [Chrysostom](#c-4408e2342a6600af) observes that Peter asks for length of time with Jesus; to have called for "the worthy" would have insulted the others.
+**"Beginning from the baptism of John."** Peter wants eyewitnesses, says [Chrysostom](#c-cf7300d0de417ff3), even though the Spirit would shortly come: men who "had dwelt with Christ, not simply been present as disciples." The span starts at John's baptism because no one knew what came before it, though they later learned it by the Spirit. [Chrysostom](#c-4408e2342a6600af) also sees tact in the test: to call for "the worthy" would have insulted the rest, so Peter makes it a matter of length of time.
 
-**Why one "must" be added.** [Cassiodorus](#c-3a371a56757df9e0) says that a twelfth apostle was sought to complete the perfect number. [Arator](#c-c6286f07d25d9eab) explains the number as four taken three times: the four sides of the world, called to belief by a triune faith and washed in its name. [Bede](#c-a9154ee11afdcae3) has the same reckoning, and adds that Peter feared to remain at eleven, a number that signifies sin because it oversteps the ten commandments. In a higher sense, Bede takes the restored number as a figure of the end of the world, when the Jewish people are believed to be reconciled to the Church.
+**"Must one be ordained."** Peter had the same power to ordain as all of them together, [Chrysostom](#c-4994c0e43c315c0b) holds, yet did not act alone. Office then meant care for the governed, not dignity, and the elected were called to dangers, so there was no cause for pride in the one chosen or grievance in the others. [Chrysostom](#c-4408e2342a6600af) gives two motives for Peter's not choosing the man himself: he might have seemed to be granting a favor, and he had not yet received the Spirit.
+
+**Why twelve?** [Arator](#c-c6286f07d25d9eab) finds a "mystic reason": the world has four sides and is called by a threefold faith, and four taken three times makes twelve. [Bede](#c-a9154ee11afdcae3) has the same reckoning, and adds that Peter feared to stay at eleven, a number of sin because it oversteps the ten commandments. In a higher sense, he says, the Church's loss through false brethren goes largely unrepaired until the end of the world, when the Jewish people are believed to be reconciled to it and the apostles' number is, as it were, restored.
 '''
