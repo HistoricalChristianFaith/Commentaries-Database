@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "373e5cd28367e5fd"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "142364e39a603971"
 covering_hash = "142364e39a603971"
-input_count = 8
+input_count = 9
 text = '''
-The commentaries read "not only so" as a step beyond being saved. [Origen](#c-f81e018803d6d3b8) takes it as summing up 5:10, and the added "now" as showing that "glorying has been given to us not only in the future, but also in the present", from the knowledge of God and amendment of life. [Theodoret](#c-0cea5cfa1c54db7e) also puts the glory in the present: we not only expect immortal life but already "glory in having been brought near unto God". [Aquinas](#c-cb84680f501957ac) gives two readings: not only in hope of future glory, but glorying now in being "united to God by faith and charity"; or, joining the phrase to 5:10, not only saved from evils but rejoicing in being one with God in the future.
+Paul has just said that those reconciled by Christ's death will be saved by his life; "and not only so" adds something more. [Origen](#c-f81e018803d6d3b8) finds it in the word "now": glorying in God is given "not only in the future, but also in the present." [Chrysostom](#c-3661625f53245961) finds it in the way we were saved, which is itself a reason to glory.
 
-**Glorying in what seems shameful.** [Chrysostom](#c-3661625f53245961): "we even glory for this very reason, for which some suppose we ought to hide our faces", that we, so wicked, were saved by the Only-begotten and by his Blood; being treated as God's friends "is greater than the Kingdom." [Theophylact](#c-a9a1a0efab738010) makes the same point briefly: we boast because we were saved when ungodly, by the blood of the Only-Begotten, and Christ, "the source of our reconciliation, is also the source of our boasting."
+**"And not only so."** For [Origen](#c-f81e018803d6d3b8), the present glorying comes from knowing God, amending one's life and correcting errors; the future one is eternal. [Theodoret](#c-0cea5cfa1c54db7e) says that, besides expecting immortal life, we glory even in this life in having been brought near to God, as we reflect on Christ, the mediator who made peace. [Aquinas](#c-cb84680f501957ac) offers two readings. In the first, we glory in being "even now united to God by faith and charity." In the second, which ties the words to the preceding verse, we shall not only be saved from evils but shall rejoice in our future oneness with God. [Pelagius](#c-a2ab5796b38841c1), whom a council condemned, takes the addition to be a promise, through Christ, of "a certain likeness to divine glory" as well as eternal life.
 
-**In God, through Christ.** [Augustine](#c-e495b87867e376ab) stresses that we rejoice not in ourselves but in God, and not through ourselves but through Christ. For [Ambrosiaster](#c-0dd8096b7fd887be) we not only thank God for salvation but glory in God through Christ, who made enemies his friends, and so render the Son "honor equal to God the Father". [Pelagius](#c-a2ab5796b38841c1) reads it as a further promise beyond eternal life, "a certain likeness to divine glory", Christ having suffered so that we who forsook God by following Adam might be reconciled.
+**"We also joy in God."** [Chrysostom](#c-3661625f53245961) says we glory in the very thing for which some suppose we should hide our faces: that we were saved out of such wickedness, and by the blood of the Only-begotten, shows how greatly we were loved. Nothing gives such glory and confidence as being treated as friends by God and finding a friend in him, which he calls "greater than the Kingdom." [Theophylact](#c-a9a1a0efab738010) likewise grounds the boast in our being saved when ungodly, and by that blood.
+
+**"Through our Lord Jesus Christ."** [Augustine](#c-e495b87867e376ab) stresses that the joy is not in ourselves but in God, and does not come through ourselves but through Christ. [Theophylact](#c-a9a1a0efab738010) says we boast in Christ too, since the source of our reconciliation is also the source of our boasting. [Ambrosiaster](#c-0dd8096b7fd887be) adds that, because we have come to know God through Christ, we are to glory in him and so render him honor equal to the Father's.
+
+**"The atonement," or reconciliation.** [Augustine](#c-e495b87867e376ab) explains that we were God's enemies only as sins are enemies to righteousness, so the enmity ends when they are forgiven; yet God loved us even while we were enemies. Against the Pelagians, [Augustine](#c-6eb37833464f5b5f) uses this reconciliation to explain why Paul turns next to Adam: if all need to be reconciled through Christ, then the sin that made us enemies has passed upon all. He places this reconciliation in "the laver of regeneration" and in Christ's flesh and blood, without which not even infants can have life in themselves.
 '''
