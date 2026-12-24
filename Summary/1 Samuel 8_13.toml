@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "e31512bbe23a95ec"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "eb868a53893bda23"
 covering_hash = "eb868a53893bda23"
-input_count = 7
+input_count = 11
 text = '''
-[Clement of Alexandria](#c-bc64a407fe3e5e16) reads the verse as a threat: through Samuel the Word promised the Jews "not a loving lord, but threatened to give them a self-willed and voluptuous tyrant," ruling by the law of war. [Chrysostom](#c-11bf4bfd4b57d92e) counts it among the "grievous things" listed to turn the people from their design, paraphrasing that the king "would make their wives grind at the mill".
+The king who takes daughters for his kitchens and perfumes is, for [Clement of Alexandria](#c-bc64a407fe3e5e16), no "loving lord" but "a self-willed and voluptuous tyrant", threatened to a people who had transgressed in asking for him. [Gregory the Dialogist](#c-ee9d473a0bf02d89) and [Bede](#c-fe307566e841c6da) read the three trades figuratively. Where the KJV has "confectionaries", Clement and Gregory have "perfumers" and Bede "ointment-makers".
 
-**Daughters as weak minds.** [Gregory](#c-ee9d473a0bf02d89) takes the daughters as "the weak minds placed within holy Church", who become perfumers by soothing carnal rulers with flatteries (the "oil of the sinner" the Psalmist refuses), cooks by kindling their pride, and bakers by strengthening the tyrant in wickedness. He notes that the sons are "taken" but the daughters simply made perfumers, because "those who are weak in goodness are easily scattered by the examples of the wicked." [Bede](#c-fe307566e841c6da), citing the same Psalm, makes them souls or thoughts led to flatter the devil, servants of his "furnace of vices", and bread-makers who call the deceived "to the abominable feasts of heresies"; he sets each against a good counterpart: Mary Magdalene's spikenard, hearts burning on the Emmaus road, the bread of truth.
+**A warning or a right?** [Chrysostom](#c-11bf4bfd4b57d92e) hears God's loving kindness in the list of grievous services, among them wives made to "grind at the mill": it was meant to turn the people from their design, and when none of this hindered them, they were spared and their king was composed to gentleness. [Aquinas](#c-535aba4a827993a9) says that God did not give the king this right, but foretold that kings would usurp it; yet even a good king may take many things from his subjects "to secure the common weal". [Gregory](#c-267cf050b4c4987b) holds that the narrative shows what wicked kings will do and good kings should avoid. He also finds the harsh law a just punishment: the people unwillingly give up to the king the sons and daughters whom "they had willingly removed" from God's liberty.
 
-**Daughters as chosen souls.** In a second reading [Gregory](#c-3591f57f434582a1) asks, "Who then are the daughters of the Israelites, if not chosen souls, prepared for the conception of the divine Word?" They are perfumers when they heal the wounds of sinners, cooks when their example sets hearts ablaze, and bakers when they feed the advancing with "words of deep knowledge."
+**Daughters under a bad ruler.** [Gregory](#c-ee9d473a0bf02d89) first takes the daughters as weak minds within the Church. As perfumers they soothe carnal rulers with flattery, out of fear; as cooks they kindle the ruler's pride; as bakers they strengthen him in wickedness by praising a reprobate life. The sons are said to be "taken", since the strong are overthrown with difficulty, but the daughters simply "made" perfumers, since the weak are easily scattered by bad example.
 
-**The bishop's due.** The [Didascalia](#c-ac68bdd290d7d448) quotes the verse in arguing that the bishop, like the king, takes from the people the ministers he needs; the [Apostolic Constitutions](#c-f7318082b43ec01d) apply the passage to supporting the bishop and clergy with tithes and first-fruits.
+**Daughters under a good one.** Elsewhere [Gregory](#c-3591f57f434582a1) turns the same trades to praise. The daughters are now chosen souls, instructed by their preacher: perfumers when they heal the wounds of sinners, cooks when their example sets hearts on fire for good works, bakers when they feed those who are advancing with "words of deep knowledge".
+
+**Each trade and its opposite.** [Bede](#c-fe307566e841c6da) understands the daughters as synagogues, the souls of the deceived, or thoughts, made to favor the king's iniquities with flattery. Against these ointment-makers he sets Mary Magdalene, ointment-maker of the good king; against the "furnace of vices", the heavenly love that burned in the disciples' hearts on the road; against the bakers who call madmen to the "feasts of heresies", the bread of truth.
+
+**A pattern for the bishop.** The [Didascalia Apostolorum](#c-ac68bdd290d7d448), whose text makes the daughters weavers and ministers of the king's house, uses the whole law as a precedent: as the king took from the people the services he required, so the bishop takes those he knows to be worthy and appoints them presbyters, deacons and subdeacons. The [Apostolic Constitutions](#c-f7318082b43ec01d) argue from it that the people owe the bishop still more than the king, since he is entrusted with preserving soul as well as body.
 '''

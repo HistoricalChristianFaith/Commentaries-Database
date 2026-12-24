@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "a7c512cbe3fe7cbd"
 covering_hash = "a7c512cbe3fe7cbd"
 input_count = 2
 text = '''
-Gregory the Dialogist reads Samuel's appointment of his sons in two ways. Taken literally, it shows that even a man "full of the spirit of prophecy" did not foresee that the judges he appointed would turn to greed. The mistakes of holy men therefore console later pastors who err in making appointments, but those who knowingly promote the reprobate cannot shelter behind Samuel's example: he acted innocently only because no signs of future wickedness were visible ([Gregory](#c-1afe17740c42dd30)).
+[Gregory the Dialogist](#c-1afe17740c42dd30) reads the verse in two ways: as history, it consoles pastors whose appointments turn out badly, and warns them too; in [Gregory](#c-9b8e25e568e7a3ca)'s second reading, the aging Samuel is a figure of the priesthood.
 
-In a second, spiritual reading, Samuel signifies the new priesthood ([Gregory](#c-9b8e25e568e7a3ca)). He was young when priests preached heavenly things and confirmed them by holy conduct and miracles; he has grown old now that many priests follow the love of the world. Old in many priests, the priesthood still prophesies through those who keep their spiritual strength; or, taken of a single preacher, such men are old yet prophesy, because they "teach well but live badly". Setting their sons as judges is their ordaining others, who make a strong profession of priestly life that their later conduct does not keep.
+**"He made his sons judges."** Samuel was "full of the spirit of prophecy," yet, [Gregory](#c-1afe17740c42dd30) says, he did not know that his sons would turn to greed and bribes. It is no wonder, then, if those without prophecy are deceived in the appointments they make. But this example does not excuse anyone who knowingly promotes the reprobate: such a promotion is innocent only when no signs of later iniquity were apparent at the time. Gregory thinks the judges are called Samuel's "sons" so that they may be believed to have shared his manner of life when they were appointed. They stood firm as subjects and fell once in authority, so governing others should be held in fear, not desired.
+
+**"When Samuel was old."** In the figurative reading, [Gregory](#c-9b8e25e568e7a3ca) says Samuel was young when priests sought nothing earthly and lived what they preached, and grew old as holy conduct faded in some of them. He does not mean that the Church has no religious men, but that few of its preachers perfectly despise the world. Samuel is old and yet still prophesies, and this also fits a single preacher: such are those who, through negligence, "teach well but live badly." They set their sons as judges when they ordain men who "look upon the times of their more lax life." These are promoted only after professing a virtue that their later conduct will lack.
 '''

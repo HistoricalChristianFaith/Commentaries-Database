@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "899e69eed14c746d"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2160f30b3f7fb70a"
 covering_hash = "2160f30b3f7fb70a"
-input_count = 7
+input_count = 10
 text = '''
-[Chrysostom](#c-11bf4bfd4b57d92e) counts this verse among the "grievous things" the prophet listed to turn the people from asking for a king. [Aquinas](#c-535aba4a827993a9) allows that "even a good king, without being a tyrant, may take away the sons, and make them tribunes and centurions" for the common weal. The other readings are figurative.
+Is Samuel granting the king a right to the people's sons and labour, or warning them of what he will do? [Aquinas](#c-535aba4a827993a9) holds that God gave no such right: it was foretold that kings would usurp it, and Samuel spoke to deter the people. Yet he adds that even a good king "may take away the sons, and make them tribunes and centurions" to secure the common good. For [Chrysostom](#c-11bf4bfd4b57d92e), the minute list of royal services shows "the loving kindness of God", who wished to turn them from their design.
 
-**In the bad sense.** For [Gregory](#c-472d9758aa588148), tribunes and centurions are men so advanced in evil that they marshal forces against the innocent; since the centurion is named from a hundred, the number of perfection, he marks "the summit of wickedness". "The fields of the carnal ruler are the minds of his subjects": his plowmen corrupt simple hearts with wicked counsel and reap wicked works, and the makers of weapons and chariots devise both the evils and the craft to inflict them. [Bede](#c-b26b92e05308417d) makes the devil the appointer: tribunes lead "a hostile army against the camps of truth", centurions promise false perfection, plowers cultivate hearts "with the exercise of wicked doctrine", and the reapers who lead hearers on to secret mysteries are "proper to heretics, and especially is usually the invention of the Manicheans."
+**A warning and a punishment.** [Gregory](#c-267cf050b4c4987b) says the passage shows "what wicked kings will do and what good kings should avoid." If anyone insists that these things were written to be done, he answers that such a law is the punishment of a people that rejects the Lord: they unwillingly give their children to the king's service, having willingly removed them from "the liberty of God".
 
-**In the good sense.** [Gregory](#c-d9801797f5e05056) reads the same offices as stages of spiritual growth: tribunes are beginners, or simple men who kindle others by the examples of the saints; centurions are those perfected in spiritual teaching. They plow hearts "with the plowshare of exhortation" and reap good works, then make arms (keen counsels against the enemy's cunning) and chariots: "To make a chariot, therefore, is to raise up the height of right intention in the minds of hearers."
+**Captains, plowmen and armourers of a tyrant.** Reading the verse of a carnal ruler, [Gregory](#c-472d9758aa588148) takes the captains as men who command others in evil. The fields are the subjects' minds, plowed by those who persuade them to wickedness and reaped when they yield wicked works. To make weapons is to devise harms; to make chariots, to find the means of inflicting them.
 
-**The bishop's due.** The [Didascalia](#c-ac68bdd290d7d448) quotes the verse in arguing that as the king took the services he needed from the people, the bishop takes presbyters, deacons and subdeacons; the [Apostolic Constitutions](#c-f7318082b43ec01d) apply it to supporting the bishop and clergy with tithes and first-fruits.
+**The same offices in the Church.** [Gregory](#c-d9801797f5e05056) also reads them of the elect. In his text the captains are tribunes and centurions: the tribunes are beginners, or simple people who kindle others by the examples of the saints; the centurions are those perfected in both teaching and life. They plow hearts by exhortation and reap good works. Since the enemy always opposes those who act well, they then make chariots, which are right intention, and arms, which are keen counsels. He allows that these may be stages in one person or gifts shared among many.
+
+**The devil's service.** [Bede](#c-b26b92e05308417d) sees "the ancient corrupter" pressing a person's great deeds, like sons, into his own ranks: some lead an army against the truth, others promise followers the perfection of eternal life, others arm error with "dialectical snares". The plowmen can also be those who cultivate hearts with wicked doctrine, and the reapers heretics, especially Manicheans, who lead their hearers on to secret mysteries. The sons may be one person's acts or different persons.
+
+**A pattern for bishops.** The [Didascalia](#c-ac68bdd290d7d448) wants bishops honoured as kings and sustained by the people's tribute, and takes the king's levy as a precedent: as he took the services he required in proportion to the people, so the bishop takes those he knows to be worthy and appoints presbyters, deacons and subdeacons as need requires. The [Apostolic Constitutions](#c-f7318082b43ec01d) also ask that the people maintain the clergy, and add that the bishop should receive even more than the king, who managed soldiers to preserve bodies, while the bishop's office guards body and soul.
 '''

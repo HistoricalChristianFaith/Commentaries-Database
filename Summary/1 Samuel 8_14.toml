@@ -1,15 +1,23 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "32f6e96767c532d9"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a5a540c4ba07859e"
 covering_hash = "a5a540c4ba07859e"
-input_count = 6
+input_count = 10
 text = '''
-[Chrysostom](#c-11bf4bfd4b57d92e) reads Samuel's whole list as "a number of grievous things" gathered to turn the people from asking for a king, without naming the fields. The [Didascalia](#c-ac68bdd290d7d448) and the [Apostolic Constitutions](#c-f7318082b43ec01d) cite Samuel's law in arguing that the people should support the bishop as subjects supplied a king.
+Does Samuel grant the king a right to his subjects' land, or warn them of what a bad king will do? [Gregory](#c-267cf050b4c4987b) says the history shows "what wicked kings will do and what good kings should avoid": kings ought to help those under them, "not to seize their fields, vineyards, and olive groves." [Aquinas](#c-535aba4a827993a9), in the 13th century, says that God did not give the king this right by divine institution; it was foretold that kings would usurp it by unjust laws. He adds that even a good king, without being a tyrant, may take many things from his subjects "in order to secure the common weal."
 
-**What is taken, in the bad sense.** For [Gregory](#c-b80ce7bea3e72877), the fields of good men are their devoted hearers, the vineyards those who pass on the word of life to others, the olive groves hearts advancing in mercy. "But when a king is established, the fields are taken away": when carnal men rise to govern, some good hearers take up their examples of wickedness. The king's servants who receive them are those so bound to tyrants by iniquity that they no longer depart from them. [Bede](#c-edbcf814f0e14234) makes the taker the devil, who seizes the stores of spiritual virtues, love and mercy, and subjects them "to the pleasures of unclean spirits."
+**A warning, and a punishment.** [Chrysostom](#c-11bf4bfd4b57d92e) sees the prophet's wisdom, or rather God's kindness, in this list of hardships, which was meant to turn the people from their plan. [Gregory](#c-267cf050b4c4987b) argues that if anyone takes these things as written to be done, then this is a law of tyrants, punishing a people who rejected the Lord: it was not unjust that someone should lose fields and vineyards "who willingly cast off the Lord reigning over him."
 
-**What is taken, in the good sense.** In his second reading [Gregory](#c-bb8f06e0fcef6dc2) makes the king the chosen preacher, who takes away our fields (the pleasures of the flesh), vineyards (intoxicating lusts, the "grape of gall" of Deuteronomy) and olive groves (works of false mercy). The servants who receive them are the demons: "For evil spirits are the servants of holy men," since their attacks win the saints their crowns, and what furthers the saints' glory adds to the demons' damnation.
+**Fields, vineyards and oliveyards.** Gregory also reads the verse spiritually, in two opposite ways. In the first, [Gregory](#c-b80ce7bea3e72877) has a bad ruler in view: the fields are devoted minds that bear good works, the vineyards those who go on to offer the word of life to others, and the olive groves hearts that advance in mercy. They are taken when carnal men come to govern and their example leads some good listeners astray.
+
+In the second, [Gregory](#c-bb8f06e0fcef6dc2) makes the king the chosen preacher, who takes away the pleasures of the flesh, the intoxicating lusts of the mind and the works of false mercy, teaching that no work has merit unless it comes from a good intention.
+
+For [Bede](#c-edbcf814f0e14234) the loss is spiritual: the stores of virtue, the fruits of fervent love and the gifts of mercy are taken away and made subject to "the pleasures of unclean spirits."
+
+**"To his servants."** Under the bad ruler, [Gregory](#c-b80ce7bea3e72877) takes the servants to be the reprobate supporters of carnal prelates, bound to the wills of tyrants. Under the good preacher, [Gregory](#c-bb8f06e0fcef6dc2) says they are evil spirits, who serve holy people by stirring up the battles for which they are crowned. What is taken is assigned to them because each sinner's return adds to their damnation, and because converts recognize that the demons' deceit had held them in sin.
+
+**The bishop as king.** The [Didascalia](#c-ac68bdd290d7d448) quotes the verse within Samuel's whole speech as a pattern for the Church: believers should offer their bishops tribute as to kings, and the bishop, like the king, takes from the people those he finds worthy to be presbyters, deacons and subdeacons. The [Apostolic Constitutions](#c-f7318082b43ec01d) goes further: the bishop should receive more than the king did, since the king had charge of bodies only, while the priestly office preserves "both body and soul from dangers."
 '''

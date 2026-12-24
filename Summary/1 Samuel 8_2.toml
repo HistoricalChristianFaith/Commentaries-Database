@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "65b749f21a12a442"
 covering_hash = "65b749f21a12a442"
 input_count = 3
 text = '''
-Jerome glosses the name Joel as "beginning, or was of God" ([Jerome](#c-96a9d224ea180959)). Bede gives the same meaning for Joel, adds that Abiah means "father" and Beersheba "well of the oath", and builds a reading on these names ([Bede](#c-6f4a383dcfaa8597)). Beersheba, where Abraham and Isaac swore a covenant with Abimelech, figures the fountain of salvation that washes circumcised and uncircumcised alike, and the brothers, true to the name "beginning", began but did not persevere to the end. Morally, he says, when one of us cools in spiritual fervor and puts base, earthly thoughts before his mind, it is as if the aging Samuel set degenerate sons as judges in Beersheba.
+Samuel's sons soon went wrong, and two of these commentaries ask what their names say about them. [Gregory](#c-1afe17740c42dd30) thinks the names are carefully recorded so that the virtue "which was then in them might be recognized": before they took office, no sign of their later depravity had been seen. [Bede](#c-6f4a383dcfaa8597) reads in the names the good beginning from which they fell. Joel, he says, means "beginning" or "was of God" (the two senses [Jerome](#c-96a9d224ea180959) also gives), and Abiah stands for "father". In his figurative reading the brothers, true to their name, "began but did not persevere to the end, to be saved"; once belonging to God and worthy of the name of the patriarchs, they came to prefer "their own traditions and crimes over both the law and grace."
 
-Gregory dwells on the moment of their appointment: the judges are called Samuel's sons to show they were adorned with his manner of life, not only begotten by him, and their names are recorded so that "that form of virtue which was then in them might be recognized" ([Gregory](#c-1afe17740c42dd30)).
+**What the appointment teaches.** For [Gregory](#c-1afe17740c42dd30), even a man full of the spirit of prophecy did not know how his sons would turn out, which consoles pastors whose appointments go wrong. But it is no excuse for those who knowingly promote the reprobate: such a promotion is innocent only when no signs of later iniquity were apparent at the time. He also draws a warning. The sons stood firm as subjects and fell when placed in authority, so even those who live well under a superior should regard governing others with fear, not desire.
+
+**Judges in Beersheba.** [Bede](#c-6f4a383dcfaa8597) explains Beersheba as "well of the oath", the place where Abraham and Isaac swore a covenant with Abimelech. He takes it to signify the fountain of salvation that washes circumcised and uncircumcised in one faith; the brothers are made judges there so that they may "both offer and drink the fountain of life." He then applies the verse to any of us who cool in fervor and put base and earthly thoughts first: it is as if the aging Samuel set his degenerate sons as judges in Beersheba, since "the perverse senses are subject to the mystery of baptism."
 '''

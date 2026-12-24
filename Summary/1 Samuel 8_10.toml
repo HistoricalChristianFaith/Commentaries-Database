@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "47e9dbd6ddf8a3e1"
 covering_hash = "47e9dbd6ddf8a3e1"
 input_count = 3
 text = '''
-[Cyril](#c-7152d28f20bf4d4c) says that in announcing the rights of the kingdom Samuel "terrified them with very many fears," turning them from "unsound and unholy thoughts." [Gregory](#c-38c1c416a304f807) sees God's dispensation answering human folly: "The laws of men are set before those who despise the laws of God," so that, hearing the harsh burdens of human servitude, the people might reckon how intolerable man's commands would be, when God "was not so much commanding as advising them not to seek this."
+Samuel's report to the people is read by [Cyril](#c-7152d28f20bf4d4c) as a warning meant to deter them, by [Gregory](#c-38c1c416a304f807) as a fitting answer to their contempt for God's counsel, and by the [Didascalia](#c-ac68bdd290d7d448) as a pattern for what Christians owe their bishops.
 
-The [Didascalia](#c-ac68bdd290d7d448), quoting Samuel's law of the king, applies it to the Church: as the king of so numerous a people took from them the services he needed, so the bishop takes from the people presbyters, deacons and subdeacons for his ministry, and is to be sustained by them like a king.
+[Cyril of Alexandria](#c-7152d28f20bf4d4c) takes the announcement as an attempt to dissuade. Israel's affairs under God's own rule were "arranged in the best possible order" when the people asked for a king. Samuel, in announcing "the rights of the kingdom," "terrified them with very many fears" to turn them from "such unsound and unholy thoughts," yet they insisted no less.
+
+[Gregory](#c-38c1c416a304f807) sees God's "pious dispensation" answering human audacity: "The laws of men are set before those who despise the laws of God." Those who had spurned God's mild counsels hear the harsh burdens of human servitude proclaimed, so that they might reckon how intolerable a man's commands would be. In the matter of a king God, he adds, was "not so much commanding as advising them not to seek this." But carnal hearts, reckless and hardened, do not understand what they wrongly propose, and so cannot be helped by the counsel of the wiser.
+
+The [Didascalia Apostolorum](#c-ac68bdd290d7d448) puts the words to a different use. It quotes Samuel's speech to show that Christians should regard their bishops as kings, offer them tribute, and sustain them and those with them. As the king took from the people the services he required, in proportion to their number, so the bishop takes from the people those he knows to be worthy, and appoints presbyters as counsellors, with as many deacons and subdeacons as the ministry needs.
 '''

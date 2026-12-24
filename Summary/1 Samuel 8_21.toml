@@ -1,13 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "5ba0195977fd423a"
-covering_hash = "5ba0195977fd423a"
-input_count = 2
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8ce8bb8255197139"
+covering_hash = "8ce8bb8255197139"
+input_count = 3
 text = '''
-[Gregory](#c-3a7e3c7ea92b5cf8) contrasts the two hearings: the people did not hear Samuel, but Samuel heard them, because spiritual men weigh inwardly what proud speech "amounts to in the divine judgment". Speaking the words "in the ears of the Lord" he reads two ways: holy men, joined to God by great love, intercede for sinners with the confidence of intimates; or they pray for sinners in secret, not to be seen by men (Matthew 6:5), since "a prayer can by no means reach God which is brought forth with the intention of being recognized by men."
+Gregory the Dialogist comments on this verse three times: twice ([Gregory](#c-3a7e3c7ea92b5cf8) and [Gregory](#c-2c3db44a8585a630) again) he reads Samuel as the holy man who prays for sinners, and once ([Gregory](#c-78d0295b74966625)) as the superior who receives novices into the religious life.
 
-In a later chapter [Gregory](#c-78d0295b74966625) applies the verse to novices: superiors hear only what those seeking the religious habit promise outwardly, and offer those promises to God, who examines the heart and will demand an account. "Let the minds of our novices hear this and tremble." This too is done in secret, as one speaks in a friend's ear.
+**"Samuel heard."** [Gregory](#c-3a7e3c7ea92b5cf8) says that Samuel heard the people, though they did not hear him: spiritual men weigh inwardly what proud words amount to in God's judgment. [Gregory](#c-2c3db44a8585a630) adds that this hearing was not consent. Samuel heard "so as to know what was being said, not so as to grant what was being asked"; only in the next verse does God command him to comply.
+
+**"In the ears of the LORD."** We speak in the ears of those with whom we are intimate, says [Gregory](#c-3a7e3c7ea92b5cf8), and so holy men, joined to God in love, bring him the people's sins in confession and intercession. Or perhaps the phrase means that they do not reveal such prayers to men, since a prayer made in order to be noticed by men cannot reach God.
+
+**Was the prayer answered?** [Gregory](#c-2c3db44a8585a630) says that Samuel was both "heard and not heard": he did not obtain the people's correction, but he learned what he himself ought to do. Holy men who pray devoutly for sinners are kept by God's help from being polluted by crimes they cannot wash away.
+
+**Novices and their promises.** In another reading, [Gregory](#c-78d0295b74966625) takes the people's voice as the words of those seeking "the habit of holy life". A superior hears only what they profess outwardly, so he offers their promises to God, who examines hearts and will demand an account of what was promised.
 '''

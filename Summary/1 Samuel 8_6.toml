@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "d829c3656ecbfd52"
-covering_hash = "086a5ffbbad049e3"
-input_count = 2
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "5e2bc0ce75b2d718"
+covering_hash = "5e2bc0ce75b2d718"
+input_count = 4
 text = '''
-[Gregory](#c-7f2091ad1e87458e) reads Samuel's displeasure as that of a holy ruler: what grieves such men is "not so much that they are despised, but that those who despise them do not please God," since they would rather have their subjects share their eternal reward. He dwells on the phrase "in the eyes of Samuel": the eyes of the saints are "the understanding of reason, opened by the grace of the Holy Spirit," unlike the worldly wise, who see only with the eyes the serpent opened; so "by spiritual men nothing is despised before it is judged to be worthy of contempt." Samuel's prayer then shows humility: he asks God whether he ought to assent to the people's petition.
+[Gregory](#c-7f2091ad1e87458e) explains why the request displeased Samuel: when holy men are despised by their subjects, what troubles them is "not so much that they are despised, but that those who despise them do not please God." [Cyril](#c-7152d28f20bf4d4c) sets the request in Israel's history. God had ruled the people through Moses, Joshua, the judges and Samuel, and their affairs were in the best possible order when they shook off, "as it were, the yoke of the kingdom under God." [Origen](#c-1ad25431e15e35eb) likewise says that they had despised the Lord who reigned over them, and he takes Saul, the king they asked for, as a type of the evil spirit.
 
-[Bede](#c-8bdce505d1f9b269) reads the verse of Christ and the Church. Samuel's eyes are "the wise in Christ, who are the eyes of the Church," displeased by the unbelief of the Jews, who chose an earthly kingdom over the heavenly. Samuel's prayer is the Savior's prayer for them, made in person while he was in the world and after the ascension through his members, such as James the Lord's brother, whose knees were believed to have grown hard as a camel's from praying for the people.
+**"Displeased Samuel."** The text Gregory comments on says that the matter displeased "in the eyes of Samuel." For [Gregory](#c-7f2091ad1e87458e) these eyes are "the understanding of reason, opened by the grace of the Holy Spirit": spiritual men despise nothing before the mind's spiritual insight has judged it worthy of contempt. [Bede](#c-8bdce505d1f9b269) reads the eyes as the wise in Christ, "the eyes of the Church," who were displeased by the unbelief of the Jews in choosing, although in ignorance, an earthly kingdom over the heavenly one.
+
+**"Samuel prayed."** [Gregory](#c-7f2091ad1e87458e) sees humility here: the more holy men are filled with the Spirit's grace, the less they presume on their own virtue, so Samuel asks God whether he ought to consent to the people's petition. [Bede](#c-8bdce505d1f9b269) sees the Savior praying for the salvation of those who refused his kingdom, either by himself while in the world or through his members even after the ascension, as when James, the brother of the Lord, prayed so insistently for the people attending the temple.
 '''
