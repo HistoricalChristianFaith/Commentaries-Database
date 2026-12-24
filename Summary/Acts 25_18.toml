@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "63cf939f8e501a86"
+covering_hash = "63cf939f8e501a86"
+input_count = 4
+text = '''
+Festus says the accusers brought no such charge as he supposed, yet they had in fact accused Paul. [Chrysostom](#c-b5c19f1f2a0dc118) raises the difficulty and answers it: they did bring a charge, "but they did not prove it." The accusers' own "evil design and daring plot against him," he explains, gave cause to surmise the sort of thing Festus supposed, but the examination "brought out nothing of the kind." [Theophylact](#c-c8139995ee82004e) likewise says that they brought accusations and did not prove them, but gives as the reason that "their slander and audacity seemed suspicious," and that the examination confirmed nothing.
+
+[Chrysostom](#c-b5c19f1f2a0dc118) also weighs who is speaking. Because it is the governor who says these things, "he is a witness above all suspicion," and his report both vindicates Paul and condemns the accusers. Chrysostom sets him in a line of those who gave judgment against them, with Lysias, Felix and Agrippa, and notes that Festus did so "although he wished to gratify them." In an earlier passage of the same homily, [Chrysostom](#c-653723d917f2b688) paraphrases the governor as saying that he gave Paul the opportunity to speak for himself and "found no fault in him." [Cassiodorus](#c-624664cac89b92cc), retelling the whole report in brief, has Festus declare that Paul had appealed to Caesar as a man "oppressed by the dishonesty of the Jews."
+'''

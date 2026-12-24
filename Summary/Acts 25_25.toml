@@ -1,11 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "4f19e67e2b5cb0d4"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f507a3b1bdebc3ae"
 covering_hash = "f507a3b1bdebc3ae"
-input_count = 4
+input_count = 5
 text = '''
-[Chrysostom](#c-3312f2ab81bd957e) reads Festus's words as a public victory: with Paul brought out, "see how he is proclaimed as conqueror", for "Festus himself acquits him from the charges", and after so many examinations "the governor finds not how he may condemn him." In another passage [Chrysostom](#c-5ae64a0a3ec9b353) draws from the finding that Paul "did right in appealing to Cæsar": if the Jews at Jerusalem raged against him with no great charge to allege, he had good reason to go to Caesar. [Theophylact](#c-516ed834a05a455c) notes that the judge testifies Paul is innocent yet does not free him, and sees the appeal as the Lord's arrangement, so that Paul's own prediction "I must also see Rome" would be fulfilled and he would arrive "free from all suspicion." [Oecumenius](#c-b8bd32c03d362e10) comments only on the title, saying Festus calls the ruler "Emperor" out of habit, as he calls him Caesar.
+[Chrysostom](#c-3312f2ab81bd957e) hears in Festus' words a public acquittal: Paul is brought out and "proclaimed as conqueror", and the governor accuses the Jews in the very act of clearing him. They had said Paul was worthy of death; after repeated examinations the judge "finds not how he may condemn him."
+
+**"Nothing worthy of death."** [Theophylact](#c-516ed834a05a455c) also takes this as the judge's own testimony that Paul was innocent, but points out that Festus still did not free him. He explains this by providence: the Lord arranged that Paul should mention Caesar, since those who appealed to Caesar had to be sent to Rome, and so Paul's own prediction, "I must also see Rome" (Acts 19:21), would be fulfilled.
+
+**"He himself hath appealed to Augustus."** For [Chrysostom](#c-5ae64a0a3ec9b353), Festus' finding shows that Paul "did right in appealing": his accusers had no great matter to allege, yet those at Jerusalem were mad against him, so he had good reason to go to Caesar. [Oecumenius](#c-b8bd32c03d362e10) comments on the titles: Festus calls the ruler to whom Paul appealed "Emperor" out of habit, as he does "Caesar", and gives him the title "master" when he says he has nothing certain to write.
+
+**"I have determined to send him."** [Chrysostom](#c-5ae64a0a3ec9b353) says the Jews became "unwilling heralds" of their own wickedness and of Paul's virtue, even to the emperor. Acquitted by so many judges, Paul was carried to Rome "with more renown than if he had gone thither without bonds", and not as an impostor. [Theophylact](#c-516ed834a05a455c) likewise has him arrive "free from all suspicion", adding that he had left everything, parents and teachers alike. [Cassiodorus](#c-3e0476303c0a520c) has Festus explain the hearing before Agrippa by this sending: the truth was to be known, and Paul sent to Caesar with an explanation of the case.
 '''

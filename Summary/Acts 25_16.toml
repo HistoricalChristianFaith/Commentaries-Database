@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "75ce26df3d5a2972"
+covering_hash = "3fd170fae35179a4"
+input_count = 4
+text = '''
+Festus's reply is read here as a rebuke to Paul's accusers, and as a rule of justice by which other judgments can be measured. [Chrysostom](#c-653723d917f2b688) points out that the charge against the accusers comes "not from Paul, but also from the governor": they wanted judgment against Paul, and Festus answered, "to their shame," that Romans do not give a man up before he has had an opportunity to speak for himself. Of Festus's whole report to Agrippa, [Chrysostom](#c-b5c19f1f2a0dc118) adds that a governor who says such things is "a witness above all suspicion," and that he goes against them although he had wished to gratify them.
+
+[Theophylact](#c-198f57202443ebf7) turns the Roman rule against Pilate. In handing Jesus over, he says, Pilate despised "both the judgment of God and Roman law" to please the murderers, though he was answerable for so unlawful an act to the emperor who had sent him.
+
+[Theodoret](#c-abf3ab48c925379f) appeals to the verse in his own case. He has been barred from visiting other cities, with no indictment published, no prosecutor present and no conviction, and was never even asked whether or why he was assembling synods. He submits, "for we know the reward of the wronged," but recalls that Festus, who insisted that the accused must face his accusers and answer for himself, was "no believer in our Master, Christ, but was a slave to the errors of polytheism."
+'''

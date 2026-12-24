@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "be70cc68b3b02c10"
+covering_hash = "be70cc68b3b02c10"
+input_count = 3
+text = '''
+[Chrysostom](#c-653723d917f2b688) hears in Festus's account of the hearing a charge against Paul's accusers that comes "not from Paul, but also from the governor." Putting the governor's meaning into his own words, he has him say that Romans do not give a man up before he has had an opportunity to speak for himself, and then: "But I did give him (such opportunity), and I found no fault in him." Later in the homily [Chrysostom](#c-b5c19f1f2a0dc118) explains why this counts for so much: when it is the governor who says these things, "he is a witness above all suspicion." The accusers did bring a charge, he adds, but they did not prove it; their plot against Paul gave cause to suppose him charged with some evil, "but the examination brought out nothing of the kind."
+
+He does not clear Festus himself, however. In saying that he "doubted" about such questions, the governor, says [Chrysostom](#c-653723d917f2b688), "casts a veil also over his own wrong"; and [Chrysostom](#c-b5c19f1f2a0dc118) grants that such matters went beyond a judge's hearing, but asks him why, if he was at a loss, he would drag Paul to Jerusalem. He notes too that Festus gave sentence against the accusers although he wished to gratify them.
+
+[Cassiodorus](#c-624664cac89b92cc) only retells the scene: Festus related the events to Agrippa in order, and declared that Paul, "oppressed by the dishonesty of the Jews, had appealed to Caesar."
+'''

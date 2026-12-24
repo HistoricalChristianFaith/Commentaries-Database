@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "bfad0830ea4208a7"
-covering_hash = "bfad0830ea4208a7"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f3355ad3925bc7f4"
+covering_hash = "f3355ad3925bc7f4"
 input_count = 6
 text = '''
-[Chrysostom](#c-c3e8cf34504b58e0), [Oecumenius](#c-0da70b2ed623b60d), [Theodoret](#c-88df288e4cf94401), [Cassiodorus](#c-495ded5febdfad79) and [Bede](#c-7f1893e03970718d) each give a reason for Paul's appeal to Caesar, and [Chrysostom](#c-52c9b8c24134ded7) also reads the wording of his reply closely.
+Why does Paul appeal to Caesar, when he has just said that he does not refuse to die? [Chrysostom](#c-c3e8cf34504b58e0) asks whether it shows unbelief, since Paul had already been told that he must bear witness in Rome. He answers that Paul "did it, because he so strongly believed": to run into countless dangers on the strength of that promise would have been tempting God, so Paul does all that lies in him and commits the whole to God. [Theodoret](#c-e211300a884dceb8) says that Paul appealed "not because he clung to this present life, but in obedience to the divine law". [Bede](#c-7f1893e03970718d) looks to what the appeal would gain: Paul hastens to Rome so that he may go on preaching longer and many may believe, and so be crowned as he goes to Christ.
 
-**"I refuse not to die"**: [Chrysostom](#c-52c9b8c24134ded7) says Paul here relaxes the sternness of his speech and passes "sentence against myself," because "along with boldness of speech there must be also justness of cause, so as to abash (the hearer)." Paul claims neither that he is not worthy of death nor that he deserves acquittal, only that he is ready to be tried before Caesar.
+**A rule for Christians in danger.** [Theodoret](#c-e211300a884dceb8) uses the appeal in a letter to teach that no one should leave life unbidden, but should await a natural or a violent death. Christ told the persecuted to flee from city to city, and himself more than once avoided the violence of the Jews; he "does not wish us to throw ourselves into obvious peril".
 
-**"No man may deliver me"**: [Chrysostom](#c-52c9b8c24134ded7) observes that Paul says "no man" rather than "thou," "that it might be no affront" to Festus. In another passage [Chrysostom](#c-c3e8cf34504b58e0) hears a quiet reproof of the governor and says the words put him in fear, while giving him Paul's appeal as an excuse to offer the Jews.
+**"I refuse not to die."** [Chrysostom](#c-52c9b8c24134ded7) hears Paul softening his tone here, after reproving Festus, by pronouncing a conditional sentence on himself: bold speech needs a just cause as well. Paul claims neither that he does not deserve death nor that he deserves acquittal, only that he is ready to be tried before Caesar.
 
-**Why the appeal**: [Chrysostom](#c-c3e8cf34504b58e0) meets the objection that, having been promised he would bear witness in Rome, Paul acted "as if unbelieving": rather, "he did it, because he so strongly believed," since relying recklessly on the promise "would have been a tempting of God"; Paul does his part and commits the whole to God. [Chrysostom](#c-52c9b8c24134ded7) adds that remembering the vision made him "the more confident to appeal." [Oecumenius](#c-0da70b2ed623b60d) says Paul wished "to escape the hands of the Jews," and [Theodoret](#c-88df288e4cf94401) that he appealed "upon learning of the Jews' plot against him." [Cassiodorus](#c-495ded5febdfad79) ties the appeal to his innocence under persecution. [Bede](#c-7f1893e03970718d) gives a missionary reason: Paul hastens to Rome "so that he may persist longer in preaching," that many may believe and he may be crowned with them as he goes to Christ.
+**"No man may deliver me unto them."** Paul says "no man" rather than singling out Festus, [Chrysostom](#c-52c9b8c24134ded7) notes, so as not to affront him. Yet the words are also a quiet reproof, [Chrysostom](#c-c3e8cf34504b58e0) says: they put the governor in fear, so that he could not sacrifice Paul to the Jews even if he wished, while the appeal gave him an excuse to offer them.
 
-**"Caesar"**: [Oecumenius](#c-0da70b2ed623b60d) explains that the name signifies "king" in Roman usage, a common title rather than a private name, noting that Christ suffered under Tiberius Caesar and Paul was executed under Nero Caesar.
+**"Caesar."** [Oecumenius](#c-0da70b2ed623b60d) explains that this is not the emperor's private name but a common title, used of all the kings of the Romans. Paul, wishing to escape the hands of the Jews, asks to be tried before the emperor in Rome, where, Oecumenius adds, he was executed under Nero Caesar.
 '''

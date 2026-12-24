@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "46ccf73b5683ab59"
 covering_hash = "46ccf73b5683ab59"
 input_count = 6
 text = '''
-[Chrysostom](#c-6ae03823ed19f62e), [Bede](#c-f6e53a6ddee0aed4), [Oecumenius](#c-b2a709c2ce2d550f) and [Theophylact](#c-5975d4a0a3a921ef) are concerned with who this Agrippa was or why he is called king; Chrysostom also draws a lesson from the delay.
+The comments on this verse mostly ask who this Agrippa was and in what sense he was a king; [Chrysostom](#c-78831a0cad80e0ec) also asks what his visit meant for Paul.
 
-**Which Agrippa**: [Chrysostom](#c-6ae03823ed19f62e) says this king Agrippa, "who was also a Herod," was a different Agrippa from the one of James's time, "so that this is the fourth (Herod)." [Bede](#c-f6e53a6ddee0aed4) identifies him as "the son of Herod Agrippa, whom we read above was killed by the angel," who came with his sister and held the kingdom of Judea until the destruction of Jerusalem, "always friendly to the Romans."
+**Which Agrippa.** [Chrysostom](#c-6ae03823ed19f62e) notes that he "was also a Herod", but a different one from the Agrippa of James' time: he came after him, and was the fourth Herod. [Bede](#c-f6e53a6ddee0aed4) identifies him as the son of the Herod Agrippa who was killed by the angel, and says that he came to Caesarea with his sister. This Agrippa, he adds, held the kingdom of Judea until the destruction of Jerusalem, "always friendly to the Romans, and safest from all that Jewish sedition."
 
-**"King"**: [Oecumenius](#c-b2a709c2ce2d550f), in an excerpt his catena gives to Ammonius, offers two explanations: Agrippa held "the rank of king in the provinces" and so was addressed as king, or perhaps he was king of the eastern parts while Nero ruled the west from Rome. [Theophylact](#c-5975d4a0a3a921ef) gives the same two options, calling Agrippa possibly "a viceroy of the king in the eastern provinces," and adds that Herod too was called king as a viceroy.
+**"King."** [Oecumenius](#c-b2a709c2ce2d550f), in an excerpt his catena gives to Ammonius, offers two explanations. Agrippa held the rank of king in the provinces and so was addressed as one, or perhaps he really was king of the eastern parts, while Nero ruled the western. [Theophylact](#c-5975d4a0a3a921ef) gives much the same pair, calling him in the first case a viceroy in the eastern provinces, and adds that Herod too was called a king because he was a viceroy.
 
-**The delay and the visit**: [Chrysostom](#c-6ae03823ed19f62e) sees in the passing days a lesson that "the evil design against him prevails nothing, God not permitting it." In a later passage [Chrysostom](#c-78831a0cad80e0ec) notes that the case is laid before Agrippa "so that there should be other hearers once more": the king, the army and Bernice. [Cassiodorus](#c-624664cac89b92cc) simply retells the arrival of Agrippa and Bernice to greet Festus.
+**The visit.** [Chrysostom](#c-78831a0cad80e0ec) sees a purpose in Festus's telling Agrippa of the matter: it was "so that there should be other hearers once more, both the king, and the army, and Bernice."
 '''
