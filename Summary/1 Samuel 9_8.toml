@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "94d07cafd060ab60"
 covering_hash = "94d07cafd060ab60"
 input_count = 3
 text = '''
-[Jerome](#c-81b01b8d1813de20) denies that the servant's quarter shekel shows prophecy was for sale. Scripture never says Samuel took it, and even if he did, "it should be reckoned rather as offerings for the tabernacle than as payment for prophecy." Priests who would sell prophecy should take its five obols, "not the prices of country estates."
+Did Samuel take money for prophecy? [Jerome](#c-81b01b8d1813de20) answers that Scripture does not say he accepted the silver, or even that it was offered to him; instead, the prophet fed his visitors. Even supposing he did accept it, it should be counted "rather as offerings for the tabernacle than as payment for prophecy". Jerome then turns the small sum, five obols, against priests of his own day: if they wish to sell prophecy, let them take that much, "not the prices of country estates". [Gregory](#c-147a5492d8352c50) argues from the title "man of God": a prophet with his word for sale would not be one, nor have the spirit of prophecy. The servant's words show the devotion of the one approaching, since Saul was ashamed to come empty-handed.
 
-[Gregory](#c-147a5492d8352c50) likewise warns simpler readers not to suspect avarice in the man of God: the gift shows the reverence of Saul, who was "ashamed to appear empty-handed in his sight." Spiritually, after making Saul timid, the Spirit makes the elect bold. The silver in the boy's hand is "the divine word in the power of knowing": a word truly felt with love, which the reprobate can speak but not taste. The fourth part is the share of preaching left to bishops and doctors until the end of the world, after the prophets, apostles and martyrs had given theirs.
+Gregory and Bede each read the coin allegorically, but differently. For [Gregory](#c-147a5492d8352c50), silver is the divine word, and it is in the servant's hand when holy men, through humility, love the heavenly things they speak of; the reprobate can say the same words without tasting them. Prophets, apostles and martyrs each gave their quarter, and the last is the preaching of bishops and doctors until the end of the world. The authority to preach, he adds, is entrusted only to those known to love what they speak of.
 
-[Bede](#c-bcded54fd88f1479) makes the shekel the perfection of salvation in four parts: faith in the coming incarnation, the sacraments of the New Testament, the eternal kingdom at death, and the resurrection. The quarter in the servant's hand is the old faithful people's "hope and faith of Christ to come in the flesh", offered so that they may be taught their way, which is Christ.
+For [Bede](#c-bcded54fd88f1479), the whole shekel is the perfection of human salvation, reached in four stages: Old Testament faith in the incarnation to come, the sacraments of the New Testament, entry into the eternal kingdom at death, and the resurrection of the flesh. The servant, speaking for the faithful of old, holds the first. He tells Saul, who signifies Christ, that they should confess this hope to the ministers of the Incarnate Word, to be taught more fully about "our way, which is Christ".
 '''

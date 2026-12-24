@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "d82b68238006c7cd"
 covering_hash = "d82b68238006c7cd"
 input_count = 2
 text = '''
-Both commentators read Saul's welcome at the feast allegorically. [Gregory](#c-2d16eb5f1ced5ca3) sees Samuel as the Church's preacher raising a chosen hearer to the knowledge of heavenly things. He takes up Saul's servant too because, as Paul told the carnal Corinthians (1 Cor 3:1), lofty things are revealed only to those who have a spiritual sense: the servant is the heart, which forsakes us when we are bent on earthly things. The hall is "the breadth of charity", and the chief seat is the higher place of preachers, like the elders around the throne in Revelation 4:4, a sign that Saul is a pastor still to come. Thirty, three times ten, signifies faith in the Trinity worked out through the ten commandments.
+Both commentaries read this meal as a figure, but they see different people in it. For [Gregory](#c-2d16eb5f1ced5ca3), Samuel is the preacher who opens lofty teaching to a chosen hearer, and Saul is the future pastor. The servant matters because he stands for the heart's intention, set on spiritual things: teachers command difficult things and reveal lofty ones to those they consider spiritual, whereas Paul gave the still carnal Corinthians milk. The dining hall is the breadth of charity in which such a hearer dwells, or else love is the way in and the hall itself is "the beauty of the spiritual life". Saul sits at the head because a ruler of the Church, though he holds the same faith as the rest, should surpass them in virtue as well as in dignity. He reaches that place through divine grace and the instruction of his elders.
 
-[Bede](#c-9c4358fe76b4a7f5) explains that the word for the dining hall comes from its three couches. He makes Samuel John the Baptist, who called many "to the feasts of virtues" but set Christ and his apostles above them all, since only Christ's baptism opens the hall of the heavenly kingdom. Like Gregory, he reads the thirty guests as those who fulfil the Decalogue through knowing the Trinity.
+[Bede](#c-9c4358fe76b4a7f5), after explaining that the dining hall is named from the three couches on which guests reclined, turns to John the Baptist. By his preaching John called many "to the feasts of virtues", yet he preferred Christ and His apostles to them all, though they came later. This was right, Bede says, because only through Christ's baptism, which began to be given by their ministry, could the hall of the heavenly kingdom be opened.
+
+Both also find the Trinity and the ten commandments in the guests. [Gregory](#c-2d16eb5f1ced5ca3) works it out from the number thirty, three times ten: these are people who hold the "faith which works through love". [Bede](#c-9c4358fe76b4a7f5) says that those John taught would fulfill the Decalogue through recognizing the Trinity.
 '''

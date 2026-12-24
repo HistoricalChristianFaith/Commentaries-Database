@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "75ccb57a466521a2"
 covering_hash = "75ccb57a466521a2"
 input_count = 6
 text = '''
-[Gregory](#c-3af3bb7f37ab5063) reads "chosen and good" in several ways across his commentary and the Morals, while [Bede](#c-5aadea126fc3662e) turns Saul's preeminence and name toward Christ.
+Most of the comment here is Gregory the Dialogist's, who asks why Saul, the son of a harsh man, is called "chosen and good", and explains the words in more than one way. [Gregory](#c-3af3bb7f37ab5063) first takes Saul as a figure of the bad pastor, while [Gregory](#c-0a5450a4a7c62b37) in his next chapter takes him as a figure of the good one. [Bede](#c-5aadea126fc3662e) applies Saul's name to Christ.
 
-**"A choice young man, and a goodly"**: [Gregory](#c-3af3bb7f37ab5063) asks how the son of a "harsh" man can be called chosen and good. He is chosen "not according to grace, but according to judgment," and good because God's justice permits reprobate pastors to rule; none is better because he is most fit to carry out divine judgments. [Gregory](#c-2fa89de75a04cdf8) adds alternatives: the words are praise, so that when the king the people requested fails them in battle their presumption is confounded; or Saul was chosen and good as he then was, not as he was foreseen to be, so the words are taken favourably up to his rejection for disobedience. In the Morals, [Gregory](#c-1769d05469016f70) calls Saul "hay" and reprobate before God, yet "in the order of causes was choice and good." In the next chapter of his commentary, [Gregory](#c-0a5450a4a7c62b37) makes Saul the chosen imitator of the holy Fathers fit to govern the Church, profiting others without loss to himself, unlike Judas, chosen for ministry but not good.
+**Chosen in judgment.** In the first reading, Saul is chosen "not according to grace, but according to judgment". [Gregory](#c-3af3bb7f37ab5063) explains that God's justice permits reprobate pastors to rule the Church: they are evil by their own iniquity, but "good" in that whatever God justly disposes is good. Saul's height then means that the carnal ruler is strong beyond comparison, but in external matters. [Gregory](#c-1769d05469016f70) says much the same in his work on Job: Saul was what a sinful people deserved, reprobate in God's sight, "and yet in the order of causes was choice and good".
 
-**"From his shoulders and upward"**: for [Gregory](#c-3af3bb7f37ab5063) the height is the carnal ruler's strength "in external matters." For [Gregory](#c-0a5450a4a7c62b37) it figures the bishop's virtues: the shoulder is strength of conduct, the neck speech, the head contemplation, as Paul rose to visions and wrote epistles that the wise still strive to reach.
+**Or real praise.** [Gregory](#c-2fa89de75a04cdf8) also allows that the words may be sincere praise, describing Saul as he was up to his rejection, not as he was foreseen to be. The people had asked for a king to fight their battles; when even so excellent a man proved insufficient and, abandoned by God's help, died in battle, human presumption was confounded.
 
-**The name Saul**: [Jerome](#c-f7f9e32449a074d6) glosses it "petition." [Bede](#c-5aadea126fc3662e) gives "desired" or "petition" and applies it to Christ, implored by the saints, and matches Saul's excellence to Christ, of whom it is said that "he who comes from heaven is above all."
+**"From his shoulders and upward."** Read of the good pastor, "chosen and good" means useful to others by teaching and to himself by his way of life. For [Gregory](#c-0a5450a4a7c62b37) the shoulder is strength, the neck speech and the head contemplation. The people's heads reach the king's shoulder because they should find in their pastor's conduct whatever virtue they seek; he rises above them in teaching and contemplation, as Paul did.
+
+**The name Saul.** [Jerome](#c-f7f9e32449a074d6) translates it "petition". [Bede](#c-5aadea126fc3662e) gives "desired" or "petition", and finds it most fitting for Christ, whom the saints implore with great desire to be present.
 '''

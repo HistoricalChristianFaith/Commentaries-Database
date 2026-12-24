@@ -1,13 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "b28f0cfef28fd08b"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2efdaf0fc009d594"
 covering_hash = "2efdaf0fc009d594"
-input_count = 4
+input_count = 5
 text = '''
-[Gregory](#c-6494b0622d3336aa) reads the "man" from Benjamin as a pastor: a man for strength of works, from Benjamin, "son of the right hand," for right faith, since that land is the Church, from which heretics are expelled. Anointing is either the outward sacraments profiting worthy priests, or the increase of spiritual graces by which he can save the people. He meets the seeming contradiction with God's anger at the request for a king: these kind words are credited to the people, to the elect whose cry is heard, not the reprobate who rejected God. Saul, proud yet valiant, would fall for himself but stand for others, like a proud prelate who saves by preaching: "it is often good for the elect that wicked rulers are appointed." Elsewhere [Gregory](#c-eede1bd7de18cf7f) counts Saul among pastors given for the people, not for themselves, and [Gregory](#c-4025196db711d77e) takes his arrival at the promised hour to mean that "neither those who merely begin good things, nor those who grow sluggish in good works, are to be promoted."
+[Gregory the Dialogist](#c-6494b0622d3336aa) asks how God can seem so kind here when he has just said that the people rejected him by asking for a king, and he reads the promised ruler as a figure of the Church's pastors. [Bede](#c-8acb850d475af274) instead hears God the Father telling John about the coming of Christ.
 
-[Bede](#c-8acb850d475af274) reads the man from "the land of the son of the right hand" as Christ, whose flesh was "not conceived by male seed," who saves believers from the power of darkness; John, seeing him anointed with the Spirit at his baptism, will proclaim him leader of God's people.
+**Why a rejected king is still a gift.** [Gregory](#c-6494b0622d3336aa) answers that the kind words are owed to the merits of the people, not to Saul, who would be "valiant in war, yet proud in mind." The people included both reprobate and elect: the reprobate had rejected the Lord, while the cry that reached him was the desire of the elect. So a wicked ruler is often good for the elect, as when a proud preacher saves others by his word and himself falls. [Gregory](#c-eede1bd7de18cf7f) elsewhere makes Saul an example of the pastor given "for the people, not for himself," one of four cases he sets out; in another, a reprobate people is allowed a reprobate pastor, to the profit of neither.
+
+**The man from Benjamin.** The details also show [Gregory](#c-6494b0622d3336aa) what a good pastor should be. He is a "man" by the strength of his works. Benjamin means "son of the right hand," that is, Christ, whose land is the Church, so the one who comes from there is free of heresy. He is anointed because those who govern others receive spiritual gifts by which to help them. He is often granted on the merit of a good people, and must be sought with great prayers.
+
+**"To morrow about this time."** Because the man arrives at the very hour promised, [Gregory](#c-4025196db711d77e) concludes that whoever is chosen must be perfect in mind as well as body: neither those who only begin good things nor those who grow sluggish in them should be promoted.
+
+**Christ the anointed.** For [Bede](#c-8acb850d475af274), the land of "the son of the right hand" points to Christ's flesh, "not conceived by male seed." He will save those who believe from "the power of darkness," and John, baptizing him and seeing him anointed with the Holy Spirit, will proclaim him leader of God's people. [Gregory of Nyssa](#c-fd3769349cf6871d), writing on the title "Christ," recalls the royal anointing in the historical books to show that the title signifies kingship first, and that the force of his other titles depends on it.
 '''

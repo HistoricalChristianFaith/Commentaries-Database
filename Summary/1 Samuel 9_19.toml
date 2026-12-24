@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "8e2236a84f979b95"
 covering_hash = "8e2236a84f979b95"
 input_count = 3
 text = '''
-[Gregory](#c-e5a6d39e777c2db7) reads the verse as preacher and hearer. "I am the Seer" is humility: you thought the one you sought was great, but he is the man you see. Going up to the high place means preparing the mind for lofty things before the preacher speaks of them: "He ascends to the high place who raises his mind to know higher things." Eating together "today" means the word feeds both: the Spirit speaks in good preachers, so they are fed by what they say, while reprobate teachers "fast while they feed others." Being sent away in the morning means resolving on good works, or setting out to preach what one has learned. In a second passage [Gregory](#c-5f0588b53414bbee) pairs "I am the Seer" with the promise to tell "all things" in Saul's heart: holy men hide their virtues to guard themselves and show them so that others may profit, as teachers who see the virtues and vices of minds show the hearer the way he desires.
+[Gregory](#c-e5a6d39e777c2db7) takes Samuel as the good preacher and Saul as his hearer. "I am the Seer" is said in humility, as if to say, "In your estimation, the one you seek is great, but the one you see is small." Saul must go up first because lofty things are better understood by a mind already prepared for them. The meal is the word of God, food for the soul. Preacher and hearer eat together because the elect preacher also hears the Spirit who speaks through him, whereas teachers who do not love what they say "fast while they feed others with their word." Being sent away in the morning is the hearer's resolve to live by what he has learned, or to preach it to others.
 
-[Bede](#c-d2d55911ab4621b7) puts the reply in John the Baptist's mouth: he is the Bridegroom's friend and forerunner; together they will "serve the feast of the word," and when his forerunning is done he will leave Christ to preach.
+On the promise to tell Saul all that is in his heart, [Gregory](#c-5f0588b53414bbee) says that holy men hide their gifts so as not to appear great, and declare them so that others may imitate and hear them. He allows that "I am the Seer" may itself be such a declaration, made to share a good with the elect. Preachers tell what is in the heart when they teach the way of virtue a good hearer desires to hold, or open the doctrine sought by one resolved to preach.
+
+[Bede](#c-d2d55911ab4621b7) hears John the Baptist answering Christ: "I am the friend of the Bridegroom; I am your forerunner." John ought to be baptized by Christ, yet Christ will now receive baptism from him, and together they will serve "the feast of the word." Once Christ's grace has shone upon all, John, his task as forerunner complete, will leave Christ to preach. Having joined the prophets before him, John will take care to reveal all the mysteries of Christ's "temporal dispensation" to the faithful, who are Christ's members.
 '''

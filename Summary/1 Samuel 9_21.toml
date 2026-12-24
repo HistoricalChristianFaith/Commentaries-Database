@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "df8011c67e9c3b0c"
 covering_hash = "df8011c67e9c3b0c"
 input_count = 3
 text = '''
-Saul's protest that he comes from the smallest tribe and the least family is read three ways. [Chrysostom](#c-71acec39bd87d945) takes it as plain history with a warning: Saul "was not himself at all ambitious of becoming a king" and drew back when Samuel spoke of it, yet that reluctance could not shield him once he misused the honour. One whom God promotes should make the favour "the motive for further improvement", not an excuse for sin.
+[Gregory the Dialogist](#c-36764c69162ed34f) hears in Saul's answer the voice of every elect person who, on hearing "great things about himself," recalls his own weaknesses so that pride will not cost him the good he has. He reads the details of Saul's descent as a confession. A "son of Gemini" is one who imitates the negligent person, a "twin" because he both neglects the care of himself and gives others no example of good work. The smallest tribe is the Church's last order, that of converted sinners. The families of Benjamin, "son of the right hand," are the elect's many ways of life, arising from one orthodox faith. So holy men who confess themselves sinners, yet rightly believe in God, call themselves, as it were, sons of Gemini and of the last family.
 
-[Gregory](#c-36764c69162ed34f) makes the reply a pattern of humility: "every elect person, when he hears great things about himself, brings his own weaknesses to mind" to guard against pride. In his allegory the "son of Gemini" (a twin) stands for one who imitates the negligent, the smallest tribe is converted sinners, "the last order of the holy Church", and Benjamin, "son of the right hand", is the Church's people. The more such people humble themselves, the more they are exalted.
+[Bede](#c-db472065937bea03) applies the words to Christ, who chose to be born of poor parents, "humble in spirit." Saul is fittingly called the son of "Jemini," which Bede explains as "of my right hand," because Christ by the power of his divinity created for himself the human substance he would assume from a virgin. Christ is himself the Son of the right hand, to whose tribe all the elect belong. The humbler any of the saints is, the closer his kinship, as it were, to Christ, who as man surpasses them all in humility.
 
-[Bede](#c-db472065937bea03) reads the same names of Christ. The humble lineage figures the poor parents the Lord chose to be born from, and "son of Jemini", "of my right hand", means that Christ by his divine power formed the humanity he took. The least family shows that "the more humble anyone is among the saints, the closer they are as if by kinship" to him.
+[Chrysostom](#c-71acec39bd87d945) takes Saul's reluctance as real: he did not run greedily after the kingdom, even when a prophet spoke of it. But he uses it as a warning, in an argument about the priesthood. When Saul later misused the honor, these words could not rescue him from God's wrath. Someone God has raised to great honor must not make that honor an excuse for his errors, but should make God's special favor a "motive for further improvement."
 '''

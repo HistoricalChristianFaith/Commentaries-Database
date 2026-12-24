@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "b70f855d71290ac3"
 covering_hash = "b70f855d71290ac3"
 input_count = 4
 text = '''
-[Gregory](#c-8f11890e3e96fb63) takes the lost asses as sinners an inexperienced preacher failed to bring to repentance. They are "found" because skilled teachers win those the unlearned despair of, or because Saul himself, advancing "in learning and life," will yet win them. "The best things of Israel" (Israel meaning "seeing God," the blessed who see him) are eternal rewards, the highest owed to preachers, and owed "not to the supreme rank, but to supreme labor." They belong to Saul's whole house: the line of preachers and the priestly way of life, which a preacher loses by leaving it.
+[Gregory](#c-8f11890e3e96fb63) and [Bede](#c-d4d0991645549d87) both take the lost donkeys as people brought back by repentance, but they hear Samuel's words addressed to different hearers: for Gregory, to a preacher; for Bede, to Christ.
 
-Bede reads the verse of John and Christ: [Bede](#c-d4d0991645549d87) takes the asses lost three days ago as the souls perishing through the world's three periods, "before the law, under the law, and under grace," who by John's preaching have learned to repent; and [Bede](#c-a53f038623e2d25d) has John confess Christ as giver of the grace he preaches: "the best of Israel are the gifts of heavenly joys," which Christ ministers to his Father's house. Tropologically, [Bede](#c-8bf7970f3f6f65dd) makes the strayed asses thoughts escaped from watchfulness; by grace we recover "the interrupted watchfulness of the mind" and come to hope for the heavenly kingdom.
+In the reading of [Gregory the Dialogist](#c-8f11890e3e96fb63), Saul stands for the inexperienced preacher, who has not drawn sinners to repentance. Samuel can say the donkeys "have been found" because learned teachers often win those of whom the unlearned despair. Or, Gregory adds, the words may concern the new ruler's own progress: as he advances in learning and life, he will be able to win those he could not win before. The second half of the verse, which he reads as a promise of "the best things of Israel", sets out the reward for the labor of preaching. All the faithful receive good things in eternity, but the elect preachers receive the best, and these are "owed not to the supreme rank, but to supreme labor." The "father's house" is the succession of preachers, and also the priestly way of life: those who hold the eminence of preaching without that life will not have the best things.
+
+[Bede](#c-d4d0991645549d87) understands the three days as three periods: before the law, under the law and under grace. The donkeys are souls that began to perish when the world was young, and have now learned through preaching to repent and hope for heaven. The best of Israel, [Bede](#c-a53f038623e2d25d) goes on, are the gifts of heavenly joys, given by the one to whom all that the Father has belongs, and ministered by him to the house of his Father who is in heaven. In a moral reading of the story, [Bede](#c-8bf7970f3f6f65dd) also makes the donkeys our own simple thoughts, which slip away through temptation after worldly things. We must hasten to call them back, yet it is by the help of grace that we recover our watchfulness, and may begin to hope for the joys of heaven besides.
 '''
