@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a1c05d7b9014663a"
+covering_hash = "12ebe7421325413a"
+input_count = 7
+text = '''
+Why did his hearers not understand? [Chrysostom](#c-82db6ba651b092ab), followed by [Theophylact](#c-7e0d36315a65e3a5), says that Jesus spoke obscurely to make them more attentive; Chrysostom adds that once he had done so, he removed the obscurity. [Cyril of Alexandria](#c-9c2b11d050a82b3e) finds nothing hard in the parable, and blames a mind that persistently refuses instruction: he takes the Evangelist to be marvelling that the Pharisees, wise in their own conceits, could not grasp even a parable "so clear to see, and so transparent".
+
+**Why speak in figures?** [Aquinas](#c-b87669a90bf890bb) gives two reasons: to conceal the mysteries of the kingdom from the wicked, and to stir the good to inquire further, as the disciples did when they questioned Jesus in private. [Bonaventure](#c-80b9ef830c6f209a) says that the proverb was hidden from these hearers, and cites Jesus' words in Matthew 13 about speaking in parables "so that seeing they may not see". [Augustine](#c-de2581c340397666) observes that Jesus has named the door, the fold and the sheep without yet explaining them, and draws a rule for readers: "He gives us what is plain, for food; what is obscure, for exercise."
+
+**"They understood not"**: "Nor we also, perhaps", [Augustine](#c-bac7720ce7ba9e01) admits. The difference, he says, is that we knock for the words to be opened, while they disowned Christ and stayed outside. When a pious and an impious person hear words that perhaps neither understands, the one says that they are true and good, though not understood; the other, that they have said nothing. The first already believes, and so knocks. Anyone who still cannot follow, even after the preacher's explanation, should therefore not despair but continue in faith. [Aquinas](#c-b87669a90bf890bb) cites this comparison from Augustine in support of his own point, that the ignorance was both useful and harmful: the good who tried to understand believed and praised a wisdom so far above them, while the wicked, failing to understand, blasphemed.
+
+**"Parable" or "proverb"**: The Evangelist's word here is "proverb", which [Cyril](#c-9c2b11d050a82b3e) takes to mean the parable, perhaps because the two terms were never sharply distinguished. [Bonaventure](#c-80b9ef830c6f209a) collects definitions of a proverb, among them the common one: a brief, general expression "containing one thing in its meaning and another on the surface of the words".
+'''

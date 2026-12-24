@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "9cf2c7fe2689e5ab"
+covering_hash = "9cf2c7fe2689e5ab"
+input_count = 7
+text = '''
+Asked to say plainly whether he is the Christ, Jesus points to what he has already said and done. [Chrysostom](#c-449ede5f3e9eff22), followed by [Theophylact](#c-ad5b447e10fb48b6), hears a rebuke: the questioners were not asking in good faith, and people unmoved by such great works would not be persuaded by a bare word. Works speak more plainly than words, and both note that the more moderate among the Jews had admitted as much, saying that a sinner could not do such miracles.
+
+**What the question was after.** [Augustine](#c-021bd2618aa7925c) thinks the questioners took "Christ" to mean only a descendant of David, and hoped to accuse Jesus of aiming at royal power; he answered instead that he was the Son of God. [Alcuin](#c-2e81f3f769e19157) also sees a plot, to hand him over to the Proconsul as a usurper against the emperor. The reply, he says, silences the accusers, opens the mouths of believers, and reveals the mysteries of his divinity to those who questioned him as a man.
+
+**"In my Father's name."** The fullest treatment of this phrase is by [Cyril of Alexandria](#c-45d7d5a5ab62d7ed). It does not mean that Christ lacked power, or received it from above as an ordinary saint does. He ascribes his works to the divine glory, and as "God of God" he is able himself to do the works of the Father. Yet he also gives the Father the honour, so as not to hand the Jews a pretext for attacking him, and because he thought it fitting to keep within the limit of "the form of a servant", although he was God and Lord. The phrase also shows, Cyril adds, that it was blasphemy to say he cast out devils by Beelzebub. [Theophylact](#c-ad5b447e10fb48b6) takes it to mean that Jesus does not act "as an opponent of God"; [Aquinas](#c-94c7c4c35e5b062b), that he acts for the Father's glory.
+
+**"They bear witness of me."** [Aquinas](#c-94c7c4c35e5b062b) explains how the works testify: God alone can perform them, so they clearly show that Jesus has come from God. He finds the questioners' claim to want the truth disproved twice, since they believed neither his words nor his works. Because they did not believe even after so many signs, they are "inexcusable", he says, citing John 15:24, where Jesus says they would not have sin had he not done among them works that no one else did.
+'''

@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "063338427e57531f"
+covering_hash = "5d6856d0aa63c0dd"
+input_count = 12
+text = '''
+Accused of blasphemy, Christ answers with a line from a psalm. Several of these commentaries read it as an argument from the lesser to the greater: if Scripture can call men gods, he does not blaspheme in calling himself the Son of God. [Novatian](#c-05c2fd4db135e8ed), whom a council condemned, insists that by this reply he "did not deny Himself to be God, but rather He confirmed the assertion that He was God", since he is superior to all those whom Scripture calls gods. The Orthodox speaker in [Theodoret](#c-e01edbc9b70b3136)'s dialogue says the Jews were being taught what they did not know: they knew he was a man, but not that he was God from the beginning.
+
+**"Ye are gods."** [Cyprian](#c-f3bc3e371e565063) takes these to be the righteous who have obeyed God's precepts. For [Augustine](#c-073e4b03a055a5dc) men become gods by the word of God and by fellowship, so the one by whom they have that fellowship must himself be God, just as, if lights that are lit are gods, the light that enlightens them must be God. They fall into darkness if they withdraw; that light never recedes from itself. [Cyril](#c-ed37c02b62a58760) says the name was "something external, super-added to them", given because the Word was in them; Christ, who is that Word, is God by nature. [Aquinas](#c-cd680e01f9409404) distinguishes three uses of "God": for the divine nature, for idols, and for those who share in some divine power, as when Scripture calls even judges gods. The third is meant here.
+
+**Does this meet the charge?** [Bonaventure](#c-ba3470d418af1655) raises the objection that Scripture means gods by adoption, while Christ claimed to be God by essence. He offers two answers. Christ may be replying to the man rather than the argument, to calm their anger. Or the reply is truly excellent: if a friend or adoptive son of God is called "god" without blasphemy, much more may the Son by nature be. [Chrysostom](#c-f53b64f68bb3310e) finds the same contrast of grace and nature implied, but says Christ did not put it so openly at first; he yielded somewhat in his wording until their anger softened, yet made no excuse for what he had said. [Hilary](#c-fd28a5cee63dcf3a) answers the charge that a man made himself God: the Law gives the name to those who are "confessedly men", so the Man whom the Father sanctified cannot blaspheme in using it. He turns the reply also against those who call the Son a creature.
+
+**The Son, not the Father.** [Tertullian](#c-b4bee48c7056cc26) holds that the reply keeps the hearers from supposing that "I and my Father are one" was a claim to be the Father. [Athanasius](#c-6a2f026335bbd7e0) says they had understood it so, like Sabellius. Christ first shows that even had he said "God", they should have remembered this psalm; then, by "I am the Son of God", he explains the oneness as that of the Son with the Father. For [Novatian](#c-05c2fd4db135e8ed) too, Christ wishes to be understood as God, but "God in such a manner as to be the Son, not the Father".
+
+**"Your law."** The words come from the Psalms, so [Theophylact](#c-ae086522393eaaea) notes that "Law" can name all of Scripture. [Augustine](#c-073e4b03a055a5dc) adds that elsewhere the Lord distinguishes the law from the prophets, or from the prophets and the psalms. [Aquinas](#c-cd680e01f9409404) gives the reason for the broad use: the whole Old Testament is considered to have the authority of law.
+'''
