@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "19653f54e8bb97f5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "e25acdf0be3076cf"
 covering_hash = "e25acdf0be3076cf"
-input_count = 5
+input_count = 6
 text = '''
-Four inputs read the threat against Eli's house as the end of the old priesthood; a second reading by [Gregory](#c-86dac930ca7340d3) turns it on the scornful prelate.
+[Augustine](#c-ce102222b7a9a186), [Gregory](#c-18533b58aa08fbc2) and [Bede](#c-e0448d4b4bcdff0f) hear in this threat to Eli more than the fall of one family: it foretells the end of the old priesthood, which each of them says has now come about. In a second reading, [Gregory](#c-86dac930ca7340d3) turns it on corrupt church leaders, whose power ends at death.
 
-**The priesthood cut off**: [Eusebius](#c-c4142e7ec7512a53) calls it the Word "threatening doom and rejection on those who do not worship in the right way." [Augustine](#c-ce102222b7a9a186) sees the days foretold already come: "There is no priest after the order of Aaron." [Bede](#c-e0448d4b4bcdff0f) likewise says the boast of the legal priesthood was cut off not in Eli alone but in the whole Levitical succession; he prefers the Septuagint's "there shall not be an elder in my house," since none of that tribe now holds the rank of presbyter. [Gregory](#c-18533b58aa08fbc2) takes the arm as the hand no longer stretched out in the old sacrifice once the temple was lost, and arm and house together as the high priests and the lesser priests; the "old man" is the priest, and none remains "because the rite of the old priesthood so vanished that absolutely no one remained who could any longer sacrifice according to the old custom," Christ having offered himself in the new sacrifice.
+**"Thy father's house."** [Augustine](#c-ce102222b7a9a186) argues that this means the line of Aaron, not Eli's immediate father, since God speaks of choosing that house for the priesthood in Egypt. The words were not fulfilled in Samuel, who was not a son of Aaron but whose service foreshadowed the change to come through Christ; priests of Aaron's race, such as Zadok and Abiathar, still followed. Augustine sees the fulfilment in the Jews' having no temple, altar, sacrifice or priest left. [Eusebius](#c-c4142e7ec7512a53) reads the threat, aimed at those who "do not worship in the right way", together with the "faithful priest" promised in verse 35, whom he takes to be everyone enrolled in the priesthood of Christ.
 
-**The scorner's arm**: Here [Gregory](#c-86dac930ca7340d3) makes the arm the scorner's temporal strength and his father's house the subjects who favour him in evil, his father now being the fallen angel. Both lose their tyranny at death. His house is hell, and true old age is wisdom: "in hell no counsels of salvation can be found."
+**"I will cut off thine arm."** For [Gregory](#c-18533b58aa08fbc2), the one who has lost temple and tabernacle is without an arm because he "does not extend his hand for the offering of the old sacrifice". Arm and house are both cut off because high priests and lesser priests alike were removed from that sacrifice.
+
+**"There shall not be an old man."** [Gregory](#c-18533b58aa08fbc2) understands old men as priests, because their office carries "the weight of great dignity": once Christ had offered himself, no one remained to sacrifice in the old way. [Bede](#c-e0448d4b4bcdff0f) thinks of the lesser order of priests, called "presbyters" in Greek, that is, elders: not even these are now sought from the Levitical line. He finds the Septuagint's "there shall not be an elder in my house for you" clearer, because many of that tribe grow old in body, but in the Lord's house they do not hold the rank of presbyter.
+
+**The scorner's house.** In his other reading, [Gregory](#c-86dac930ca7340d3) takes the arm as the "temporal strength" of the scorner, a bad prelate, and the father as the fallen angel, whose house is the subjects who favour the scorner in evil. At death, prelate and subjects alike lose the power to oppress "the little ones". The condemned man's own house is hell, and it has no old man because true old age is "the maturity of wisdom", and in hell "no counsels of salvation can be found".
 '''

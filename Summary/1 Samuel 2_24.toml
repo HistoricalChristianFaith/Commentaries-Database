@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "5c03d1a68062c40e"
-covering_hash = "933a4b5f5fa81b2d"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "22477310fd6b65c9"
+covering_hash = "22477310fd6b65c9"
+input_count = 9
 text = '''
-Basil, Chrysostom, Jerome and Caesarius take "Nay, my sons" as a rebuke too mild for the crime. [Basil](#c-4fb88716badd361e) cites it to show that Eli did not bear his sons' wickedness in silence but "earnestly exhorted them," yet lacked "a suitable rigor of zeal." [Chrysostom](#c-5a7bc4095f5d96c8) applies it to himself as a preacher: "It will not be enough for me to say, that I did admonish," since Eli also admonished, but not "severely, or with threats." [Jerome](#c-5047bc0dcc335a76), on a bishop who must keep his children in subjection, says Eli "chided them, and yet was punished, because he should not have chided, but cast them off." [Caesarius](#c-ade4620885a6374e) shudders at the example: hearing that his sons were committing adultery, Eli "only gently admonished them."
+Eli does reprove his sons here, yet he is punished on their account, and much of the comment asks what his words lacked. [Basil](#c-4fb88716badd361e) grants that no accusation was made against Eli's own life and that he "earnestly exhorted" his sons; disaster still came, because he "did not exercise a suitable rigor of zeal in their regard".
 
-**"My sons."** [Gregory the Dialogist](#c-f6715b82ba8206fa) sees in this address of kinship "how far he dissented from the Lord's will," since Scripture had called them sons of Belial; obstinate sinners must not be rebuked lightly, "lest they think the weight of the sin into which they fall is light." In his allegory [Gregory](#c-28f9db5db6da30dd) gives the gentleness a positive sense: Eli "rebuked sharply and admonished gently," as Scripture both denounces the error of the Jews and calls them back with kindness, naming them sons so that they may know themselves heirs of the promise made to the fathers.
+**A rebuke that did not count.** [Chrysostom](#c-5a7bc4095f5d96c8) sets this verse beside the later statement of Scripture that Eli did not admonish his sons, and explains that he did so, but not "severely, or with threats". [Philoxenus](#c-c9fdf3fa4bdc6f09) likewise says the rebuke was real but "feeble and ineffectual", not what so serious an iniquity demanded. [Jerome](#c-5047bc0dcc335a76) asks for more than words: Eli chided his sons and yet was punished "because he should not have chided, but cast them off". [Bede](#c-ad0a553f96466550) also says he should have cast them out, and adds that the sons despised the rebuke they were given.
 
-**"Ye make the LORD's people to transgress."** For [Gregory](#c-28f9db5db6da30dd) this shows the episode is a figure: when priests are stained by heresies, "the reprobate multitude of the subject Synagogue is plunged into the same corruptions."
+**"My sons".** [Gregory the Dialogist](#c-f6715b82ba8206fa) finds the fault in the address itself. Eli began as if with a harsh rebuke, then softened it by calling "sons" those whom Scripture had called sons of Belial. Those who have cast off the fear of God and are obstinate in their crimes should not be reproved lightly, "lest they think the weight of the sin into which they fall is light".
+
+**"Ye make the LORD's people to transgress".** Elsewhere [Gregory](#c-28f9db5db6da30dd) takes this clause as a figure of the time of the Incarnation: priests stained by heresies plunge the people of the Synagogue into the same corruptions, and their sin is graver because it stains the whole people. In this reading Eli's gentleness has a good sense. Scripture sharply denounces the error of the Jewish people, but also calls them with affection to the true faith, and the name "sons" reminds them that they ought to be heirs of the promise made to the fathers.
+
+**A warning to those who must correct others.** [Caesarius](#c-ade4620885a6374e) shudders at Eli's example and uses it to explain his own preaching: he must speak for his hearers' salvation, since Eli "only gently admonished" his sons and was lost because he did not punish them with great severity. [Jerome](#c-5047bc0dcc335a76) asks what will become of one who "lacks the courage to correct" vice, or who out of a bad conscience pretends not to know what everyone is saying.
 '''

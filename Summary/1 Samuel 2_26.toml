@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "19356a6a3eaff856"
 covering_hash = "19356a6a3eaff856"
 input_count = 3
 text = '''
-[Gregory the Dialogist](#c-5c3d0d41a3c9302a) reads Samuel as the new preaching, advancing as the Gospel spreads and growing as its ministers multiply; pleasing God and men means the preacher is venerable to his hearers outwardly and pure in intention before God, unlike those who "display a pretense of holiness." In a moral reading, [Gregory](#c-6636585a5f0665d7) makes the boy the chosen hearer going from strength to strength: advancing in conduct, growing in merit through charity, and, as one under instruction, a model for those in community, who please both when "useful to his brothers and devoted to God." [Bede](#c-270dc2d8d0071a8d) sets Samuel's growth beside Eli's decline: the old commandment is set aside for "its weakness and uselessness," and a better hope brought in.
+[Gregory the Dialogist](#c-5c3d0d41a3c9302a) reads Samuel as a type of the Church's new order of preachers, which advanced through the gain of its preaching and grew in the number of its ministers. A teacher pleases men when his subjects find him venerable and of good character; he pleases God when he "refuses to glory vainly over his good conduct" and wants praise from God alone. The verse names both, Gregory says, because some preachers make a show of a holiness they lack, and so please men while displeasing God.
+
+In a second reading, [Gregory](#c-6636585a5f0665d7) takes the boy as a model for the hearer, and especially for those living in community, since Samuel was still under another's instruction. Here to advance concerns conduct and works, while to grow concerns merit, which comes from charity; so those who do good works "out of a desire for vanity" and have no charity advance but do not grow. Pleasing both God and men takes great virtue, because even a good work often offends our neighbors if it is done without great caution. Some, with a novice's fervor, pursue great works of their own and are of little use to their brothers; the one who pleases both is useful to his brothers and devoted to God.
+
+[Bede](#c-270dc2d8d0071a8d) looks instead to the contrast with Eli. The boy grows while the old man weakens, because the former commandment is set aside as weak and useless: the law perfected nothing, but a better hope was brought in, "through which we draw near to God."
 '''

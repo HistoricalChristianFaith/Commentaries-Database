@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "39e30bc7ac617bd5"
 covering_hash = "c311c70bc4073a10"
 input_count = 9
 text = '''
-The verse is read as a reversal in which the proud are brought down and the weak made strong. [Augustine](#c-34d9ce2fa9ad547b) argues that such reversals exceed a mother's thanks for a son: through Hannah, whose name means "His grace," the grace of God speaks, "whereby the proud are cut off so that they fall, and the humble are filled so that they rise."
+[Augustine](#c-34d9ce2fa9ad547b) takes this line as part of a prophecy that exceeds Hannah's own measure: through her speaks the grace of God, by which the proud fall and the humble rise. Whose bow is broken, and who the weak are, is answered in several ways.
 
-**"The bow of the mighty"**: The mighty are the hostile powers, whose fiery darts fail against one armed with the shield of faith and the rest of God's armour ([Origen](#c-f2274832c4b338cc)); those who think they can keep God's commands by human sufficiency without his help ([Augustine](#c-bf63697d80d43c4f)); the Jews, whose "fraudulent savagery" wounded the Redeemer by the hands of the Gentiles and was overcome when he rose, ascended and sent the Spirit ([Gregory](#c-0ea0ce01ab797a1f)); and, in Gregory's moral reading, the fallen angels, whose bow of pride was aimed at the Creator, a warning to proud teachers ([Gregory](#c-d8c62ad451d64165)). [Bede](#c-5b52b160a91569cd) names three broken bows: the Jews' trust in the works of the law, dialectic and secular philosophy mocking simple faith, and the darts of evil spirits. [Gregory](#c-2db2940942e8d911) has the Church answer the Synagogue's scorn of Christ's death: "You killed Him lest the whole world should go after Him; but for this very reason the whole world goes after Him."
+**The bow as self-reliance.** For [Augustine](#c-bf63697d80d43c4f) the bow is the intention of those who think they can fulfill God's commandments "by human sufficiency", without his gift and help. The strengthened are those who cry inwardly, "Have mercy upon me, O Lord, for I am weak." [Bede](#c-5b52b160a91569cd) sees the failure of the Jews' presumption that they would be saved by the works of the law, but also of dialectic and secular philosophy, bent to ridicule "the simplicity of faith", and of the fiery darts of evil spirits.
 
-**"Girded with strength"**: The weak are the Gentiles, once strangers to the covenant, now girded with Christ ([Origen](#c-71e5ab7b74879045)); those whose inward cry is that they are weak ([Augustine](#c-bf63697d80d43c4f)); the apostles, who fled and denied at the arrest and were made bold by the Holy Spirit at Pentecost ([Gregory](#c-47e06c61f9824667)), Gregory noting the order: "first the bow of the mighty had to be overcome, and afterward the weak were to be girded with strength"; morally, the humble holy angels, held fast in eternity by love and girded for ministry, a model for preachers ([Gregory](#c-d8c62ad451d64165)). [Origen](#c-71e5ab7b74879045) and [Bede](#c-5b52b160a91569cd) both cite Paul on God choosing "the weak things of the world" to confound the strong.
+**The bow of the demons.** [Origen](#c-f2274832c4b338cc) identifies the mighty as "the adverse powers". Their bow is made weak against the person who wears the armor of God, since shield, breastplate, sword and helmet each turn back a dart. The weak, says [Origen](#c-71e5ab7b74879045), were the Gentiles, once strangers to God's covenant, and the strength they were girded with is Christ himself.
+
+**The Passion and Pentecost.** [Gregory](#c-0ea0ce01ab797a1f) reads the bow as the savagery of the Jews, who wounded the Redeemer as if from concealment, killing him by the hands of the Gentiles; it was overcome when he rose. The weak, [Gregory](#c-47e06c61f9824667) continues, are the apostles, who fled, and even after the resurrection hid behind closed doors, until the Holy Spirit clothed them with power. He finds meaning in the order of the verse: the bow had to be overcome first, and the weak girded afterward.
+
+**A warning to proud teachers.** Elsewhere [Gregory](#c-d8c62ad451d64165) makes the bow the pride of the fallen angels, cast down from heaven, and the weak the holy angels, who presume nothing of themselves. They are "girded" because they are held fast in a glory they can never lose. Preachers should fear the first and imitate the second, being humble before they are girded for ministry.
 '''

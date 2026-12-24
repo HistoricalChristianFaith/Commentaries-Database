@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "0d40c3188863f2df"
 covering_hash = "8fe27a6e7b7e6844"
 input_count = 4
 text = '''
-[Gregory](#c-cf4e1c03a227210a) reads it allegorically. The plural "Why have you kicked away my victim" takes in Eli's sons, the leaders of the Synagogue, who kicked away the true victims and gifts (praise of the risen Christ, thanksgiving) by rejecting the new preaching without consulting Scripture. Eli, honouring his sons above God, stands for the chief priests, who consented to Christ's death for fear of losing the old offerings: he "fell silent from the intention of preaching." A second reading by [Gregory](#c-648210508280bdfb) turns it on church rulers: the heel shows a soul bent on earthly things, and a prelate who pursues earthly pleasure drives off those struggling (the victims) and the perfect (the gifts). Honouring sons above God is choosing "persons for sacred orders not from the integrity of their conduct, but from love of kinship," which inverts the rule that "the priest does not preach in order to eat, but rather he ought to eat in order to preach." In the Pastoral Rule [Gregory](#c-05d7a8b0aa246458) cites the verse against Eli, who, "overcome by false affection," would not punish his sons and perished with them. [Bede](#c-5477b36a753cccca) keeps to the letter: not content with their portion, they seized the firstfruits due to God, "both of the time and of the portion of the sacrifices," taking the best parts before the fat was burned.
+[Bede](#c-5477b36a753cccca) explains the offence at the altar itself: not content with the portion God had granted them, Eli's house tried to take the firstfruits due to God. He says this can be understood both of the time and of the portion, since they presumed to take the best parts for themselves before the fat was burned. [Gregory](#c-05d7a8b0aa246458), in his Pastoral Rule, looks to the father's failure: "overcome by false affection," Eli would not punish his delinquent sons, and so brought doom on himself along with them.
+
+In his commentary on the book, [Gregory](#c-648210508280bdfb) turns the rebuke on church rulers. The heel that kicks touches the ground, and so shows the soul's desire for earthly things. The sacrifices are the vows of those still struggling against temptation; the gifts are the loving devotion of the perfect. A ruler who pursues earthly things kicks both aside, because his example drives away the efforts of both groups. To honour sons above God is to choose people for sacred orders out of love of kinship rather than for upright conduct, so that they may be enriched. This perverts the right order of promotion, seeking dignity and not ministry, for the priest "does not preach in order to eat, but rather he ought to eat in order to preach."
+
+[Gregory](#c-cf4e1c03a227210a) also reads the verse of the Synagogue's leaders. Here the sacrifice is the proclamation of Christ's death and resurrection, and the offerings are thanksgiving for them. Eli's sons are the lesser teachers, who kicked these away by savage impulse instead of testing the Church's preaching by Scripture. Eli seems to stand for the greater teachers, who consented to the Redeemer's death because they feared losing the profits of the old offerings.
 '''

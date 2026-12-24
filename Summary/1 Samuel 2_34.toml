@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "b5175f7b53346fb5"
 covering_hash = "00a60bc94195aead"
 input_count = 4
 text = '''
-[Augustine](#c-bf17e2568ba47324) calls the one-day death of Hophni and Phinehas "a sign of the change of the priesthood": it signified "the death not of the men, but of the priesthood itself of the sons of Aaron." [Bede](#c-a902a09ed6e3ebe3) follows him but adds Samuel to the sign. The sons' death, together with Samuel's election from outside Aaron's line, marks the old priesthood giving way to the new, in which Christ is priest forever after the order of Melchizedek. For [Gregory](#c-6253e841e75a2a8d) the two sons are the twofold order of the old priesthood. They died on one day "because they came together simultaneously in the death of the Redeemer." Their death is a sign for the whole house because the flock follows its shepherds to destruction. In his moral reading [Gregory](#c-86e1cd5a6ac6e54c) makes them clergy promoted by carnal relatives for worldly dignity. Worldly glory "is a day, but one that kills." Their death is a sign because their imitators fall into the same ruin, and the single day shows how brief the reprobate's whole life proves at its end.
+[Augustine](#c-bf17e2568ba47324) takes the "sign" to reach beyond Eli's family. The death of his two sons marks the change of the priesthood from this one house, and that in turn signifies that the priesthood of Aaron's whole house is to be changed: it meant "the death not of the men, but of the priesthood itself of the sons of Aaron." [Bede](#c-a902a09ed6e3ebe3) reads it in nearly the same words, but joins to the sons' death the choice of Samuel, a priest not of Aaron's line. Together they signify the old priesthood giving way to the new, in which Christ is priest in the church forever according to the order of Melchizedek.
+
+[Gregory](#c-6253e841e75a2a8d) also sees the old priesthood here, its "twofold order" designated by the two sons, and explains the details. They die "in one day" because they "came together simultaneously in the death of the Redeemer", and in the "day" because false reasoning deceived them, a false light like that of Job's men who walk in darkness as if in light. Their death is a sign for the house because when shepherds perish, the flock must follow.
+
+[Gregory](#c-86e1cd5a6ac6e54c) later turns the verse on the clergy. Here the sons are those whom relatives promote to holy orders for worldly dignity, not for the ministry. The one "day" is the worldly glory they love, "but one that kills"; it also shows how brief their life will seem at its end. They die as a "sign" because those who imitate a reprobate teacher fall into the same ruin, and such teachers deserve a graver punishment because they plainly see that they do not die alone.
 '''

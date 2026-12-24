@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "c44233bdc549ab0a"
 covering_hash = "c44233bdc549ab0a"
 input_count = 5
 text = '''
-The verse continues the list of gifts God recalls to Eli before his sentence. [Augustine](#c-ce102222b7a9a186) identifies the house chosen "out of all the sceptres of Israel" as Aaron's, chosen for the priesthood when Israel was set free, and notes that this lineage has ceased to hold it, "which already we see fulfilled." [Bede](#c-2599f37e74d99714) explains the last clause plainly: God gave the sons of Aaron whatever of the people's sacrifices the priests ought to receive.
+God's questions to Eli list what the priestly house had been given. [Gregory](#c-7f669b05ccf2a816) says the gifts are named first so that, once God is seen to be so generous a giver, "it may be known how justly He strikes the one who despises Him." The choice out of all the tribes was itself a favor, as if God said, "I preferred him to those to whom he was not superior, but equal."
 
-**Altar, incense, ephod** [Gregory the Dialogist](#c-7f669b05ccf2a816) says Eli was raised above those to whom he was "not superior, but equal," and reads the three priestly tasks of the ancient teachers: going up to the altar, the stone that is Christ the cornerstone, is proclaiming the coming Redeemer; burning incense is kindling the hearers' desire for him; wearing the ephod is a worthy life, for "To wear the ephod before the Lord is to seek from the innocence of one's life the reward of divine goodness alone." The Synagogue's priests failed in all three, and the sacrifices show God gave them earthly plenty as well.
+**Whose house was chosen.** [Augustine](#c-ce102222b7a9a186) argues that "thy father" is not Eli's immediate father but Aaron, since it was he who was chosen for the priesthood when the people were freed from Egypt. So the sentence that follows falls on Aaron's whole line, and Augustine sees it fulfilled through Christ, now that no priest "after the order of Aaron" remains.
 
-**Gifts as a burden** [Gregory](#c-cc4b88ac684ad56e) notes that the gifts are recounted one by one because "each individual gift comes to be a torment, when it is proved to have been poorly preserved." [Chrysostom](#c-c5ab978d67f1824e) quotes God's choosing of Eli to show that honour is reckoned against rulers: "insult is their gain, honor their burden."
+**Altar, incense, ephod.** [Gregory](#c-7f669b05ccf2a816) reads the three duties figuratively. The altar points to Christ, the cornerstone. To go up to it is to proclaim the coming Redeemer, as the ancient teachers did; to burn incense is to join the hearers' hearts to him through desire; to wear the ephod is to live worthily of that hope. A teacher who kindles others but lives shamefully burns incense without the ephod. "Before me," and not before the people, means seeking from an innocent life "the reward of divine goodness alone." The words also reproach the priesthood that presided over the Synagogue when the Redeemer appeared: it did not proclaim him, and stirred the people to persecute him.
+
+**The offerings.** [Bede](#c-2599f37e74d99714) explains these as whatever the priests ought to receive from the people's sacrifices, provided to Aaron's sons because God had chosen them as priests. For [Gregory](#c-7f669b05ccf2a816) they are the temporal provision added to the spiritual honor, so that God can say, "In nothing did I fail him."
+
+**Honor as a burden.** [Gregory](#c-cc4b88ac684ad56e) also draws a warning for pastors: their faults are judged more strictly, and each gift "comes to be a torment, when it is proved to have been poorly preserved." [Chrysostom](#c-c5ab978d67f1824e) cites God's choice of Eli to show that the honor a people pays its rulers is "reckoned against them." He still urges his hearers to honor their priests, but for their own sakes, since whoever learns to despise the priest "will in process of time insult God."
 '''

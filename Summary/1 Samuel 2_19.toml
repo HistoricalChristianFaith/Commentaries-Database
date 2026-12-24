@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "843ee6ce02466d04"
 covering_hash = "2c9ffa17477f17bc"
 input_count = 6
 text = '''
-The "little coat" is read here in three ways: as Samuel's Levite dress ([Jerome](#c-87e49fe0d2429165)), as what the Church gives its little ones ([Gregory](#c-936128e0b3212675)), and as the humble flesh of Christ ([Bede](#c-c857619c05699c43)).
+Hannah's yearly gift of a little coat is read here in three ways. [Jerome](#c-87e49fe0d2429165) takes the garment as evidence of Samuel's rank. [Gregory the Dialogist](#c-47bb8678eef63f50) finds in its small size a rule for those who teach beginners. [Bede](#c-c857619c05699c43) sees in it the humble flesh of Christ, and [Bede](#c-c99b997e7072bd50) elsewhere the humility the Church teaches its people.
 
-**The garment.** [Jerome](#c-87e49fe0d2429165) identifies what Samuel's mother made as the "ephod bad", the linen garment only Levites wore, proving that "his garment was not made as for a priest, but as for a Levite." Writing against Jovinian, [Jerome](#c-3086887658b83f09) again calls it a linen shoulder garment, "the proper dress of the Levites and of the inferior order."
+**What the garment shows about Samuel.** [Jerome](#c-87e49fe0d2429165) quotes the verse as saying that Samuel's mother made him an "ephod bad", a linen garment, and so treats the coat and the linen ephod as one. Against the many who think Samuel was a priest, he argues that this was Levites' dress, since the priests' garments were of five kinds: gold, hyacinth, fine linen, purple and scarlet. [Jerome](#c-3086887658b83f09) makes the same point against Jovinian, describing the ephod as "a linen garment to go over the shoulders", proper to Levites and "the inferior order". He adds that the Psalm names Moses and Aaron among the priests, but Samuel only among those who call upon the Lord's name.
 
-**A coat suited to his smallness.** [Gregory](#c-936128e0b3212675) reads the mother's sacrifice as the Church kindling love for the Creator in its hearers by preaching. The small garment is the "tokens of righteousness suited to his smallness" that Samuel receives while still growing. In his moral reading, [Gregory](#c-47bb8678eef63f50) makes the mother the preacher's mind, which rises with her husband into contemplation. Yet it must still give little ones precepts "not according to the measure of his own subtlety, but according to their strength". So Moses veiled his face, David laid aside his armour against the Philistine, and Paul gave "milk to drink, not solid food".
+**A coat cut to the child's size.** In one passage [Gregory](#c-936128e0b3212675) says the garment was small because Samuel, still growing in his "newness", received from the Church "tokens of righteousness suited to his smallness". In another, [Gregory](#c-47bb8678eef63f50) makes the mother a pastor. She goes up with her husband when the preacher's mind rises to contemplate eternal joys, but she brings only a small tunic, because the pastor must fit his precepts to the strength of the little ones and not to his own. Gregory compares Moses veiling his shining face, and David laying aside armor too heavy for him to fight in. Too great a burden can itself bring defeat: "often those who can conquer the enemy through lesser works fall amid great ones."
 
-**Christ's humble flesh.** For [Bede](#c-c857619c05699c43), the little coat is "an entirely humble flesh", chaste and sinless, which the Lord assumed. The Church makes it for him, or the right believer, or the Virgin, a member of the Church. In another passage [Bede](#c-c99b997e7072bd50) has the Church going up to the solemn Mass bearing the mysteries of Christ's flesh and blood, and instilling humility in its people. This humility is the wedding garment of Matthew 22. Christ wore it first, a tunic "small in appearance but great in power", and he did not let his killers tear it even at his death.
+**The humility of Christ.** For [Bede](#c-c857619c05699c43) the little tunic is the flesh the Lord assumed, not only sinless but "entirely humble". He offers more than one way in which the Church can be said to make it for him: whoever rightly believes him to be such makes it, or the reference is to the virgin who bore him, herself a member of the Church.
+
+**The yearly sacrifice.** [Bede](#c-c99b997e7072bd50) applies the mother's going up to the Church, which ascends to sacrifice on the solemn days of the Mass, carrying the mysteries of Christ's flesh and blood in bread and wine. It also instills in its people the habit of humility. This is the wedding garment of the Gospel parable, needed by all who enter the heavenly kingdom and first worn by Christ, who "humbled himself, becoming obedient unto death". The tunic is "small in appearance but great in power", and he did not let it be torn even when he was put to death, because he kept his example of humility to the end.
 '''

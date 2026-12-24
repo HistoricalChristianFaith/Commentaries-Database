@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "83c098e9a249eb74"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d5742501ac68dea7"
 covering_hash = "02b6f292ea1a4d59"
-input_count = 9
+input_count = 10
 text = '''
-The poor man raised up is read as Christ, as the Gentile people, or as the converted sinner. [Tertullian](#c-938e82e398329486) takes the princes of God's people to mean "His own kingdom", and the thrones of glory as royal ones.
+Who is the poor man raised from the dust? [Augustine](#c-4b536532537cfeea) and [Bede](#c-4f9d499536e35bb2) answer that he is Christ; [Gregory](#c-defee04603569252) sees the Gentile people brought to faith and, in a later book of the same commentary, [Gregory](#c-94c65ca225cbad59) sees the converted sinner or the one who has given up the world. Augustine reads Hannah's whole song as prophecy: through her [Augustine](#c-34d9ce2fa9ad547b) hears the city of God and grace itself speaking, "whereby the proud are cut off so that they fall, and the humble are filled so that they rise."
 
-**"Out of the dust... from the dunghill"**: [Augustine](#c-4b536532537cfeea) understands the poor man as Christ, made poor for us and raised so quickly "that His flesh did not see corruption". The dunghill is "the persecuting Jews", for Paul counted his former gains as dung. [Bede](#c-4f9d499536e35bb2), following him, has God raise Christ from the dead and lift him to heaven beyond his persecutors' reach. [Gregory](#c-defee04603569252) makes the needy one the Gentile people: received into faith, they are forgiven both lighter sins (dust, easily shaken off) and graver ones (dung). In his moral reading [Gregory](#c-94c65ca225cbad59) has dust stand for impure thought and dung for wicked deeds. The needy one "is first raised from the dust before the poor one is raised from the dung", because thought is cleansed before action. Alternatively, dust is flattery and fleeting honours, and dung is riches, both left for the Gospel.
+**Christ the poor man.** [Augustine](#c-4b536532537cfeea) understands the words "of none better than of Him" who became poor to make us rich, and who was raised from the earth so quickly that his flesh did not see corruption. He takes the dunghill to be the Jews who persecuted, because Paul, once one of them, counted his former gains as dung. [Bede](#c-4f9d499536e35bb2) follows him closely, adding that Christ was lifted to the heavens beyond his persecutors' power.
 
-**"Among princes... the throne of glory"**: For Augustine the princes are the apostles, promised twelve thrones because they had "forsaken all". [Bede](#c-61e061908e68837f) cites the same promise (Matt. 19) as Christ's own explanation of the verse. [Gregory](#c-7cfddd90f2ff6d7c) agrees that the princes are the apostles: the poor man sitting with them is the order of preachers chosen from the Gentiles, sharing apostolic authority, and the throne of glory is their good repute or their miracles. In [Gregory](#c-94c65ca225cbad59)'s moral reading, to sit is to triumph over evil spirits and share heavenly rest, and the throne of glory is never ceasing from God's praise.
+**Dust and dunghill.** For [Gregory](#c-defee04603569252), dust is the lighter sins and dung the graver, both forgiven when the Gentiles are received into faith. In his second treatment, [Gregory](#c-94c65ca225cbad59) makes dust the inward weighing of evil and dung the evil done: the thought is cut away first, then the deed. He also applies the words to those who left everything for the Gospel. For them dust is flattery and passing honors, and dung is perishable riches.
 
-**"The pillars of the earth"**: [Bede](#c-0968fa702c1a967d) takes these as the steadfast hearts of the faithful, set to keep the Church from being overthrown by persecution, who bear burdens humbly in God's strength (Job 9). [Gregory](#c-2a3b5d85d8ccb6ff), reading "hinges", makes them Gentile preachers, and the world set on them the faithful whose weakness they carry, so that they should sometimes see themselves "as subjects". In [Gregory](#c-94c65ca225cbad59)'s moral reading the hinges are converts once turned about by worldly desire, now the Lord's, and the world is set upon them as a burden of temptation where it once lay beneath them.
+**"Among princes... the throne of glory."** [Tertullian](#c-938e82e398329486) glosses the place among the princes as "in His own kingdom." [Augustine](#c-4b536532537cfeea) and [Bede](#c-61e061908e68837f) point to Christ's promise of twelve thrones to his disciples. For [Gregory](#c-7cfddd90f2ff6d7c) the princes are the apostles, and the poor man seated with them is the order of preachers chosen from the nations. Elsewhere [Gregory](#c-94c65ca225cbad59) takes the seat as a share in the joy of eternal rest.
+
+**"The pillars of the earth."** To [Bede](#c-0968fa702c1a967d) these are the steadfast hearts of the faithful, set to keep persecution from throwing down the Church, and not strong by their own strength. Gregory's text has "hinges." [Gregory](#c-2a3b5d85d8ccb6ff) first sees in them the Gentile preachers, on whom the Church's faithful are laid as a weight to carry: the world is "placed upon them, not beneath them." Later [Gregory](#c-94c65ca225cbad59) sees converted sinners, who now bear as a burden of temptation the world that once served their pleasures.
 '''

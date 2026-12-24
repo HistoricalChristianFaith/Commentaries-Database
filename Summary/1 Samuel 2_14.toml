@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "6b3fd639f84c6e31"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1b98979f85df7462"
 covering_hash = "1b98979f85df7462"
-input_count = 5
+input_count = 6
 text = '''
-Taken literally, the fork plunged into every pot is plain seizure. [Gregory of Nazianzus](#c-6630ba4cb030b32f) calls it "an untimely exaction of the first fruits of the cauldrons," a violation of the sacrifices for which Eli paid the penalty though he had often rebuked his sons. [Philoxenus](#c-7a39274230919920) lays it to the lust of the belly: the priests, "without right, were taking it away from those who made offerings."
+Taken literally, the fork in the pot is greed that robs a sacrifice. [Philoxenus](#c-7a39274230919920) blames "the lust of the belly", which made the priests take "without right" from those who made offerings and cost the sons of Eli their priesthood. [Gregory the Dialogist](#c-a7b2064c74fa9515) and [Bede](#c-6a171e1a77c4465f) read the scene as an allegory in which the vessels are human minds or hearts, and the fork is what attacks a faith or love of God still being formed there.
 
-[Gregory the Dialogist](#c-a7b2064c74fa9515) reads it allegorically. The vessels are "the minds of the faithful," where the flesh of faith in Christ is cooked, and what the fork brought up went to the priests "because it was a great feast for the wicked prelates if the crowd of their fawning or raging attendants could overthrow someone" standing firm in confession. The seizure "in all Israel," [Gregory](#c-77de28f009cdf4ce) says, is the officers of the Synagogue trying "to overthrow the new confessors of Christ before perfect charity could unite them to almighty God."
+**The priests' greed.** In a moral reading, [Gregory the Dialogist](#c-4af79f630888efa2) finds three kinds of gluttony in the servant's coming with the fork and demanding raw flesh: not waiting for the lawful hour, not being content with simple food, and scorning meat prepared in the common way. The guilt lies in the violence as well as the appetite. [Gregory of Nazianzus](#c-6630ba4cb030b32f) speaks of an "untimely exaction of the first fruits of the cauldrons", for which Eli himself paid the penalty, although he did not condone his sons' impiety and often rebuked them.
 
-[Bede](#c-6a171e1a77c4465f) makes the four vessels the different kinds of hearers, teachable or slow, fragile or patient, eloquent or rustic, "distinguished by the variety of larger and smaller iron, bronze, or earthen vessels." Into all of them the Pharisees' followers thrust examples and teachings of earthly desire, "compelling what was due to God to be made an offering to themselves." He applies it to the present: the same crooked staff defiles offerings in the Church whenever those who hold the ministry of the word "seek their own benefit, not that of Jesus Christ."
+**The pan, kettle, caldron and pot.** For [Gregory the Dialogist](#c-a7b2064c74fa9515) the vessels are the minds of the faithful. The flesh is cooked there when, by the grace of the Holy Spirit, they believe and confess that the Lord's humanity was assumed into the divine nature. For [Bede](#c-6a171e1a77c4465f) the different vessels are different hearts, teachable or slow, weak or patient, eloquent or rustic. What is being boiled away is the "carnal customs" of someone who has resolved to consecrate his life to God.
+
+**The fork and what it brought up.** [Gregory the Dialogist](#c-a7b2064c74fa9515) takes the fork as the persecution of the Church by the Jewish people under the leaders of the Synagogue, its three prongs being "enticements, punishments, and terrors". What it lifted went to the priests because it was "a great feast for the wicked prelates" if their attendants could overthrow someone known to stand firm in confessing the faith. [Gregory](#c-77de28f009cdf4ce) adds that the flesh was seized early, before the fat was burned, because the officers of the Synagogue meant to overthrow new confessors of Christ before perfect charity could unite them to God. [Bede](#c-6a171e1a77c4465f) sees in the servant the disciples of the scribes, Pharisees and chief priests, who had in their works the greedy desire of the world. Its "three-pronged bite" is the lust of the flesh, the lust of the eyes and the pride of life (1 John 2). By worldly example or teaching they polluted a newly kindled love of God, and claimed for themselves the obedience due to him. He extends the charge to his own day: those in the Church who have received the faith, or even the ministry of the word, and "seek their own benefit, not that of Jesus Christ" defile sacred offerings with the same hook.
 '''

@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "8f06825307e65c01"
 covering_hash = "2f046b2c2b99fc10"
 input_count = 2
 text = '''
-[Gregory](#c-227464505df1237a) and [Bede](#c-c47b811997942c46) both read Eli's blessing allegorically, but in different ways. For Gregory, Eli stands for "the good teachers of the ancient people", who foresaw the spiritual union of Christ and the Church and preached that its offspring would be worthy of heaven. The blessing became known only when redemption was revealed. Going to "their own place" is the Church choosing "to flee at times from the troubles of the active life" for contemplation, as Paul longed to depart and be with Christ, yet a mother's love drew him back to his son (Philippians 1:23-24). For Bede, Eli is the Jewish priests who converted to the faith, blessing Christ and the Church. The seed is the believers from the Gentiles, and the loan lent to the Lord is the holy manhood Christ took from a virgin, glorified at the Father's right hand: "if a holy loan had not been received by the Lord, no one would have thought it hopeful to expect a seed from a barren woman." Bede also offers a second reading: the Church earns more seed by offering the Lord a faithful people, while nations that reject its preachers fail to receive it.
+[Gregory the Dialogist](#c-227464505df1237a) and [Bede](#c-c47b811997942c46) both read Elkanah and his wife as Christ and the Church, but they hear different voices in Eli's blessing. For [Gregory](#c-227464505df1237a), Eli signifies the good teachers of the ancient people, who foresaw the union of Christ and the Church and preached that its future offspring would be worthy of heaven. They did this long before, but it became known only when grace was revealed and the faithful could believe that those teachers had foretold this renewal. For [Bede](#c-c47b811997942c46), the blessing is that of Jewish priests who converted to the faith and blessed Christ and the Church; the old priesthood, in its types, says metaphorically to Christ: "May God the Father grant you believers from the Gentiles".
+
+[Bede](#c-c47b811997942c46) explains the "loan" in two ways. First, it is the holy man taken from a virgin, who shares the person of Christ. Had he not been glorified and seated at the Father's right hand, the Gentiles could never have been added to Abraham's seed, just as no one would have hoped for seed from a barren woman had the loan not been received. Alternatively, the Church lends to the Lord by offering him a faithful and devoted people, and receives greater gifts of faith and devotion through preachers sent throughout the world. Nations that reject those teachers leave the loan of the word unpaid and fail to receive this increase.
+
+[Gregory](#c-227464505df1237a) alone dwells on the return home. The wife going to her own place with her husband is the Church at times leaving the troubles of the active life for contemplation of heavenly joys. He hears this mother in the teacher who was carried up to the third heaven and who said "I desire to be dissolved and to be with Christ", but maternal affection makes her return to her child: "To remain in the flesh is necessary for me on your account".
 '''

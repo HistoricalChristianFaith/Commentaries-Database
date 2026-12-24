@@ -1,11 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "301b4f63e4973bdf"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "e7f8b48b7f2449cc"
 covering_hash = "e7f8b48b7f2449cc"
-input_count = 3
+input_count = 4
 text = '''
-[Philoxenus of Mabbug](#c-7a39274230919920) lays the forcible taking of the offerings "without right" to the lust of the belly, and [Gregory the Dialogist](#c-4af79f630888efa2) says the guilt was great "not only on account of the appetite for unlawful eating, but also on account of the violence of their rapacity." Allegorically, [Gregory](#c-11d7d802200c4268) hears in the worshipper's offer to let the fat burn first the Church answering the Jews who crave Christ's "simple humanity," promising instead "the food of divinity," understood in the Spirit. He finds the scene in John 9: told "Give glory to God; we know that this man is a sinner," the man born blind refused the raw meat and offered cooked, confessing his healer true God, while the people, "who had begun to follow beasts," demanded raw meat by force.
+[Gregory the Dialogist](#c-4af79f630888efa2) finds three kinds of gluttony in the demand for raw flesh: the priest could not wait for the lawful hour of eating, did not know how to use simple foods, and disdained meat "prepared in the common manner." The guilt lies not only in this appetite but also in "the violence of their rapacity," and it is greater in the priests than in the servants who acted for their pleasure. [Philoxenus](#c-7a39274230919920) likewise traces the priests' taking "without right" from those who made offerings to "the lust of the belly," which he calls the captain to whom "all the hosts of sin" are fettered; it cost Eli's sons their priesthood. [Gregory of Nazianzus](#c-6630ba4cb030b32f) looks instead to their father: Eli paid the penalty for his sons' "untimely exaction," although he did not condone their impiety and often rebuked them.
+
+[Gregory the Dialogist](#c-11d7d802200c4268) also reads the exchange allegorically. The man who promises cooked meat is trying to turn the other from "a bestial appetite"; so the Church answers the Jews, who want only Christ's "simple humanity," by promising "the food of divinity," if they will first let the meat be cooked, that is, understood in the Holy Spirit. His example is the man born blind (John 9:24): pressed to call Jesus a sinner, he refused to give the raw meat and offered cooked instead, for by declaring Jesus the author of his salvation he showed him to be "not only a holy man, but true God." The threat to take it by force is, for Gregory, the insistence of a people who had "lost reason."
 '''
