@@ -1,15 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "6b9bda9f8b9bdeba"
 covering_hash = "6b9bda9f8b9bdeba"
 input_count = 3
 text = '''
-[Gregory](#c-bbf07f0dc3cf36fe) and [Bede](#c-55e36e871e3b45d2) both read Jonathan's victory as spiritual warfare, but they take Jonathan differently.
+Jonathan's blow against the garrison is read here as a spiritual victory, but not over the same enemy. For [Gregory](#c-bbf07f0dc3cf36fe) it is the victory of chosen virginity, which "extinguishes shameful impulses". The enemy is rightly called a "garrison", he says, because in the virginal body carnal impulses "do not have the rest of delight, but the standing of battle". They stand because they attack, but they cannot rest, because the holy mind takes no delight in them. The garrison is struck when chosen virgins have thoroughly weakened the desires of the flesh and have peace from their accustomed wars. For [Bede](#c-55e36e871e3b45d2) the victor is "every humble teacher", who with the help of the Holy Spirit contends against malignant spirits and exposes the snares by which they try to snatch the heavenly life away from men.
 
-For [Gregory](#c-bbf07f0dc3cf36fe), Jonathan's striking the garrison means that "chosen virginity, exalted by the citadel of continence over the flesh, extinguishes shameful impulses". It is called a garrison, a standing post, because in a virgin's body carnal impulses can attack but never rest in delight. Saul's trumpet, in another passage by [Gregory](#c-2595adb2397c2afd), is holy preachers making known the virtues of the elect: "to announce victory and to rouse the minds of others by the example of the victors to the purpose of spiritual warfare."
-
-[Bede](#c-55e36e871e3b45d2) instead sees in Jonathan "every humble teacher" who, helped by the Holy Spirit's grace, fights the ranks of evil spirits and exposes the snares by which they try to rob men of the heavenly life.
+Saul's trumpet, [Gregory](#c-2595adb2397c2afd) goes on, is the voice of holy preachers, who make known the virtues of the elect and so stir their hearers to good work. It both announces a victory and rouses others, by the example of the victors, to spiritual warfare. He also notes that Jonathan struck the garrison, yet Saul, sounding the trumpet, claimed the deed as his own. He takes this to mean that when those under elect preachers overcome hidden adversaries, it is counted among the preachers' triumphs. Nor does one victory end the struggle: as often as we conquer some enemies, we must prepare to overcome others, since God wills His elect always to stand in battle so as to reward them more abundantly.
 '''

@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "0ba3562bd5290b91"
 covering_hash = "0ba3562bd5290b91"
 input_count = 3
 text = '''
-[Sulpicius Severus](#c-19c5e63b7a092cd0) gives the distress a cause: "as a result of the king's sin [Saul's offering of the sacrifice], fear had pervaded the whole army," and with the enemy camped close by, most fled to the marshes, feeling God alienated from them.
+[Sulpicius Severus](#c-19c5e63b7a092cd0) tells the scene as history. He traces the army's fear to the king's sin, Saul's offering of the sacrifice: those who felt that God "was alienated from them" on its account lost courage, and with the enemy camp close by, most slipped away to the marshes. They were also almost unarmed, since the Philistines, victorious in earlier wars, had deprived the Hebrews of weapons and of the means to forge them.
 
-[Gregory](#c-9ec909f91ddc9bcf) makes the strait the soul's, tempted inwardly by unclean spirits and outwardly by evil examples. "The people were afflicted" answers the first, as compunction and the laments of prayer; "they hid themselves" answers the second: "for the saints to hide is to disdain to look upon reprobate things." The five hiding places guard the five senses (caves are the mind's recesses, hidden places a closed mouth, rocks vigorous bodily work, cisterns the Scriptures), so that what looks like retreat is "not flight but glorious victory." [Bede](#c-d6a288aa0a4ad904) likewise makes the hiding a refuge, in "the bulwarks of spiritual readings, fasts, alms, prayers, and other virtues," so that the Father who sees in secret may help.
+[Gregory](#c-9ec909f91ddc9bcf) reads the hiding as that of holy men who keep their senses from imitating the lovers of the world: it is "not flight but glorious victory". The strait is to be tempted inwardly by unclean spirits while seeing the examples of evil men outwardly. "The people were afflicted" answers the first, because the tempter offers pleasant things and is best beaten by the laments of prayer; "They hid themselves" answers the second, because the saints disdain even to look at what is wicked. The five hiding places, which he lists as "caves, hidden places, rocks, caverns, and cisterns", stand for guarding the five senses: withdrawing into the mind so that the eyes do not wander, keeping silence, putting the body to vigorous work, and shutting out the world's obscenities and vain talk. The cisterns are also the words of Scripture, in which the hearer hides.
+
+[Bede](#c-d6a288aa0a4ad904) turns the verse into advice for the moment of danger. When the faithful see the ancient enemy's snares prepared against themselves or their neighbors, or perhaps some of the weaker afflicted by its attacks, they must at once take refuge in "spiritual readings, fasts, alms, prayers, and other virtues". These defend them and hide them "from the contradiction of tongues", so that the Father "who sees in secret" may have mercy and help.
 '''

@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "2aeb7af50e236166"
 covering_hash = "2aeb7af50e236166"
 input_count = 4
 text = '''
-Gregory and Bede read Saul's three thousand chosen men allegorically, as the Church's strong members or teachers. [Jerome](#c-4f85e5a0978df8ad) gives only the meaning of the place name: "Machemas [Michmash]: humility, or handled."
+On the history, [Bede](#c-241c2379a711d020) explains that Saul lived like a private person for his first year, ruled with royal care in the second and third, and chose soldiers to stay close to him only at the beginning of the fourth. Allegorically, he says, those who have learned to unite hope and love with faith choose teachers to instruct and protect them: the ancient teachers, whose writings or examples they follow, and new ones appointed daily in their place.
 
-[Gregory](#c-fe18197d3addca9a) takes the three thousand as three kinds of elect: virgins, the continent and the defenders of truth. Saul ("petition") is the preacher of truth, who should be "the very petition itself", and Jonathan the preachers' helpers, their spiritual sons. Jonathan ("gift of the dove") holds the height of Gibeah with a thousand: these are the virgins. Saul has two thousand. In Michmash ("humility") are the continent. On Bethel ("house of God") are those who defend the Church against the powers of this world. The weak are sent home to their tents.
+[Gregory the Dialogist](#c-fe18197d3addca9a) takes Saul as the preacher of truth, who leads the strong to the Church's defense. The three thousand are virgins, the continent and the defenders of truth. Jonathan's thousand on the height are the virgins, whose purity is a gift of the Holy Spirit. Those with Saul are at Michmash, "humility", because the continent blush at past pleasures and so cannot grow proud, and at Bethel, "house of God", because the defenders guard the Church. ([Jerome](#c-4f85e5a0978df8ad) glosses Michmash as "humility, or handled.") The rest are sent to their tents so that the weak do not rashly pledge themselves to a higher life they lack the strength for. Gregory hears the same in Paul's advice that, because of fornication, each man have his own wife.
 
-[Bede](#c-303ba16fc2bc93ce) also has the Church choose its strongest and send the weak home. But where Gregory's Saul is the preacher of truth, Bede makes Saul and Jonathan two orders of believers or preachers: Saul stands for the reprobate, and Jonathan for those with "dove-like simplicity". The numbers teach "that the more perfect they are, the fewer they are", or else the two thousand are faith and hope and the thousand are charity. Elsewhere [Bede](#c-241c2379a711d020) makes the three thousand teachers of faith, hope and charity, both the Church's ancient teachers and new ones appointed daily.
+[Bede](#c-303ba16fc2bc93ce) elsewhere sets the two leaders against each other, since Saul persecuted David and Jonathan loved him. They seem to him to signify two orders of believers or preachers: even the reprobate sometimes seem to practice or teach spiritual virtues, but only those with "dove-like simplicity" are proven to belong to Christ's kingdom. Jonathan has the smaller force because "the more perfect they are, the fewer they are." Or else, Bede adds, the two thousand are those devoted in faith and hope, and the thousand those glorious in perfect charity. Those sent home are the weaker in faith, whom the Church sends back to protect "the tabernacles of their own conscience, in which they are strangers to the Lord."
 '''

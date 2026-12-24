@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "faad96e4308e5029"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8a450596d3ee73e3"
 covering_hash = "8a450596d3ee73e3"
-input_count = 2
+input_count = 4
 text = '''
-[Gregory](#c-a84575ece5766d73) reads "I forced myself therefore" ("Compelled by necessity") as the conclusion of Saul's excuse: in effect he argues that the offense is "so much lighter inasmuch as it was committed not from recklessness but from necessity." [Bede](#c-966df41e5fba316f) reads Saul's fear of the Philistines allegorically: it stands for the Pharisees and scribes who, afraid of demons, of vice, or of being made useless when the law was revealed, "began to have a zeal for God, but not according to knowledge." He cites the Psalm: "There they were in great fear, where no fear was."
+[Gregory](#c-a84575ece5766d73) hears in Saul's words an excuse where there should have been a confession. Disobedience, he says, is born of pride, and the disobedient, who want to appear exalted, are ashamed to be seen as sinners; so they "bring forth excuses and put forward claims of righteousness." Saul has pleaded the people's desertion, the prophet's failure to come in time and the danger of battle, and from these he draws his conclusion: "Compelled by necessity, I offered the burnt offering." Gregory paraphrases the plea: the offense is much lighter because it was committed "not from recklessness but from necessity." But the prophet, he adds, recognizes Saul to be what Saul was unwilling to recognize in himself.
+
+The [Apostolic Constitutions](#c-2ce72b0596c0017f) take the offering itself as a warning that everyone should remain in the rank appointed to him, since its bounds "are not ours but God's." Saul, thinking he might sacrifice without Samuel, "the prophet and high priest," brought on himself "a sin and a curse without remedy," and even the fact that he had anointed Saul king did not discourage Samuel. [Pseudo-Ignatius](#c-d1fbfbcd175a036a) puts the fault in Saul's not waiting for Samuel, and draws from it the duty to reverence one's superiors.
+
+[Bede](#c-966df41e5fba316f) reads Saul's fear of the Philistines as a figure of the Pharisees and scribes. Afraid of being submerged by demons or in "the mire of vices," or of being rendered useless in the revelation of the law, they began to have a zeal for God, "but not according to knowledge." He applies to them the Psalmist's words: "There they were in great fear, where no fear was."
 '''
