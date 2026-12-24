@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f795577d34af0f89"
+covering_hash = "f795577d34af0f89"
+input_count = 6
+text = '''
+Two questions draw most of the comment here: why Jesus tells the disciples beforehand where he is going, which [Chrysostom](#c-55b1f132ffebfdb8), [Theophylact](#c-5a2f7273eb4473ef) and [Aquinas](#c-2d33793b0017dcdd) take up, and what his going back to Judaea shows, which [Augustine](#c-24b2ba7f257ee899) and [Cyril of Alexandria](#c-c29d2eaa9c3080f4) consider.
+
+**Why he announces the journey.** [Chrysostom](#c-55b1f132ffebfdb8) notes that Jesus did not do this elsewhere. He does it now because the disciples were greatly terrified, and he forewarns them so "that the suddenness might not trouble them." [Theophylact](#c-5a2f7273eb4473ef) gives the same explanation, as what seems to be the reason. [Aquinas](#c-2d33793b0017dcdd) also says the warning was meant to calm their fears, and cites Gregory for the principle that "foreseen evils are more easily borne."
+
+**"Into Judaea again."** For [Augustine](#c-24b2ba7f257ee899), the departure and the return show two things about Christ: "as man He departed", apparently to escape being stoned, but he returned as if forgetting all weakness, "to show His power." [Cyril of Alexandria](#c-c29d2eaa9c3080f4) hears kindness in the words. Jesus seems almost to say that, though the people there are unworthy of it, there is now an opportunity of doing them some good, so "let us go back to them."
+
+**A mystical sense.** [Aquinas](#c-2d33793b0017dcdd) adds that the return to Judea can be understood as Christ's return at the end of the world to the Jews, who will be converted to him. He cites Romans 11:25, on the hardening of part of Israel "until the full number of the Gentiles come in."
+'''

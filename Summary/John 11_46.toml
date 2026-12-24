@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "296e349cde362355"
+covering_hash = "296e349cde362355"
+input_count = 9
+text = '''
+The verse does not say who went to the Pharisees or why. [Origen](#c-55bb1fa891b335fa), [Augustine](#c-b95ba93b15b92c6a) and [Aquinas](#c-ebbda7f1566dabec) each weigh a friendly motive against a hostile one. Origen and Aquinas prefer the hostile; Augustine seems to lean that way but leaves the question open.
+
+**Friends or enemies?** [Origen](#c-55bb1fa891b335fa) finds the wording ambiguous. The informers may be some of the believers, hoping to appease those hostile to Jesus, or they may be the rest, unmoved by the raising of Lazarus and stirring up the Pharisees' "wicked zeal against him". He thinks the evangelist means the second. [Augustine](#c-b95ba93b15b92c6a) leaves open whether they came from the visitors in general or from those who had believed. They may have told the Pharisees so that they too might believe, "or rather in the spirit of treachery, to arouse their anger"; whoever they were and whatever their motive, he says, the news reached the Pharisees. For [Aquinas](#c-ebbda7f1566dabec), they may have wanted to soften the chief priests and reproach them for conspiring against Jesus, but the better reading is that they meant to incite them. His reason is the evangelist's "but", which sets them in contrast to those who believed.
+
+**Had they seen the miracle?** [Origen](#c-55bb1fa891b335fa) notes that John says the believers "saw" what Jesus did, but does not say so of those who went to the Pharisees. He conjectures that perhaps all who saw, in the sense of understanding, believed, and that the others neither saw nor stood around Jesus. His reason is that Jesus told the Father he spoke so that the crowd standing around might believe; not being ignorant of the future, he would not have said this if any of them were not going to believe.
+
+**What moved the hostile.** [Cyril](#c-0d9adfc55bb25d2b) describes them as "wounded with envy": they sought consolation in having others share their grief, and, unable to injure Jesus themselves, wanted to rouse those with more power. [Theophylact](#c-9153573487b2d71d) says they meant to discredit him as a lawbreaker, "since He had ordered a buried man to be dug up". [Theodore of Mopsuestia](#c-98a8ec4ab982b19d) also has them denounce him as if he had done something unlawful, but adds that even their hatred helped make the miracle known to everyone.
+
+**One event, two outcomes.** [Bonaventure](#c-4ba1ca8785295bc8) sees some advancing and others falling away through the same event, and cites Luke 2, where Christ is set "for the ruin and the resurrection of many in Israel". [Bede](#c-a02ad312340f7040), as quoted by Aquinas, takes the informers to mean people who see the good works of God's servants and for that very reason hate, persecute and slander them.
+'''

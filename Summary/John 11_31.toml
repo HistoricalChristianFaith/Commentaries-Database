@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d64dcb321251fe3a"
+covering_hash = "d64dcb321251fe3a"
+input_count = 8
+text = '''
+Why does John stop to report that the mourners followed Mary? [Augustine](#c-c27d2e14206272b8) asks this directly and answers that it explains how so many people came to be there when Lazarus was raised: they mistook her reason for hurrying out, and so the raising of a man four days dead had many witnesses. [Aquinas](#c-802db1fbd3accaa7) cites him for this and calls their following "an effect of divine providence".
+
+**Witnesses without intending it.** [Theodore of Mopsuestia](#c-0cb960ad10727fb2) says God's providence brought the Jews there "against their will" to witness the miracle. [Cyril of Alexandria](#c-6cf0e1d3945d3001) also says they came by God's will without wishing to see the deed, and he finds evidence in the text itself: John would not have mentioned the episode had providence not been at work in it. Cyril adds that they afterwards reported the miracle to others. For [Theophylact](#c-d805f307098d312e), the Lord arranged for many witnesses because the miracle was great, was not performed many times, and was to benefit many.
+
+**Their mistake.** [Chrysostom](#c-4bbcd939164a9d90) credits Martha's wisdom in calling her sister secretly and not mentioning the cause: many would otherwise have gone back, but all followed Mary "as though she were going to weep". This, he says, is a further proof that Lazarus was dead. [Theophylact](#c-db2d394846bfcbc9) likewise praises the secrecy, since the Jews would have left had they learned that Mary was going to meet Christ, and the miracle would have had no witnesses.
+
+**Their motive.** [Theodore](#c-0cb960ad10727fb2) says they followed as if Mary, overwhelmed by sorrow, might do something it was their duty to prevent. [Bonaventure](#c-dbf963bedd668ba4) says they went in order to console her, which was why they had come to the house, and he cites Ecclesiasticus 38 on consoling the sorrowful. [Aquinas](#c-802db1fbd3accaa7) calls their act commendable, quoting Sirach: "Do not fail those who weep."
+'''

@@ -1,0 +1,25 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "0df083f89f577cfa"
+covering_hash = "0df083f89f577cfa"
+input_count = 13
+text = '''
+Caiaphas's sentence can be heard in two ways: as advice to kill an innocent man, and as a true word about what Christ's death would do. [Augustine](#c-9b530c1db46f3817) says that his intention, and his words in the sense he gave them, were bad, "and yet there was a good meaning in his words which he did not know of". The harder question is where that second meaning came from.
+
+**What Caiaphas meant.** [Chrysostom](#c-6237b5872ce82d5d), followed by [Theophylact](#c-32880868c9666f69), sees him as worse than the rest: what they put forward for discussion, he declared openly and shamelessly. [Bonaventure](#c-dfab08b079ea7fc9) notes the skill of the argument. Caiaphas does not urge death for any fault of Christ's, which would have carried no force, but for the safety of others, so that Christ's innocence could not be raised against it. [Aquinas](#c-7e9e59557e3cffdd), explaining the "evil intention" only, thinks Caiaphas had in mind the law of Deuteronomy 13 against prophets who lead people to other gods. He believed Christ was such a man, and so held that one man's welfare "must be ignored for the public good".
+
+**"That the whole nation perish not."** The plan failed on its own terms. [Chrysostom](#c-6237b5872ce82d5d) says they killed Jesus lest the Romans take their place and nation, and then those very things happened to them. [Cyril](#c-ec554a2ca5a4ad5e) says the same of falling under the Romans and "losing the shadow of the law", yet he finds the high priest's words true by God's power and wisdom, since Christ's death became "a source of all good things".
+
+**"One man should die for the people."** [Origen](#c-7a12dfb4391f8d42), as quoted by Aquinas, says that it was as man that Christ died, since as the image of the invisible God he could not die, and that he died for the people by blotting out the sins of the whole world. He also sets out a difficulty: if the words are true, are the men who plotted against Jesus saved? Some call that absurd and conclude that the prophecy was false; the answer given is that Christ tasted death for all and is Saviour of all, "specially of them that believe". [Augustine](#c-06b117d1c9ab743d) holds that Caiaphas himself prophesied only of the Jewish nation, and that the evangelist added the scattered children of God.
+
+**Who spoke through him?**
+- [Origen](#c-484f1e177da767bb) calls the prophecy true but misunderstood by the council. He does not himself maintain that the Holy Spirit spoke it, and leaves the reader to decide.
+- [Ambrose](#c-75727e0f5acf945a) says that God put the words in a persecutor's mouth, so that unbelievers might be confuted by their own side; the credit belongs to God's grace, not to the speaker.
+- [Augustine](#c-fd354a572e04edd9) credits the priestly anointing, which let Caiaphas prophesy while his wicked life kept him from knowing it.
+- [Cyril](#c-ec554a2ca5a4ad5e) says the prophecy was given, as it were, to the priestly office rather than to the man, but allows another possibility: that he had no prophetic gift at all, and his words simply came true afterwards.
+
+**Did he sin in saying it?** [Bonaventure](#c-dfab08b079ea7fc9) reports the view of Praepositinus that Caiaphas sinned in his will but not in his utterance, the Spirit using him like Balaam's ass. He answers that Caiaphas spoke not merely as an ass but as a perverse man meaning to persuade to evil. The utterance had two sources, divine inspiration and a wicked intention, and so two meanings: to avoid offending the Romans, and to save the human race. He therefore did sin. [Augustine](#c-ed45fa970e5068d4), in a sermon, draws the lesson for his hearers: Caiaphas, like Saul, had prophecy without charity, and great gifts without charity bring their owner condemnation, not benefit.
+'''

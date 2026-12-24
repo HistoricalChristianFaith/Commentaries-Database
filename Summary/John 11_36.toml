@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "128dcb3aa3fe1623"
+covering_hash = "2e0f930a59d0f8e7"
+input_count = 6
+text = '''
+The bystanders take Jesus' tears as proof of his love for Lazarus. [Bede](#c-03db2083cd2c68b0), as Aquinas quotes him, says that they explained the weeping by the custom of mourning the death of friends. [Bonaventure](#c-ada67f44db0d1e2a) says that "they spoke truly", since Wisdom 11 says that the Lord loves all that he has made, and loves souls. [Cyril of Alexandria](#c-9a6cd5a7502990dc) finds their explanation too narrow: they thought he wept over the death of Lazarus, but he wept "out of compassion for all humanity, not bewailing Lazarus only", because the whole of humanity is made subject to death. For [Chrysostom](#c-3628531ade2c8492), this remark and the question that follows it show that Jesus seemed to them to be going to mourn Lazarus, "not to raise him".
+
+**Love for sinners.** [Augustine](#c-a6ee422a8656101f) asks what "loved him" means, and answers only with Christ's own words: "I came not to call the righteous, but sinners to repentance." [Aquinas](#c-94e403f118144a1f) first takes the remark plainly: some sympathize with Christ's affection once his words and tears have shown it, "for love is especially manifested when people are afflicted". He then uses the same saying of Christ to explain a mystical sense: God loves us even when we are sinners, for otherwise Christ would not have said that he came to call them.
+
+**From love to doubt.** In the next verse some ask whether Jesus could not have prevented the death. [Aquinas](#c-94e403f118144a1f) distinguishes those who sympathize here from those who doubted his earlier miracle. [Bonaventure](#c-ada67f44db0d1e2a) traces the doubt to the love itself: one who loves another does not wish him to die, so it seemed to them that Lazarus had died against Jesus' will, "and they marveled". [Cyril](#c-9a6cd5a7502990dc) hears malice in those who raise the question. As he paraphrases them, they turn the evident love into a taunt: "even when Thou wert unwilling, He who was beloved by Thee has died."
+'''
