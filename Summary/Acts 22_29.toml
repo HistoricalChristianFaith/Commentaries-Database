@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c09d687dd066bd8a"
+covering_hash = "c09d687dd066bd8a"
+input_count = 6
+text = '''
+Three of these authors take the chief captain's fear as evidence that Paul told the truth about being a Roman. [Chrysostom](#c-d5636f7474876302) draws the point in a few words: the captain was afraid, "Why then it was no falsehood." [Oecumenius](#c-24a661e13bf51bf3) and [Theophylact](#c-903cd14a493e902d) argue the same way, and each adds his own explanation of the word "Roman": for Oecumenius, one "of the class of officials"; for Theophylact, "a man of noble birth."
+
+**Was Paul's claim true?** [Oecumenius](#c-2b7ff77587edd721) elsewhere defends it at length. Paul called himself a man of Tarsus and a Roman at the same moment and to the same hearers, which he would not have dared unless sure of the truth, since a false claim would only have made his punishment worse. The captain, unless convinced, would not have stopped the whipping, rescued Paul from the plot against him, or written to Felix that he was a Roman. And Paul's accusers, had he lied, would have begun their charges with that lie.
+
+**"Because he had bound him."** [Oecumenius](#c-24a661e13bf51bf3) and [Theophylact](#c-903cd14a493e902d) both note that Paul's being bound in Jerusalem was according to prophecy.
+
+**What caused the fear.** [Cassiodorus](#c-6b000acc8ce63f46), retelling the scene, traces it to what Paul said to the centurion while he was being whipped, about scourging a Roman who had not been condemned: "Terrified by these words, he loosed him and put the imminent tortures on hold."
+
+**The word "Roman."** [Bede](#c-c028cd53f0177f50), whose text reads "Roman citizen," comments only on the wording: "citizen" here is the same Greek word, πολίτης, that stood earlier for "inhabitant."
+'''

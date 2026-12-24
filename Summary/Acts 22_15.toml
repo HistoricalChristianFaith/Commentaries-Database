@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "ad3e31968b09f2bb"
 covering_hash = "18ce5b1530e5a147"
 input_count = 3
 text = '''
-[Chrysostom](#c-16982d88f41f2e2b), followed by [Theophylact](#c-da818085f5fdc123), reads "seen and heard" as a claim to trustworthiness: Paul will not "betray the sight and hearing," and "by means of both the senses he claims his faithfulness" (Theophylact: the Lord persuades him through both). Both see "unto all men" as a prophecy fulfilled, since Paul became a witness by what he suffered, did and said. Theophylact adds that this means foreigners as well as fellow countrymen, "because witnesses are witnesses precisely in order to testify not before those who know, but before those who do not know."
+[Chrysostom](#c-16982d88f41f2e2b), followed by [Theophylact](#c-da818085f5fdc123), takes the verse as giving the reason Paul is chosen as a witness: he will not betray what he has seen and heard. Both also read it as a prophecy that came true, since Paul did become Christ's witness by what he suffered, did and said. Of the words "seen and heard", Theophylact says that the Lord persuades Saul through both senses, sight and hearing.
 
-In a second passage [Chrysostom](#c-bc4a00ed30297913) makes the same point about witnesses and turns it on his hearers: we too must witness to the Resurrection and the good things to come, to unbelievers as well as friends, but such testimony convinces only through conduct, for "Not what we say, but what we do, is what all men look to." As the Jews assaulted Paul, "our passions assault us, bidding us abjure our testimony."
+On "unto all men", both say that witnesses exist for the sake of those who do not know, not those who do. [Chrysostom](#c-bc4a00ed30297913) takes the phrase to mean "not only to the friendly, but also to the unbelievers"; [Theophylact](#c-da818085f5fdc123) takes it to mean foreigners as well as Paul's fellow countrymen.
+
+[Chrysostom](#c-bc4a00ed30297913) also turns the verse on his hearers: "Such witnesses ought we also to be", in manner of life as well as in doctrine. Christians are bound to testify to all that there is a Resurrection and "numberless good things", but if they say so and then despise those things and prefer what is here, no one will believe them, because people look to what we do, not what we say. As the Jews assaulted Paul, he adds, so our passions assault us, "bidding us abjure our testimony", and we must not obey them.
 '''

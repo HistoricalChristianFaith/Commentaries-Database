@@ -1,17 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "619268eca9ba5939"
-covering_hash = "619268eca9ba5939"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "7e1e6ee5e555e303"
+covering_hash = "7e1e6ee5e555e303"
 input_count = 5
 text = '''
-Paul's question to the centurion raises two issues: whether his claim to be a Roman was true, which [Chrysostom](#c-d676f61141edd299), [Oecumenius](#c-2b7ff77587edd721) and [Theophylact](#c-a6ecaea7effc8b72) each defend, and why he made it at that moment.
+Paul's question names two wrongs, [Chrysostom](#c-d676f61141edd299) says, followed by [Theophylact](#c-a6ecaea7effc8b72): punishment without a trial, and punishment of a Roman. Both think a beating would have brought Paul into contempt, whereas his words put fear into his captors. Had they scourged him, Chrysostom says, they would have dismissed the whole matter or even killed him; Theophylact says they would have killed him. Chrysostom notes that Paul does not speak peremptorily but asks, "Is it lawful for you?", and he sees here how God lets many things be brought about "quite in a human way", for the apostles as for others.
 
-**Did Paul lie?** [Chrysostom](#c-d676f61141edd299) answers flatly: "Paul lied not, God forbid: for he was a Roman," adding that a false claim would have risked discovery and a worse punishment. [Oecumenius](#c-2b7ff77587edd721) builds a longer case. Paul had just told the same hearers he was of Tarsus, and would not have dared to add a false claim when about to be beaten, since being exposed would have made "the punishment even more severe." The tribune would not have stopped the whipping or written to Felix that Paul was a Roman, and the Jews would have opened their slander with the lie. [Theophylact](#c-a6ecaea7effc8b72) also says Paul did not lie, explaining that his father, "for the sake of status, had purchased this title with money."
+Was the claim true? Chrysostom answers that Paul did not lie: if nothing else, he would have feared being found out and punished worse. [Theophylact](#c-a6ecaea7effc8b72) explains that Paul's father had bought the title, which carried great honor. [Oecumenius](#c-2b7ff77587edd721) asks how the man who had just called himself a Jew of Tarsus can now be a Roman. That he said both to the same hearers, at the same time, and when about to be beaten, is for him a sign of truth. He adds that the tribune would not have stopped the whipping, or written to Felix that Paul was a Roman, unless convinced, and that Paul's accusers would have begun with this lie had it been one.
 
-**"Is it lawful?"** [Chrysostom](#c-d676f61141edd299) notes that Paul does not speak peremptorily but asks, and finds two complaints in the question: "The charges brought are two, both its being without examination, and his being a Roman." [Theophylact](#c-a6ecaea7effc8b72) likewise names two offenses, punishment without trial and punishment of a Roman citizen. [Cassiodorus](#c-6b000acc8ce63f46) simply restates the question.
-
-**Why he invoked it.** For [Chrysostom](#c-d676f61141edd299), a scourged Paul would have been contemptible and might even have been killed; instead "he puts them into greater fear," an example of how God permits good results "to be brought about quite in a human way." [Theophylact](#c-a6ecaea7effc8b72) repeats that Paul spoke so as not to be treated with contempt, and that the title won his release. [Theodoret](#c-88df288e4cf94401), in a letter, notes that Paul called himself at one time a Pharisee and at another a Roman, "not because he was afraid of death but because it was fair to do so in a fight."
+[Theodoret](#c-0706a76a8321ca5d) takes up Paul's calling himself a Roman in a letter arguing that no one should withdraw from life unbidden, but should await a natural or a violent death. Paul called himself at one time a Pharisee and at another a Roman, he says, "not because he was afraid of death, but acting quite fairly in fight", just as he had obeyed the Lord's command to flee persecution when he escaped by the basket and the window.
 '''

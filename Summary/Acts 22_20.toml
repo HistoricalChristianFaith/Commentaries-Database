@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "eaadddf0d74bc7b6"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "60787e1be624d38b"
 covering_hash = "90912a3a0a33fa53"
-input_count = 4
+input_count = 5
 text = '''
-Paul's mention of Stephen's death is read both as an argument and as a confession. [Chrysostom](#c-1af502eafb29ba7d) sees it as the "forcible main point" on which his speech ends: he not only persecuted but killed, and would have used ten thousand hands against Stephen. In reminding his hearers of a murderous spirit they had shared, he convicted them, so that they would not endure him; thus the prophecy was fulfilled and the Jews became witnesses of the truth of Christ. [Theophylact](#c-9ba7158059162524) likewise says Paul reminded them of "one cruel murder," committed when Stephen reproved them and they could not endure it. In his Hebrews argument [Chrysostom](#c-9fe032058c4306e5) takes the verse with the one before as "a sign and proof of their not believing him," since a zealous partisan's defection vexes a people most.
+Paul's mention of Stephen is read here both as a confession of his own guilt and as a reminder to his hearers of theirs. [Cassiodorus](#c-8788c81858429bad) hears the confession: telling his story in simplicity of heart, Paul did not leave out "his crime relating to Stephen's blood", and spoke of it "with a broken heart".
 
-[Cassiodorus](#c-8788c81858429bad) instead stresses Paul's contrition: he did not fail to mention, "with a broken heart, his crime relating to Stephen's blood."
+**"Consenting unto his death":** For [Chrysostom](#c-1af502eafb29ba7d), this is the forcible point at which Paul's speech arrives: he not only persecuted but killed, and had he had ten thousand hands he would have used them all to kill Stephen. The words also reminded his hearers of the murderous spirit that he and they had indulged, and they would not endure him, "since this convicted them". [Theophylact](#c-9ba7158059162524) likewise says that Paul reminded them of a cruel murder, adding that it was done when Stephen was reproving them and they could not endure it.
+
+**Why Paul says this to the Lord:** In his work on Hebrews, [Chrysostom](#c-9fe032058c4306e5) asks why God did not send a man so learned in the law to the Jews, and takes Paul's words about his past as "a sign and proof of their not believing him". A people is little vexed when a person of no account leaves them, but exceedingly so when a distinguished and earnest partisan does, because that overthrows their system with the multitude. [Theophylact](#c-5f774b942dd71475), commenting on the opening of this reply ("it is known to them"), says that Paul was not contradicting Christ but wishing to understand something incomprehensible; Christ did not explain it, and only told him to go.
 '''
