@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "1ac19f445b683012"
-covering_hash = "1ac19f445b683012"
-input_count = 4
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "358d9bd814f81d04"
+covering_hash = "af5aa261f5797ecf"
+input_count = 5
 text = '''
-[Origen](#c-efec08c7086759b4) reads Eli's trembling for the ark in his favor: "Eli was pious in himself," anxious not chiefly for his sons' safety but lest the ark fall to the foreigners, as it did.
+[Origen](#c-efec08c7086759b4) takes the verse as it stands, as a glimpse of Eli's character: he was "pious in himself", because his first anxiety was for the ark, that it might fall to foreigners, and not for the salvation of his children. [Gregory](#c-d041cf35164294ad) and [Bede](#c-fb6251ae6fb35571) read the scene as a figure of Jewish teachers or priests confronted with the preaching of Christ.
 
-[Gregory](#c-d041cf35164294ad) and [Bede](#c-fb6251ae6fb35571) read the scene allegorically. For Gregory, Eli here stands for "the lawyers of the Synagogue": his seat is pride in learning, and his watching by the road means "he looks not toward the way but against the way," contradicting Christ, who is the Way. He sits with his sons dead because the Synagogue still teaches but no longer sacrifices, and the city's wailing is its sorrow, not joy, at the announcement of the Redeemer. Bede sees "the old priesthood" still sitting on the chair of Moses, "although it had lost its light," set against Christ the way and fearing that Christ's grace would pass to the Gentiles.
+**Eli on his seat.** For [Gregory](#c-d041cf35164294ad), Eli here stands for "not the priests but the lawyers of the Synagogue". His seat is their pride in their learning. He watches "not toward the way but against the way", since they receive the Scriptures proudly yet contradict the Redeemer, who is himself the Way. That the sons are dead while the father still sits means that the Synagogue no longer has those who sacrifice in the old manner, but still has those who teach in it. [Bede](#c-fb6251ae6fb35571) sees instead the old priesthood, still on the chair of Moses "although it had lost its light", and set against Christ. He also gives a meaning to Eli's fear: that "if he were rejected, the grace of Christ might pass to the Gentiles", as indeed happened.
 
-In a second note, [Bede](#c-cec80374439ad401) takes the city's crying out differently from Gregory: "The teacher evangelized, and the listener repented," as the Jews, pierced to the heart, asked Peter, "What shall we do, brothers?" (Acts 2).
+**"All the city cried out."** [Gregory](#c-d041cf35164294ad) hears in the cry the sorrow, not joy, of the multitude of the Synagogue at the announcement of the Redeemer. [Bede](#c-cec80374439ad401) hears repentance: the Jews who, on learning their crime in the killing of the Savior, were "pierced to the heart" and asked Peter and the other apostles what they should do.
+
+**The messenger and the soul.** In a moral reading of the whole story, [Bede](#c-81dc70505687c38f) applies the scene to each believer. If impure spirits or heretics snatch away "the ark of faith" in our spiritual warfare and kill the "priestly and devout senses" that guard it, a mind uplifted by hope must come like the Benjamite, humbly and penitently, to remind us of our errors and move the whole city to tears, until by God's mercy the ark is returned and a better priest, a more chastened and watchful sense, is given in place of those lost.
 '''

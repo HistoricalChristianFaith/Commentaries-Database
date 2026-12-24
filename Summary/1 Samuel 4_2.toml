@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "96c5bb8af79c4bc4"
 covering_hash = "96c5bb8af79c4bc4"
 input_count = 2
 text = '''
-[Gregory](#c-06ee692b32551043) reads the defeat against the Jews: the Philistines' battle line is malign spirits arranging deceptions, and Israel turns its back because, fearing to die if it believes in the Redeemer, it does not resist, and so dies. The four thousand slain are "those who refused to receive the truth of the four Gospels", dying in the fields because they linger in the breadth of their errors. In a second reading the battle is the Jews' dispute with Stephen, whose Spirit they could not resist (Acts 6:10); to be slain is to die to unbelief, and the four thousand are converts who believed through the Law, the Prophets, the Psalms and the Gospel.
+Gregory the Dialogist and Bede both read this defeat as a spiritual one, but they draw different lessons from it. [Gregory](#c-06ee692b32551043) gives two opposite readings, both turning on the name "Philistines", which he interprets as "falling by the cup". In the first, they are the fallen angels, who drank down pride and fell. Israel is the Jewish people without faith in Christ, who think they are contending with evil spirits but in truth are subject to them. They turn their backs because they fear they will die if they believe in the Redeemer, and "because they flee they die". The four thousand are those who "refused to receive the truth of the four Gospels", slain in the field because they linger in "the breadth of their errors".
 
-[Bede](#c-0e38b2dc36b59712) sees a contest over true religion in which Israel's faith failed and "it fell into the errors of the pagans more easily than the pagans could be converted", though a significant portion stood firm. Morally, he warns the reader not to turn the mind's back to the enemy by sin (James 4:7); and if the enemy has trampled one's virtues, led by prudence, fortitude, justice and temperance, to restore them by humility and repentance without abandoning the camp pitched near the rock.
+But "cup" can also have a good sense, [Gregory](#c-06ee692b32551043) adds, and then the Philistines are the Church's preachers, filled with the grace of the Spirit and so fallen away from carnal life. Israel turns its back as Stephen's opponents did, unable to resist the Spirit by which he spoke. Here to be slain is a gain: it is "to be separated from the life of unbelief". The dead are Jewish converts, the fields are the meanings of Scripture, and the number four stands for the Law, the Prophets, the Psalms and the Gospel.
+
+[Bede](#c-0e38b2dc36b59712) sees a conflict over true religion, in which Israel's faith failed and it fell into the errors of the pagans more easily than they could be converted to its own, though a significant portion remained steadfast. He then turns the verse on the reader, who fights unclean spirits by trusting in the stone "cut without hands" and not in their own strength. The reader must take care not to turn the back of the mind to the enemy by sinning. But if by chance they have retreated, and the enemy prevails for a time and boasts of having laid low prudence, fortitude, justice and temperance, the four leaders of the army of virtues, they should not abandon the camp of their good purpose, but restore the lost ranks "with the remedy of humility and repentance".
 '''

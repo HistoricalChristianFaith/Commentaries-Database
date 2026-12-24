@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "99cca02c4dff1c3b"
-covering_hash = "99cca02c4dff1c3b"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2ab3478dfcaa47f3"
+covering_hash = "2ab3478dfcaa47f3"
+input_count = 9
 text = '''
-[Theodoret](#c-193cbdf8cb16b8e6) reads the ark's capture as God's judgment on a lawbreaking people; [Gregory](#c-506cf482a428133c) and [Bede](#c-3d280684f49609eb) read it, with the deaths of Hophni and Phinehas, as a figure of the old order passing to the Church.
+[Theodoret](#c-193cbdf8cb16b8e6) answers the question the verse raises, how God's own ark could fall to his enemies: God himself gave it to the Philistines, to convict his people of breaking the law. In doing so he "safeguarded his majesty, teaching the Philistines that it was sinful men they had conquered and not God." [Gregory the Dialogist](#c-506cf482a428133c) and [Bede](#c-3d280684f49609eb) see in the verse the passing of the old order to a new people, and [Bede](#c-0e38b2dc36b59712) elsewhere turns it into counsel for a soul that has lost a battle.
 
-**Why God let the ark be taken.** [Theodoret](#c-193cbdf8cb16b8e6) says God gave the ark to the Philistines "to convict his people of transgressing the law," since he could not make flagrant lawbreakers its upholders; yet he guarded his majesty, "teaching the Philistines that it was sinful men they had conquered and not God." [Gregory](#c-506cf482a428133c) sees the capture as decreed "by the deep dispensation of divine goodness": the old people lost city, temple and ark so that, with nothing carnal left in Judea, the Church would grasp the sacraments spiritually. The Gentiles take the ark because they receive the sacraments "according to the truth of the Spirit": "he captures the ark of God who comprehends the mysteries of divine knowledge in sacred Scripture." For [Bede](#c-3d280684f49609eb), "the kingdom was taken away from the Jews and given to a nation producing its fruits."
+**The sons of Eli.** [Basil](#c-4fb88716badd361e) traces the whole disaster, the sons' death in battle, the nation's defeat and the ark set in idols' shrines, to Eli's failure to chastise his sons severely enough. Eli's own life was never accused, and he did warn them earnestly, but without "a suitable rigor of zeal". For [Philoxenus](#c-7a39274230919920) it was the lust of the belly that "dismissed the sons of Eli from their priesthood"; to the same lust he lays the priests' taking, without right, from those who made offerings. [Cassiodorus](#c-170a26e2887fd78b) finds their death in the psalm's words "Their priests fell by the sword and their widows were not mourned": the wife of one of them gave birth and died, unmourned because everyone was taken up with the widespread deaths.
 
-**The priests slain.** For Gregory, Eli's two sons dying means that priests "of both the higher and the lower order" have entirely ceased to offer the old sacrifice; for Bede, the priesthood "which had not behaved rightly, was transferred by the judgment of the Lord." [Philoxenus](#c-7a39274230919920) gives a moral cause: the lust of the belly, which made the priests take from the offerers "without right," is what "dismissed the sons of Eli from their priesthood." [Cassiodorus](#c-170a26e2887fd78b), expounding the psalm's priests who fell by the sword, recalls that "the sons of the priest Eli were put to the sword by the foreigners."
+**The ark among the profane.** [Origen](#c-418dc72847a23f2c) uses the history to interpret another text, which says that only the innocent in hands and clean in heart dwell in God's tabernacle. Since most wicked priests dwelt in the earthly one, and the ark itself was held among the impious, the prophet must mean a different tabernacle, the one "which the Lord fixed and not man."
 
-**The earthly tabernacle.** [Origen](#c-418dc72847a23f2c) uses the episode in an argument: the tabernacle where only the innocent dwell cannot be the earthly one, since wicked priests lived in it and the ark, "captured by the Allophyli (Philistines), was held among the impious and profane."
+**The old order and the new.** In the allegory of [Gregory the Dialogist](#c-506cf482a428133c) the Philistines who take the ark are the Gentiles, who receive the sacraments "according to the truth of the Spirit"; to capture the ark is to grasp the mysteries of Scripture with true understanding and devotion. The two sons die because priests "of both the higher and the lower order" no longer live in the office of the old sacrifice. [Bede](#c-3d280684f49609eb) says more briefly that the kingdom was taken from the Jews and given to a nation producing its fruits, and that the priesthood, "which had not behaved rightly", was transferred by God's judgment.
+
+**The ark lost within.** In a moral reading by [Bede](#c-0e38b2dc36b59712) the ark is fervent faith. If the wicked take it away for a time, by heresy or some other deceit, God's mercy will not fail: he often lets his own fall temporarily so that, knowing their weakness, they may be more careful afterwards, and virtue recovered through repentance often fills the mind more ardently than before. In another passage of [Bede](#c-81dc70505687c38f) the two priests guarding it are "the vigilant senses of twin love", which impure spirits or heretics may kill when they snatch the ark. Then the mind must mourn its errors in penitence until, through God's mercy, the ark is returned and "a better priest" given, a more chastened and watchful sense.
 '''

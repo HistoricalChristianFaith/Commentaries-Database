@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "5bcaa4397f57b749"
 covering_hash = "5bcaa4397f57b749"
 input_count = 4
 text = '''
-Jerome glosses the name Ichabod as "glory has fallen, or woe of glory," and sends the reader to his Hebrew Questions for more ([Jerome](#c-74ee266bdab00b0b)). [Bede](#c-d967c0078be858a4) gives "woe to glory" or "glory has departed" and calls it an apt name for the Jews of that time. In a letter, [Jerome](#c-29b617dd2912d278) sets the child beside Rachel's Benjamin, "son of excellence": this son, "afterwards to be a distinguished priest of God, derives his name from the ark." He applies the birth to his own day, when the Church, after Paulina's death, bore the monk Pammachius.
+The name Ichabod is explained by [Jerome](#c-74ee266bdab00b0b) as "glory has fallen, or woe of glory", and by [Bede](#c-d967c0078be858a4) as "woe to glory" or "glory has departed". Bede thinks it an apt name for the Jews of that time, but for him the departure is not the end: the glory of faith passed from the Synagogue to the Church, and at the end of the world "it will return to Israel". So he tells his readers both to rejoice in the glory transferred to them and to fear its being transferred from them.
 
-[Gregory](#c-003c4a996ca0a18d) and [Bede](#c-d967c0078be858a4) both read "the glory is departed" as glory transferred from Israel to the Gentiles and the Church. For Gregory it is "rightly said not to perish, but to be transferred". The mother will not rejoice because she bears her son into captivity, and the name she gives him shows the impiety in which she persists. Bede adds that the glory "will return to Israel" at the end of the world, and urges his readers to rejoice in it and to fear losing it.
+[Gregory the Dialogist](#c-003c4a996ca0a18d) also sees the glory passing to the Gentiles, and stresses that it is "rightly said not to perish, but to be transferred". By this glory he means the good fame of true religion, which Israel lost when it fell from that religion and which is now found in the Church. In his allegory the mother is Israel persisting in impiety: the name she gives her son keeps that impiety before her, and the son is named by her because "the merit of impiety" came to him from her.
+
+In a letter, [Jerome](#c-29b617dd2912d278) turns to the birth itself. The child, who he says later became a distinguished priest, "derives his name from the ark", and was born as his mother died; in the same way, Jerome says, the Church has borne the monk Pammachius since Paulina's death.
 '''

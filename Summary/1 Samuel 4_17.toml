@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "3a3cc9672023e584"
-covering_hash = "3a3cc9672023e584"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c4f032ce371d6acc"
+covering_hash = "c4f032ce371d6acc"
+input_count = 5
 text = '''
-[Gregory](#c-ce18fbfc1c238bce), in his commentary, reads each item of the messenger's report allegorically. Israel's flight means the Jews, holding the Law carnally, "cannot resist the spiritual doctors of Holy Church in disputation"; the great slaughter is those who rejected the word of faith perishing "by eternal death"; the two sons' death means "both orders of the old priesthood" have failed; and the ark taken means "the knowledge of the divine sacraments was taken away from the Jews and faithfully apprehended by the Gentiles." [Bede](#c-cbc73bc9d2675a3c) reads the ark's capture in the same direction: as the apostles' preaching spread, "the grace of God was taken away from the Jews."
+The messenger's report is read here in three ways: by [Basil](#c-4fb88716badd361e), and by [Gregory](#c-05d7a8b0aa246458) in his book on pastoral rule, as the penalty for Eli's failure to discipline his sons; by [Gregory](#c-ce18fbfc1c238bce) in his commentary, and by [Bede](#c-cbc73bc9d2675a3c), as a figure of the old priesthood's end and of what was taken away from the Jews; and by [Bede](#c-81dc70505687c38f) again as a picture of the soul that loses its faith in spiritual battle.
 
-In the Pastoral Rule, [Gregory](#c-05d7a8b0aa246458) draws a moral instead: because Eli, "overcome by false affection," would not punish his sons, he "smote himself along with his sons before the strict judge with a cruel doom," a warning that keeping equality among the perverse rather than discipline can be the graver fault.
+**The cost of leniency.** [Basil](#c-4fb88716badd361e) traces the sons' death, the nation's defeat and the loss of the ark to Eli's not chastising his sons severely enough. He stresses that no accusation was made against Eli's own life, and that Eli did earnestly warn them; what he lacked was "a suitable rigor of zeal." That the disaster came even with the ark nearby Basil calls "an unheard of thing": what Israel might not lawfully touch was carried about by impious hands and put in idols' shrines, and he infers how God's own name must have been mocked. [Gregory](#c-05d7a8b0aa246458) draws a lesson about discipline: among the perverse, it is sometimes a graver fault to keep up equality more than discipline. Eli, "overcome by false affection," brought doom on himself along with his sons.
+
+**The four tidings as a figure.** In his commentary, [Gregory](#c-ce18fbfc1c238bce) takes the report clause by clause. Israel's flight means that the Jews, while they hold the Law in a carnal sense, cannot withstand the Church's spiritual teachers in disputation; the slaughter is the eternal death of those among them who rejected the word of faith; the two dead sons are "both orders of the old priesthood," which have failed; and the captured ark is the knowledge of the divine sacraments, taken from the Jews and faithfully received by the Gentiles. [Bede](#c-cbc73bc9d2675a3c) reads the ark's capture as the grace of God taken away from the Jews, and ties it to the apostles' preaching and the spreading faith of those who repented.
+
+**The ark within.** [Bede](#c-81dc70505687c38f) also applies the story to each believer, who must carry firm faith and a chaste conscience into battle, guarded by two priests, the vigilant senses of "twin love." If impure spirits or heretics seize this ark of faith and kill its priests, the messenger is a mind lifted by heavenly hope, which humbly recalls our errors and moves us to tears, until by God's mercy the ark returns and a more watchful sense replaces what was lost. Yet some, he warns, turn the memory of their sins not to a remedy but, like Judas, to adding to their crimes.
 '''

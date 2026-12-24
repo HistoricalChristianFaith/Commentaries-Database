@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "3318cb1625aed5ce"
-covering_hash = "3318cb1625aed5ce"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f6b942c30b13f74a"
+covering_hash = "f6b942c30b13f74a"
+input_count = 4
 text = '''
-[Gregory](#c-5996fa693f455a86) calls the sending a plan of Israel according to the flesh, not the spirit: "to send to Shiloh" is "to have recourse to the law of Moses", and they declare the ark to be the Lord of hosts', who sits on the cherubim, because they boast of an incomparable knowledge of that law. [Bede](#c-5dc91bf5dc79b50e) reads the same act favourably, as anticipating the people's future devotion of faith: they took as their helper the grace of God which they had learned through the law.
+Gregory and Bede both read the fetching of the ark as a figure, but they judge it differently. For [Gregory](#c-5996fa693f455a86) it is the plan of Israel "according to the flesh", not of one who sees God but of one who "thinks he sees the God whom he despises". To send to Shiloh is to fall back on the law of Moses, and to bring the ark is to bring forward the sacraments of the old law "in order to refute the truth of the new faith". He hears a boast even in the ark's title: it is said to belong to the Lord of hosts who sits upon the cherubim because they think they excel in incomparable knowledge of the law.
 
-On Eli's sons [Bede](#c-49af8413e9cb8eee) reads the names: Hophni means "unshod", signifying loose conduct, and Phinehas "dumb mouth", signifying idle teaching. They show that the people's unbelief in Christ in the flesh was partly the fault of the priests of that time, who should have been adorned by good works and free in preaching.
+[Bede](#c-5dc91bf5dc79b50e) sees in the sending an anticipation of the people's future faith: they took as their helper the grace of God, which they had learned of through the law. Yet he notes that the camp was quiet while the ark was being sought and disturbed by the enemy once it arrived, because the same people did not hesitate to despise and persecute "in some of its members" the faith in the Lord's Incarnation whose coming they had eagerly sought.
+
+In Eli's two sons, [Bede](#c-49af8413e9cb8eee) finds a sign that the people's unbelief in Christ come in the flesh was partly aided by the fault of the priests of that time. He takes Hophni's name to mean "unshod", for dissolute actions, and Phinehas's to mean "dumb mouth", for failure to teach, when priests should have both good works and a free voice in preaching.
+
+[Bede](#c-81dc70505687c38f) also applies the scene to each believer, and there the two priests stand for something good. The ark is firm faith and a chaste conscience, kept within and brought out as an aid in spiritual warfare, with "the vigilant senses of twin love" as its two priestly guards, since the faith the Apostle praises is the one that works through love. If impure spirits or heretics snatch it away, the remedy is penance, until by God's mercy it is returned.
 '''
