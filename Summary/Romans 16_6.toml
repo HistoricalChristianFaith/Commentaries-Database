@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "d3195bdd65f8d904"
-covering_hash = "d3195bdd65f8d904"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8687b1895e66b856"
+covering_hash = "8687b1895e66b856"
+input_count = 7
 text = '''
-Mary's "much labour" draws two kinds of comment: what that labour was, and what it says about women's work in the Church. [Theodoret](#c-d93f7108080790dd) puts it briefly: "Another woman, again, crowned for her individual labours."
+What was Mary's "much labour", and for whom was it done? [Chrysostom](#c-e826695f80bd789f) finds in it toil for others in the cause of the truth, teaching included, and so has to ask how this fits with Paul's words "I suffer not a woman to teach" (1 Tim. 2:12). [Origen](#c-01fc03fdca33716f) draws from the greeting a lesson for women in general, and [Aquinas](#c-2e3d0c28d6fbeccd) ties it to one task, making peace among the Romans.
 
-**Women laboring for the churches**: [Chrysostom](#c-e826695f80bd789f) finds men both shamed and honored by such women, whose adornment comes not from jewels but "from their toils in behalf of the truth". She labored "not on herself only", as women who fast and sleep on the floor do, but on others, running the race of the Apostles. He then reconciles this with "I suffer not a woman to teach" (1 Tim 2:12): Paul forbids her public teaching from the bema, not private instruction, as Priscilla instructed Apollos. Since Paul says not "taught much" but "bestowed much labor", she also served "in the way of dangers, in the way of money, in the way of travels". [Theophylact](#c-af07423fc79c2969) follows him closely, saying Paul forbids a woman "occupying a place of honor in the church and sitting on an elevated seat" while approving teaching at home, and that the wording shows Mary "served by providing money and other means". [Origen](#c-01fc03fdca33716f) also draws a general lesson, that "women also ought to labor for the churches of God", and lists that labour from the duties written for women: teaching young women to be sober and to love their husbands, receiving guests, washing the saints' feet.
+**"Much labour".** [Chrysostom](#c-e826695f80bd789f) notes that Paul does not say she "taught much": along with teaching she performed other ministries, "in the way of dangers, in the way of money, in the way of travels", as the women of those days shared the Apostles' labors for the Gospel. [Theophylact](#c-af07423fc79c2969) takes the wording to show that she served "by providing money and other means". For [Origen](#c-01fc03fdca33716f), Paul teaches here that women too "ought to labor for the churches of God", which they do when they teach young women to be sober, to love their husbands and bring up children, to receive guests and to wash the feet of the saints.
 
-**Labour for the Romans**: [Ambrosiaster](#c-c6d93301cea3cb8c) thinks Paul names her because she labored "especially diligently for their encouragement", so the Romans may thank her. [Aquinas](#c-2e3d0c28d6fbeccd) gives the labour a specific aim: she worked among them "to restore concord", and when she failed she told the Apostle.
+**"On us", or "among you".** [Chrysostom](#c-e826695f80bd789f) stresses that she labored "not on herself only, nor upon her own advancement", but on others also, running the race of Apostles and Evangelists; many women of his own day, he says, labor for their own advancement by fasting and sleeping on the floor. [Theophylact](#c-af07423fc79c2969) says that she labored, kept vigil and prayed not only for herself but, what is more important, also on behalf of "us", the apostles. [Aquinas](#c-2e3d0c28d6fbeccd) has "among you": she worked to restore concord among them and, when she failed, notified Paul. [Ambrosiaster](#c-c6d93301cea3cb8c) understands that she labored for the Romans' encouragement, and that Paul reminds them of it so that they may thank her.
+
+**May a woman teach?** [Chrysostom](#c-e826695f80bd789f), followed by [Theophylact](#c-af07423fc79c2969), answers that Paul bars women from the elevated seat in the church, not from teaching by word: a wife may teach her husband (Chrysostom's example is an unbelieving one) and children, and Priscilla instructed Apollos. Chrysostom also counts publicly coming forward, and teaching before all in the assembly, as forbidden, and adds that the ban may also have in view a wife whose husband is a believer and able to instruct her; when she is the wiser, Paul does not forbid her to teach him.
+
+**Why Paul praises her.** [Chrysostom](#c-e826695f80bd789f) says that men are put to shame at being left so far behind, yet honored in having such women among them; they can overtake them by learning that such women are adorned by toil, not by bracelets and gold-broidered dresses. In his remarks on the whole list of greetings, [Chrysostom](#c-b6da2d793b400039) explains that Paul "keeps no man's encomiums concealed" so as to lead all to greater emulation, since many grow listless when those who labor more are not rewarded more.
 '''

@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "1e557f88e2a072ee"
-covering_hash = "1e557f88e2a072ee"
-input_count = 6
+input_hash = "9d10532860eeda69"
+covering_hash = "9d10532860eeda69"
+input_count = 7
 text = '''
-Paul's two praises are taken in turn: what "chosen" says about Rufus, and how Rufus's mother could also be Paul's. Most ground the mother's title in her virtue; [Ambrosiaster](#c-0aaef5ccd9a0c387) reads "chosen" as an office, and [Aquinas](#c-980397f2b3928944) makes the mother a benefactor.
+Two phrases in this short greeting draw comment: what it means that Rufus is "chosen in the Lord", and why Paul calls the mother of Rufus his own. On the second, most of these writers point to her merit, holiness or virtue, while [Aquinas](#c-980397f2b3928944) points to what she had done for Paul.
 
-**"Chosen in the Lord"**: [Origen](#c-fd2cea46fd13593e) holds that Paul's varied titles in these greetings are given "according to merit", and that Paul knew Rufus "to be of the number not of the many who are called, but of the few who are chosen". [Theodoret](#c-c8170726e3208a71) likewise calls it a "most enviable" encomium, "for many are called but few chosen". [Ambrosiaster](#c-0aaef5ccd9a0c387) reads it as an office: Rufus was "promoted by the Lord to carry out His affairs", which is why he is named before his mother, since in "the administration of God's grace" "a woman has no place". [Aquinas](#c-980397f2b3928944) glosses "in the Lord" as "in the grace of Christ", citing Ephesians 1:4.
+**"Chosen in the Lord"**: [Origen](#c-fd2cea46fd13593e) holds that Paul's titles are not handed out idly but follow each person's merit, and he believes Paul knew Rufus to be one "not of the many who are called, but of the few who are chosen". [Theodoret](#c-c8170726e3208a71) hears the same saying about the called and the chosen, and counts the praise "most enviable". [Ambrosiaster](#c-0aaef5ccd9a0c387) takes the word of a task: Rufus was "promoted by the Lord to carry out His affairs". That, he says, is why Rufus is named before his mother, since in his view a woman has no place in that administration of God's grace; nevertheless, she was held so holy that the Apostle called her his own mother too. [Aquinas](#c-980397f2b3928944) explains "in the Lord" as in the grace of Christ, citing Ephesians 1:4 on being chosen before the foundation of the world.
 
-**"His mother and mine"**: Most explain the phrase as Paul's tribute to her holiness. [Chrysostom](#c-100d803b7a1a39a0) says Paul would not have used it without "bearing testimony to the woman for great virtue", and sees son and mother alike: "the root agreeth with the fruit". [Theophylact](#c-5322f3122ad4880b) follows him: "both the son is blameless and the mother is irreproachable". [Theodoret](#c-c8170726e3208a71) puts it neatly: "of Rufus indeed nature made her the mother, but of the holy Paul respect for her virtue." [Ambrosiaster](#c-0aaef5ccd9a0c387) says Paul "regarded his mother as so holy" that he called her his own, and [Origen](#c-fd2cea46fd13593e) says she "had so much merit" that Paul named her so, sharing with Rufus "one affection of a mother", just as Jesus did with John. [Aquinas](#c-980397f2b3928944) gives a different reason: she was Paul's mother "as a benefactor", for "she had served the Apostle at one time, although she was not in Rome", and he cites 1 Timothy 5:2 on treating older women as mothers.
+**"His mother and mine"**: [Chrysostom](#c-100d803b7a1a39a0), followed by [Theophylact](#c-5322f3122ad4880b), finds both son and mother good, and reasons that Paul would not have said this without attributing great virtue to her. In Chrysostom's image for mother and son, "the root agreeth with the fruit". [Theodoret](#c-c8170726e3208a71) distinguishes the two bonds: nature made her the mother of Rufus, but respect for her virtue made her Paul's. [Origen](#c-fd2cea46fd13593e) says her merit was so great that Paul named her his own mother, and compares Paul and Rufus, sharing one mother's affection, to Jesus and John. For [Aquinas](#c-980397f2b3928944) she was mother to Rufus according to the flesh and to Paul "as a benefactor", because she had at one time served him, "although she was not in Rome"; he cites 1 Timothy 5:2 on treating older women like mothers.
+
+**Why such titles are given**: Looking over the whole list of greetings, in which one is called elect and another mother, [Chrysostom](#c-b6da2d793b400039) says that all were believers but "were different in their merits", and that Paul leaves no one's praise hidden so as to lead them all to greater emulation.
 '''

@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "e4ba8f81e27ce0df"
-covering_hash = "e4ba8f81e27ce0df"
-input_count = 9
+input_hash = "d53aa8954a05b3a4"
+covering_hash = "d53aa8954a05b3a4"
+input_count = 10
 text = '''
-Comment on this verse turns on what "approved in Christ" says of Apelles, and on why Aristobulus' household gets a bare greeting, without the titles of praise given to others ([Origen](#c-825a49d9d17cf1bb) observes that Paul names them "neither beloved, nor approved, nor helpers in Christ").
+Two questions come up in these comments: what Paul praises when he calls Apelles "approved in Christ", and why the household of Aristobulus is greeted without any such praise. [Chrysostom](#c-283722d8b6a9b511) says of the first greeting, "There is no praise like this": it means being unblamable in the things of God, and in saying it Paul "includes the whole list of virtues."
 
-**Approved in Christ.** Some explain the word by trials. [Origen](#c-87d326adfc6fcff4) thinks Apelles "had passed through many tribulations patiently and bravely endured," and links it to Paul's own chain: tribulation works patience, and patience approval. [Ambrosiaster](#c-5984c3a86c4364d4) says Paul greets him "not as his friend or partner in work, but because he was tested by trials and found faithful in Christ," and [Aquinas](#c-0ca2ebb8eb8e119d) says "perhaps through certain tribulations," citing Job 23:10. Others read it as complete virtue: for [Chrysostom](#c-283722d8b6a9b511) "There is no praise like this," since it "includes the whole list of virtues"; [Theodoret](#c-dc58a95e607e4b71) calls it "A testimony of the highest virtue, for to have no alloy of dross is the summit of excellences"; [Theophylact](#c-222ff7ce209fe8f2) glosses "blameless and irreproachable in all things," and reports some who say it distinguishes him from another Apelles "who was not deserving of approval." Origen also asks whether this is the Apollos of Acts, "an Alexandrian, learned in the Scriptures."
+**"Approved in Christ".** [Origen](#c-87d326adfc6fcff4) thinks Apelles had bravely endured many tribulations, since Paul says elsewhere that tribulation works patience, and patience approval. [Ambrosiaster](#c-5984c3a86c4364d4) likewise says he was "tested by trials and found faithful", and adds that Paul greets him for this, not as a friend or partner in work. [Aquinas](#c-0ca2ebb8eb8e119d) offers tribulations only as a possibility, citing Job's words about coming forth as gold. [Theodoret](#c-dc58a95e607e4b71) hears in the word a character with "no alloy of dross".
 
-**Titles of virtue.** [Chrysostom](#c-283722d8b6a9b511) notes that Paul never says "my Lord" or "my Master" of anyone: "those are mere titles of rank (timhj), but these are of virtue." By giving each a praise proper to him, Paul avoids both envy and "listlessness and confusion."
+**Who Apelles was.** [Origen](#c-87d326adfc6fcff4) raises the question whether he is perhaps the Apollo of Acts, the Alexandrian learned in the Scriptures. [Theophylact](#c-222ff7ce209fe8f2) reports that some think Paul calls him approved to distinguish him from another Apelles who did not deserve it.
 
-**Aristobulus' household.** [Origen](#c-825a49d9d17cf1bb), holding that "nothing is idly either added or diminished in the letters of the Apostle," suggests they receive "the title of greeting alone" "perhaps because they had nothing of the sort in their merits"; [Theophylact](#c-222ff7ce209fe8f2) likewise thinks they "were probably not the same as the former ones, which is why he did not mention them by name." [Ambrosiaster](#c-842e69c09c402514) instead makes Aristobulus "a gatherer of the brethren in Christ," and Paul marks those he gathered as worthy of greeting. [Aquinas](#c-0ca2ebb8eb8e119d) says many believers were gathered in his house, and that Paul does not greet Aristobulus himself "perhaps because he was absent for some reason." [Theodoret](#c-781c6b498bead480) simply takes these as believing families.
+**Why Paul praises each one differently.** [Chrysostom](#c-283722d8b6a9b511) notes that Paul gives these people no titles such as "my Lord" or "my Master", because praise of virtue is greater than a title of rank. By greeting them all in one letter he honors them alike, which prevents envy; by naming the virtue peculiar to each, he avoids the listlessness that would come of giving equal dignity to unequal merits. In his wider comment on the greetings, [Chrysostom](#c-b6da2d793b400039) counts "approved" among these varied praises, which Paul does not conceal, so as to lead all to greater emulation.
+
+**"Aristobulus' household".** [Origen](#c-825a49d9d17cf1bb) holds that nothing in Paul's letters is idly added or left out: these people are not called beloved, approved or helpers, perhaps because they had no such merits, and so are honored with the greeting alone. [Theophylact](#c-222ff7ce209fe8f2) says they were "probably not the same as the former ones", that is, the people greeted before them, which is why Paul does not mention them by name. [Theodoret](#c-781c6b498bead480) takes them simply as a believing family, whereas in the household of Narcissus, greeted next, some did not yet believe.
+
+**Aristobulus himself.** [Ambrosiaster](#c-842e69c09c402514) understands him to have been a gatherer of the brethren in Christ, which Paul shows by counting those he gathered worthy of a greeting. [Aquinas](#c-0ca2ebb8eb8e119d) speaks of many believers gathered in his house, and suggests that Paul does not greet Aristobulus himself perhaps because he was away.
 '''

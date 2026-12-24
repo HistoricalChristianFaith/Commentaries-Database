@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "29e53bf32ea02921"
-covering_hash = "29e53bf32ea02921"
-input_count = 7
+input_hash = "ecd5a03bde8dbdb5"
+covering_hash = "ecd5a03bde8dbdb5"
+input_count = 8
 text = '''
-Paul names these five without a word of praise. [Chrysostom](#c-718d73ea6b392782) and [Origen](#c-6c0f00edd0384191) address the missing praise, Origen thinks Hermas the author of the Shepherd and [Jerome](#c-e1e9591ff8b9e6c9) reports him as its reputed author, and others read the joint greeting as a sign of common life.
+Paul greets these five as one group and, as [Origen](#c-6c0f00edd0384191) observes, adds no distinctive praise to their names. The questions raised here are why no praise is given, whether "brethren" is itself a praise, what joined these people together, and whether this Hermas wrote *The Shepherd*.
 
-**No praise**: [Chrysostom](#c-718d73ea6b392782) grants that they seem "far inferior, as it seems, to all", yet Paul did not count them unworthy of greeting; indeed "even this is no slight praise that he even calls them brethren". [Theophylact](#c-cada57d4e5e0a2d6) follows him: "he did ascribe praise to them as well, when he called them brethren." [Origen](#c-6c0f00edd0384191) also notes that "the greeting is simple", but gives a particular reason in the case of Hermas.
+**No praise?** [Chrysostom](#c-718d73ea6b392782), followed by [Theophylact](#c-cada57d4e5e0a2d6), tells the reader not to dwell on the missing praise, but to notice that people who ranked far below the rest ("as it seems", Chrysostom adds) were still thought worthy of the apostle's greeting. Both then correct themselves: Paul does praise them, by calling them brethren. Speaking of the whole list of greetings, [Chrysostom](#c-b6da2d793b400039) says that Paul honors some "by the mere fact of addressing them", and that a letter from him gained much protection for believers living in Rome as foreigners.
 
-**Hermas**: [Origen](#c-6c0f00edd0384191) thinks "this Hermas is the writer of that little book which is called The Shepherd", a work he finds "very useful, and, as I think, divinely inspired". Because the book shows Hermas "converted to repentance after many sins", Paul neither reproached him, having learned "not to upbraid a man converting himself from sin", nor praised him, since he was "still placed under the angel of repentance". [Jerome](#c-e1e9591ff8b9e6c9) records that this Hermas "is reputed to be the author of the book which is called Pastor", read publicly in some churches of Greece and quoted by many ancient writers, "but among the Latins it is almost unknown."
+**"Hermas"** [Origen](#c-6c0f00edd0384191) thinks this is the writer of *The Shepherd*, a book he finds very useful and, in his opinion, divinely inspired. From the book he draws a tentative reason for Paul's silence: Hermas seems to have turned to repentance after many sins. Paul therefore does not reproach him, having learned from Scripture not to upbraid a man who is turning from sin, but does not praise him either, because he was still under "the angel of repentance", who was to offer him to Christ again at the right time. [Jerome](#c-e1e9591ff8b9e6c9) reports the authorship only as what is "reputed". He too calls the book useful, and says that it is read publicly in some churches of Greece and quoted as an authority by many ancient writers, but is almost unknown among the Latins.
 
-**"The brethren which are with them"**: Several take the joint greeting as a sign of shared life. [Origen](#c-6c0f00edd0384191) understands that "those whose greeting is joined together dwelt together"; [Aquinas](#c-e23a6b0ac753df45) that "they lived together in harmony", citing Psalm 68:6; [Ambrosiaster](#c-e6ffb010f64b338e) that Paul "knew them to be united in Christ", greeting also the brothers "whose names he omitted". [Theodoret](#c-37d6f8a6c8aa1383) calls them "another society of the faithful worthy of Paul's greeting."
+**"The brethren which are with them"** [Origen](#c-6c0f00edd0384191) understands those greeted together to have lived together. [Aquinas](#c-e23a6b0ac753df45) says that they lived together in harmony, and cites the psalm: "God gives the lonely a home to live in". [Ambrosiaster](#c-e6ffb010f64b338e) explains the joint greeting by their unity in Christ, "joined in Christian fellowship", and [Theodoret](#c-37d6f8a6c8aa1383) sees here "another society of the faithful" worthy of Paul's greeting.
 '''

@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
 input_hash = "085727eba4dc633d"
 covering_hash = "085727eba4dc633d"
 input_count = 6
 text = '''
-[Chrysostom](#c-6e8e41cfeebc1e8c), [Theodoret](#c-404dca84d0f101b7) and [Theophylact](#c-7c0a67ac1e359289) note that the letter ends with grace, as it began. Chrysostom and Theophylact take the verse as Paul's prayer for the Romans.
+Paul ends the letter as he began it, with grace. [Chrysostom](#c-6e8e41cfeebc1e8c) pictures a building: with grace Paul "laid the foundation of the Epistle", and with grace he "putteth on the roof". He takes this as a pattern for what we too should begin and end with everywhere. [Pelagius](#c-e0a26d3351f1239f), whom a council condemned, notes only that this is the closing formula of all Paul's letters, written in his own hand.
 
-[Chrysostom](#c-6e8e41cfeebc1e8c) says grace is what we should "begin and ... end with everywhere". With it Paul "laid the foundation of the Epistle, and in this he putteth on the roof", praying for "the mother of all good things". He finds a lesson for teachers here: they should help their learners by prayer as well as by words, and he cites Acts 6:4. [Theophylact](#c-7c0a67ac1e359289) follows him, linking the close back to "grace to you and peace" in Romans 1:7. He ends with a prayer for those who "place our entire hope in divine grace and mercy" rather than in works. [Theodoret](#c-404dca84d0f101b7) calls the verse a "spiritual benediction". He pictures the Lord's grace surrounding the Romans "as with a wall of adamant" and prays that we too may share it and "rise superior to all snares".
+**A teacher's prayer.** For [Chrysostom](#c-6e8e41cfeebc1e8c), followed by [Theophylact](#c-7c0a67ac1e359289), the blessing shows what a teacher should be: one who helps his disciples by prayer as well as by word, as the apostles gave themselves to both (Acts 6:4). Chrysostom calls the grace that Paul asks for the Romans "the mother of all good things".
 
-[Ambrosiaster](#c-bb4f608232186fde) has Paul end by placing Christ, "through whom we were made and by whose grace we were again reformed", before our minds. If we remember his benefits, Christ will protect us, as Matthew 28:20 promises. [Pelagius](#c-e0a26d3351f1239f), whom a council condemned, sees the verse as Paul's closing formula, "written in Paul's own hand, in all his letters". [Aquinas](#c-6f9865d47f5b8ad3) notes only that, after the greetings from others, Paul now greets the Romans himself.
+**Grace that protects.** [Theodoret](#c-404dca84d0f101b7) says that Paul surrounds his readers with the Lord's grace "as with a wall of adamant". Theodoret then prays that we too may share in it, so as to rise above every snare, walk the strait road in the apostle's footsteps, and obtain the promised blessing. [Theophylact](#c-7c0a67ac1e359289) also turns the verse into a prayer, that grace may preserve those who do not hope to be saved through works but place their "entire hope in divine grace and mercy", and that through it we may crush Satan's snares under our feet.
+
+**"Our Lord Jesus Christ."** [Ambrosiaster](#c-bb4f608232186fde) looks to the name. Paul puts Christ at the end, through whom we were made and by whose grace we were "again reformed", so that he may stay fixed in our minds. If we are mindful of his benefits, he will always protect us, as he promised: "I am with you all days, even to the end of the age" (Matthew 28:20).
 '''

@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "890527699545cefe"
-covering_hash = "890527699545cefe"
-input_count = 7
+input_hash = "26c44479ccc4622d"
+covering_hash = "26c44479ccc4622d"
+input_count = 8
 text = '''
-Paul's commendation of Phoebe is read mostly for the honor it pays her, which [Chrysostom](#c-2de7b71e622aa532) and, after him, Theophylact itemize, and for what her office at Cenchrea shows about women's ministry and the spread of the gospel.
+The word given here as "servant" draws the most comment. [Origen](#c-c33c09a9fa8200c0) says the passage teaches "with apostolic authority that women also are appointed in the ministry of the Church", and also which women should be taken into it: those who "have assisted many" and whose good offices have earned even an apostle's praise.
 
-**"Phebe our sister"** [Chrysostom](#c-2de7b71e622aa532) counts the ways Paul gives her dignity: "he has both mentioned her before all the rest, and called her sister," which is "no slight thing," and he adds her rank, "deaconess." [Theophylact](#c-836d3ceb2fb8e4e2) follows him point by point, explaining that Phoebe delivered the letter, which is why Paul introduces her. [Ambrosiaster](#c-26b43d6a6feb3894) calls her "a common sister" and says Paul names her a minister of the church "to commend her suitably." [Aquinas](#c-84eeb602bc6ec031) takes "sister" as the name all women believers bore, notes that even one so devoted still needed letters of recommendation, and likens her service of the Christians at Cenchreae to the women who provided for Christ (Luke 8:3).
+**"A servant of the church".** [Chrysostom](#c-2de7b71e622aa532) reads "deaconess" and calls it her rank. In another homily [Chrysostom](#c-b6da2d793b400039) argues that Paul does not use the title "in an undefined way", since he would then have given it to Tryphena and Persis too; he means that she holds the office. [Pelagius](#c-fede131f9e303bdb), whom a council condemned, points to the deaconesses of the East in his own day, who minister to their own sex in baptism "or even in the ministry of the Word", for women are found to have taught privately, as Priscilla did. [Aquinas](#c-84eeb602bc6ec031), in the 13th century, explains the phrase by her "pious activity": she had served the Christians gathered at Cenchrea, as certain women provided for Christ out of their means.
 
-**Women in the Church's ministry** [Origen](#c-c33c09a9fa8200c0) draws the broadest lesson: "This passage too teaches with apostolic authority that women also are appointed in the ministry of the Church," and the women so appointed should be those who have assisted many. [Pelagius](#c-fede131f9e303bdb), whom a council condemned, adds that "women deaconesses in the East" still minister to their own sex in baptism or the ministry of the Word, since women such as Priscilla taught privately; he also remarks that Paul attaches these commendations after the letter is in effect finished, as was his custom.
+**"Our sister".** For [Chrysostom](#c-2de7b71e622aa532), followed by [Theophylact](#c-836d3ceb2fb8e4e2), this is one of several honours Paul gives her: he mentions her first, calls her sister, and names her office. [Aquinas](#c-84eeb602bc6ec031) takes the word as a mark of her religion and faith, since "all the women believers were called sisters and all the men brothers".
 
-**"The church which is at Cenchrea"** [Theodoret](#c-b02da5b130aaf279) calls Cenchrea "a very large village of Corinth" and sees in it the power of the gospel, which in a short time had filled villages as well as towns: "so great was the body of the church at Cenchrea, as to have a woman acting as deaconess," and a celebrated one. Aquinas calls it "a port city of the Corinthians."
+**"I commend unto you".** [Theophylact](#c-836d3ceb2fb8e4e2) says that Phoebe delivered this letter to the Romans, and that Paul introduces her for that reason. [Aquinas](#c-84eeb602bc6ec031) says that, though devoted to God, she did not have influence enough to do without a recommendation. [Ambrosiaster](#c-26b43d6a6feb3894) says Paul testifies that she had helped him too, to persuade the Romans to receive her without delay, and to show all the more, from her distinction, that the service owed to her should be "rendered through love".
+
+**"At Cenchrea".** [Theodoret](#c-b02da5b130aaf279) describes it as a very large village of Corinth and admires the power of the gospel, which in so short a time had filled even villages with godliness, and had made this church large enough to have a deaconess, herself a celebrated woman. She, it seems, received Paul into one house for a short time; he, repaying her with far greater honours, "has opened the whole world to her", so that she is celebrated in every land.
 '''

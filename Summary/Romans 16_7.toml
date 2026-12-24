@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "225aa8844b6bcf8a"
-covering_hash = "225aa8844b6bcf8a"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c5488c6baf9bd8d9"
+covering_hash = "c5488c6baf9bd8d9"
+input_count = 8
 text = '''
-[Chrysostom](#c-dbd9ce68ffc92207) and [Theodoret](#c-46a9014406a197be) read each phrase of the verse as a fresh encomium, and [Aquinas](#c-0ebd1ebd0a85ae41) orders the praise by race, suffering, authority and time.
+[Chrysostom](#c-dbd9ce68ffc92207) takes this greeting as one praise added to another: fellow prisoners, of note among the apostles, in Christ before Paul. Speaking of the chapter's greetings as a whole, [Chrysostom](#c-b6da2d793b400039) says Paul keeps no one's praises hidden, since believers differ in merit and he wants to spur them all on. What "fellowprisoners" and "of note among the apostles" mean is explained in more than one way.
 
-**"My kinsmen"**: [Aquinas](#c-0ebd1ebd0a85ae41) and [Pelagius](#c-fbf9479b94dad322) take this to mean they were Jews. [Ambrosiaster](#c-9cd5c08ac7c02417) makes them kin "both according to the flesh and according to the spirit". For [Theophylact](#c-2304d78638130f19) kinship is lesser praise than sharing Paul's bonds.
+**"My kinsmen."** [Aquinas](#c-0ebd1ebd0a85ae41) concludes from the word that they were Jews. [Ambrosiaster](#c-9cd5c08ac7c02417) calls them kin both in flesh and in spirit. For [Theophylact](#c-2304d78638130f19), kinship with Paul is a smaller praise than having been his fellow prisoners.
 
-**"Fellowprisoners"**: [Chrysostom](#c-dbd9ce68ffc92207) asks where Paul had been a prisoner, and answers that he suffered worse than prisoners, "continually in the midst of enemies", so those who shared his dangers are fellow-captives; [Theodoret](#c-46a9014406a197be) and [Theophylact](#c-2304d78638130f19) likewise read shared sufferings. [Pelagius](#c-fbf9479b94dad322) has them suffer tribulation with Paul without being intimidated; [Aquinas](#c-0ebd1ebd0a85ae41) takes it literally, that they "had been in prison once with the Apostle", and [Ambrosiaster](#c-9cd5c08ac7c02417) speaks of captivity suffered with him "for the sake of the faith". [Origen](#c-0b3165f50e2241fe) finds a "more profound mystery": the captivity Christ came to loose. As Daniel and the three youths were captives not for their own sins but "for the consolation of the captives", so Paul and these two share one reckoning of captivity in this world.
+**"My fellowprisoners."** [Aquinas](#c-0ebd1ebd0a85ae41) takes this literally: they had once been in prison with Paul. [Chrysostom](#c-dbd9ce68ffc92207) says Paul had not been a prisoner, but had suffered worse, living "continually in the midst of enemies"; these two had likely shared many of his dangers. [Pelagius](#c-fbf9479b94dad322), whom a council condemned, says they are deservedly esteemed because they suffered tribulation with Paul and, like him, were not intimidated. [Origen](#c-0b3165f50e2241fe) asks what captivity this was, and suggests, with a "perhaps", a deeper mystery: the captivity Christ came to loose. When Israel was captive among the Assyrians or Babylonians, he says, the rest were captives for their own sins, but Daniel and his companions "for the consolation of the captives"; Paul, Andronicus and Junia would likewise share one kind of captivity in this world.
 
-**"Of note among the apostles"**: [Chrysostom](#c-dbd9ce68ffc92207) marvels at "the devotion (filosofia) of this woman, that she should be even counted worthy of the appellation of apostle!", and [Theophylact](#c-2304d78638130f19) stresses "that Junia was a woman". [Theodoret](#c-46a9014406a197be) notes they are of note "not among the disciples, but the teachers; nor among ordinary teachers, but the Apostles". [Origen](#c-0b3165f50e2241fe) suggests they were among the seventy-two also called apostles; [Aquinas](#c-0ebd1ebd0a85ae41) glosses "noble among the preachers"; [Ambrosiaster](#c-9cd5c08ac7c02417) says they served the earlier apostles with their testimony.
+**"Of note among the apostles."** [Chrysostom](#c-dbd9ce68ffc92207) counts them as apostles, distinguished by their works, and marvels at Junia's devotion, "that she should be even counted worthy of the appellation of apostle!" [Theophylact](#c-2304d78638130f19) also finds the honour greater because Junia was a woman. [Origen](#c-0b3165f50e2241fe) thinks it possible that they were among the seventy-two, who were also named apostles. [Aquinas](#c-0ebd1ebd0a85ae41) explains the phrase as "noble among the preachers", while [Ambrosiaster](#c-9cd5c08ac7c02417) speaks of them as having served the earlier apostles with their testimony.
 
-**"In Christ before me"**: [Chrysostom](#c-dbd9ce68ffc92207) and [Theodoret](#c-46a9014406a197be) admire Paul's humility in admitting he came after them, and [Theophylact](#c-2304d78638130f19) says he is "not ashamed" of it; [Pelagius](#c-fbf9479b94dad322) simply records that they believed before him. For [Aquinas](#c-0ebd1ebd0a85ae41) their earlier conversion means they "were owed greater respect".
+**"In Christ before me."** [Chrysostom](#c-dbd9ce68ffc92207) sees Paul's freedom from vanity here: for all his glory, he openly says that he came to Christ after them, and makes that a praise of them. [Theodoret](#c-46a9014406a197be) too is amazed at the Apostle's humility. [Aquinas](#c-0ebd1ebd0a85ae41) draws a different point: because they were converted earlier, they were owed greater respect, as an older man is to be exhorted like a father.
 '''

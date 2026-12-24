@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "1b9ad478abb45585"
-covering_hash = "07890c024072943e"
-input_count = 8
+input_hash = "5c403cc1c6b08882"
+covering_hash = "5c403cc1c6b08882"
+input_count = 10
 text = '''
-The commentators identify Priscilla and Aquila from Acts and ask what kind of "helpers" Paul means; [Theodoret](#c-b02da5b130aaf279) guards against, and [Theophylact](#c-d0119a9c28da7633) reports, a reading that makes them partners in his tentmaking.
+Paul's word "helpers" raises the question of what Priscilla and Aquila helped him with. [Chrysostom](#c-76684ee7f1a6d95e) takes it to mean that they had been "sharers of his very great labors and dangers", a greater praise than Luke's report that they housed Paul and that Priscilla instructed Apollos. [Theodoret](#c-b02da5b130aaf279) says Paul added "in Christ Jesus" so that nobody would think he meant "a community of employment", since they too were tent-makers. [Theophylact](#c-d0119a9c28da7633) speaks of help "in word and teaching" as well as shared labors and dangers, but reports that some supposed the tent-making was meant.
 
-**Who they were** [Origen](#c-2ae44c1edc6028ba) takes them to be the Jewish tentmakers of Acts 18 who left Rome under Claudius' edict; "Prisca" and "Priscilla" are the same name, and they may have returned to Rome once the edict lapsed. Theodoret also notes that "both names are to be found in the Bible." [Ambrosiaster](#c-d9a70494dff539ec) calls them Jews who believed so rightly that they instructed even Apollos, and holds that they came to Rome with a purpose, "for the strengthening of the Romans." [Aquinas](#c-b2ebeb7244e403d0) notes that Paul names Prisca before her husband, "perhaps because of the greater devotion of her faith," and recalls that he stayed with them in Corinth.
+**Helpers in teaching.** [Ambrosiaster](#c-d9a70494dff539ec) links the title to their encouraging others to the true faith and to their more careful instruction of Apollos, though he was already well versed in the Scriptures. He adds that they did not come to Rome without purpose, but to strengthen the Romans. [Pelagius](#c-0b6e8f2bf0de6230), whom a council condemned, says they helped Paul "in his work of instruction". [Aquinas](#c-b2ebeb7244e403d0) explains the help as given in preaching the faith of Christ. [Chrysostom](#c-92f0e5631c4ee493), further on in his homily, also ties the title to preaching: nobody can say that, brave in dangers and lavish with money, they neglected it.
 
-**"My helpers in Christ Jesus"** [Chrysostom](#c-76684ee7f1a6d95e) grants that Luke's witness to them (the tentmaking, the instruction of Apollos) is great, but says Paul's is greater: "helpers" means "sharers of his very great labors and dangers." Later in the homily [Chrysostom](#c-92f0e5631c4ee493) adds that they did not neglect the preaching, and that this "chosen vessel" is not ashamed to call a woman his helper: "it is not the sex... that he minds, but the will is what he honors." Theodoret says "in Christ Jesus" was added "lest any one should imagine that he alluded to a community of employment," since they were tentmakers; Theophylact, reading them as helpers "in word and teaching," reports that "some supposed" the opposite. [Pelagius](#c-0b6e8f2bf0de6230) likewise ties the title to their establishing Apollos in the faith: they "helped him in his work of instruction." Ambrosiaster calls them fellow workers "in the Gospel of God," and Aquinas helpers "in preaching the faith of Christ."
+**Who they were.** To [Origen](#c-2ae44c1edc6028ba) they seem to be the couple of Acts, Jews driven from Rome by Claudius, whom Paul met at Corinth. That she is "Prisca" here and "Priscilla" there does not trouble him, since the other details agree. They may, he suggests, have returned to Rome once the edict's harshness had ceased.
+
+**Priscilla, named first and called a helper.** [Aquinas](#c-b2ebeb7244e403d0) thinks Paul mentions her before her husband "perhaps because of the greater devotion of her faith". [Chrysostom](#c-92f0e5631c4ee493) observes that Paul "does not feel ashamed to call a woman his helper but even finds an honor in doing so", because he honors the will and not the sex.
+
+**An example to follow.** Neither their trade nor their marriage did them any harm, [Chrysostom](#c-92f0e5631c4ee493) says, and the generosity of these working people leaves the rich who neglect the poor without excuse. They became what they were by having Paul as a guest for two years, yet it was his words, not the sight of him, that formed them; so anyone who keeps company with the Scriptures can become like them. In his next homily [Chrysostom](#c-b6da2d793b400039) says that Paul honors Priscilla and Aquila more than all the others he greets, and explains why he addresses so many with praise: it gave them honor and protection in a foreign city, and, by hiding nobody's merits, it stirred all to emulation.
 '''
