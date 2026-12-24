@@ -1,19 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "1405897c66800dc1"
-covering_hash = "1405897c66800dc1"
-input_count = 10
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "472485c6639f1fa9"
+covering_hash = "472485c6639f1fa9"
+input_count = 11
 text = '''
-Much of the comment on this verse comes from [Chrysostom](#c-926fb51496073b78), who reads the Antiochene relief as the famine turned to good; [Bede](#c-09391a4405a49fb9) explains why Judea needed it, and in another work [Bede](#c-2ad9ee107eab1a84) defends such provision against a charge of anxiety for tomorrow.
+[Chrysostom](#c-926fb51496073b78) sees the famine becoming for the disciples at Antioch "the means of salvation, an occasion of alms-giving": it was foretold, he says, so that they might be prepared beforehand to give. [Theophylact](#c-ab0e54037de78467) says the same of famine as an occasion for salvation and mercy, and adds that, having become believers, they "bring forth fruits worthy of faith" by showing mercy to those far away as well as those near. [Bede](#c-09391a4405a49fb9) explains why Judea needed the help, and elsewhere [Bede](#c-2ad9ee107eab1a84) asks whether such provision breaks Christ's command not to be anxious about tomorrow.
 
-**The famine as occasion**: For [Chrysostom](#c-926fb51496073b78) the famine "becomes to them the means of salvation, an occasion of alms-giving, a harbinger of many blessing", and it was predicted "that they might be prepared beforehand for almsgiving"; [Chrysostom](#c-bc850b8397c1747b) adds that "they did not wait for the famine to come, but before this they sent". [Theophylact](#c-ab0e54037de78467) follows him: "for them even famine becomes an occasion for salvation, an opportunity for mercy", as new believers show mercy to those far away as well as near. [Chrysostom](#c-050b53a6c9c18bb1) also sees the famine introducing "the fellowship on the part of the Gentiles" through their alms. Preaching at Antioch, [Chrysostom](#c-f5113242b98807ce) counts it the city's "second dignity, charity in a time of famine", since its people gave away their own goods to those afar off when others hoard, showing "the faith towards God, and the love towards their neighbour".
+**"Every man according to his ability"** [Chrysostom](#c-9572ad7b256a1024) takes the phrase to show that the givers were poor themselves. Both sides gained, he says, the givers in Antioch even more than the poor in Judea. He turns this on his own hearers: now the poor lack food while the rest abound, and "we", he says, living in luxury, lack the mercy of God.
 
-**"Every man according to his ability"**: [Chrysostom](#c-9572ad7b256a1024) takes the phrase to show "that the givers also were poor". He sets it against his own day's worse famine, "not of hearing the word of the Lord, but of being nourished by alms": then the givers benefited even more than the poor of Judea, but now the rich famish too, "lacking the mercy of God". [Cassiodorus](#c-f415c4a0872a59d7) paraphrases them sending "what they could find".
+**Giving before the famine came** They did not wait for it, [Chrysostom](#c-bc850b8397c1747b) notes, but sent beforehand. Preaching on Antioch's dignity, [Chrysostom](#c-f5113242b98807ce) praises the city because the expected calamity did not make its people hold back, and they gave even to those living far away. In a sermon on almsgiving, [Chrysostom](#c-c7dcb315124e8479) shames his hearers with the example: their ancestors fed people settled far off, while they drive away those who come to them for refuge.
 
-**"The brethren which dwelt in Judaea"**: [Chrysostom](#c-926fb51496073b78) notes that they "were enduring great hardships". [Bede](#c-09391a4405a49fb9) says the famine would "rage more fiercely" in Judea and Jerusalem, where the poor saints had sold their possessions and some had been plundered by unbelieving Jews (Hebrews 10). He also recalls Helena, queen of Adiabene, who bought grain from Egypt for Jerusalem. [Eusebius](#c-e720191985af2fe2) cites the verse as agreeing with the historical account of the famine he has just given.
+**"The brethren which dwelt in Judaea"** For [Chrysostom](#c-050b53a6c9c18bb1), the famine brings about fellowship with the Gentiles, since the Judeans accept their offerings. [Bede](#c-09391a4405a49fb9) says the disciples knew the famine would be fiercest in Judea, especially Jerusalem. The poor saints there had sold their possessions and brought the price to the apostles, and some had been stripped of their property for confessing the faith.
 
-**Providing for tomorrow**: To those who think the disciples broke "Do not be anxious about tomorrow", [Bede](#c-2ad9ee107eab1a84) answers that "our Lord does not disapprove of someone providing for these things in a human manner", only serving God for their sake: "even in the provision of these things we should think of the kingdom of God, but in the service of the kingdom of God, we should not think of these things."
+**Providing for tomorrow** Only "to those who understand poorly", says [Bede](#c-2ad9ee107eab1a84), do the disciples seem to have disobeyed the Lord here. He does not disapprove of providing for such needs in a human manner, but of serving God for their sake. Bede's rule is that in making provision we should think of the kingdom of God, but in serving the kingdom we should not think of the provisions.
 '''

@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "6866c5afedc98ff4"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "46ebadaa41c583ab"
 covering_hash = "46ebadaa41c583ab"
-input_count = 8
+input_count = 11
 text = '''
-Much of the commentary here centres on the last clause, the disciples first called Christians at Antioch, read either as a prophecy fulfilled or as the honour of the city. [Cassiodorus](#c-f415c4a0872a59d7) paraphrases the verse: Barnabas preached with Saul in the church a whole year and "is shown to have converted many people."
+Why did the name "Christians" begin at Antioch, and what does it ask of those who bear it? [Chrysostom](#c-43647086aeca1754) traces it to Paul's long stay there, while [Ignatius](#c-5ee64c302d0c5f60) and [Cyril of Jerusalem](#c-bcd1d6bffe772e7b) see in it a new name that God had promised.
 
-**Bringing Paul to Antioch.** [Chrysostom](#c-8fc14fa66403d5c8) explains why Barnabas fetched Paul from Tarsus: "here were both good hopes, and a greater city, and a great body of people." With "a multitude, and none to hinder," the faith grew, he says, and Paul "is no longer compelled to flee" ([Chrysostom](#c-cfb32aa306f0a0e5)).
+**"A whole year."** Barnabas had good reason to bring Saul from Tarsus, says [Chrysostom](#c-8fc14fa66403d5c8): Antioch offered good hopes, a greater city and "a great body of people." Faith could well grow there, adds [Chrysostom](#c-cfb32aa306f0a0e5), with a multitude, no one to hinder and, above all, no trials to undergo; Paul "is no longer compelled to flee."
 
-**A new name promised.** [Ignatius](#c-5ee64c302d0c5f60) sees the prophecy "The people shall be called by a new name" first fulfilled in Syria, "when Paul and Peter were laying the foundations of the Church." He draws the moral that believers must prove worthy of the name and lay aside the old leaven, for "where there is Christianity there cannot be Judaism." [Cyril of Jerusalem](#c-bcd1d6bffe772e7b) likewise sees "the Holy Ghost, methinks, bestowing on the believers that new Name, which had been promised before by the Lord."
+**Why Antioch.** For [Chrysostom](#c-43647086aeca1754), followed by [Theophylact](#c-2ebee6edb9b75a0b), the name shows what Paul's preaching achieved. Elsewhere three thousand and five thousand had believed, yet they were only called people of "the way"; here they were called Christians. The name raised the city up "like a standard," says Chrysostom. Theophylact adds that Antioch was deemed worthy of "the chief primatial see" precisely because Christians were first so named there. Preaching on the city's dignity, [Chrysostom](#c-8f992e555037c462) says that not even Rome, "the city of Romulus," has this honour, and he wants his hearers not only to know their city's dignity but also to "emulate" it.
 
-**The honour of Antioch.** In his homily on Acts [Chrysostom](#c-43647086aeca1754) gives the reason the name arose there: "because Paul there spent so long time!" Where three and five thousand believed, they were called "they of the way"; here, Christians. [Theophylact](#c-2ebee6edb9b75a0b) follows him closely, calling the name a sign of the success of Paul's preaching, and adds that Antioch "was especially deemed worthy of the chief primatial see precisely because" of it. Preaching to the Antiochenes themselves, [Chrysostom](#c-8f992e555037c462) calls this the city's true dignity and ancestry, which "none of the cities throughout the world possesses, not even the city of Romulus herself!", owing to "that love toward Christ, that boldness and virtue."
+**A promised name.** [Ignatius](#c-5ee64c302d0c5f60) says the prophecy that God's people "shall be called by a new name" was first fulfilled here, when Paul and Peter were laying the Church's foundations. Whoever is called by any other name "is not of God," and those who have received this one must prove worthy of it by putting away the old leaven. [Cyril](#c-bcd1d6bffe772e7b) thinks it was the Holy Ghost who bestowed the name, which the Lord had promised before.
+
+**Bearing the name.** [Gregory of Nyssa](#c-e9943b0abaaad99c) calls it a share in Christ's own name, beside which wealth, birth and position count for nothing. The title "Christ" means kingship first of all, he says, and the force of Christ's other titles depends on it. Since being called something does not make one so, all that the name implies must be seen in a Christian's life, "so that the title be not a misnomer." [Theophilus of Antioch](#c-2bd8eae7add7eb32), answering a pagan who used "Christian" as if it were "a damning name to bear," avows this "name beloved of God" as his own, hoping to be serviceable to God.
 '''

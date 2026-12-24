@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "af325dce54ca9315"
-covering_hash = "af325dce54ca9315"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "cb47febc64459fe1"
+covering_hash = "cb47febc64459fe1"
+input_count = 9
 text = '''
-The comments on Agabus's prophecy turn on its fulfilment under Claudius, which [Eusebius](#c-56ce30e43ec7f298) confirms from outside historians; on why the Spirit foretold the famine at all, which [Chrysostom](#c-83db8d0d30aa85e1) explains as a guard against blaming Christianity; and on the prophet's name, which [Bede](#c-1a49e12d23cd99b1) interprets.
+A main question here is why the Spirit announced the famine beforehand, and what caused it. [Chrysostom](#c-83db8d0d30aa85e1) answers both together: the Holy Ghost foretold it so that no one would imagine it came "because Christianity was come in, because the demons were departed."
 
-**"Came to pass in the days of Claudius"**: [Eusebius](#c-56ce30e43ec7f298) notes that the famine under Claudius is one "which writers that are entire strangers to our religion have recorded in their histories", so that the prediction of Agabus "received its fulfillment". [Cassiodorus](#c-f415c4a0872a59d7) paraphrases the prophets coming to announce the famine "that came to pass under the emperor Claudius".
+**Why the famine came.** [Chrysostom](#c-83db8d0d30aa85e1) argues that if Christianity were the reason, there would have been famine from the beginning. The cause was instead "the evils done to the Apostles": God had long borne with those who did them, but when they pressed upon the Apostles a great famine came, "betokening to the Jews the coming woes." [Theophylact](#c-310dca9526ab6629) follows him on the cause, and denies that the famine came as though it had to occur "by virtue of a predetermination spoken from the beginning."
 
-**"By the spirit"**: [Chrysostom](#c-83db8d0d30aa85e1) says the Holy Ghost foretold the famine "that they may not imagine that this was the reason why the famine came, (namely) because Christianity was come in, because the demons were departed". It came instead because of the evils done to the apostles, after God had borne long with the Jews, "betokening to the Jews the coming woes". He then voices an objector: why should the Gentiles who had believed share the punishment? He answers with Christ's word, "Ye shall have tribulation." [Oecumenius](#c-d64c606c49d5bf65) follows this reading closely, citing Matthew 24:7 for Christ's prediction and adding that Christians "shared in their suffering". [Theophylact](#c-310dca9526ab6629) also follows it, adding that the famine did not come "by virtue of a predetermination spoken from the beginning" but on account of what was inflicted on the apostles. In a short note, [Chrysostom](#c-1d6683a5036f1433) remarks that "it is well ordered, that not they speak of the famine, but the prophets."
+**Why it reached others too.** [Chrysostom](#c-83db8d0d30aa85e1) takes up an objection: if the famine was due to what the Jews had done, why did the Gentiles share in it, and why were believers not exempted, just when Gentiles were being added to the Church? He replies that Christ had already met this by saying, "Ye shall have tribulation." [Oecumenius](#c-3a270e12156217d2), who gives the same cause for the famine, says that Christians shared in the suffering.
 
-**Agabus**: [Bede](#c-1a49e12d23cd99b1) reads the name as "a messenger of tribulation", who true to his name foretells both this famine and, later, Paul's bonds. [Jerome](#c-cbabdb1c11f55ac4) lists the same etymology but judges: "this too is forced."
+**"In the days of Claudius Caesar."** [Eusebius](#c-56ce30e43ec7f298) finds the prediction fulfilled in a famine that visited the world under Claudius, and notes that writers who were "entire strangers to our religion" recorded it.
+
+**Agabus.** [Bede](#c-1a49e12d23cd99b1) says the name can be interpreted as "messenger of tribulation," which suits a man who foretells the famine here and later Paul's bonds. [Jerome](#c-cbabdb1c11f55ac4) gives the same meaning but calls it "forced."
+
+**A lesson in generosity.** Preaching on almsgiving, [Chrysostom](#c-c7dcb315124e8479) reminds his hearers that when this famine was about to fall, the people of their own city sent money to those in Jerusalem. He asks what pardon he and they would deserve, when their ancestors fed even people far away, "while we drive away even those who take refuge with us from elsewhere."
 '''

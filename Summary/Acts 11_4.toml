@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "a98fcb74a35534a2"
-covering_hash = "a98fcb74a35534a2"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "815829502d27f7e4"
+covering_hash = "815829502d27f7e4"
 input_count = 8
 text = '''
-Peter's rehearsing "the matter from the beginning" draws attention to how he framed his defence: for [Chrysostom](#c-a20afea0db661b2d) he names God as its author, for [Gregory](#c-239569f4f93cedb5) he shows the humility of answering by reason.
+Challenged for eating with the uncircumcised, Peter answers by telling what happened, in order. [Gregory](#c-239569f4f93cedb5) dwells on his having explained himself at all, and [Chrysostom](#c-a20afea0db661b2d) on his telling the story so as to ascribe everything in it to God.
 
-**God the author.** [Chrysostom](#c-a20afea0db661b2d) says the defence was not Peter's own wisdom: "it was not his wisdom, but the Spirit that spake the words." Peter shows "that in no one point was he the author, but in every point God": the trance, the vessel, the command to go, and at the last "God baptized them, not I." The catena version of [Chrysostom](#c-09177dae8e89459c) puts it: "God as the absolute author and himself as the author of nothing." [Oecumenius](#c-50072524495bf8f3) follows closely ("he had by no means been the cause, but God everywhere"), as does [Theophylact](#c-506ab6133821a72a), who adds that Peter "did not dwell on this trifle" of eating with Gentiles but rested on the great point: "If, he says, they received the Spirit, then how could one not impart this to them?"
+**"Not by power but by reason":** [Gregory](#c-239569f4f93cedb5) first lists the gifts Peter had: the power to bind and loose, the sick healed by his shadow, the dead raised by his prayer. Had he stood on his authority in the Church, he might have replied that the sheep should not dare to find fault with their shepherd, but then "he would not have been truly a teacher of gentleness." Instead he pacified his critics by humbly giving a reason, and even brought witnesses. If the Prince of the Apostles did this, Gregory concludes, how much more should we sinners do so when we are blamed.
 
-**Humility.** In another passage [Chrysostom](#c-1512ee61c4bd42a3) sees in the rehearsal "his freedom from all elation and vainglory": Peter says he was praying in Joppa but "does not say why, nor on what occasion". [Gregory](#c-239569f4f93cedb5) draws a lesson: Peter, who had power to bind and loose, walked on the sea and raised the dead, "replied to the complaint of the believers, not by power but by reason, and explained the case to them in order." Had he answered "that the sheep should not dare to find fault with the shepherd", he "would not have been truly a teacher of gentleness"; so "how much more ought we sinners" give a reason humbly when blamed.
+**God's doing, not Peter's:** [Chrysostom](#c-a20afea0db661b2d) says the wisdom of the defence was really the Spirit's. Peter shows that "in no one point was he the author, but in every point God": God sent the trance and showed the vessel, Peter objected, and when the Spirit commanded him to go he went, but did not run. In Chrysostom's paraphrase, "God baptized them, not I." [Oecumenius](#c-50072524495bf8f3), in an excerpt his catena gives to Chrysostom, and [Theophylact](#c-506ab6133821a72a) likewise say that Peter's defence makes God, not himself, the cause of it all. Elsewhere in the homily [Chrysostom](#c-1512ee61c4bd42a3) also hears in the opening words a "freedom from all elation and vainglory": Peter says he was praying, but not why or on what occasion.
 
-**Accountability.** [Basil](#c-b91311222b5c6760) cites Peter's account in Jerusalem as "the custom of the Saints", a precedent for travellers rendering account on their return. [Cassiodorus](#c-fcff5f80462d455e) compresses the speech: Peter "related truthfully by what vision he had been warned and what injunction he had received from the Divinity."
+**What the account taught:** For [Didymus](#c-1e1e82f50d3b6c97), Peter himself had needed the revelation, since he did not know that circumcised and uncircumcised do not differ with respect to the faith. The linen cloth, and the Spirit given to the nations as they believed, make the case that in Christ there is no distinction between Jew and Gentile.
+
+**An account on returning:** [Basil](#c-b91311222b5c6760) draws a rule for monastic life from the scene. A superior should question a brother back from a journey about his deeds, words and thoughts, approving what was done well and correcting failures. That giving such an account was "the custom of the Saints" he shows from Peter, who on his return to Jerusalem told of his dealings with the Gentiles, and from Paul and Barnabas, who told the Church what God had done with them.
 '''
