@@ -1,17 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "494f91b8ce68b9a5"
 covering_hash = "494f91b8ce68b9a5"
 input_count = 4
 text = '''
-Saul's question draws a moral lesson from [Chrysostom](#c-e50c464016d2ca92) and two quite different readings from [Bede](#c-b3bec81c97ff07b0).
+[Chrysostom](#c-e50c464016d2ca92) hears hatred in the words "son of Jesse". Friends love to repeat a name, but Saul, whom David had never injured, so abhorred him that he "could not endure to mention his proper name"; in the same way, he says, those who hated Christ asked, "Where is that man?" In another work [Chrysostom](#c-bef4673abb7e7bbf) adds a second motive: having no evil deed to bring up, Saul hoped to dim David's glory by pointing to his low birth. Chrysostom calls this "the height of folly", since "each man is answerable for his own deeds" and humble parents are no offence. David, by contrast, when he found Saul asleep in the cave, did not call him "son of Kish" but "the Lord's anointed", considering not what Saul deserved but what was becoming for himself to do and say.
 
-**"The son of Jesse"**: [Chrysostom](#c-e50c464016d2ca92) says people who hate cannot bear to say the names of those they hate. Saul had wronged David, not been wronged by him, yet "He said not, "Where is David? but, 'Where is the son of Jesse?'"" The Jews did the same with Christ, saying "Where is that man?" In another homily, [Chrysostom](#c-bef4673abb7e7bbf) adds that Saul also meant to belittle David by his low birth, "a miserable and despicable thought," since "each man is answerable for his own deeds." David, by contrast, later spared Saul in the cave and called him "the Lord's anointed," not "son of Kish."
-
-**Why ask at all?** [Bede](#c-b3bec81c97ff07b0) finds the question strange by the letter, since the reason David fled was obvious. He suggests Saul did and said many things under "the frequent invasion of the demon" that he could neither plan beforehand nor remember afterward.
-
-**The second day**: Reading figuratively, [Bede](#c-5097bcaa4d11ab35) makes the empty feast the unbelievers' rites performed without Christ. Saul's question becomes faithless parents asking why the Christians do not join "the carnal works of the law," and why Jesus, "from the root of Jesse," cannot be found in the prophets.
+[Bede](#c-b3bec81c97ff07b0) finds it strange, on the literal level, that Saul should ask at all, when his own jealousy was an obvious reason for David to seek safety. Perhaps, he suggests, Saul did and said many things under the demon's attacks that he could not remember afterward. He then turns to a mystical sense, in which the questioner is the ruling Synagogue that persecutes, and the one asked about is Christ. [Bede](#c-5097bcaa4d11ab35) develops this in his comment on the second day: as new grace shines in the hearts of the faithful, unbelieving parents ask their children, chosen for Christ, why Christians do not join in "the carnal works of the law", such as circumcision and sacrifices, and why Jesus, whom the Christians believe to be incarnate "from the root of Jesse", dead and risen, cannot be found in the reading of the prophets.
 '''
