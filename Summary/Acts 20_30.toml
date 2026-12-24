@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "1b26bd19288c43b4"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "31c51469c90290a5"
 covering_hash = "31c51469c90290a5"
-input_count = 8
+input_count = 9
 text = '''
-The commentaries take up two phrases: that the false teachers rise "of your own selves," and that they do it "to draw away disciples after them," which [Chrysostom](#c-1400333570f2cbca) calls the one cause of heresy: "That there are heresies, this is the cause, and no other than this."
+[Chrysostom](#c-1400333570f2cbca) finds in the words "to draw away disciples after them" the cause of heresies, "and no other than this." [Ammonius](#c-4f62eb3d5d5872e7), followed by [Theophylact](#c-3787912d3362a78f), explains what such teachers want: a people of their own instead of the Lord's, bearing the teacher's name and feeding his vanity.
 
-**"Of your own selves."** [Chrysostom](#c-6db410674c188e91), followed by [Theophylact](#c-b2e2493d72a51917), finds this the worst part of the warning, an enemy from within: "the war is moreover an intestine war," or in Theophylact's words, "It is grievous when civil war breaks out." [Bede](#c-7e7eb6d49863197d) identifies these men with those of whom John says, "They went out from us, but they were not of us." [Didymus](#c-2c6d349c006e8875) turns the verse into a safeguard for the overseer himself: one attentive to himself "will neither start speaking the perverse things of heresies nor follow selfish ambition" by luring Christ's disciples to follow him.
+**"Of your own selves."** [Chrysostom](#c-6db410674c188e91), followed by [Theophylact](#c-b2e2493d72a51917), counts a twofold evil, that Paul will be absent and that others will attack. Worse still, some of the attackers will come from among themselves, so that it is a civil war. [Chrysostom](#c-1400333570f2cbca) adds that Paul does not make his absence the cause: he says "after my departing," not "because of my departing." [Bede](#c-7e7eb6d49863197d) hears John speaking of the same men: "They went out from us, but they were not of us."
 
-**"To draw away disciples after them."** [Ammonius](#c-4f62eb3d5d5872e7) explains that "Heretics strive to make the people their own instead of the Lord's," so that the people bear their names: Manichaean from Mani, Arian from Arius, Nestorian from Nestorius. True teachers suppress their own names so that all are called Christians; those who pervert the church's teaching lose the title Catholic and are called after their teacher. Paul, he notes, already checked this when he rebuked those who said, "I'm Paul's; I'm Apollos's." [Theophylact](#c-3787912d3362a78f) gives the same reading: heretics draw people "not to the Lord, but to themselves" to flatter their vanity, which is why Paul reproached those saying "I am of Paul."
+**The sects and their names.** For [Ammonius](#c-4f62eb3d5d5872e7), names such as Manichaean and Arian show whose people the heretics' followers have become. Paul checked this beforehand when he censured those who said "I'm Paul's; I'm Apollos's," wanting them all to be called Christians though different teachers had taught them. Teachers who proclaim the true faith and suppress their own names share that one name; if they pervert any of the church's teachings, they are denied the title of Catholic and called after their teacher. [Hegesippus](#c-2ff3c678d3bfba91) looks instead at what the sects did: he lists the Marcionists, Valentinians and others, says that each leader brought in his own "private opinion," and adds that from these came false Christs, false prophets and false apostles, who split the one Church into parts by their corrupting doctrines.
 
-**Holding to the rule.** [Cassiodorus](#c-679d2fd9ce7479f8) paraphrases Paul's aim: that they "might not make the too dangerous mistake of deviating from established rules."
+**A warning to bishops.** [Didymus](#c-2c6d349c006e8875) reads the verse with Paul's charge to the overseers. A bishop holds his office by the Spirit's power, not by nature, and so can fall from it without due care. If he attends to his own virtues and faith, he will neither speak "the perverse things of heresies" nor, out of selfish ambition, lure Christ's disciples into imitating and following himself. He must also guard the flock by turning away the wolves "falsely called apostles."
 '''

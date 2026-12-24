@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "41217f41f0a71da8"
-covering_hash = "cc68770310865b57"
+covering_hash = "41217f41f0a71da8"
 input_count = 6
 text = '''
-Paul's "grievous wolves" are read as false apostles ([Didymus](#c-2c6d349c006e8875)) and, alongside Peter's devil, as the "wild beast" of Leviticus ([Origen](#c-222feeed495baac0)), and his "after my departing" as a twofold danger: his absence and others' attack ([Chrysostom](#c-6db410674c188e91)).
+Paul's warning is read here from several sides: [Chrysostom](#c-6db410674c188e91) weighs how great the danger is and what Paul's departure has to do with it, [Didymus](#c-2c6d349c006e8875) draws out the bishop's duty to turn the wolves away, and [Origen](#c-222feeed495baac0) warns against following anyone the wolves have caught.
 
-**Who the wolves are.** [Didymus](#c-2c6d349c006e8875) calls them "the wolves who are falsely called apostles and who, being ravenous, live on the ruin of the flock." An overseer set over the church by the Holy Spirit turns them away if he is a good shepherd; the hired man, who takes charge "for profit and pay," flees when the wolf comes. [Cassiodorus](#c-679d2fd9ce7479f8) paraphrases Paul's purpose: he set the word of the Lord before them "so that false preachers, when they came, might not overturn their hearts." [Origen](#c-222feeed495baac0), expounding the Levitical law against touching what is "caught by a wild beast," joins Paul's ravening wolves to Peter's devil prowling "like a roaring lion," and draws the rule: do not follow or touch one whom these beasts have caught, lest you too be made unclean.
+**"After my departing."** [Chrysostom](#c-6db410674c188e91), followed by [Theophylact](#c-b2e2493d72a51917), counts a twofold evil: Paul will be absent, and others will attack. What is worse, some will come from among themselves (v. 30), which makes it a war within. To the question why Paul leaves if he knows this beforehand, [Chrysostom](#c-6db410674c188e91) has him answer that the Spirit draws him. Nor is Paul making too much of himself, as if they must die without him: [Chrysostom](#c-1400333570f2cbca) notes that "he says not, 'because of my departing,' but 'after my departing.'" His absence is not the cause. The cause of heresies comes in the next verse: the wish to draw away disciples.
 
-**"After my departing."** [Chrysostom](#c-6db410674c188e91), followed by [Theophylact](#c-b2e2493d72a51917), sees a twofold evil: "both that he himself would not be present, and that others would assail them." Chrysostom answers the objection that Paul should then stay with "The Spirit draws me," and stresses the peril, since the Church is the Lord's and "with blood He redeemed it." Both add that the worst is that the attackers come from among the elders themselves, which Theophylact calls civil war and Chrysostom "an intestine war."
+**The wolves and the shepherd.** For [Didymus](#c-2c6d349c006e8875) the wolves are those "falsely called apostles," who "live on the ruin of the flock." A bishop holds his office by the Spirit's power, not by nature, and so can fall from it without due care. He must watch over his own virtue and faith, and also turn the wolves away from the flock. He does this if he is a good shepherd; the hired man, who serves for profit, flees when the wolf comes. [Cassiodorus](#c-679d2fd9ce7479f8), summarizing the whole speech, says Paul reminded the Ephesian leaders of the word of the Lord so that false preachers, when they came, "might not overturn their hearts."
 
-**Not "because of" his absence.** In another passage [Chrysostom](#c-1400333570f2cbca) heads off the charge that Paul thinks himself so great that they will perish without him: Paul says "after," not "because of," his departing, meaning only after his journey. And the thing, Chrysostom adds, "has happened already."
+**Those the wolves have caught.** [Origen](#c-222feeed495baac0) uses the verse to explain the law that makes unclean whoever touches "what is caught by a wild beast." He finds that beast in Peter's roaring lion, the devil, and again in Paul's wolves. If you see someone caught by them, he says, "do not follow him, do not touch him," lest you become unclean too.
 '''

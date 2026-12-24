@@ -1,19 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "11dfa0695f474bea"
-covering_hash = "d344d9563ec3f7f0"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "64fbac015f5a4d16"
+covering_hash = "64fbac015f5a4d16"
+input_count = 10
 text = '''
-Paul's appeal to the work of his own hands is read as an example for church leaders, as a rule for monks, and, by [Theophylact](#c-198b11d090a9ff5c) and in an excerpt [Oecumenius](#c-e9da80b902095fce)'s catena gives to Chrysostom, as a lesson about where alms should come from.
+Paul's working hands are read here chiefly as an example, first of all to the church leaders he is addressing. [Didymus](#c-f663e21844ae46fd) says Paul speaks so that they might count themselves his imitators "by refusing to accept money", and that bishops should prefer giving. [Chrysostom](#c-226d5a38256f7a28) notes that Paul was not simply working but toiling, and that he mentions his hands so as "to put them to shame", yet in a way worthy of them: he does not tell them to show themselves superior to money, but "to support the weak".
 
-**An example for leaders.** [Didymus](#c-f663e21844ae46fd) says the words are spoken to the leaders of the church so that they "might judge themselves imitators of Paul by refusing to accept money". [Chrysostom](#c-226d5a38256f7a28) stresses the effort: "Observe him employed in work, and not simply that, but toiling": Paul points to the hands that served himself and his companions "so as to put them to shame", meaning his hearers. [Cassiodorus](#c-679d2fd9ce7479f8) paraphrases that, "giving them the affection of a spiritual father", Paul fed himself and his colleagues with his own hands.
+**How great a thing this was.** [Chrysostom](#c-85b07929c9891b5d) counts four degrees: to fling away one's possessions; to supply one's own necessities; to provide for others also; and to do all this while preaching and having "a right to receive". Paul is therefore "far better than those who merely forego possessions". Yet Chrysostom adds that Paul does not call receiving bad, only not receiving better.
 
-**"To them that were with me."** [Cassian](#c-daabf28444023683) explains that Paul worked for companions "who, being taken up with necessary duties, had no chance of procuring food for themselves with their own hands." In [Cassian](#c-a705d37edd14c4b9)'s Conference of Abbot Abraham, Abraham relays Antony's rebuke of a monk who lived off his relatives: such support defrauds him of "the fruits of your hands", against the rule of the Apostle, who provided for himself and his helpers even while preaching, and did so as a pattern for others to imitate.
+**Giving from one's own labor.** To give from the labors of others "is easy", [Chrysostom](#c-85b07929c9891b5d) says. [Oecumenius](#c-e9da80b902095fce), in an excerpt his catena gives to Chrysostom, finds shown here that true almsgiving should come from one's own labors, and [Theophylact](#c-198b11d090a9ff5c) says the same, asking us to notice that Paul labored while "constantly conversing", day and night. [Cassian](#c-daabf28444023683) also rules out giving from our abundance, from money laid by or from another's generosity: we should earn what the weak need by our own toil.
 
-**Alms from one's own labour.** [Oecumenius](#c-e9da80b902095fce), in an excerpt his catena gives to Chrysostom, draws the lesson that "true almsgiving ought to come from one's own labors to the needy", since it is not good to give from another's. [Theophylact](#c-198b11d090a9ff5c) makes the same point ("true almsgiving consists in giving from one's own labors") and adds that Paul "labored while constantly conversing: both day and night."
+**"Them that were with me."** [Cassian](#c-daabf28444023683) explains that Paul supported those companions who were so taken up with necessary duties that they had no chance to earn their food with their own hands.
 
-**The cost of labour.** In [Cassian](#c-a555e028879e6665)'s Third Conference of Abbot Theonas, Theonas uses the verse to show that even Paul could not keep unbroken contemplation of God: his mind "could not help being sometimes drawn away from that heavenly contemplation by its attention to earthly labours."
+**Who should follow him.** In one of [Cassian](#c-a705d37edd14c4b9)'s conferences, Abbot Abraham tells how Antony used the verse against a brother who lived on his relations' provision and gave himself only to reading and prayer: such support robs him of the fruits of his own hands, whereas Paul provided for himself and others even while preaching. [Chrysostom](#c-5fc70ddb2609ed27) elsewhere sees Paul's precept fulfilled in country visitors whose speech is foreign to his hearers: by the very work they do they "speak a language more eloquent than words", though they also teach the divine laws.
+
+**What the work cost.** Another of [Cassian](#c-a555e028879e6665)'s conferences, that of Abbot Theonas, takes the verse as evidence of a limit. Great rewards were prepared for Paul's labors, but even his holy mind "could not help being sometimes drawn away from that heavenly contemplation by its attention to earthly labours".
 '''

@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "a7ddfc57a4ce0958"
-covering_hash = "e1560de031ee8969"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "67dde19aa66b10f9"
+covering_hash = "67dde19aa66b10f9"
+input_count = 8
 text = '''
-Paul's three years of warning "night and day with tears" are read as a pattern for teachers ([Chrysostom](#c-4ea43d714fd8a2db)), as the overflow of a soul absorbed in the world to come ([Isaac of Nineveh](#c-52b6e93d27cca019)), and as an allegory of the senses of Scripture ([Arator](#c-1d22daf22f87d6be)).
+Why did Paul weep as he warned? [Chrysostom](#c-4ea43d714fd8a2db) finds in the tears a pastor's means of softening the sinner, while [Isaac of Nineveh](#c-52b6e93d27cca019) connects them with inward contemplation. [Arator](#c-1d22daf22f87d6be) looks instead to the "three years", which he reads as an allegory of the Church's teaching.
 
-**The teacher's tears.** [Chrysostom](#c-4ea43d714fd8a2db) weighs the "strong expressions": "with tears," "night and day," "every one." Paul would labour even for one soul: "even were it for a single soul, he was capable of doing everything." Three years gave the Ephesians "enough of rooting." The tears were for the wicked, and they work: as a sick man is moved to eat when he sees his physician eating, so the sinner who sees you weeping "is softened." In a second passage [Chrysostom](#c-7acbc083959fbc02) applies the words to present teachers, but adds that "it is common also to the disciples," for weeping and exhorting avail nothing if the disciple does not obey. In his treatise on the priesthood [Chrysostom](#c-5856bfd4f2febed0) asks "what need was there for his tears or for admonition by word of mouth, while his life as an apostle was so illustrious?" A holy life is a great inducement, but he dares not say "that it alone could accomplish everything": the word is needed too.
+**"Every one"**: [Chrysostom](#c-4ea43d714fd8a2db) notes that Paul did not wait for a crowd: even for a single soul he was capable of doing everything. The three years were enough to establish and root the Ephesians.
 
-**Tears of contemplation.** [Isaac of Nineveh](#c-52b6e93d27cca019) places the verse within the life of one whose mind dwells on future things: tears do not cease when he recalls "those things by which men are led into error, and why forgiveness is granted them, and whereby the universal end is brought about." So of Paul "for three years he was not quit of tears, unable to subdue them."
+**"With tears"**: The bad man does not grieve, says [Chrysostom](#c-4ea43d714fd8a2db), so grieve yourself, and "perhaps he will grieve also", as a sick man is moved to eat when he sees his physician eating. [Chrysostom](#c-195c137890de5f73) elsewhere explains that weeping cannot raise a dead body, but lament often raises someone dead in soul; Paul wept so that, if admonition were not strong enough, the tears might help. For [Isaac](#c-52b6e93d27cca019), tears come to the man absorbed in the world to come when he recollects how people are led into error and why they are forgiven. It is said, he reports, that such emotions kept Paul in tears for three years, "unable to subdue them".
 
-**Three years as allegory.** [Arator](#c-1d22daf22f87d6be) reads the number as the "three doctrines of the church," the historical, allegorical and moral senses, linking it to the three measures of each Cana jar, the three loaves of the ancient sacrifice, and the three loaves asked at night, and ending in the teaching that Father, Son and Spirit are one God. [Bede](#c-023a385e12d9ccf4) quotes Arator, whose lines join the three doctrines (historical, moral, typological) to Judea, the barren tree "Which, after three years, did not produce the expected fruit."
+**Teacher and hearer**: From Paul's warnings [Chrysostom](#c-5856bfd4f2febed0) argues that a holy life, though a great inducement to keep the commandments, cannot accomplish everything alone; the spoken word is needed too. Yet he also applies the verse to disciples: what use is it, [Chrysostom](#c-7acbc083959fbc02) asks, if he weeps and exhorts night and day and the disciple does not obey?
+
+**"Three years"**: For [Arator](#c-1d22daf22f87d6be) the number points to three kinds of teaching drawn from Scripture: historical, allegorical and moral. He links it with the three loaves to be given to one who asks at night: the night is the world, and whoever desires "the food of the word" should be taught that Father, Son and Holy Spirit are one God. [Bede](#c-023a385e12d9ccf4) commends Arator's explanation as beautiful and succinct, quoting lines that also call Judea the barren tree, without the expected fruit after three years.
 '''

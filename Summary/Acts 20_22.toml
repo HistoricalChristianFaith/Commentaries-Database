@@ -1,15 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "d079be5e9a3830d2"
-covering_hash = "aa6b35ee4c4c3f40"
-input_count = 6
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "024b6416a0cee4b7"
+covering_hash = "e33b5c968b47adfb"
+input_count = 7
 text = '''
-The commentaries turn on two questions: what "bound in the spirit" means, and how much Paul actually knew of what lay ahead in Jerusalem. [Didymus](#c-b7dff85d8c16b38d) has him go fully aware of it, while [Ammonius](#c-6730465c288fb07a) and [Theophylact](#c-4215c21217d19b70) say the Spirit hid the outcome from him.
+Paul says he goes "bound in the spirit" and does not know what will befall him, and the commentaries differ on how much he did know. For [Ammonius](#c-6730465c288fb07a), followed by [Theophylact](#c-4215c21217d19b70), only what would come after the chains and afflictions was hidden from him. [Chrysostom](#c-3f6fce5ab0ea854c) has him know that there will be trials, but not of what kind. [Didymus](#c-b7dff85d8c16b38d) says he went "in full knowledge of what would befall him there."
 
-**"Bound in the spirit."** [Didymus](#c-b7dff85d8c16b38d) reads it as union: "The one who has been united to the Holy Spirit has been bound in him so that he does not separate from the Spirit in any way." Such a person is a captive of Christ, and by the gospel's chains and his own he begets those he teaches. [Chrysostom](#c-436a9132038f6722) denies that the phrase means "any bond or necessity," since Paul departs willingly and "for great objects." He says Paul speaks this way to prepare the elders "to be always ready to meet dangers, whether seen or unseen, and in all things to obey the Spirit." [Oecumenius](#c-76df7ce1964fbdd3) and [Theophylact](#c-4215c21217d19b70) both treat "bound" as a separate word, so that Paul goes as a prisoner, but they split over the rest of the sentence. For Oecumenius, Paul goes "having foreknowledge through the Spirit of the things that will be." For Theophylact, he goes "not having learned beforehand from the Spirit what will happen to me."
+**"Bound in the spirit"**: [Didymus](#c-b7dff85d8c16b38d) takes the words of one so united to the Holy Spirit that he does not separate from him in any way, "a captive of Christ"; they also show Paul ready to be chained for his beliefs. Two others attach the Spirit to Paul's knowledge instead, with opposite results. [Oecumenius](#c-76df7ce1964fbdd3) paraphrases that Paul foreknows through the Spirit what will be, "and yet I go as a prisoner." [Theophylact](#c-4215c21217d19b70) puts a comma after "bound": Paul goes bound, "not having learned beforehand from the Spirit what will happen to me."
 
-**"Not knowing."** Here the inputs really disagree. Didymus has Paul go "in full knowledge of what would befall him there," ready for chains, as in "Daily I die." [Chrysostom](#c-3f6fce5ab0ea854c) says Paul knows trials are coming but not "of what kind," "which was more grievous." [Ammonius](#c-6730465c288fb07a) draws a general rule from the verse: prophets know "only what the Holy Spirit reveals to them." Paul foretells much, but God hid from him what would follow the chains, so that he would not grow puffed up and negligent but, "dreading the weakness of the flesh," would pray to be delivered. Theophylact repeats this nearly word for word, putting the danger as pride.
+**Why the end was hidden**: Prophets know only what the Spirit reveals to them, says [Ammonius](#c-6730465c288fb07a). The outcome was kept from Paul so that he would not become puffed up and fail through negligence, but would dread the weakness of the flesh and beg God to deliver him from trials. [Theophylact](#c-4215c21217d19b70) repeats this, speaking of a fall through pride.
+
+**Why he goes**: "Bound" does not mean forced. [Chrysostom](#c-436a9132038f6722), followed by [Oecumenius](#c-76df7ce1964fbdd3), says Paul adds the Spirit's warning of bonds in every city to show that he departs willingly. Chrysostom thinks he also wants to prepare his hearers to meet dangers, "whether seen or unseen," and to obey the Spirit in all things. Preaching on Ephesians, [Chrysostom](#c-57e2dcf4a6692ff8) asks why Paul sets out if bonds await him, and has him answer: "For this very reason," to be bound and to die for Christ's sake.
 '''

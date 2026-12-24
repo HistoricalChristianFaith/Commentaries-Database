@@ -1,13 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "bb8ae86239c2159c"
-covering_hash = "86623f493f16fd6d"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "59a0984827e12c36"
+covering_hash = "59a0984827e12c36"
+input_count = 5
 text = '''
-[Cassiodorus](#c-1cc4935dbeb0b9b2) simply paraphrases: Paul, "having refreshed himself with bread and preached to the people until daylight," departed. [Chrysostom](#c-096805c08bc09f0b) says the meal "cut short the discourse" but "did no harm," and holds up "the frugality of the supper": the hearers stayed through the whole night and came away "sober, and fit for hearing," a rebuke to his own congregation ("in what do we differ from dogs?").
+Paul's breaking of bread and his talk until daybreak are read here both as a lesson in eager listening and as a disputed text about fasting on Sunday. [Chrysostom](#c-096805c08bc09f0b) dwells on the simple meal and the wakeful hearers; [Augustine](#c-3c2fda13b6028f76) asks why the meal came so late, and what may be concluded from it.
 
-[Augustine](#c-3c2fda13b6028f76) takes up whether the passage shows the apostles fasting on the Lord's day. He reads the breaking of bread as the sacrament of the body of Christ, and argues that Luke gives the reason for the long discourse (Paul was "ready to depart on the morrow" and would not see them again), so the scene proves rather that such fasting "was not customary": "in an emergency dinner is not to stand in the way of more important work." He praises the hearers who gave up dinner and supper, thirsting "for the word of truth." But since the Manichaeans now prescribe Lord's-day fasting as a rule, he judges that what Paul then did "should not now be done," lest the offence outweigh the good.
+**The meal and the long night.** [Chrysostom](#c-096805c08bc09f0b) says the discourse was cut short, but without harm, and notes that Paul went on until dawn. He points to "the frugality of the supper": such meals left the hearers "sober, and fit for hearing", unlike those of his own day. In another passage of the homily, [Chrysostom](#c-7b6dfd2f2c562210) says the interruption only increased their delight. Paul spoke by night because he was about to depart and would not see them again, though he did not tell them so, as they were too weak to bear it. [Cassiodorus](#c-1cc4935dbeb0b9b2), retelling the story, has Paul refresh himself with bread before preaching on until daylight.
+
+**Does it prove a Sunday fast?** [Augustine](#c-3c2fda13b6028f76) answers the Priscillianists, who quoted the episode as an argument for fasting on the Lord's day. He allows two timings. Either they met after the seventh day had closed, at the beginning of the night that belonged to the Lord's day, and Paul spoke until midnight, celebrated "the sacrament of the body of Christ", and then spoke again; or they met shortly before sunset on the Lord's day itself, and he went on at length because he was leaving. Either way, the passage shows only that Paul would not interrupt an important discourse for food, before people he seldom visited and did not expect to see again in this life. Augustine even finds here evidence that such fasting was not customary, because the writer took care to state why the discourse was so prolonged.
+
+**Should it be imitated?** [Augustine](#c-3c2fda13b6028f76) praises listeners who disregarded dinner and supper alike in their thirst for "the word of truth". Yet he thinks that what Paul did should not now be done, even in a like emergency: since heretics have made the Sunday fast a binding duty, the offence given might do more harm than the words spoken would do good.
+
+**Daybreak.** [Bede](#c-78bfb579d42329b5) takes the morning figuratively. Eutychus, who stands for those who sin through negligence, dies at midnight and "finally rises in the morning", brought back to life by "the breath of the sun of righteousness".
 '''
