@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "f90d7ca47c6c4aa1"
 covering_hash = "f90d7ca47c6c4aa1"
 input_count = 10
 text = '''
-Saul's request, "Bring me up Samuel," raises the question these commentators argue over: can a witch summon a prophet's soul? [Origen](#c-9f6d6e893d50498f) explains why the story, unlike some narratives, touches everyone's hope: if the witch brought up so great a prophet, "does a demon have authority over a prophetic soul?" To call the text untrue urges toward unbelief; to call it true leaves inquiry and perplexity.
+Saul asks for Samuel, and the question most of these commentaries press is whether Samuel could really be brought up by such a woman. [Origen](#c-9f6d6e893d50498f) says the story "touches everyone": who would wish, after this life, to be under a demon's authority? To call the account untrue leads to unbelief, he says, yet to call it true raises a hard question.
 
-**No soul is called up by a demon.** [Hippolytus](#c-c8133321c98e895a) holds that to grant Samuel rose would be "propounding what is false," since a demon cannot call back the soul of anyone, let alone a righteous man. [Tertullian](#c-08df96e31099ffe1) sets the witch beside the followers of Simon Magus, whose "power lies in their ability to deceive," and adds: "God forbid we should believe that any soul, much less a prophet, could be called forth by a demon." [Ambrosiaster](#c-962460e1478e8312) finds it absurd that a righteous man be drawn by magic, unwillingly or willingly, and calls the apparition "a trick of Satan," who pretends to have the righteous dead in his power. A fragment of [Origen](#c-2713c1baedb28126) agrees: "The witch of Endor did not bring up Samuel, for that is impossible."
+**A demon in Samuel's place.** [Hippolytus](#c-c8133321c98e895a) denies that a demon could call back any soul, righteous or not. It conjured up Samuel's form, which it knew, and Saul, who saw nothing himself, relied on what the woman told him. [Tertullian](#c-08df96e31099ffe1) says a power to deceive was granted to the woman, but that Saul "saw only the devil", since the same spirit was at work in her and in him. [Ambrosiaster](#c-962460e1478e8312) argues that a righteous man could neither be dragged up by magic nor consent to come without losing his merit. The narrator, he says, reports what Saul understood, not whether it was true.
 
-**Origen's homily answers this.** [Origen](#c-1080b9c5c9875380) first sets out the view of some of "our own brethren" that the demon lies, "promising to bring up the one whom Saul commanded," since if Samuel were in Hades, so would be Abraham, Moses and all the prophets. He replies that the voice saying "the woman said" is not the demon's: [Origen](#c-13ccb2e5d232ed12) holds that "the writer is the Holy Spirit who moved the human beings." Nor is Samuel in Hades a scandal: Christ, greater than the prophets, descended there to save, and, as [Origen](#c-6d62cfc354b60346) puts it, physicians go down to the sick; "Jesus has come to be in Hades, and the prophets before him, and they proclaim beforehand the coming of Christ."
+**Samuel himself.** In his homily [Origen](#c-1080b9c5c9875380) first sets out the case of fellow Christians who say the demon lied in promising to bring up the one Saul named, for why should so great a prophet be in Hades? [Origen](#c-13ccb2e5d232ed12) replies that the narrator's voice is the Holy Spirit's, and it says that the woman saw Samuel, not a demon pretending to be him. Nor is it absurd for Samuel to be in Hades, [Origen](#c-6d62cfc354b60346) adds: Christ went there too, as master, and the prophets went before him to proclaim his coming, like physicians going down to the sick. Yet a short fragment under the name of [Origen](#c-2713c1baedb28126) says the opposite: the woman did not bring up Samuel, "for that is impossible", and the reader must inquire who came up.
 
-**The rite and the allegory.** [Augustine](#c-a79ca6418baf716d) allows that Samuel's ghost "foretold the truth," yet holds the "sacrilegious observances" that brought it up no less detestable. [Bede](#c-b54d3dcff21e3fbd) reads the request allegorically: the Jews in their synagogue, through prophecies fulfilled in Christ, "desire as if to be raised up from the dead for themselves," serving again the shadows of sacrifices and the other literal observances.
+**True words, forbidden means.** [Augustine](#c-a79ca6418baf716d) speaks of "the ghost of the dead Samuel" as telling Saul the truth, but insists that this does not make the rites that brought it up any less detestable.
+
+**An allegory of the request.** [Bede](#c-b54d3dcff21e3fbd) sees here the Jewish people in their synagogue, wanting prophecies already completed in Christ raised up for them as if from the dead, so as to serve anew "the shadows of sacrifices", the Sabbath and the other literal observances.
 '''

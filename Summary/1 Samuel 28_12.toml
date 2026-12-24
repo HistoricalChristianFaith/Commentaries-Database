@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "b4a56e0db3326150"
-covering_hash = "d0010d251391dfb2"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "4556369959857412"
+covering_hash = "4556369959857412"
+input_count = 9
 text = '''
-"When the woman saw Samuel" is the phrase on which the argument over the apparition turns. [Origen](#c-1080b9c5c9875380) reports the view of some brethren who deny it: "The witch of Endor says she saw Samuel — she lies. Samuel was not brought up; Samuel does not speak."
+Did the woman really see Samuel? In his homily [Origen](#c-13ccb2e5d232ed12) argues that she did, because Scripture itself says so. [Tertullian](#c-08df96e31099ffe1), [Hippolytus](#c-c8133321c98e895a) and [Ambrosiaster](#c-962460e1478e8312) each answer that a demon or the devil was behind what appeared.
 
-Against them [Origen](#c-13ccb2e5d232ed12) presses the wording: "the woman saw Samuel" is the narrative voice, so "why is it not said: the woman saw a demon that pretended to be Samuel?" When the objector falls back on "the demon lies, since the Scripture cannot lie," [Origen](#c-6d62cfc354b60346) answers that "the words of the Scripture are not from the person of the demon, but from the person of the Scripture itself," and concludes "that it is Samuel who has come up."
+**"The woman saw Samuel."** [Origen](#c-1080b9c5c9875380) first voices the objection of some fellow Christians: the woman lies, the demon lies, and so great a prophet could not be in Hades. In reply, [Origen](#c-13ccb2e5d232ed12) says that these words are spoken in the narrator's voice, which is the writer's, and that the writer is the Holy Spirit. If it was not Samuel, he asks, "why is it not said: the woman saw a demon that pretended to be Samuel?" [Ambrosiaster](#c-962460e1478e8312) reads the narrator differently: he set down what was said and seen, "omitting whether they were true or false."
 
-A fragment of [Origen](#c-2713c1baedb28126) on Kingdoms takes the other side: the witch did not bring up Samuel, "nor did the one who came up speak the truth," and who this was, and by what power he came up, is left for inquiry.
+**Could Samuel be in Hades?** [Origen](#c-6d62cfc354b60346) answers that Christ, who is greater than Samuel, went there, as a master and to save. The prophets went before him to proclaim his coming, like physicians going down to the sick. A short fragment under the name of [Origen](#c-2713c1baedb28126) says the opposite of the homily: the witch did not bring up Samuel, "for that is impossible," and the one who came up did not speak the truth. Who it was, the reader is left to inquire.
 
-[Hippolytus](#c-c8133321c98e895a), who denies that Samuel rose, states the objection drawn from the woman's alarm: "how then was the woman dismayed, and how did she see in an extraordinary way men ascending?" He answers that the woman's alarm does not prove that Samuel himself rose.
+**A deception.** [Hippolytus](#c-c8133321c98e895a) holds that no demon could call back any soul, righteous or not. To the objection that the woman was dismayed at an extraordinary sight, he asks how it was that many ascended when she had invoked only one. Saul himself saw nothing, but relied on her description; and the demon, who knew Samuel's form, could easily conjure it up. For [Tertullian](#c-08df96e31099ffe1) the power granted to the witch was one of deceiving, and the same spirit worked in her and in Saul, so that Saul "saw only the devil." [Ambrosiaster](#c-962460e1478e8312) reasons that magic could not drag a righteous man against his will, and that to come willingly would have cost him his merit, which is absurd, since whoever dies righteous remains righteous. Satan gave himself away, he adds, by accepting Saul's worship and by promising that so sinful a man would be with Samuel.
+
+**A true message, a forbidden art.** [Augustine](#c-90a7bc9658ff3c20) reports that some think a spirit feigned Samuel's likeness, but sets against them Ecclesiasticus, which praises Samuel for prophesying even though dead. To any who object that the book is not in the Hebrew canon, he points to Moses, who died and yet appeared to the living. [Augustine](#c-a79ca6418baf716d) also warns that, though Samuel's ghost told Saul the truth, the rites that brought it up are no less detestable.
 '''

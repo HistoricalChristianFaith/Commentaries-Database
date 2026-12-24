@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d8d7c67abdeba8d8"
+covering_hash = "d8d7c67abdeba8d8"
+input_count = 6
+text = '''
+The main question here is who speaks these words to Saul: the dead prophet himself, or an evil spirit in his likeness. [Origen](#c-13ccb2e5d232ed12) argues that it is Samuel, [Ambrosiaster](#c-962460e1478e8312) that it is Satan, and [Bede](#c-3d18a1a7c8c145df) leaves both possibilities open.
+
+**"Then said Samuel."** [Origen](#c-13ccb2e5d232ed12) rests his case on the narrator, whose voice he takes to be the Holy Spirit's. Scripture says that "Samuel himself" spoke, not a demon pretending to be him. He then presses his opponents on this verse: is the speaker telling the truth when he says that the Lord has departed from Saul, and "is it really a demon that prophesies concerning the kingdom of Israel?" Later in the homily [Origen](#c-b95a0e6d08ce8e19) answers that he cannot grant a demon such power. Samuel could be among the souls below "in place" but not "in purpose", as physicians go in among the wounded.
+
+**A deception of Satan.** [Ambrosiaster](#c-962460e1478e8312) argues that a righteous man could not be drawn by magic, either against his will or with his consent. In his view the narrator reports what Saul understood, without saying whether it was true, and Saul, "having become reprobate", understood wrongly. The real Samuel would not have let himself be worshiped. That the speaker did not lie about the deaths of Saul and his sons proves nothing, since the Devil could foresee a death so close at hand.
+
+**True words from a forbidden source.** [Augustine](#c-90a7bc9658ff3c20) says that Samuel, although dead, predicted the future to Saul. He notes that some think a spirit feigned his likeness, but answers with Ecclesiasticus, which praises Samuel for prophesying even when dead, and, if anyone objects that the book is not in the Hebrew canon, with Moses, who died and yet is reported to have appeared to the living. Elsewhere [Augustine](#c-a79ca6418baf716d) warns that the truth of what the ghost foretold does not make the rites that raised him "the less detestable". [Bede](#c-3d18a1a7c8c145df) allows that the devil either showed a false shade or, if Samuel truly appeared, could do only what the Lord permitted. If it was an unclean spirit, it could still speak truly, because the devil often foretells things learned from holy angels; but he should be heeded the less, since he always means to deceive.
+
+**The change of kingdom.** [Bede](#c-3d18a1a7c8c145df) also reads the scene as a figure. Saul's consultation stands for the Jews, whom he describes as abandoned by God and seeking guidance from "a dead shadow of the law and the prophets". As the dead Samuel repeated what he had foretold in life about the change of kingdom, so, for Bede, the old ceremonies themselves signify that the old things were to pass away and the kingdom of Christians was to spread through the world.
+'''

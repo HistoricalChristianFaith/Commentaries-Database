@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "ff90ab5f84e86814"
-covering_hash = "067bc4cef97c5b3d"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "34ddd31f27adfd25"
+covering_hash = "34ddd31f27adfd25"
+input_count = 11
 text = '''
-The exchange is read three ways: by [Origen](#c-6d62cfc354b60346) as proof that Samuel himself came up and spoke, by [Chrysostom](#c-800eb6f0da420c34) as a picture of Saul's refusal to repent, and by [Bede](#c-3d18a1a7c8c145df) as a figure of the Jews consulting the dead letter.
+Who speaks to Saul here, Samuel himself or a spirit in his likeness? [Origen](#c-13ccb2e5d232ed12) holds that it is Samuel: the narrator's voice is the Holy Spirit's, and it says that Samuel spoke, not a demon pretending to be him. [Ambrosiaster](#c-962460e1478e8312) holds that it is Satan disguised as Samuel, and [Bede](#c-3d18a1a7c8c145df) leaves both possibilities open.
 
-**"Samuel said"**: [Origen](#c-13ccb2e5d232ed12) stresses that it is Scripture, "which one must believe", that says Samuel spoke and Saul answered him. Against the view that a lying demon spoke, [Origen](#c-6d62cfc354b60346) argues that these words come "from the person of the Scripture itself", and meets the objection of Samuel in Hades by pointing to Christ, who descended there, with the prophets before him proclaiming his coming, as physicians go down to the sick. Samuel went there "not simply, but as a holy one", [Origen](#c-b95a0e6d08ce8e19) adds: "they can be below in place, but they are not below in purpose". Since Samuel had not sinned, [Origen](#c-18bbfc6cb9cea024) holds, he kept the prophetic grace and prophesied Christ's coming to the souls below, where patriarchs and prophets waited because none could pass the flaming sword until Christ opened the way. So there is "no stumbling block regarding the passage", [Origen](#c-ced56e4929933684) concludes; Christians who depart well pass that sword and can say what the ancients could not: "For it is better to depart and to be with Christ."
+**The case against Samuel.** [Ambrosiaster](#c-962460e1478e8312) finds it absurd that a righteous man should be drawn up by magic: if unwilling, his justice was no support to him; if willing, he lost the merit he had gained in life. The narrator, he says, set down the things said and seen, "omitting whether they were true or false"; that this was Samuel is only what Saul understood, and he understood wrongly. The deceiver betrays himself by accepting worship and by promising that sinful Saul would be with Samuel. That he foretold Saul's death proves nothing, since the devil could foresee a death so near.
 
-**Who appeared**: [Bede](#c-3d18a1a7c8c145df) leaves the question open: "either that the devil showed then a false shade to those seeking it, or if Samuel truly appeared, that the devil could only do as much as the Lord permitted". Even a phantom could speak true things learned from holy angels, he says, but its words deserve less hearing, since the devil always aims to deceive.
+**Why Samuel would be below.** [Origen](#c-b95a0e6d08ce8e19) will not grant a demon the power to prophesy about God's people and David's reign. Samuel and the prophets, he argues, descended into Hades before Christ as his forerunners, like physicians going to the wounded; they were below "in place, but they are not below in purpose." [Origen](#c-18bbfc6cb9cea024) adds that before Christ came no one could pass the flaming sword guarding the way to the tree of life, so patriarchs and prophets waited there for him to open it. Christians who depart having lived well, [Origen](#c-ced56e4929933684) concludes, will pass through the sword and not descend to that place.
 
-**Saul's answer**: For [Chrysostom](#c-800eb6f0da420c34), Saul, accused about the medium, pleaded "I am afflicted, and the Philistines are making war on me" when he should have said "I have sinned", and was punished for this most of all. [Bede](#c-3d18a1a7c8c145df) reads Saul's distress as the Jews, abandoned by God and attacked by the nations, following "a dead shadow of the law and the prophets". In Samuel's "Why have you disturbed me?" [Bede](#c-3b4391d646b649fe) hears the Old Testament books refusing to be raised again to literal observance after the Passion: "the very ministers of prophecy are disturbed when they see what they wrote understood differently than they themselves sensed."
+**"Why hast thou disquieted me, to bring me up?"** If Samuel truly appeared, says [Bede](#c-3d18a1a7c8c145df), the devil could do only what the Lord permitted; if it was a phantom, the devil can foretell many things he has learned from holy angels, but always intends to deceive. [Augustine](#c-90a7bc9658ff3c20) notes that some think a spirit feigned Samuel's likeness, but answers with Ecclesiasticus, which says that Samuel prophesied though dead; to any who reject that book he points to Moses, who died and yet appeared to the living. Elsewhere [Augustine](#c-a79ca6418baf716d) insists that the truth of what Samuel's ghost foretold does not make the rites that raised it any less detestable.
+
+[Bede](#c-3b4391d646b649fe) also reads the complaint figuratively: the books of the Old Testament testify that after the Lord's passion they should not be raised again to the observance of the letter, and the ministers of prophecy are disturbed to see their writings understood otherwise than they meant.
+
+**"I am sore distressed."** [Chrysostom](#c-800eb6f0da420c34) hears an excuse in Saul's answer. Accused about the medium, he ought to have said "I have sinned" but pleaded his affliction and the Philistines, and it was for this most of all that he was punished.
 '''
