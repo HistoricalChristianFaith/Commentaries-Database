@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ce36f4038758ecf3"
+covering_hash = "ce36f4038758ecf3"
+input_count = 15
+text = '''
+John names Judas alone as the one who objects to Mary's anointing, while Matthew, as [Aquinas](#c-47d6ecf351281668) notes, says that the disciples said this. Several commentators here ask how the two accounts fit; others ask what the complaint shows about the man "which should betray him."
+
+**Judas, or all the disciples?** [Origen](#c-d2e510ea41963d25) thinks these are different events with different women: in Matthew and Mark the disciples are indignant "out of a good intention, but in John Judas alone out of a desire to steal." [Chrysostom](#c-2834eea1f3a4841a), followed by [Theophylact](#c-13f276c74cebdedf), answers that all the disciples said it, but the others not with Judas's purpose. [Jerome](#c-68533d13309c55bf) offers two solutions: a figure of speech in which all are named for one, or a real indignation shared by all, the apostles' on account of the poor and Judas's for his own gain. [Augustine](#c-99f74c7921ec2c78) thinks it evident that the plural is used for the singular and means Judas, but allows also that the others felt or spoke as Judas did, or were won over by him, though what moved them was care for the poor. In that case, he says, John singled out Judas in order to bring out his habit of thieving. [Bonaventure](#c-23f8bdb3852427c5), citing Augustine's rule, takes the plural as standing for the singular. [Aquinas](#c-47d6ecf351281668) gives that answer too, or else Judas grumbled first and incited the rest, who had a different motive.
+
+**"One of his disciples, Judas Iscariot"** [Aquinas](#c-de09ad17be9b38ff) finds a threefold portrait here. Judas's dignity as a disciple warns that no one, however highly raised, should presume on himself. His name, which Aquinas takes to mean "professing," points to a blameworthy, mercenary kind of profession as well as a virtuous one. Last comes his crime: he was a trusted friend who turned betrayer.
+
+**"Which should betray him"** [Bonaventure](#c-dd88ef12e3b2efe9) traces the betrayal to avarice. [Bonaventure](#c-23f8bdb3852427c5) also says that Judas's indignation over the ointment gave strength to the conspiracy against Jesus. [Ambrose](#c-0946a235b7854403) and [Macarius Magnes](#c-1a9456a1c7041d8e) each set the three hundred at which Judas valued the ointment against the thirty for which he sold Christ; in Ambrose's words, "Profuse in valuing, mean in selling."
+
+**What the ointment brought to light** For [Ephrem](#c-3dac8d9b3c9b62a4), its scent tested those at table "as in a furnace" and exposed "the theft clothed in the care of the poor." [Augustine](#c-ba19e7c25fc357bd) says the ointment was a savor of life to some and of death to others, and cries to Judas, "the sweet savor hath slain thee." [Cyril of Alexandria](#c-377c0a51abd1db18) finds ignorance in the rebuke as well as theft: Judas did not know that bringing gifts to God "ought to be honoured more than the poor."
+
+**Why Christ did not expose him** [Chrysostom](#c-2834eea1f3a4841a) notes that Jesus did not say openly that Judas rebuked Mary because of his thieving. He knew him to be a traitor, but bore with him, wishing "to bring him to a better mind."
+'''
