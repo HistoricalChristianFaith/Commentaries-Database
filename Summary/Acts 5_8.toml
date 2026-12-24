@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
+generated = "2026-12-24"
 model = "claude-opus-5-6"
-input_hash = "cbb80fa672ab2568"
+input_hash = "bff78cb42034e329"
 covering_hash = "bff78cb42034e329"
-input_count = 7
+input_count = 21
 text = '''
-[Chrysostom](#c-0d1609720c18af5d), followed by [Theophylact](#c-3cd92f9cfb59ce73), reads Peter's question as mercy: he "would fain save" the woman, since her husband "had been the author of the sin", and so gave her time to clear herself and opportunity for repentance. [Oecumenius](#c-fbbc698f105daeb0) likewise calls it an "opportunity of grace", as if the selling and cheating had been the husband's doing, not hers.
+Peter's question to Sapphira was a chance to escape, says [Chrysostom](#c-0d1609720c18af5d), followed by [Theophylact](#c-3cd92f9cfb59ce73): Peter wanted to save her, because her husband had begun the sin, and so gave her time to clear herself and repent. Her answer threw the chance away. Other commentaries here take the couple's deceit as a whole, asking what the lie was and why it met with death.
 
-In the same homily [Chrysostom](#c-9799662723acd50b) adds that being singled out should have told her Peter knew the secret, but her "hardness" kept her from trying to evade the guilt, and she answered with confidence, "for she thought she was speaking only to a man."
+**"Tell me whether ye sold the land for so much?"** [Chrysostom](#c-9799662723acd50b) thinks the question itself should have warned her. Peter had questioned no one else, so clearly "he asked because he knew"; but she was so hardened that she replied with confidence, "for she thought she was speaking only to a man." [Oecumenius](#c-fbbc698f105daeb0) speaks of an "opportunity of grace" that came with the questioning, as if the power to sell and to cheat lay with the man and not with her; but she was found to be like him in deceit, and received a like penalty.
 
-Chrysostom also applies the exchange twice. Because her bare "Yea, for so much" brought such a penalty, [Chrysostom](#c-6b284c7b809a62bc) asks: "If those for lying suffered such things, what shall not the perjured suffer?" In a homily on Hebrews, [Chrysostom](#c-53978272d288c8b2) takes the verse as the poor man Peter speaking "with authority" and the rich answering "with submission".
+**"Yea, for so much"** [Chrysostom](#c-6b284c7b809a62bc) argues from how little she said: if she suffered this for a simple affirmation, what do those deserve who swear falsely? In a homily on Hebrews, [Chrysostom](#c-53978272d288c8b2) uses the exchange, there given as one between Peter and Ananias, to show a poor man speaking with authority and a rich one answering with submission.
 
-[Urban](#c-63465cee0ea43122) takes the couple's lie about the price as sacrilege, since the property was designated for the Lord, and warns of the same guilt anyone who turns the offerings of the faithful to uses other than those of the Church, the brethren and the poor.
+**What the lie was.** For [Jerome](#c-9878d07fd2211ba6) it was no crime to give less than everything; the crime was to pretend to have surrendered all while keeping part, in search of human esteem. Elsewhere [Jerome](#c-514955ff122f1c95) adds that they had made a vow, so the money was no longer theirs. [Ambrose](#c-ded7e41bf1d271cd) draws a rule for giving: we may give what we like, but must never say we are doing more when we are doing less. [Cassian](#c-0e0ec7249696ab50) traces the falsehood to covetousness, and to the fear of becoming poor.
+
+**Why so severe?** [Theophylact](#c-3cd92f9cfb59ce73) denies that Peter was cruel: if the man who gathered wood unlawfully was stoned, sacrilege with sacred money deserved punishment all the more. [Jerome](#c-514955ff122f1c95), answering Porphyry, says Peter did not call down death but only announced God's judgment by the spirit of prophecy, as a lesson to many. [Gregory](#c-2eb71aa8228cd179), by contrast, says that Peter, discovering their guilt, "by his word" struck down their life, "which he detected by the penetration of his spirit", and so showed his authority against sins. [Origen](#c-384465227dcb74ca) holds that Peter also sought the offenders' own good, wishing them to leave the body purified by their sudden death, since they had at least given half their possessions to the needy. [Cassian](#c-18a974d7f0812ff0), writing of monks who imitate perfection rather than truly aim at it, says that Peter refused to let the pair be cured "by penitence or any amends" and destroyed the evil at its start by their speedy death. Yet [Cassian](#c-e0f4ddeef62ac0a6) elsewhere counts theirs among faults lighter than a "blasphemous falling away", though punished with the same death: their guilt was not equal, but they were the first found out in a new kind of transgression, and had to be an example of punishment as they had been of sin.
 '''

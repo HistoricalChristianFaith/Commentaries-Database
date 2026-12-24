@@ -1,15 +1,25 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "feb3a37d5bef64bc"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "93e4fc1e9937d332"
 covering_hash = "93e4fc1e9937d332"
-input_count = 6
+input_count = 21
 text = '''
-The comments on this verse ask who Ananias was and why his sale, told straight after Barnabas's gift, went wrong. [Theophylact](#c-682c2db569540561) says Luke "first mentions a man who acted rightly — Joses" to bring out the sin: amid so many who sold their goods, such signs and such grace, Ananias "drew no edification from all of this and brought destruction upon himself." [Macarius Magnes](#c-fce634b1b1fe21ba) sets the couple's offering in the common stock: "When once given to Christ, it was no longer their own," so keeping some back was wrong, "though merely in itself such a deed does not appear so."
+Ananias was under no compulsion: [Chrysostom](#c-5fdd664008e33492) has Peter say that the apostles obliged him neither to sell nor to give the money once he had sold. What, then, was the crime? The answers given here use different terms: sacrilege, a broken vow, fraud, or avarice.
 
-[Jerome](#c-fb76453dc9318236) gives the meaning of the name: "Ananias: grace of the Lord." [Erasmus](#c-db746ebe1a29638d) plays on it: Ananias "corresponded all to little to his name," because he responded too little to the grace of God, and Sapphira was "a woman like her husband."
+**"But a certain man":** [Theophylact](#c-682c2db569540561) says Luke first mentions Joses, who acted rightly, in order to show that this couple sinned. [Cassiodorus](#c-f7e8c43b5d582f4c) also sets the two cases side by side: Joseph Barnabas went away unhurt because he brought the entire price. [Jerome](#c-fb76453dc9318236) interprets the name Ananias as "grace of the Lord", and [Erasmus](#c-db746ebe1a29638d) remarks that the man answered too little to his name, because he answered too little to God's grace.
 
-[Oecumenius](#c-93585b8ebfb73a0e) calls him "Entirely full of Satanic madness", one who seized the good impulsively "while at the same time lukewarm in his zeal for the value of the good things." [Cassiodorus](#c-f7e8c43b5d582f4c) tells the outcome: the two "kept back by fraud the price of the land they had sold, were cursed," and died in front of everyone.
+**"With Sapphira his wife":** For [Chrysostom](#c-634d1123a80dd133), what made it worse was that "the sin was concerted, and none other saw what was done." [Theophylact](#c-682c2db569540561) likewise notes the agreement and the lack of any other witness to the sale, and adds that this is where the idea of acting so arose.
+
+**Sacrilege or a broken vow:** [Chrysostom](#c-5fdd664008e33492) holds that the money became sacred once promised, so that Ananias stole "from the sacred treasury"; if taking back one's own is sacrilege, taking what is not one's own is much more so. [Jerome](#c-514955ff122f1c95) says that, having made a vow, they offered the money as if it were still theirs and not God's. [Gregory](#c-2403ede9ad775a7b) turns this on someone who has left the monastic life: if withdrawing money given to God deserved death, what of withdrawing oneself? The epistle of [Pope Urban](#c-63465cee0ea43122) applies the story to anyone who diverts Church property from its proper uses.
+
+**Fraud and pretence:** [Ambrose](#c-6710da2717c6d82c) says Ananias might have offered nothing without fraud, but he passed off a part as the whole, and so lost all favour for his liberality. [Jerome](#c-9878d07fd2211ba6) elsewhere says that it is no crime not to give everything; they were punished for lying to the Holy Spirit, pretending to a complete renunciation to win human esteem.
+
+**Avarice:** [Cassian](#c-0e0ec7249696ab50) traces the lie to covetousness, born of the fear of becoming poor. They only wished to keep their own goods, he observes, so those who amass wealth they never had, while making a show of poverty, should expect worse.
+
+**Why so severe a penalty:** [Chrysostom](#c-5fdd664008e33492) answers that Ananias, unmoved by the signs he had seen, would not have received correction, and that the evil had to be cut out like a gangrene. [Cassian](#c-e0f4ddeef62ac0a6), in Abbot Theodore's conference, explains that they were the first found out in a new kind of transgression, and so became an example of punishment. [Origen](#c-384465227dcb74ca) thinks Peter also sought the offenders' own welfare, wishing them to leave the body purified by their sudden death, since they had given even half their possessions to the needy.
+
+**Peter's part in it:** [Jerome](#c-514955ff122f1c95), against Porphyry, denies that Peter called down death; he only announced God's judgment by the spirit of prophecy. [Macarius Magnes](#c-fce634b1b1fe21ba) also clears him: the blow was one of conscience, coming from the Holy Spirit. [Gregory](#c-2eb71aa8228cd179), however, says that Peter struck them down by his word, and sees there his authority against sins, which he did not assert before those who acted well.
 '''

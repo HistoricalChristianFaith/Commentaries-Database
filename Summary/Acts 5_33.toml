@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "2b468ee5dc277455"
-covering_hash = "938967dde6127896"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "2af01c93aa32412b"
+covering_hash = "2af01c93aa32412b"
+input_count = 7
 text = '''
-[Chrysostom](#c-3393d18dca62d6f9) reads the council's fury as a just condemnation of men who refused instruction, and in another passage [Chrysostom](#c-d205620b6c5994e2) treats it as a torment the judges bring on themselves; [Cassiodorus](#c-a0baacaea8cbe15d) and [Theophylact](#c-d3dde1aba6f67eb1) add brief paraphrases.
+[Chrysostom](#c-6ebbf5b98cdff49e) is struck that the council wants to kill the apostles just after hearing of the forgiveness of sins. They should have convicted them of lying or, failing that, believed them; and even if they chose not to believe, they had no ground for killing them, "For what was there deserving of death?"
 
-**"Cut to the heart".** [Chrysostom](#c-3393d18dca62d6f9) sets the word against Pentecost: then the hearers "were pricked", but "here they were cut (as with a saw)". The council had been taught "both by deeds and by words, and yet they paid no heed, that their condemnation might be just"; God let the apostles be tried so that their adversaries might be instructed and the apostles emboldened. In another passage [Chrysostom](#c-d205620b6c5994e2) notes the reversal of roles: the accused stand in bonds in quiet and cheerfulness, while the judges are "in distress and helpless perplexity", proving the proverb "Evil do, evil fare": "as he who strikes a blow upon the adamant, gets the shock of the blow himself, so it was with these men."
+**"Cut to the heart."** [Chrysostom](#c-3393d18dca62d6f9) contrasts these hearers with those of Acts 2:37, who "were pricked"; these were cut, as with a saw, and wanted to kill. [Chrysostom](#c-d205620b6c5994e2) also sees a reversal in the word: the prisoners are calm and cheerful while their judges are in distress, like a man who strikes adamant and "gets the shock of the blow himself."
 
-**"Took counsel to slay them".** [Chrysostom](#c-6ebbf5b98cdff49e) finds the murderous response absurd after what they had just heard: "Hearest thou of the forgiveness of sins, O wretched man, and that God doth not demand punishment, and dost thou wish to slay them?" They should have convicted the apostles of lying or believed them; "For what was there deserving of death?" He adds that the apostles always join mention of the crime with mention of forgiveness. [Cassiodorus](#c-a0baacaea8cbe15d) explains that they plotted "secretly, because the people were to be feared." [Theophylact](#c-d3dde1aba6f67eb1) distinguishes two audiences: others "were troubled", while the high priest and those with him plotted to kill the apostles.
+**Taught, yet unmoved.** [Chrysostom](#c-3393d18dca62d6f9), followed by [Oecumenius](#c-fea37947cbcded21), says they were instructed by both deeds and words and did not heed, so that their condemnation is just. Oecumenius explains the deeds as the apostles' imprisonment and marvelous release, and the words as their speech.
+
+**Who plotted, and why.** [Oecumenius](#c-fea37947cbcded21) says that some others were calmed and won over by the apostles' words, while the high priest and the rulers were enraged. Their fury against Christ now showed itself more plainly, "not from justice but from envy," and led them toward a similar murder. [Theophylact](#c-d3dde1aba6f67eb1) likewise limits the plot to the high priest and those with him, but says that the others were "troubled." [Cassiodorus](#c-a0baacaea8cbe15d) adds that they plotted secretly, "because the people were to be feared."
+
+**Courage before such rage.** In a homily on Genesis, [Chrysostom](#c-6efa4522fe171e5a) marvels at untrained fishermen disregarding crowds "ready for murders and slaughter," and tells his hearers to credit not the men but the grace from above, which strengthened their eagerness.
 '''

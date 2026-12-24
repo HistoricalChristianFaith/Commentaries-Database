@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "ce9df33429225481"
-covering_hash = "576c0dc94dafe71d"
-input_count = 5
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "36b9d10e82b1c855"
+covering_hash = "5dcfe1023ec6882b"
+input_count = 7
 text = '''
-The council's perplexity at the empty prison is read as part of God's design ([Chrysostom](#c-168e00fca6c679c6), [Oecumenius](#c-0fb5668282b421c5), [Theophylact](#c-ec29eec7866b6efd)), as hardened unbelief, and as a point of textual detail ([Bede](#c-224a7d52846bf4f9)).
+Why were the rulers left for a time not knowing what had become of their prisoners? [Chrysostom](#c-168e00fca6c679c6), followed by [Theophylact](#c-ec29eec7866b6efd), sees a purpose in the delay: it gave them time to recognize that God's power was at work. [Bede](#c-735aaebf5dadb80b) looks at how they responded, and finds hearts that would not believe even now.
 
-**A perplexity that teaches.** [Chrysostom](#c-168e00fca6c679c6) observes that "It is well ordered that the information was not brought to them at once": they are first at a loss, so that, having considered and seen "that there is a Divine Power in the case," they may then learn the whole. [Theophylact](#c-ec29eec7866b6efd) asks why the chief priests did not learn at once that the apostles had left the prison, and gives the same answer: remaining in perplexity, they might more easily understand "that this was an act of Divine power." [Oecumenius](#c-0fb5668282b421c5) says God first let the arrogant carry out their will by their custody, and then "he might chastise the perplexity of the resolved by proving the power to be divine."
+**"They doubted."** [Chrysostom](#c-168e00fca6c679c6) calls it "well ordered" that the news did not reach them at once. They are first "utterly at a loss what to think", so that they may consider the matter well, see that there is "a Divine Power in the case", and only then learn the whole of it. [Oecumenius](#c-0fb5668282b421c5) speaks of chastisement: God first made the arrogant carry out their own will by locking the apostles up, so that he might then chastise their perplexity by proving the power to be divine.
 
-**Unbelief.** For [Bede](#c-735aaebf5dadb80b) their doubt shows they "were not willing to give themselves to faith even in this way", since "inborn malice hardens an unfaithful heart even against manifest signs."
+**What they should have concluded.** For [Theophylact](#c-a1fa9d0d7275883e), the rulers ought now to have feared God, who was guarding the apostles "like nestlings from their hands". The prison had been doubly secured, by the seal and by the men, and this, with everything else, was enough to convince them that the act was God's. [Bede](#c-735aaebf5dadb80b) explains why they were unwilling to believe: "inborn malice hardens an unfaithful heart even against manifest signs."
 
-**The Greek text.** In his Retractions [Bede](#c-224a7d52846bf4f9) notes that "magistrate" should be singular, since the Greek has "στρατηγὸς," that is, "praetor," and that the Greek "has more": the priests also heard, and they "were amazed and perplexed about them, wondering what this might mean."
+**The keepers spared.** [Chrysostom](#c-f749b7f0eb488e88), in a homily on Ephesians, notices what the rulers did not do: far from putting the keepers to death, they were perplexed about where this would lead. He turns this against Herod. If men "murderous as they were in their designs" had no thought of killing the keepers, much less should Herod have passed such a sentence, who did everything to please them; and vengeance quickly overtook him for his "unrighteous sentence".
+
+**The wording.** In his Retractions, [Bede](#c-224a7d52846bf4f9) notes that the temple "magistrate" should be read in the singular, as in the Greek. He adds that the Greek has more here: it names the priests as well as the temple magistrate and the chief priests, and says that they were "amazed and perplexed about them, wondering what this might mean."
 '''

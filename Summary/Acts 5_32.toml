@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "ea5de8c2a726c7a0"
-covering_hash = "a15eb8b661efd193"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "e6694e503afe84b5"
+covering_hash = "bdd38f9ba6be7b6d"
+input_count = 8
 text = '''
-[Chrysostom](#c-68521a5be78ee672), [Oecumenius](#c-df1bc47d8d0555da), [Theophylact](#c-3671ffb081423a49) and [Bede](#c-24bcc82f625c804e) ask what the apostles bear witness to and how the Spirit is a witness; [Chrysostom](#c-0241a91075f8d067), [Oecumenius](#c-df1bc47d8d0555da) and [Theophylact](#c-07ba06f6fe0c9ef3) also ask why the gift is said to be given "to them that obey Him".
+What exactly do the apostles and the Spirit bear witness to? [Chrysostom](#c-68521a5be78ee672) answers that it is God's promise of forgiveness and repentance, while [Bede](#c-24bcc82f625c804e) speaks of the risen and ascended Christ, whom the apostles had seen. [Chrysostom](#c-0241a91075f8d067) also finds in the closing words of the verse a sign that the apostles' hearers could receive the Spirit too.
 
-**"We are his witnesses of these things."** [Chrysostom](#c-68521a5be78ee672) asks "Of what things?" and answers: of Christ's promise of forgiveness and repentance, since the Resurrection was now acknowledged. The Spirit testifies too, for he "would not have come down, unless sins had been first remitted: so that this is an indisputable proof." [Oecumenius](#c-df1bc47d8d0555da) and [Theophylact](#c-3671ffb081423a49) repeat this argument, and in a second note [Oecumenius](#c-d2919a309dd24778) finds mercy in the witness, "because he promised repentance." [Bede](#c-24bcc82f625c804e) takes it differently: the apostles are witnesses because they saw the risen Christ and watched him ascend, and the Spirit because he strengthened them and formed the words within them, fulfilling John 15: "He by inspiring you to speak, and you by providing outward testimony, will bear witness of me."
+**"Witnesses of these things."** The resurrection, says [Chrysostom](#c-68521a5be78ee672), was by now acknowledged; what needed witnesses was that God gives forgiveness. The Spirit's coming is "an indisputable proof" of it, since he would not have come down unless sins had first been remitted. [Oecumenius](#c-df1bc47d8d0555da) and [Theophylact](#c-3671ffb081423a49) give the same argument from the Spirit's descent.
 
-**"Whom God hath given to them that obey him."** [Chrysostom](#c-0241a91075f8d067) hails "Great boldness of speech!" and notes that they did not say "to us": the wording shows "their own unassuming temper", the greatness of the gift, and that the hearers too could receive the Spirit. [Oecumenius](#c-df1bc47d8d0555da) likewise sees humility: the Spirit is given "in common to all who submit to Him", so even the council, if persuaded, would share the gift. [Theophylact](#c-07ba06f6fe0c9ef3) follows Chrysostom and adds that God let the apostles be led into court "so that the Jews too might be instructed, and the apostles themselves might gain greater boldness, and all in general might receive edification."
+**Two witnesses.** For [Bede](#c-24bcc82f625c804e), the apostles are witnesses because they saw the glory of Christ's resurrection and followed him with their eyes as he ascended. The Spirit is a witness because he strengthens them as they preach and forms their words within them. Bede sees here the promise of John 15 that both the Comforter and the disciples would bear witness: the Spirit "by inspiring you to speak, and you by providing outward testimony."
+
+**"To them that obey him."** [Chrysostom](#c-0241a91075f8d067) notices that the apostles do not say the Spirit was given "to us". Their wording is unassuming, hints at the greatness of the gift, and shows the hearers that they too could receive the Spirit. [Oecumenius](#c-df1bc47d8d0555da) also hears humility in it: the gift is given in common to all who submit to God, so that even the lawlessness of the cross would not deprive these hearers of a share, if they were persuaded. [Theophylact](#c-07ba06f6fe0c9ef3), who likewise says the Jews could have received the Spirit, adds that this is why God let the apostles be brought into court: that the Jews might be instructed, the apostles gain boldness, and all be edified.
+
+**Against later teachers.** [Irenaeus](#c-2bf1007e6a925848), who quotes the ending as "to them that believe in Him", cites the verse with the two before it as the apostles' witness to the resurrection. He does so while arguing against Valentinus, Marcion and their like, none of whom, he says, was there at that time: the disciples, perfected by the Spirit, called upon the God who made heaven and earth and upon Jesus Christ his Son, and they knew no other God.
 '''

@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "5cc1b50eeeffd694"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "60d4e74e5a87e367"
 covering_hash = "60d4e74e5a87e367"
-input_count = 8
+input_count = 10
 text = '''
-The commentators press the obvious puzzle: if the council "agreed" with Gamaliel, why did it beat the apostles? [Chrysostom](#c-972b1b2694e6c106) answers that they were persuaded only "So as not to slay them, but merely to scourge", and exclaims, "See after what great works they are scourged!"
+If the council agreed with Gamaliel, why did it still beat the apostles? [Chrysostom](#c-972b1b2694e6c106) answers that they were persuaded only so far as "not to slay them, but merely to scourge." [Oecumenius](#c-66970e703d9a4593) and [Theophylact](#c-8e22567bc144d71e) likewise limit the agreement to giving up the killing.
 
-**Why Gamaliel was heeded**: [Chrysostom](#c-14c4f3abafd70b0b) says "They reverenced the high character of the man." In the same homily [Chrysostom](#c-64fb84db421b31dd) adds that Gamaliel spoke with the apostles absent, and that "the suavity of his discourse and the justness of what was said" helped persuade them. [Oecumenius](#c-6a0eb3565a35442e) gives the same reasons, adding that Gamaliel seemed to share their views and fears. [Theophylact](#c-8e22567bc144d71e) mentions only the apostles' absence.
+**"Beaten them."** [Chrysostom](#c-64fb84db421b31dd) says that the council could not face the justness of Gamaliel's speech, yet "sated their own animosity" and expected to terrify the apostles; [Theophylact](#c-8e22567bc144d71e) too says that they were satisfying their anger. [Oecumenius](#c-66970e703d9a4593) gives the beating another purpose: "so that they would not rashly be driven to boast and act beyond bounds," seemingly meaning the apostles. But he adds that the scourge was also "to curb the madness of those who had been advised," that is, of the council itself.
 
-**Persuaded, yet scourging**: [Oecumenius](#c-66970e703d9a4593) answers as Chrysostom does, "They were persuaded to refrain from the slaughter", and says they beat the apostles "so that they would not rashly be driven to boast and act beyond bounds". For [Theophylact](#c-8e22567bc144d71e), they gave up their wish to kill but beat them, "satisfying their anger". [Chrysostom](#c-64fb84db421b31dd) says they could not answer the justice of Gamaliel's speech, yet "sated their own animosity" and hoped to terrify the apostles; Gamaliel "all but preached the Gospel", so if they were persuaded they could not overthrow the work, why did they not believe? "Such is the witness borne even by enemies."
+**"To him they agreed."** [Chrysostom](#c-64fb84db421b31dd) finds Gamaliel persuasive because he spoke gently and justly, and with the apostles out of the room; elsewhere [Chrysostom](#c-14c4f3abafd70b0b) adds that the council revered his high character. [Oecumenius](#c-6a0eb3565a35442e) adds that he was regarded as sharing their views. But [Chrysostom](#c-64fb84db421b31dd) also turns their agreement against them: if they were persuaded that they had no strength to overthrow this work, why did they not believe?
 
-**After the beating**: Preaching on Genesis, [Chrysostom](#c-853a9bb209ce95f7) notes that the scourgers were left "in great perplexity and helplessness", still asking what to do with the apostles: "So strong and unconquerable a thing is virtue." [Cassiodorus](#c-6c4b1aaa072ec106) simply retells the scourging, the release and the charge to stop preaching.
+**The command not to speak.** [Chrysostom](#c-14c4f3abafd70b0b) says that they threaten again though they know it is useless, for wickedness "attempts even impossibilities."
+
+**What the scourging shows.** Scourges naturally bring grief, [Chrysostom](#c-853a9bb209ce95f7) observes, but these bred joy because they were endured for God's sake, and it was the scourgers who were left at a loss: virtue overcomes those who inflict suffering "even in the very act of suffering." In another homily [Chrysostom](#c-6efa4522fe171e5a) credits the apostles' boldness not to the men themselves but to grace from above, which strengthened their eagerness. For [Tertullian](#c-1c3323d96dde6010), the prisons, bonds and scourges do "not need an interpreter"; that Peter is struck, like the deaths of Stephen, James and Paul, "has been written in their own blood."
 '''

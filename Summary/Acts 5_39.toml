@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "bbd2289481cd6a04"
-covering_hash = "b85ecfef8ec9e904"
-input_count = 13
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "735d25ed3e0a3998"
+covering_hash = "820cc33cafd1f26a"
+input_count = 14
 text = '''
-The commentators dwell on how carefully Gamaliel framed this warning and on what the outcome proved. [Chrysostom](#c-e5bb6a24a6f1817f) calls the argument "unanswerable".
+Gamaliel's closing words are read in two main ways here: as a carefully weighed argument to restrain an angry council, and as a test that later events answered in Christ's favor. [Chrysostom](#c-e5bb6a24a6f1817f) sums up the argument: if the work is of man, no effort against it is needed; if it is of God, no effort will overcome it. He calls this "unanswerable."
 
-**"Ye cannot overthrow it"**: For [Origen](#c-7833e07873dda8ff), Gamaliel's words show that Theudas and Judas "were strangers to the promise", "whereas Christ Jesus was truly the Son of God." [Chrysostom](#c-0ddc1c52d69027bf) argues against the Jews that no deceiver "has gotten for himself so many churches all over the world", and this "in the face of ten thousand obstacles". [Cassiodorus](#c-6c4b1aaa072ec106) paraphrases that such preaching "cannot possibly be destroyed by any power." In [Pseudo-Clement](#c-b407e38a77627de6), Gamaliel asks, "For who can overpower the will of God?" and then promises to dispute with the apostles next day, which checks the council's fury. [Bede](#c-d7571f6e8bb54de3) notes that the Greek adds "Neither you, nor your rulers."
+**"If it be of God."** Gamaliel does not say which it is. [Chrysostom](#c-14c4f3abafd70b0b), followed by [Oecumenius](#c-6a0eb3565a35442e) and [Theophylact](#c-4982c75c7623a0fc), explains why: had he said "of God," the council would have opposed him; had he said "of men," they would have moved against the apostles. So he has them wait for the outcome. All three also notice the order of his words. He does not say that if the work is not overthrown it is from God, but that if it is from God it will not be overthrown.
 
-**The shape of the condition**: [Chrysostom](#c-14c4f3abafd70b0b) finds it bold of Gamaliel even to allow that the work might be of God, and notes that he does not say, "But if ye do not overthrow it, it is of God;" but, "If it be of God, it will not be overthrown." [Oecumenius](#c-6a0eb3565a35442e) explains the difference: a failure to destroy it could be put down to "the recklessness of those men", while being invincible belongs to "the power of God." [Theophylact](#c-4982c75c7623a0fc) repeats the observation. [Chrysostom](#c-2285fe6470c921d4) adds that Gamaliel does not say "If Christ be God" but lets the work declare it: "he leaves the proof to the future."
+**"Ye cannot overthrow it."** For [Chrysostom](#c-2285fe6470c921d4), Gamaliel leaves the proof to the future, and the future supplied it: since the work did not come to nought, it is not of men. Preaching against the Jews, [Chrysostom](#c-0ddc1c52d69027bf) sets Christ beside Theudas and Judas, whose followings perished, while Christ is worshipped throughout the world despite countless obstacles. [Origen](#c-7833e07873dda8ff), answering Celsus, had already used Gamaliel's "extremely wise observation" to show that such claimants were "strangers to the promise," whereas Christ was truly the Son of God. [Chrysostom](#c-be6d92d74e86a6c4) also sees the saying borne out in Joseph and Moses: those plotted against became the saviors of the plotters, and the devil's attempts to defeat God's promise advanced it.
 
-**"To fight against God"**: [Chrysostom](#c-e5bb6a24a6f1817f) says Gamaliel dissuades them because the attempt is impossible "and because it is not for their good". [Oecumenius](#c-bac19f0e53ec3e3c) puts it sharply: "to fight against one who seems to be God does not destroy that thing but oneself", and [Theophylact](#c-4982c75c7623a0fc) says the same, that such a man "destroys not his opponent, but himself." [Bede](#c-3afb627c3e3c107b) notes that the phrase is a single Greek word, θεομάχοι, useful to know when reading histories. [Tertullian](#c-7f1e25c30e3c4e71) turns the warning on the persecuting governor Scapula: fearless themselves, Christians would save all men "by warning them not to fight with God."
+**"Even to fight against God."** [Chrysostom](#c-e5bb6a24a6f1817f) finds two deterrents in Gamaliel's warning: the attempt is impossible, and it is not for the council's own good. [Theophylact](#c-4982c75c7623a0fc) spells out the danger: whoever goes against what pleases God "destroys not his opponent, but himself." [Tertullian](#c-7f1e25c30e3c4e71) gives a like warning to Scapula, saying that Christians, themselves without fear, do not seek to frighten him but would save all people, if possible, "by warning them not to fight with God." [Bede](#c-3afb627c3e3c107b) notes that the Greek has a single word for "fighting against God," θεομάχοι, which some have rendered "opposing God."
+
+**Other forms of the saying.** [Bede](#c-d7571f6e8bb54de3) reports that the Greek adds to "you will not be able to destroy them" the words "Neither you, nor your rulers." [Pseudo-Clement](#c-b407e38a77627de6), in the Clementine Recognitions, retells the speech with Gamaliel as secretly a brother in the faith, who asks, "who can overpower the will of God?" There he also promises to dispute with the apostles the next day and refute every error, and it is especially this hope that partly checks the council's fury.
 '''

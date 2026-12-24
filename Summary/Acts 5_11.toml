@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "4e0a9d1f01b522cb"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c77ccaa90ae1b484"
 covering_hash = "c2a17c325cda58c4"
-input_count = 7
+input_count = 12
 text = '''
-Most of the commentaries on this verse explain the fear as the purpose of the two deaths, a lesson for those who saw and heard. [Origen](#c-384465227dcb74ca) says Peter had in view "the edification of such as seeing what was done would show more reverence towards the Faith of Christ", and [Bede](#c-a560b9e0d82c472c) that the punishment of the two who "fraudulently sought to join them provided an example to others."
+[Oecumenius](#c-975fa0420d7b7e49), followed by [Theophylact](#c-fbdabfe576e2d402), treats this fear as a benefit: the punishment of Ananias and Sapphira was a gain for others. There had been signs before, both note, but no fear so great, and so the Lord is known by the judgments he executes. Oecumenius compares the punishment of Uzzah, which put fear into many, so that the disrespectful left untouched what was set before God.
 
-**Judgment teaches what signs had not.** [Oecumenius](#c-975fa0420d7b7e49) observes that "there were other signs that appeared, but there was not so great a fear", and applies Psalm 9: the Lord is known for executing judgment. Peter's severity, he says, was not hardheartedness but teaching against the sins to come: weeds are uprooted as soon as the Gospel is sown, as with the transgressor under Moses' law, with Adam and Eve, and with Uzzah, whose chastisement "became a fear to many". [Theophylact](#c-fbdabfe576e2d402) makes the same point more briefly: the couple "were punished, but this served for the benefit of others", since earlier signs had brought no such fear.
+**"Great fear came upon all the church."** [Chrysostom](#c-533e95ee7c0d8558) describes the scene: Peter exposed the sin before he punished it, and "None groaned, none lamented, all were terrified." [Chrysostom](#c-66f59149922137b9) goes on to explain why the fear was great "among their own company": attacks from outside do not war against our peace as much as "the acts of our own people" do. If believers are firmly joined together, no warfare will be hard; the harm lies in being divided.
 
-**Fear within the Church.** [Chrysostom](#c-533e95ee7c0d8558) notes the reaction: "None groaned, none lamented, all were terrified." In another passage [Chrysostom](#c-66f59149922137b9) reads the fear as falling on "their own company", because outside attacks "do not so militate" against peace as the acts of one's own people; division is the real danger. [Cassiodorus](#c-f7e8c43b5d582f4c) adds that after this "everyone's fear and faith increased", and the apostles' preaching intensified.
+**What followed.** For [Cassiodorus](#c-f7e8c43b5d582f4c), fear and faith grew together, and the apostles' preaching kept intensifying. [Bede](#c-a560b9e0d82c472c) reads the fear with the words that no one else dared to join them: the punishment of two who "fraudulently sought to join them" was an example to others.
+
+**What Peter intended.** [Ambrose](#c-ded7e41bf1d271cd) denies that Peter's anger aimed only at the couple's death; he wanted others, knowing their example, not to perish. [Macarius Magnes](#c-fce634b1b1fe21ba) holds that the evil had to be stopped before it spread like a disease through the believers, and that the deaths, which he does not blame on Peter, were sent as a warning to the rest. [Origen](#c-384465227dcb74ca) sees two aims: that those who saw it should show more reverence for the faith of Christ, and that the offenders themselves should leave the body purified by their sudden death.
+
+**A lasting warning.** [Cassian](#c-e0f4ddeef62ac0a6) says the two were punished so severely because they were the first found in a new kind of transgression. Having given an example of sin, they had to give one "of punishment and of fear", so that anyone who copies them may know he will be punished likewise at the judgment hereafter, even if not in this life. In another conference [Cassian](#c-18a974d7f0812ff0) says that dread of this sentence, while it was remembered, kept a false kind of monk from arising; when the memory faded, the Sarabaites appeared, who broke away from the communities and looked after their own affairs. [Pope Urban I](#c-63465cee0ea43122) applies the fear to church property, which is to be handled "with the deepest fear": those who divert it from its proper uses risk the death of the soul, even if their bodies do not fall dead.
 '''

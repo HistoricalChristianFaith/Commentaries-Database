@@ -1,13 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "4d067cb8ee5bddc1"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "cb0f08d393ddae3c"
 covering_hash = "cb0f08d393ddae3c"
-input_count = 5
+input_count = 8
 text = '''
-[Chrysostom](#c-23bc54c3a9e1deac) links the signs to what preceded them: "After this fear had come upon them, he wrought more miracles; both Peter and the rest", and [Theophylact](#c-db10d9ae22738451) follows him. In another passage [Chrysostom](#c-66f59149922137b9) ties them to faith: "as their faith increased, the signs also were multiplied." He stresses the boldness of the scene, the apostles going about the public place and the market in the midst of enemies, fulfilling "Be Thou Ruler in the midst among Thine enemies" (Psalm 110:2); it was "a greater miracle" that men lately arrested and imprisoned should do such things.
+[Chrysostom](#c-23bc54c3a9e1deac), followed by [Theophylact](#c-db10d9ae22738451), connects these signs with the fear that had just come upon the people: after it, Peter and the rest of the apostles worked more miracles. [Chrysostom](#c-66f59149922137b9) also says that the signs multiplied as faith increased. He counts it "a greater miracle" that the apostles, after arrest and prison, went about boldly in public and prevailed in the midst of their enemies.
 
-On Solomon's porch, [Chrysostom](#c-0957f62b9e65df40) notes that they met "no longer in a house, but having occupied the very Temple", and Theophylact repeats that they continued in the temple rather than a house. [Oecumenius](#c-e87918bb6d0425fe), in a passage his text marks as Chrysostom's, sets the verse in the rhythm of the apostles' life, sorrow and joy alternating (the Ascension and Pentecost, prison and the joy of their reply), and here the cheerfulness of the signs before the sadness of the high priest's arrest, as all who lived according to God have experienced; and he explains how they could stay there all in agreement: "the wonders worked through them were already awesome to the whole multitude."
+**"By the hands of the apostles."** [Oecumenius](#c-52d231d4cc5526dd) traces the miracles back to Christ, who promised that those who believe in him would do his works and greater ones (John 14:12). They came about, he says, through those who believed, those who were healed and those who were punished, like Ananias. The apostles themselves, "being modest, ascribed the miracles to the Teacher, completing them in his name."
+
+**"In Solomon's porch."** For [Chrysostom](#c-0957f62b9e65df40) the place marks a change: they are "no longer in a house, but having occupied the very Temple", and they no longer guard themselves against touching the unclean. Why did the multitude allow it? He finds the answer in the next verse: people did not dare even to approach them. [Oecumenius](#c-e87918bb6d0425fe), in an excerpt his catena gives to Chrysostom, says not to marvel that they left their houses for the temple and were all in agreement, because the wonders worked through them were already awesome to the whole multitude.
+
+**Gladness and sadness.** [Chrysostom](#c-23bc54c3a9e1deac) sees here the pattern of the apostles' whole life, in which joy and dejection alternate: gladness at their success, sadness at having cut off some of their own company, and sadness again because of the high priest. He says the same holds for the saints of old.
+
+**Solomon's porch against Athens.** [Tertullian](#c-a2ba81a986c2c3fa) turns the place into an argument against heretics. Athens has nothing to do with Jerusalem, nor the Academy with the Church; Christian instruction comes from "the porch of Solomon," and Solomon himself taught that the Lord should be sought "in simplicity of heart."
 '''

@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "b0ab5b7e5bf96f67"
 covering_hash = "b0ab5b7e5bf96f67"
 input_count = 7
 text = '''
-The comments explain who rose against the apostles and why: the high priest and the Sadducees, stirred by the apostles' miracles ([Chrysostom](#c-10e1d681abd9b005), [Oecumenius](#c-0fb5668282b421c5)) and, for the Sadducees, by their preaching of the resurrection ([Chrysostom](#c-322f117f25c81795), [Bede](#c-d9c06cac40283be8)).
+The commentaries explain what roused the high priest ([Chrysostom](#c-10e1d681abd9b005)), why the Sadducees in particular supported the persecution ([Bede](#c-d9c06cac40283be8)), and what this new assault shows about the life of the apostles ([Theophylact](#c-d07a4808f559d353)).
 
-**"Rose up".** [Chrysostom](#c-10e1d681abd9b005) glosses it as "being roused, being excited at the things taking place", and [Oecumenius](#c-0fb5668282b421c5) follows him: the high priest, "being aroused and stirred by what was taking place, attacked them more violently." [Theophylact](#c-d07a4808f559d353) gives the same sense to "Were filled with envy": they were "aroused, agitated by what was being said." [Bede](#c-0a09c55198e6085e), in his Retractions, notes that the Greek opens by looking back: "And seeing these things, the high priest rose up." [Cassiodorus](#c-a0baacaea8cbe15d) paraphrases that they were "filled with great envy."
+**"Rose up."** [Chrysostom](#c-10e1d681abd9b005), followed by [Oecumenius](#c-0fb5668282b421c5), takes the words to mean that the high priest was roused by what was taking place, and now attacked more vigorously than before. [Bede](#c-0a09c55198e6085e) notes that the Greek opens by looking back at the previous events: "And seeing these things, the high priest rose up."
 
-**The sect of the Sadducees.** [Chrysostom](#c-322f117f25c81795) says "The Sadducees were they that were most sore on the subject of the Resurrection", and that the apostles' repute was rising toward that of the Prophets. [Oecumenius](#c-0fb5668282b421c5) adds that by working miracles "in the name of the Risen One" the apostles showed the resurrection true, since "if the matter were false it would not have turned out so." [Bede](#c-d9c06cac40283be8) explains that heresy is named in Greek from choice, and that the Sadducees denied the resurrection, angels and spirits, accepting only the five books of Moses; therefore "these chiefly supported the leaders in persecuting the apostles", who testified to the resurrection of Jesus with signs.
+**"The sect of the Sadducees."** [Bede](#c-d9c06cac40283be8) explains that heresy is named in Greek from choosing, because each one rejected what others said and "chose what he thought should be followed." The Sadducees, he says, claimed the name "just" without being so. They denied the resurrection of the body, held that the soul perishes with the flesh, believed in no angel or spirit, and accepted only the five books of Moses. They were the chief supporters of the persecution because the apostles were testifying to Christ's resurrection with great power and signs. [Oecumenius](#c-0fb5668282b421c5) adds why the miracles stung: done in the name of the Risen One, they showed that the preaching was not false.
 
-**Grace and zeal.** [Chrysostom](#c-322f117f25c81795) turns to his hearers: the apostles faced danger after danger, and "not all that they did was the immediate work of grace, but there are many marks of their own zeal as well": prayer, vigilance, fasting and giving up their riches.
+**Trouble upon trouble.** [Chrysostom](#c-322f117f25c81795) observes that the apostles were led into new dangers before they had "breathing-time" from the former ones, and he challenges the hearer who hopes for the kingdom of heaven yet endures nothing. [Theophylact](#c-d07a4808f559d353) sees sorrow and joy alternating in their story from the Ascension onward, with sorrow now coming from the high priest and joy from the signs and the angel in the prison. Such, he says, is "the life of all who live according to God."
 '''

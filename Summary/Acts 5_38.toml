@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "fd1ee56ef9ef20c3"
 covering_hash = "0ee6ac8342b425c9"
 input_count = 11
 text = '''
-Gamaliel's "Refrain from these men" is read above all as a shrewd piece of counsel, and its first condition, a work "of men" that will "come to nought", as a test that, for [Chrysostom](#c-2285fe6470c921d4), events have since settled.
+[Chrysostom](#c-e5bb6a24a6f1817f), followed by [Theophylact](#c-4982c75c7623a0fc), hears in Gamaliel's advice an argument that holds either way: if the work is of men, the council's efforts are not needed; if it is of God, all their efforts cannot overcome it. Chrysostom calls it "unanswerable".
 
-**A verdict left open**: [Chrysostom](#c-14c4f3abafd70b0b) observes that Gamaliel does not say whether the work is of men or of God, lest he seem to plead the apostles' cause: "of God" would have been gainsaid, "of men" would have prompted swift action, "Therefore he bids them wait for the end, saying, "Refrain."" [Oecumenius](#c-6a0eb3565a35442e) makes the same point, and [Oecumenius](#c-bac19f0e53ec3e3c) again adds that if the movement is merely human, "fury against them is excessive". [Theophylact](#c-4982c75c7623a0fc) says that "of men" would have "delivered the apostles into their hands". [Chrysostom](#c-e5bb6a24a6f1817f) notes that Gamaliel says "Take heed" before his examples and gives his opinion only after them: "if... it be of man, what needs any ado on your part?" [Chrysostom](#c-2285fe6470c921d4) also praises the speech as mild and concise, speaking of the impostors without passion and not blaspheming Christ.
+**"Refrain from these men"**: [Chrysostom](#c-2285fe6470c921d4) notes that Gamaliel gives his examples first and his advice only afterwards. Had he said at once "Let these men go," he would have come under suspicion and his speech would have had less effect. [Oecumenius](#c-bac19f0e53ec3e3c), in an excerpt his catena gives to Chrysostom, adds that whoever fights what seems to be God destroys not that thing but himself. [Bede](#c-a84cc0fa56f2c7b2) records that the Greek adds here: "Not defiling your hands."
 
-**"It will come to nought"**: [Origen](#c-7833e07873dda8ff) calls this an "extremely wise observation": the designs of Theudas and Judas failed after their deaths, and Simon Magus now has hardly thirty followers, which shows such men were strangers to the promise, unlike Christ. [Cassiodorus](#c-6c4b1aaa072ec106) paraphrases that human preaching "will undoubtedly fail, as did that of Theodas and of Judas of Galilee", and in [Pseudo-Clement](#c-b407e38a77627de6) Gamaliel says it "will soon come to an end". Chrysostom draws the conclusion: "Well then, since it did not come to nought, it is not of men." Against the Jews, [Chrysostom](#c-0ddc1c52d69027bf) argues the same way: "They did wait. The very outcome of events did prove that his power was divine and unconquerable."
+**Why Gamaliel gives no verdict**: [Chrysostom](#c-14c4f3abafd70b0b) explains that if he had called the work God's, they would have contradicted him; if he had called it men's, they would have moved promptly against the apostles. So he tells them to wait for the end. Chrysostom also points out that he does not say, "But if ye do not overthrow it, it is of God," but that if it is of God, it will not be overthrown. [Oecumenius](#c-6a0eb3565a35442e) makes the same distinction, and assigns the first to the recklessness of the council, the second to the power of God.
 
-**The text**: [Bede](#c-a84cc0fa56f2c7b2) notes that the Greek adds "Not defiling your hands."
+**"It will come to nought"**: Some of these texts turn the saying into a test that events have since answered. [Origen](#c-7833e07873dda8ff), replying to Celsus, uses it to show that Theudas, Judas of Galilee and Dositheus the Samaritan, whose designs failed after their deaths, were strangers to the promise, "whereas Christ Jesus was truly the Son of God". [Chrysostom](#c-2285fe6470c921d4) concludes of the apostles' work: "since it did not come to nought, it is not of men." [Chrysostom](#c-0ddc1c52d69027bf), preaching against the Jews, also argues that the outcome proved Christ's power divine: the other leaders were forgotten, while Christ is worshipped throughout the world.
+
+**Gamaliel's motive**: [Pseudo-Clement](#c-b407e38a77627de6) retells the scene with Gamaliel as a secret believer, who stayed among the priests on the advice of his fellow Christians. There his speech checks their fury to some extent, especially because he promises to dispute with the apostles himself the next day.
 '''

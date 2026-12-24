@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "4d645b7995e661bc"
 covering_hash = "19e94885206e2e31"
 input_count = 8
 text = '''
-The comments on Gamaliel's rising turn on who he was, whether he believed ([Chrysostom](#c-681f7755fe336c22), [Pseudo-Clement](#c-b407e38a77627de6)), and why he had the apostles put out.
+The main question these commentaries raise is where Gamaliel himself stood when he rose to speak. [Pseudo-Clement](#c-b407e38a77627de6) makes him already a secret believer; [Chrysostom](#c-681f7755fe336c22) takes him as a man who "did not yet believe", but who cannot have stayed in unbelief to the end.
 
-**Paul's teacher, and a believer?** [Chrysostom](#c-681f7755fe336c22) identifies him as "Paul's teacher" and wonders how one so right-minded and learned in the law did not yet believe, adding: "But it cannot be that he should have continued in unbelief to the end", as his words here show. [Oecumenius](#c-7b11cd720a0fb398) also calls him "the teacher of Paul" and judges that such a respected teacher not believing "is extreme folly". [Theophylact](#c-bebe47367cbf3b7d) finds it "worthy of wonder" that he had not yet believed, and explains: "Paul had not yet believed either." [Cassiodorus](#c-6c4b1aaa072ec106) calls him the man "whom the apostle Paul also praises."
+**A secret brother.** In the story told by [Pseudo-Clement](#c-b407e38a77627de6), Gamaliel "was secretly our brother in the faith, but by our advice remained among them". He calms the enraged priests partly by promising to dispute with the apostles himself the next day and refute their errors. [Bede](#c-5ee6f5303149778a) takes this account from "Clement": Gamaliel stayed with the Jews by the apostles' counsel, to calm their madness in such a commotion. In his Retractions, [Bede](#c-49b7d2be99311db9) holds that it has since been confirmed by the finding of the relics of Stephen: Gamaliel appeared in a vision to the priest Lucian and showed where Stephen was buried, along with Nicodemus, Gamaliel himself and his son Abibam.
 
-**A secret brother.** [Pseudo-Clement](#c-b407e38a77627de6) goes further: Gamaliel "was secretly our brother in the faith, but by our advice remained among them", and stood up when the priests were enraged. [Bede](#c-5ee6f5303149778a), "as Clement indicates", repeats that he stayed among the Jews by the apostles' counsel "so that he might calm their madness." In his Retractions [Bede](#c-49b7d2be99311db9) adds that this account was confirmed when the relics of Stephen were revealed in a vision to the priest Lucian, where Stephen lay buried with Nicodemus and "Gamaliel himself with his son Abibam."
+**Not yet a believer.** [Chrysostom](#c-681f7755fe336c22) notes that Gamaliel was Paul's teacher, and grants that one may wonder how a man so right-minded and learned in the law did not yet believe. But he thinks it "cannot be that he should have continued in unbelief to the end", and finds this plain from the words Gamaliel speaks here. [Theophylact](#c-bebe47367cbf3b7d) shares the wonder and offers a reason: Paul had not yet believed either.
 
-**"Put the apostles forth".** [Chrysostom](#c-0ddc1c52d69027bf), in his homilies against the Jews, says that seeing the Sanhedrin "eager to shed the blood of the disciples", Gamaliel "wished to put a stop to their ungovernable anger" and so had the apostles put outside before speaking. [Cassiodorus](#c-6c4b1aaa072ec106) says he spoke publicly to persuade them "that they should desist from persecuting the apostles." [Oecumenius](#c-7b11cd720a0fb398) says he ordered them expelled from the council "in order to intimidate them".
+**"Put the apostles forth a little space."** [Chrysostom](#c-0ddc1c52d69027bf), preaching against the Jews, explains the order by Gamaliel's purpose: he saw the Sanhedrin eager to shed the disciples' blood and "wished to put a stop to their ungovernable anger", so he had the apostles put outside and then spoke. [Oecumenius](#c-7b11cd720a0fb398) says that he ordered the apostles out "in order to intimidate them", without making clear whether the apostles or the council are meant, and that he then spoke to the council without great violence, as if to men "drunk with passion". [Theophylact](#c-bebe47367cbf3b7d) sees tact in the speech that follows: Gamaliel strikes the council with fear at once, yet talks to them as to people of the same convictions, so as not to be suspected of sharing the apostles' views.
 '''

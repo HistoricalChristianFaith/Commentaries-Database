@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "928456d674e17e55"
-covering_hash = "e5d02661cede5839"
-input_count = 7
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d3050dcf5b11b182"
+covering_hash = "f48cedd513b65eb8"
+input_count = 8
 text = '''
-Two things in this verse draw comment: which God raised Jesus, stressed by [Origen](#c-7275370f7b905031) and [Irenaeus](#c-2bf1007e6a925848), and how the apostles name the council's crime, which [Theophylact](#c-3671ffb081423a49) sees paired with an offer of pardon.
+Peter's sentence names the God who raised Jesus and the people who killed him. [Origen](#c-7275370f7b905031) draws from it who that God is; [Chrysostom](#c-66577f2f5ad5df6c) and [Oecumenius](#c-c22602249b0cb854) ask why the apostles credit the act to God; and [Chrysostom](#c-6ebbf5b98cdff49e) also weighs the charge of killing against the pardon that follows it.
 
-**"The God of our fathers."** [Origen](#c-7275370f7b905031) reads the phrase as deliberate: "by no other God was Jesus raised from the dead but the God of the fathers", whom Jesus calls the God of Abraham, Isaac and Jacob, "who are not dead but living." [Irenaeus](#c-2bf1007e6a925848) cites the apostles' witness as "the voices of the Church from which every Church had its origin", calling on the God who made heaven and earth and knowing no other, when there was "neither Valentinus, nor Marcion." [Chrysostom](#c-66577f2f5ad5df6c) says they "refer the whole to the Father, that He should not seem to be alien to the Father," and [Oecumenius](#c-c22602249b0cb854) explains why the resurrection is ascribed to God: to say Jesus rose by his own power "was not yet safe, in case it be thought that he was contrary to God." [Bede](#c-6a5a7dc791477fb8) notes that the Greek has "His Child Jesus", matching the psalm, "save the son of your handmaid."
+**"The God of our fathers"**: For [Origen](#c-7275370f7b905031), the apostles speak this way because they know that Jesus was raised by no other God than the God of the fathers, whom Jesus himself extols as the God of Abraham, Isaac and Jacob, "who are not dead but living." [Irenaeus](#c-2bf1007e6a925848) quotes the verse, with the two after it, as the witness the apostles gave "with great power" to the resurrection. He has just called the disciples' prayer the "voices of the Church from which every Church had its origin": they called upon the God who made heaven and earth and was announced by the prophets, and upon Jesus Christ his Son, and knew no other God, when there was as yet neither Valentinus nor Marcion.
 
-**"Whom ye slew."** [Chrysostom](#c-8334da79fb5898bb) finds no rhetoric here: they "repeat again the same story,—the Cross, the Resurrection," hinting but not yet saying openly that he was crucified for our sakes, "wishing to terrify them awhile." The claims were improbable, yet the rulers "had their mouths stopped." [Oecumenius](#c-c22602249b0cb854) has Peter rousing them "from profound sleep" to see the condemnation they incurred by killing on a cross the man God exalted. [Theophylact](#c-3671ffb081423a49) observes that the apostles pair the crime with remission of sins, "showing that their deeds deserved death, but what they received, they received as from a benefactor."
+**"Raised up Jesus"**: [Chrysostom](#c-66577f2f5ad5df6c) says the apostles "refer the whole to the Father" so that Christ should not seem alien to him. [Oecumenius](#c-c22602249b0cb854) sees caution in it: to say that Jesus "had risen by his own power was not yet safe," in case he be thought contrary to God. Yet he also finds the words showing that the one the hearers call a mere man was "both Savior and God." [Bede](#c-6a5a7dc791477fb8) notes that the Greek has "His Child Jesus," and connects this with the psalm's "Give power to your child."
+
+**"Whom ye slew and hanged on a tree"**: [Oecumenius](#c-c22602249b0cb854) thinks Peter wants to rouse the hearers "from profound sleep" to the condemnation they are under for this death. [Chrysostom](#c-8334da79fb5898bb) hears no defiance, since the apostles pitied these men and sought to free them from their error. They simply repeat the Cross and the Resurrection, he says, and only hint that Christ was crucified for our sakes, "not openly as yet, wishing to terrify them awhile."
+
+**The crime and the pardon**: [Chrysostom](#c-6ebbf5b98cdff49e), followed by [Theophylact](#c-3671ffb081423a49), observes that the apostles join mention of the crime to mention of forgiveness, showing that the deed deserved death. Chrysostom adds that the gift was offered to the killers as if they were benefactors, and asks how else anyone could have persuaded them.
 '''
