@@ -28,6 +28,9 @@ Go through EACH block that would be taken out, sentence by sentence, and find wh
 block that is filed at the same verse. The script lists the runs of words found nowhere in the result:
 - For the same translation, every listed run is a real loss unless it is OCR noise, a verse reference, a heading or an
   editor's note.
+- "Differ in these words" lists places where a kept or re-cut text and a departing copy disagree: one may have a scanning
+  error. That is no reason to drop our own translation or to shorten the text: keep it, and name the error in `reason`.
+  Take the passage from another block only if that block has all of it and ranks equal by the order in section 3.
 - For another translation nearly everything is listed, which proves nothing: compare point by point. Look for a clause,
   example, quotation or conclusion that only the departing copy has, above all at its beginning and end.
 

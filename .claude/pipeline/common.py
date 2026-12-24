@@ -697,6 +697,10 @@ class Chapter:
     def configure(cls, args):
         """Take them in."""
 
+    def report_more(self, rows):
+        """Lines of a tool's own for the report, after its sections."""
+        return []
+
     def doubts(self, answer, proposal, block):
         """{kind: why a sound review is asked for once more}; each kind is asked about once."""
         return {}
@@ -914,6 +918,7 @@ def report(chapter, r):
             out.extend(f'  - note: {n}' for n in o['notes'])
     for title, statuses, full in chapter.SECTIONS:
         section(title, statuses, full)
+    out += chapter.report_more(rows)
     log = read_jsonl(chapter.dir / 'jobs.jsonl')
     seconds = sum(x['seconds'] for x in log)
     out += ['', '## Stats', '', f'- {chapter.tally()}',

@@ -13,6 +13,7 @@ The same command resumes after a stop. Exit: 0 done, 1 something failed or was n
 """
 import collections
 import datetime
+import difflib
 import functools
 import html
 import json
@@ -30,6 +31,8 @@ from common import ToolError, bible, cv, find_span, finish, norm, parse_block, p
 PACKET_CHARS = 300_000  # quote text per read job, unless one group is larger
 SAME = {'the same text', 'an excerpt of this text', 'a longer version, with all of this text'}  # of common.relation
 LOST_WORDS = 6          # a run of this many words of a block found in no resulting block is reported
+WORDINGS = 15           # differences of wording listed for a filing
+REVISED = 0.72          # two copies that share fewer of their runs of four words are taken for a translation and its revision
 SITE = 'https://historicalchristian.faith/'
 PAGE_HAS, PAGE_HAS_MOST, PAGE_HAS_NOT = 'the page has this text', 'the page has most of it', 'the page has other wording'
 
@@ -379,6 +382,97 @@ def lost_words(text, results):
     return out
 
 
+# "[Acts 1:8]", "(Rom. viii. 3)", "Ps. 109:8", "ver. 5", "(d)", "life. II. In", "GREGORY .", "[al. ...]"
+REFERENCE = re.compile(r'\[[^\[\]]*\d[^\[\]]*\]|\([^()]*\d+ ?[:.] ?\d[^()]*\)|[\[(][^()\[\]]{0,25}\b[ivxlc]+\. ?(?:\d+|[ivxlc]+)\b[^()\[\]]{0,15}[\])]'
+                       r'|\([a-z]\)|(?<=\s)(?![ILC]\.)[IVXLC]+\.(?=\s)|\b[A-Z]{4,} ?\.|\[(?:so|al\.|E\. ?V|Vulg|LXX)[^\[\]]*\]'
+                       r'|\b(?:[1-3] ?)?[A-Z][a-z]{1,12}\.? (?:\d+|[ivxlc]+)[.:,] ?\d+(?:[-\u2013,] ?\d+)*'
+                       r'|\b(?:[Vv]er(?:se)?s?|vv?|[Cc]hap(?:ter)?|[Pp]s(?:alm)?|p)\b\.? ?(?:\d+|[ivxlc]+\b)(?:[-\u2013,] ?\d+)*')
+MODERN = {'thou': 'you', 'thee': 'you', 'ye': 'you', 'thy': 'your', 'thine': 'your', 'yours': 'your', 'thyself': 'yourself', 'hath': 'has',
+          'hast': 'have', 'hadst': 'had', 'doth': 'does', 'dost': 'do', 'doest': 'do', 'didst': 'did', 'art': 'are', 'wast': 'were', 'wert': 'were',
+          'wilt': 'will', 'shalt': 'shall', 'canst': 'can', 'mayest': 'may', 'mayst': 'may', 'wouldst': 'would', 'wouldest': 'would',
+          'shouldst': 'should', 'shouldest': 'should', 'couldst': 'could', 'saith': 'says', 'spake': 'spoke', 'unto': 'to', 'upon': 'on',
+          'shew': 'show', 'shews': 'shows', 'shewed': 'showed', 'shewn': 'shown', 'shewing': 'showing', 'whilst': 'while', 'amongst': 'among'}
+
+
+def bare_words(text):
+    """[(a word in one plain form, where it starts and ends)], references and numbers left out."""
+    text = REFERENCE.sub(lambda m: ' ' * len(m[0]), text)
+    plain = {'\u00e6': 'ae', '\u0153': 'oe'}
+    return [(re.sub('[\u00e6\u0153]', lambda c: plain[c[0]], unicodedata.normalize('NFC', m[0]).lower()), *m.span())
+            for m in re.finditer(r'\w+', text) if not m[0].isdigit()]
+
+
+def modern(word):
+    """The forms a word may have in present-day dress: {believes, believe} for "believeth"."""
+    forms = {MODERN.get(word, word)}
+    if len(word) > 4 and word.endswith(('eth', 'est')):
+        stem = word[:-3]  # believ-, speak-, sitt-
+        forms |= {f + s for f in (stem, stem + 'e', stem[:-1]) for s in ('s', '')}
+        forms.add(re.sub('i$', 'y', stem))
+    return forms
+
+
+def close(a, b):
+    """Whether two short pieces are one or two letters apart, and more alike than not."""
+    if abs(len(a) - len(b)) > 2:
+        return False
+    row = list(range(len(b) + 1))
+    for i, c in enumerate(a, 1):
+        last, row[0] = row[0], i
+        for j, d in enumerate(b, 1):
+            last, row[j] = row[j], min(row[j] + 1, row[j - 1] + 1, last + (c != d))
+    return row[-1] <= 2 and 2 * row[-1] <= max(len(a), len(b))
+
+
+def differences(text, other):
+    """[(what `text` has, what `other` has, whether they are nearly the same word)], each with a word on either side, where
+    two copies with mostly the same words differ in a few; only near ones if the wording has been revised."""
+    a, b = bare_words(text), bare_words(other)
+    x, y = [w for w, *_ in a], [w for w, *_ in b]
+    runs, theirs = ({tuple(w[i:i + 4]) for i in range(len(w) - 3)} for w in (x, y))
+    if not runs or not theirs or (share := len(runs & theirs) / min(len(runs), len(theirs))) <= 0.5:
+        return []
+
+    def shown(whole, words, i, j):
+        return ' '.join(whole[words[i - 1][1]:words[j][2]].split())
+    ops, out = difflib.SequenceMatcher(None, x, y, autojunk=False).get_opcodes(), []
+    for before, (kind, i, j, k, l), after in zip(ops, ops[1:], ops[2:]):
+        if kind == 'equal' or max(j - i, l - k) > 4 or max(before[2] - before[1], after[2] - after[1]) < 2:
+            continue
+        mine, its = ''.join(x[i:j]), ''.join(y[k:l])
+        if mine == its or re.sub(r'\d', '', mine) in (its, re.sub(r'\d', '', its)) and mine.isalpha() != its.isalpha():
+            continue  # apart only by spacing, or by a note's number stuck to a word
+        if j - i == l - k and all(modern(p) & modern(q) for p, q in zip(x[i:j], y[k:l])):
+            continue
+        near = close(mine, its)
+        if near or share >= REVISED:
+            out.append((shown(text, a, i, j), shown(other, b, k, l), near))
+    return out
+
+
+def wordings(group, out):
+    """[{filing, page, differences: [(what it has, what a departing block has, the labels of those blocks)]}] for the
+    resulting blocks that replace another copy with mostly the same words; nearly identical words come first."""
+    stay, found = {r['origin'] for r in out if r['in_place']}, []
+    for r in {r['n']: r for r in out}.values():
+        both = collections.defaultdict(list)
+        for k, b in group['labels'].items():
+            if k != r['origin'] and k not in stay:
+                for d in dict.fromkeys(differences(r['quote'], b['quote'])):
+                    both[d].append(k)
+        if both:
+            found.append({'filing': r['n'], 'page': '' if r['origin'] in group['labels'] else r['origin'], 'differences': [
+                (has, had, ks) for (has, had, near), ks in sorted(both.items(), key=lambda d: not d[0][2])]})
+    return found
+
+
+def show_wording(found, who, indent):
+    lines = [f'{indent}- {who} has "{has}", {" and ".join(ks)} {"has" if len(ks) == 1 else "have"} "{had}"'
+             for has, had, ks in found['differences'][:WORDINGS]]
+    more = len(found['differences']) - WORDINGS
+    return lines + ([f'{indent}- and {more} more'] if more > 0 else [])
+
+
 def describe(p, group):
     def name(k):
         return f'{k} ({group["labels"][k]["stem"]})'
@@ -624,6 +718,9 @@ class Chapter(common.Chapter):
         for r in {r['n']: r for r in out if not r['whole']}.values():
             lines.append(f'- filing {r["n"]} is cut out of {r["origin"]}. Just before it: "{" ".join(r["before"].split()) or "(nothing)"}" '
                          f'Just after it: "{" ".join(r["after"].split()) or "(nothing)"}"')
+        for w in wordings(group, out):
+            lines += [f'- filing {w["filing"]} and a block it replaces share most of their wording, but differ in these words:',
+                      *show_wording(w, 'the source' if w['page'] else f'filing {w["filing"]}', '  ')]
         return lines
 
     def review_packet(self, group, current, history, proposals):
@@ -663,7 +760,8 @@ class Chapter(common.Chapter):
                'status': o['status'], 'father': group['father'], 'what': describe(p, group),
                'blocks_were': [{'label': k, 'file': b['file'], 'hash': b['hash'], 'which': common.which(b)}
                                for k, b in group['labels'].items()],
-               **p, 'first': o['first'], 'reviews': o['reviews'], 'notes': o['notes'], 'now': o.get('now', [])}
+               **p, 'first': o['first'], 'reviews': o['reviews'], 'notes': o['notes'], 'now': o.get('now', []),
+               'wording': o.get('wording', [])}
         return {'key': sha16(json.dumps([group['id'], {k: v for k, v in row.items() if k != 'date'}])), **row}
 
     def report_head(self, o):
@@ -671,6 +769,14 @@ class Chapter(common.Chapter):
 
     def report_body(self, o):
         return [f'{b["label"]}: `{common.ROOT / b["file"]}`, {b["which"]}' for b in o['blocks_were']] + [f'why: {o["reason"]}']
+
+    def report_more(self, rows):
+        out = []
+        for o in rows:
+            for w in o['wording'] if o['status'] in ('applied', 'approved') else []:
+                if w['page']:
+                    out += [f'- {o["father"]}, {o["filings"][w["filing"] - 1]["targets"][0]}: `{w["page"]}`', *show_wording(w, 'the page', '  ')]
+        return ['', '## Wording to check in the source', '', *out] if out else []
 
     def report_denied(self, o):
         return f'{o["father"]}: {o["what"]} ({"; ".join(b["label"] + ": " + b["which"] for b in o["blocks_were"])})'
@@ -713,6 +819,8 @@ class Apply(common.Apply):
                 break
             clash[0]['status'], clash[0]['notes'] = 'needs owner', [f'approved, but not applied beside the others: {clash[1]}']
             chosen.remove(clash[0])
+        for o in chosen:
+            o['wording'] = wordings(o['block'], o['results'])
         results = {id(o): o.pop('results') for o in self.outcomes if 'results' in o}
         return [(o, results[id(o)]) for o in chosen], now
 

@@ -278,6 +278,30 @@ class Tests(Dup):
         packet = next(c['prompt'] for c in self.calls('review') if 'First: ours' in c['prompt'])
         self.assertIn('Just before it: "Front." Just after it: "Beyond."', packet)
 
+    def test_wording_that_differs_from_the_source(self):
+        right = f'He began \u201c{w(0, 12)}\u201d in Jud\u00e6a [Acts 1:8], and founding churches there {w(12, 24)} to day at last'
+        page = self.page('Abel/P.html', 'Start. ' + right.replace('Jud\u00e6a [Acts 1:8]', 'Jud\u00b5a').replace('founding', 'rounding')
+                         .replace('\u201c', '"').replace('\u201d', '"').replace('to day', 'today'))
+        other = 'Quite another version of it, with other words for all that he says, First of all'
+        self.put('Abel/Colossians 4_1.toml', block(right), block('He began ' + w(0, 9)), block(other))
+        self.plan({'He began': [found('B01 B02 B03', source(page, 'He began', 'today at last', 'Colossians 4_1', title='P'))]})
+        self.go('--no-apply')
+        self.go()
+        packet = self.calls('review')[0]['prompt']
+        self.assertIn('share most of their wording, but differ in these words:\n  - the source has "in Jud\u00b5a, and", B01 has "in Jud\u00e6a [Acts 1:8], and"\n'
+                      '  - the source has "and rounding churches", B01 has "and founding churches"\n\n', packet)
+        report = self.report().split('## Wording to check in the source')[1]
+        self.assertIn(f'- Abel, Colossians 4_1: `{page}`\n  - the page has "in Jud', report)
+        self.assertIn('  - the page has "and rounding churches", B01 has "and founding churches"\n', report)
+        self.assertEqual(self.quotes('Abel/Colossians 4_1.toml')[0].count('rounding'), 1)  # never corrected by the script
+
+    def test_wording_between_two_blocks_is_for_the_reviewer_only(self):
+        self.put('Abel/Colossians 4_1.toml', block('First ' + w(0, 30)), block('First ' + w(0, 30).replace('word7 ', 'ward7 ')))
+        self.plan({'First': [found('B01 B02', keep('B01', 'Colossians 4_1'))]})
+        self.go()
+        self.assertIn('- filing 1 has "word6 word7 word8", B02 has "word6 ward7 word8"', self.calls('review')[0]['prompt'])
+        self.assertNotIn('Wording to check', self.report())
+
     # ---- source titles
 
     BARE = "[[commentary]]\nquote='''\nFirst: %s and more\nsource_title=\"\"\n'''\n%s"
@@ -631,6 +655,42 @@ class Pure(unittest.TestCase):
         self.assertEqual(cd.lost_words(w(0, 10) + '. ' + w(0, 6, 'X') + '! ' + w(10, 20), [kept]), [(6, w(0, 6, 'X'))])
         self.assertEqual(cd.lost_words(w(0, 100, 'y'), [kept])[0][0], 100)
 
+
+    def test_differences(self):
+        text = w(0, 40)
+        self.assertEqual(cd.differences(text, text.upper().replace('WORD5 ', 'WORD5,\u2014"')), [])
+        self.assertEqual(cd.differences(text, text.replace('word5 ', '')), [('word4 word5 word6', 'word4 word6', False)])
+        self.assertEqual(cd.differences(text, text.replace(w(5, 12), '...')), [])           # an omission, not a word
+        self.assertEqual(cd.differences(text, w(0, 9) + ' ' + w(0, 31, 'x')), [])           # another translation
+        self.assertEqual(cd.differences(text, 'x y ' + text + ' z'), [])                    # an excerpt of the other
+        self.assertEqual(cd.differences('', text), [])
+
+    def test_differences_that_say_nothing(self):
+        text = w(0, 12) + ' ever. But thou hast heard, he saith, who believeth and sitteth on thy seat ' + w(12, 30)
+        for other in (text.replace('ever. But', 'ever. 5. But'), text.replace('ever.', 'ever (Rom. viii. 3).'), text.replace('ever.', 'ever, Ps. 109:8.'),
+                      text.replace('ever.', 'ever, ver. 5.'), text.replace('ever.', 'ever7.'), text.replace('ever. ', 'ever.\n\nII. '), text.replace('ever.', 'ever [al. always].'), text.replace('But', '(d) But'),
+                      text.replace('thou hast', 'you have').replace('saith', 'says').replace('believeth', 'believes').replace('sitteth', 'sits').replace('thy', 'your')):
+            self.assertEqual(cd.differences(text, other), [], other)
+            self.assertEqual(cd.differences(other, text), [], other)
+
+    def test_near_words_come_first_and_alone_in_a_revision(self):
+        text = w(0, 10) + ' one great and ' + w(10, 60)
+        other = text.replace('great', 'splendid').replace('word20 ', 'anti ')
+        text = text.replace('word20 ', 'and ')
+        self.assertEqual([near for *_, near in cd.differences(text, other)], [False, True])
+        group = {'labels': {'B01': {'quote': other}}}
+        [found] = cd.wordings(group, [{'origin': '/P.html', 'in_place': False, 'n': 1, 'quote': text}])
+        self.assertEqual([d[0] for d in found['differences']], ['word19 and word21', 'one great and'])
+        for n in range(24, 56, 8):  # many other words changed: a revision
+            other = other.replace(f'word{n} ', f'quite{n * 1111}else ')
+        self.assertEqual(cd.differences(text, other), [('word19 and word21', 'word19 anti word21', True)])
+        for a, b, near in (('and', 'land', True), ('gain', 'again', True), ('jud\u00b5a', 'judaea', True), ('rounding', 'founding', True),
+                           ('is', 'was', False), ('', 'a', False), ('great', 'splendid', False)):
+            self.assertEqual(cd.close(a, b), near, (a, b))
+
+    def test_a_long_list_of_wordings_is_cut(self):
+        lines = cd.show_wording({'differences': [(str(i), 'x', ['B01', 'B02']) for i in range(cd.WORDINGS + 3)]}, 'the page', '')
+        self.assertEqual((len(lines), lines[0], lines[-1]), (cd.WORDINGS + 1, '- the page has "0", B01 and B02 have "x"', '- and 3 more'))
 
     def test_set_title(self):
         raw = "[[commentary]]\r\nsource_title = ''\r\nquote='''\r\nsource_title=\"\"\r\n'''"
