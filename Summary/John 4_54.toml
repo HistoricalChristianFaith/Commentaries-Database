@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "cfa489a824a09cfe"
+covering_hash = "cfa489a824a09cfe"
+input_count = 6
+text = '''
+Why does John stop to count this miracle as the second? [Chrysostom](#c-af0a6cc2c59f71e8) holds that nothing in Scripture is written uselessly, and that the word "second" was added to raise the praise of the Samaritans: even after a second miracle, those who saw it "had not yet reached as high as those who had not seen one." [Theophylact](#c-232693c68ed17788) follows him.
+
+**Second in what sense?** [Origen](#c-19afa0f999e1c54f) finds the sentence ambiguous. It could mean that Jesus did two signs on this one journey from Judaea to Galilee, the healing of the official's son being the second. Or it could mean that, of two signs done in Galilee, the second was done when he came there from Judaea. He calls the latter "the accepted and true interpretation", because the former sign, the water made wine, was not done upon coming from Judaea. [Aquinas](#c-229723d89874e610) sets out the same two readings without choosing between them, adding that on the first, the other miracle of the trip was not recorded.
+
+**Why a second sign?** [Bonaventure](#c-b7a0f4250bed0cbe), who counts from the wedding, says it was given so that those who had not believed through the first might believe through the second. He compares God's words to Moses in Exodus 4, that those who will not heed the first sign "will believe the voice of the latter sign."
+
+**Galileans and Samaritans.** [Aquinas](#c-229723d89874e610) draws the contrast more sharply, calling the Galileans "worse than the Samaritans": many Samaritans believed on Christ's word alone, but this miracle brought only the official and his household to faith. He explains that the Jews were converted "little by little on account of their hardness", and likens this to Micah's gleaner who finds no cluster to eat.
+
+**The two journeys into Galilee.** In an excerpt quoted by Aquinas, [Origen](#c-bade5e8028aa1319) reads them mystically as Christ's two advents. At the first he makes us his guests at supper and gives us wine; at the second he raises up the nobleman's son, who was at the point of death. The son is the Jewish people, who attain salvation after "the fulness of the Gentiles." Further on he also takes the son to signify those believers who, though diseased, are not altogether without fruits.
+'''

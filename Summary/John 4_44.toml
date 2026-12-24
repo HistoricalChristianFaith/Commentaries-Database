@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "bdca8b2f2df80ad6"
+covering_hash = "bdca8b2f2df80ad6"
+input_count = 17
+text = '''
+The verse sets a puzzle, which [Augustine](#c-d342699ff1d18be3) states at length: if a prophet has no honour at home, why is this given as the reason for Jesus' going into Galilee? The answers turn on which place is meant by "his own country". Several commentators also ask why people think little of a prophet they know, and some see in the saying the later faith of the Gentiles.
+
+**"His own country."** [Chrysostom](#c-94079fd5f39db137) supposes it is Capernaum, where Jesus had especially set forth his teaching: he went to Cana instead, so that their condemnation might not be greater. [Cyril of Alexandria](#c-8307d1121bc6a1bf) thinks of Nazareth, which Jesus passed by, not from a wish for honour, but because those who do not honour their teacher will not welcome his word. For [Theodore of Mopsuestia](#c-237d6b13909ce705) it is Judea, which he had left because of envy and persecution; the Samaritans and Galileans, by contrast, received him with honour. [Augustine](#c-d342699ff1d18be3) takes it as Galilee, where Jesus was brought up, which sharpens the difficulty: one would expect Jesus to stay away. He offers his answer as an opinion: the Samaritans believed in two days, while the Galileans, after many, did not. [Theophylact](#c-8bd49a7b8857b724), as Aquinas quotes him, says the verse explains why Jesus was not always in Galilee: he received little honour there.
+
+**Why a prophet is slighted at home.** [Chrysostom](#c-94079fd5f39db137), followed by [Theophylact](#c-e3402c8c56ffd93e), blames familiarity, and answers that those honoured at home are rare and would be honoured more abroad. Theophylact adds envy: people think it a shame to themselves to glorify one of their own. [Jerome](#c-afa47a4666ea7c9e), on the saying in Matthew, calls it almost natural for citizens to envy a fellow citizen, for they "do not consider the man's present works but remember his frail infancy". [Bonaventure](#c-f04bba4cffdbcd4f) distinguishes: knowing a man's virtue helps his honour, but knowing his origin and weakness hinders it, and Christ's parents were known to be poor. [Aquinas](#c-7649924bcb7050f3) notes that with God the opposite happens: the more intimately he is known, the more he is respected.
+
+**The prophets.** [Origen](#c-f12504bcdfa66abb) applies the saying to the prophets killed in Judea, to the Lord, and to people of learning despised by their fellow citizens. He finds it a paradox that the prophets were dishonoured alive, then honoured with adorned tombs. [Aquinas](#c-7649924bcb7050f3) asks whether Christ was himself a prophet. He was, in making known the truth about God, but not in having a prophet's obscure light, since his mind had the light of the blessed; yet he was like the prophets in being able to form images in his imagination.
+
+**The Jews and the Gentiles.** [Augustine](#c-03f835f21f383f35) also takes the country as a sign of the Jewish people, of whom Christ took flesh: few believed though they saw his miracles, while Gentile believers, like the Samaritans, believe without signs. From this [Augustine](#c-f76fe20f96baf73c) draws an appeal: "He had no honor in His country, wherein He was formed; let Him have honor in the country which He has formed." [Theophylact](#c-9a6c7f8f63471cb8), in another sense, understands the homeland as the synagogue, which did not honour the prophet Moses foretold. [Bede](#c-9dea5b1db4dd0030), quoted by Aquinas, reads the return mystically: at the end of the world, when the Gentiles have been confirmed in faith, Christ will return to his country, Judea.
+
+**A use in church order.** The [Apostolic Constitutions](#c-d2eb899f153427f4) cite the saying as a reason for a bishop to invite a visiting bishop to preach, since instruction from strangers is "very acceptable, and exceeding profitable".
+'''

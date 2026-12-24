@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "7f46a171cc9ef4c9"
+covering_hash = "8086a1828ca99d47"
+input_count = 9
+text = '''
+The woman raises what [Aquinas](#c-60bb2cbb39992c25) calls "a matter frequently discussed in her country," the standing quarrel between Samaritans and Jews: is God to be worshipped on Mount Gerizim or in Jerusalem? These commentaries explain what each side appealed to, what her asking shows about her, and what was wrong with the question itself.
+
+**"Our fathers."** [Chrysostom](#c-d2997439c315f927) takes her to mean Abraham and his family, since "they say" he led his son up this mountain. [Aquinas](#c-60bb2cbb39992c25) asks how she can say "our" at all, since the Samaritans were not descended from Israel. He notes that others place Abraham's offering on Mount Zion, and suggests she may instead mean Jacob and his sons, who lived nearby and probably worshipped there, or the Israelites whom Moses sent up Gerizim for the blessing. She calls them her ancestors either because the Samaritans kept the law given to Israel or because they now lived in its land.
+
+**The two cases.** [Augustine](#c-4b64c56dec74808f) voices the Samaritan argument: our fathers pleased God without that temple, so we do better to pray where they prayed. His own judgment is that both peoples contended in ignorance, puffed up against each other, one over the temple and the other over the mountain. [Bonaventure](#c-2c6b74573a3a0831) hears the same challenge in her words (if the fathers are to be imitated, why despise their custom?) and gives the Jews' ground, the command in Deuteronomy 12 to offer only in the place the Lord chooses. [Aquinas](#c-60bb2cbb39992c25) sums it up: the Samaritans appealed to the patriarchs, the Jews to the prophets, whom the Samaritans did not accept.
+
+**The woman's question.** [Chrysostom](#c-d2997439c315f927), followed by [Theophylact](#c-2d2dbdacfe000c87), sees her rising higher: a little earlier she was concerned about thirst, and now she asks about doctrine. Chrysostom adds that Christ does not resolve her question but leads her on to something greater; [Bonaventure](#c-2c6b74573a3a0831) says that he does resolve it, by showing that neither there nor in Judea did they worship perfectly. [Aquinas](#c-60bb2cbb39992c25) admires her for asking about the things of God rather than worldly affairs. [Cyril](#c-f42864a2ee6e7b81) is less admiring: she "boasts exceedingly of the customs of her country" and puts her question as if it were "some great and difficult problem."
+
+**A God tied to a place.** For [Cyril](#c-f42864a2ee6e7b81), the Jews thought too grossly of God, as though his nature were enclosed in a temple, and the Samaritans were little better, though they could plead the blessing given on Gerizim. [Hilary](#c-5263f59a8f402921) says that Samaria chose its site in disobedience to the Law, but that the prejudices of both peoples confined the illimitable God "to the crest of a hill or the vault of a building." [Origen](#c-98150cf31288333b) says she imagined that worship was more or less right according to the privileges of the place, and that Christ answers by requiring his followers to "lay aside all preference for particular places."
+
+**A figure of true and false belief.** In his commentary on John, [Origen](#c-d4d8285e990aa17d) also reads the dispute symbolically. The Jews, from whom salvation comes, picture those of sound reasoning, and the Samaritans the heterodox. So the Samaritans venerate Gerizim, which he interprets as "cutting or division", recalling the ten tribes' separation under Jeroboam, while the Jews venerate Zion, "watchtower."
+'''

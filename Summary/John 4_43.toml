@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "74b0be888c328a3a"
+covering_hash = "74b0be888c328a3a"
+input_count = 8
+text = '''
+The next verse explains this journey by saying that a prophet has no honor in his own country. That raises a puzzle, which [Augustine](#c-d342699ff1d18be3) puts to his hearers: why would Jesus leave Samaria, where he was believed, for Galilee, where he was brought up? The answers turn largely on which place is "his own country".
+
+**Which country he avoided.** [Chrysostom](#c-94079fd5f39db137) supposes that it is Capernaum: Jesus went into Galilee and on to Cana, but not to Capernaum, because its people gave him no heed and he did not want "their condemnation" to be greater. [Cyril of Alexandria](#c-8307d1121bc6a1bf) takes it to be Nazareth, which Jesus passed by on the way. He was not seeking honor for himself, Cyril says, but knew that those who do not think a teacher should be honored would not welcome the word of faith either. For [Theodore of Mopsuestia](#c-237d6b13909ce705) it is Judea, which Jesus had left because the Jews, out of envy, wanted to persecute him; the Galileans, by contrast, received him with honor.
+
+**If Galilee is his own country.** [Augustine](#c-d342699ff1d18be3) feels the difficulty most: if Jesus had no honor there, one would expect him to stay in Samaria. He offers his solution as an opinion, open to a better one. The saying marks a contrast: the Samaritans believed after two days, while the Galileans, with whom he spent many days, did not. [Bonaventure](#c-ea8610c8d76cf47d) makes their irreverence the very reason for going: Jesus came to show himself to them in miracles and "to convert those who were harder." [Theophylact](#c-f876b3614b157111) thinks the saying explains why Jesus did not live in Galilee all the time but came at intervals: people despise what is commonplace, and envy keeps them from giving a fellow countryman his full due.
+
+**"After two days."** [Bede](#c-9dea5b1db4dd0030), as Aquinas quotes him, finds a mystical meaning in the return: at the end of the world, when the Gentiles have been confirmed in the faith "by the two precepts of love", the Lord will return to his own country, Judea. [Aquinas](#c-932eefef2dc3d001), in his own commentary, likewise says the journey signifies that at the end of the world, when the Gentiles have been confirmed in the faith and in the truth, "a return will be made to convert the Jews"; he cites Paul's words, "until the full number of the Gentiles enters, and so all Israel will be saved" (Romans 11).
+'''
