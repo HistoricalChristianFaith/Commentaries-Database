@@ -148,6 +148,18 @@ class Chapter(common.Chapter):
                 blocks += common.read_file(folder, f)
         return sorted(blocks, key=lambda b: common.parse_range(b['stem'])[1:])  # stable: fathers stay in order
 
+    def already_done(self):
+        """As in the other tools; blocks that check_duplicates filed anew are known too, for its reviewers go by the same rules
+        (not those it only left where they were)."""
+        filed = {tuple(x) for e in common.read_jsonl(common.DECISIONS) if e.get('tool') == 'check_duplicates' for x in e.get('now', [])
+                 if x not in [[b['file'], b['hash']] for b in e.get('blocks_were', [])]}
+        blocks = self.blocks
+        self.blocks = [b for b in blocks if (b['file'], b['hash']) not in filed]
+        try:
+            return super().already_done()
+        finally:
+            self.blocks = blocks
+
     def read_jobs(self):
         """[(name, verse, blocks)]: a job per verse, more when its quotes pass PACKET_CHARS."""
         out = []

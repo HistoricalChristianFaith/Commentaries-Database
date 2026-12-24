@@ -458,6 +458,24 @@ class Case(unittest.TestCase):
             self.assertIn('already done', self.go())
         self.assertEqual((len(self.calls()), len(self.commits()), len(self.decisions())), (2, 2, 1))
 
+    def test_blocks_from_the_duplicate_check_are_known(self):
+        self.put('Abel/Colossians 4_1.toml', block('one'))
+        self.go()
+        done = self.result()
+        self.put('Abel/Colossians 4_2.toml', block('re-cut'))
+        self.commit()
+        row = {'key': 'k', 'tool': 'other', 'now': [['Abel/Colossians 4_2.toml', common.quote_hash('re-cut')]]}
+        ledger, left = self.pipe / 'decisions.jsonl', [{'file': row['now'][0][0], 'hash': row['now'][0][1]}]
+        for tool, were, known in (('other', [], False), ('check_duplicates', left, False), ('check_duplicates', [], True)):
+            ledger.write_text(json.dumps({**row, 'tool': tool, 'blocks_were': were}) + '\n')
+            self.assertEqual('already done' in self.go('--no-apply'), known)
+            if not known:  # as it was before that run
+                (self.pipe / 'runs/Colossians_4/result.json').write_text(json.dumps(done))
+        self.put('Abel/Colossians 4_3.toml', block('new'))
+        self.commit()
+        self.assertNotIn('already done', self.go())
+        self.assertIn('new', self.calls()[-1]['prompt'])
+
     def test_stale_block(self):
         self.put('Abel/Colossians 4_1.toml', block('moves'))
         self.put('Abel/Colossians 4_2.toml', block('goes'))

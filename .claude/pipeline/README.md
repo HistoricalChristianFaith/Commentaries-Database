@@ -20,7 +20,7 @@ The agents can only read, search and list files. GK Chesterton, CS Lewis and JRR
 
 It applies nothing if a job failed, the git index has staged changes, or a father folder it would touch has uncommitted
 changes (another session). Fix that and run the same command: finished work is kept, unless its packet, prompt or model
-changed. A finished chapter is not read again unless blocks came in since; to force it, delete its folder in `runs/`.
+changed. A finished chapter is not read again unless blocks came in since, other than from the two checks; to force it, delete its folder in `runs/`.
 
 A removal is applied only if the father has the same passage under another filing; otherwise it is listed for the owner.
 
@@ -50,6 +50,9 @@ filings that overlap (`5_1-3` and `5_2`). The same passage under separate verses
    the passage, and the runs of six words or more that would be gone.
 3. **Apply.** As above, one commit per chapter. An arrangement is refused if it leaves no block, drops a verse its reason
    doesn't name, or leaves or makes a duplicate.
+
+When a re-cut page and a copy it replaces differ in single words (often a scanning error), the reviewer is told and the
+report lists them under "Wording to check in the source", with the page's path. The script never corrects the text.
 
 Where nothing settles which copy should stay, the reader leaves them all, and the report lists them for the owner.
 
@@ -89,6 +92,33 @@ The run folder is `runs/sum_<Book>_<ch>/`: `unit_<verse>.json` has each step's a
 A published summary is never declined while the rule above keeps it. `--import-declines <file>` adds the old skill's declines to
 `decisions.jsonl` once (repeating it does no harm).
 
+## run_book.py: all three over a whole book
+
+    python3 .claude/pipeline/run_book.py "Acts" --dry-run --rewrite    # the work and a rough cost; launches nothing
+    python3 .claude/pipeline/run_book.py "Acts" --rewrite              # check_filing, check_duplicates, write_summaries
+
+In a Claude session, `/craft-summaries Acts` does this and goes through the result with you. `--rewrite` goes to write_summaries;
+`--jobs` and `--model` go to all. Filing moves commentaries between chapters, so a tool starts only when the one before has finished
+every chapter. If what the two checks changed gives them work again (a passage filed anew beside one not yet compared with it), they
+run again, up to twice, before the summaries. The same command resumes after a stop: the tools skip what is finished.
+
+- **Usage limit:** it waits until just after the reset that the limit's message names, or tries every 30 minutes if it can't read
+  one, and gives up after 8 days. A time without a date is the 5-hour limit's: if that is over 5 hours ahead, it has passed.
+- **A failure:** the tool is run once more; if it fails again, the run stops before the next tool. What waits for the owner
+  never stops it. A commentary that somebody changed while it was judged counts as a failure of its chapter.
+- **Another run in a chapter:** it tries again every minute, for an hour.
+- **Stopping it:** Ctrl-C or `kill` (not `kill -9`): it stops the tool, which stops its agents. It keeps a Mac from idle sleep, but
+  not from sleep with the lid closed. One run per book at a time. Agents of a tool that was killed are ended before it goes on.
+
+`runs/book_<Book>/` has `log.txt` (the tools' output too), and at the end `report.md` and `result.json`: the status, each tool's
+counts, commits and cost, what failed, one list of all that waits for the owner, and the passages filed into other books.
+The counts run from the first start of a run, through its stops. It says done only if a second run would find nothing to do.
+
+An item leaves the owner's list once its commentary is changed or gone, or with `run_book.py "Acts" --keep <id> ...` (the ids are in
+the report), for what is to stay as it is; that goes into `kept.json` there, and the item comes back if its text or the proposal changes.
+
+Exit codes: 0 done; 1 stopped, or something failed; 2 usage.
+
 ## common.py
 
 What the tools share: KJV lookup and verse ranges, block reading/cutting/appending, the `claude -p` runner, and the frame
@@ -100,5 +130,6 @@ of a tool (`Chapter`, `Apply`, `main`): saved jobs, the review loop, report, led
     python3 .claude/pipeline/tests/test_check_filing.py split      # those with "split" in the name
     python3 .claude/pipeline/tests/test_check_duplicates.py
     python3 .claude/pipeline/tests/test_write_summaries.py
+    python3 .claude/pipeline/tests/test_run_book.py
 
 They use throwaway repos and a fake `claude`.

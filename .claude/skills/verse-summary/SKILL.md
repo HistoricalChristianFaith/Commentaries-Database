@@ -5,6 +5,8 @@ argument-hint: <Book> <chapter>
 disable-model-invocation: true
 ---
 
+**Replaced by `/craft-summaries <Book>` for new work.**
+
 # Verse summaries
 
 Chapter: `$ARGUMENTS`
