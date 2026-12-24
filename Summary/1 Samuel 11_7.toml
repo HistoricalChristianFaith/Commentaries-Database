@@ -1,13 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "514bd44211c4ac1d"
 covering_hash = "514bd44211c4ac1d"
 input_count = 3
 text = '''
-[Gregory](#c-50f9f06d95ea9962) reads Saul's hewn oxen and threat morally: "those who are more sluggish in providing aid to their neighbors must not only be invited, but compelled." Love ought to move us to help, but when it grows lukewarm the threats of prelates rouse us, and fear leads on "to the bond of great charity"; the people could go out "as one man" only by rising to "an equal unity of love," like the disciples of one heart and soul in Acts 4:32.
+[Gregory](#c-50f9f06d95ea9962) takes the verse morally, as a lesson in helping one's neighbor. Saul's threat against the oxen of all who refused to follow suggests that those who are sluggish in giving aid "must not only be invited, but compelled." He grants that help is given in right order when love, not fear, prompts it; but when that love fails, it falls to the zeal of preachers to rouse people through fear. He explains why a people struck by fear could still come out "as one man": a good work begun in fear can lead on to "the bond of great charity," and many cannot go out as one unless they rise to a unity of love, like the disciples who were "of one heart and one soul" (Acts 4:32).
 
-[Bede](#c-ab6780b79df6d273) makes the two oxen the man of carnal observance of the law and the one who "gloried in secular philosophy," whose arrogant knowledge the Lord destroyed with gospel simplicity; the pieces sent by messengers are the evangelists' preaching that whoever will not leave his worldly way of life and take up the spiritual struggle will in the end find what he knew destroyed, like the wise and the scribe of 1 Corinthians 1. In another passage [Bede](#c-9af59bd1657ca316) reads the fear of the Lord as the "wholesome fear" of the faithful who, hearing in the Gospel what heretics, pagans and unbelieving Jews are to suffer, gather into the unity of the Catholic Church.
+[Bede](#c-ab6780b79df6d273) reads the scene as an allegory of Christ and the Gospel. The two oxen are the wise man of the law's carnal observance and the one who boasted in secular philosophy; the Lord destroyed what they knew arrogantly "with evangelical simplicity, truth, and humility," and sent this through all the Church by the evangelists. The threat is for whoever will not leave his inherited, worldly way of life and take up the spiritual struggle, following the Gospel and prophecy in profession and deed: what he thinks he governs discreetly in action, or meditates on with profit, he will find destroyed in the end. The fear that fell on the people is, for [Bede](#c-9af59bd1657ca316), the "wholesome fear" of the faithful who hear through the Gospel what heretics, schismatics, pagans and unbelieving Jews are to suffer; they leave "the enticements of the old man" and come into the unity of the Catholic Church.
 '''

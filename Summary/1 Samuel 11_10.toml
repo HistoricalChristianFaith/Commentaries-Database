@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "1339166bece41f6c"
 covering_hash = "1339166bece41f6c"
 input_count = 3
 text = '''
-[Gregory](#c-c2ef957a7b56008c) first reads the verse literally as a ruse. The men of Jabesh pretend to be weak, but they know the king is coming and mean to go out "not to the enemies' hands, but to their slaughter." Spiritually, Nahash is gluttony: "to the serpent Nahash, that is, to the concupiscence of gluttony, we promise our going out on his day, but on our day we defeat his battle lines." Holy men cannot give up the body's appetite altogether. So they seem to promise it satisfaction while putting it off, and then, strengthened by grace, they defeat it.
+The men of Jabesh promise one thing and mean another, as [Gregory](#c-c2ef957a7b56008c) explains. With help already assured, they "simulate weakness" and let the Ammonites believe they will surrender to be treated however their enemies wish. But knowing that the king was coming the next day, they were thinking of going out with him "not to the enemies' hands, but to their slaughter."
 
-Bede reads the reply against the heretics. In one note [Bede](#c-e12b73cacb157a59) says the men of Jabesh were glad that night, though battle was near, because they knew "the morning of faith was approaching". Soon the enemy would want nothing but to flee back into their own darkness. In another, [Bede](#c-252d92484450c990) takes "tomorrow we will come out" as a promise to meet the heretics "not... in the night of dialectical deception" but in the light of truth: "not now to be condemned with them by the Church, but to bear arms against them with the Church."
+In the spiritual sense, [Gregory](#c-c2ef957a7b56008c) takes the serpent Nahash as the craving of gluttony. Someone who sets out to fill the belly as he desires, and then does so with delight, really does go out to Nahash on Nahash's day, the day of "bodily satiety." Holy people instead mock gluttony. Because the flesh is frail and they cannot be rid of its appetite for good, they seem to promise it something, but they put it off and do not intend it. Sure of God's aid, they go out to fight the craving when heavenly grace visits them, strong now against attacks they had feared when "abandoned for a little while."
+
+[Bede](#c-252d92484450c990) reads the reply as spoken to heretics. Believers who once feared their arguments have been strengthened by "stronger and more learned doctors." They will come out not in "the night of dialectical deception" but when truth is openly shown, and not to be condemned with the heretics by the Church, but "to bear arms against them with the Church." On the words "all that seemeth good unto you," [Bede](#c-e12b73cacb157a59) says they spoke gladly that night, though a conflict was near, knowing for certain that "the morning of faith was approaching." He seems to mean that what would soon please the enemies was no longer to resist the punishments of truth with their syllogisms, but only to flee back "to their own darkness."
 '''
