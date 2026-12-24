@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "68755a6d5bfed9a2"
 covering_hash = "68755a6d5bfed9a2"
 input_count = 3
 text = '''
-All three readings here are Bede's, and each takes a different part of the verse. [Bede](#c-9b624cf0bd2aa0df) reads David leaving Keilah and wandering "whithersoever they could go" as the Word of God abandoning a soul or city of false brethren: "Woe, however, to that soul, woe to the city, which the word of God, leaving behind, wanders here and there". This holds for every age of the Church, he says, but especially for the last times. He finds the name Keilah ("a sling, cast forth, or stirring up, or lifting itself") fitting for the instability, persecution and schismatic pride of such people.
+[Bede](#c-ddb345032c5d3312) reads David's departure as a figure of the Church in the last times. The men of Keilah are people "of a restless mind", willing to live for themselves and not for the Creator, who will quickly betray the faith they have begun. Christ will depart from such people, and so will the teachers who are perfect in hope and work. Bede finds these teachers in David's six hundred men, since six signifies works and a hundred the hope of eternal things. They leave the lukewarm so as not to do further harm by speaking to those who do not keep what they hear.
 
-In a second reading [Bede](#c-ddb345032c5d3312) takes the six hundred men as Christ and the perfect teachers leaving the lukewarm: "six signify works, a hundred hope of eternal things". They go so that speaking to those who do not keep the word does them no further harm.
+David's wandering is also a warning: [Bede](#c-9b624cf0bd2aa0df) cries woe to the soul or city that the word of God leaves behind. The word then wanders here and there, "uncertain where, in whose heart to settle and find rest", like the Son of Man who has nowhere to lay his head. Here he applies the story to all times of the Church, which never lacks false brethren, though especially to the last times. He finds their character in the name Keilah, which he explains as cast from a sling, stirring up, or lifting itself: they are unstable, they stir up persecution, and some claim knowledge of the faith as specially their own and separate from Catholic unity.
 
-On Saul giving up the chase, [Bede](#c-59402e6f42b8e1f4) says persecutors leave alone those who abandon the faith. In the same way the devil lashes the strong in faith with temptations but possesses apostates "quite contentedly", often with "very few" temptations.
+On Saul's giving up the pursuit, [Bede](#c-59402e6f42b8e1f4) turns to the devil, who wears out with harsher temptations those he sees strong in faith and action. Those inert in faith, the utterly faithless and apostates he already holds contentedly as his own, often with no temptations, or very few, to wrath, pride, fornication, envy and the like.
 '''
