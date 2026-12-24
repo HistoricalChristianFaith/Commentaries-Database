@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "52e5df32e6eea199"
-covering_hash = "52e5df32e6eea199"
-input_count = 2
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "fca87c861927ba58"
+covering_hash = "fca87c861927ba58"
+input_count = 3
 text = '''
-[Gregory](#c-2949995b8d73270b) and [Bede](#c-97c4f2bb27373773) both read the diviners' counsel spiritually, but Gregory applies it to the penitent and Bede to those who teach.
+[Theodoret](#c-e37deade54aade07) takes the episode as history: taught by Dagon's repeated fall before the ark, the Philistines "returned to their senses", honored the ark with votive offerings when they sent it back, and "confessed their chastisements". Gregory and Bede read the warning not to send the ark back empty as addressed to Christians, though each understands the sending back differently.
 
-[Gregory](#c-2949995b8d73270b) asks, "What is an empty ark, but divine knowledge without good works?" The believer who seeks to pass to the contemplation of God without laboring at good works sends the ark back empty. The trespass offering owed "for sin" is penance, owed by those "bitten by mice", that is, those who remember crimes they committed. They are "healed" when, after tears in measure to the crime, the mind is raised to "the assurance of hoped-for pardon"; only then do they know why the Lord's hand did not withdraw, because they understand "the benefit of compunction". He works this out through Psalms 31, 50, 79 and 89.
+For [Gregory](#c-2949995b8d73270b), an empty ark is "divine knowledge without good works": a believer who longs to pass over to the eternal contemplation of God, yet takes no care for good works in this life, should not presume that he will reach it. What is owed to the ark "for sin" is "the affliction of devout penance". This debt falls on those still bitten by the memory of their crimes; one who committed none before baptism, and kept its gift by a worthy life, owes good works but nothing for sin. The promise "ye shall be healed" is fulfilled when the afflicted mind is raised through penance to "the assurance of hoped-for pardon". Only then do penitents know why God's hand was not withdrawn from them: rejoicing in forgiveness, they understand the good that their compunction did them.
 
-[Bede](#c-97c4f2bb27373773) applies the verse to those who would restore "the ark of heavenly grace" to neighbors who lost it: they must not do so "void of virtues", but first act rightly themselves and then instruct others. He adds a reading for the end of the world: the grace of faith must not return to Israel empty of the nations' fruit, but through great teachers.
+For [Bede](#c-97c4f2bb27373773), to send back the ark is to restore heavenly grace to the hearts of neighbors who once had it and lost it by straying, by advising them to repent. This must not be done "void of virtues": "let us hasten first to act rightly ourselves and then instruct others." He also applies the verse to the whole Church: at the end of the world the grace of faith should not return empty to Israel for its salvation, but, as it came to the nations through great teachers, so it should go back by great teachers.
 '''

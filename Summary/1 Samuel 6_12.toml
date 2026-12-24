@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "ce9fe76df15773a2"
-covering_hash = "ce9fe76df15773a2"
+covering_hash = "a9fc94233a36a4fe"
 input_count = 7
 text = '''
-The cows' unguided journey is read first as a sign. [Chrysostom](#c-8c4e65549bbcd944) gives the Philistine prophets' test: if the heifers went on "and neither the lowing of their young, nor their ignorance of the way, have any effect on them," the plague was God's hand. God "followed up the counsel of the prophets, showing condescension," so that "His very enemies themselves bore witness to the power of God." [Justin](#c-9d535c795757fb34) stresses that "the cows, led by no man, went not to the place whence the ark had been taken," but to the fields of a man named Oshea, Joshua's former name, showing "they were guided by the name of power."
+[Chrysostom](#c-8c4e65549bbcd944) and [Justin Martyr](#c-9d535c795757fb34) take the cows' unguided journey as a sign from God, the first of his power, the second of the name of Jesus. [Gregory the Dialogist](#c-1f0ea6e637c0d374) and [Bede](#c-917445d5df42f30a) read the cows as Christians on the road to heaven, and ask above all why they low and yet do not turn aside.
 
-**Lowing, yet not turning aside.** Gregory, in two works, reads the cows as believers who feel love for their kin without leaving God's road. In a Gospel homily [Gregory](#c-1f0ea6e637c0d374) says they "must be compassionate toward their neighbors through their love, while not deviating from God's way through their compassion"; in the Morals [Gregory](#c-1e9107ad244ee351) writes, "They feel love indeed shown by compassion but never bend their necks behind." [Bede](#c-917445d5df42f30a) gives an example: Paul at Caesarea, who "could not be swayed to the right or to the left by the love or tears of the children," and went on ready to die for the Lord Jesus (Acts 21).
+**Led by no one.** [Chrysostom](#c-8c4e65549bbcd944) stresses how unlikely the straight course was: the cows were unbroken to the yoke, did not know the way, and had calves lowing behind them. God stooped to bring about what the Philistines' own prophets had foretold, so that "His very enemies themselves bore witness to the power of God." [Justin Martyr](#c-9d535c795757fb34) looks to where they stopped, the fields of a man named Oshea, as Joshua was before he received the name Jesus. This showed, he tells Trypho, that the cows "were guided by the name of power", just as the people had been guided into the land by Joshua. He tells the story to help Trypho know Jesus, the Christ.
 
-**Right, left, and one path.** In his Commentary on 1 Kings [Gregory](#c-cb4cdb530178274f) reads the details another way. The straight road is afflicting the flesh with discretion: "To turn aside to the right is to press immoderately upon the virtue of abstinence," to the left is to indulge the flesh. "One path" is a single right intention behind good works, and the lowing is the daily labor of subduing carnal desire, which he ties to Paul's "Wretched man that I am" (Romans 7). The border of Beth-shemesh, to which the lords follow, is the measure of Scripture-teaching and good works that admits the worthy to contemplation.
+**The way to Beth-shemesh.** The name means "house of the sun". For [Gregory](#c-1e9107ad244ee351), to go there with the ark is "in company with heavenly knowledge to draw near to the seat of light eternal." [Bede](#c-f73e643b7a15a725) takes the cows as teachers and the road as Christ himself, who said "I am the way" and "I am the light of the world".
 
-**"The house of the sun."** Gregory's homily and the Morals both render Beth-shemesh "house of the sun": the [homily](#c-1f0ea6e637c0d374) links it to "the sun of righteousness," the [Morals](#c-1e9107ad244ee351) to drawing near "to the seat of light eternal." [Bede](#c-f73e643b7a15a725) makes the way itself Christ: "The teachers went straight through Christ, leading to the kingdom of heaven," for he is "the way, the truth, and the life" and "the light of the world."
+**"Lowing as they went".** In a homily, [Gregory](#c-1f0ea6e637c0d374) hears in the lowing the compassion that preachers and all believers owe their neighbors, "while not deviating from God's way through their compassion." In the Morals [Gregory](#c-1e9107ad244ee351) applies this to family: holy people love their kin and provide what they need, but do not let that fondness draw them from the straight path. In the commentary on Kings [Gregory](#c-cb4cdb530178274f) explains it differently: the cows low because holy people cannot subdue the desires of the flesh without daily struggle, and go forward because they persevere even so. [Bede](#c-917445d5df42f30a) thinks of teachers parted from those they love, and gives Paul as his example: his friends wept and begged him not to go up to Jerusalem, but he was ready to die there.
+
+**"To the right hand or to the left".** [Gregory](#c-cb4cdb530178274f), in the commentary on Kings, applies this to bodily discipline. To turn right is to press abstinence so far that the body can no longer help the spirit; to turn left is to indulge it. He reads "by one path" of doing good with a right intention, without seeking the world's rewards.
+
+**The lords who followed.** [Gregory](#c-cb4cdb530178274f) takes the border as the limit to which prelates should follow the ark. It may be understood, he says, as instruction in Scripture and good works, which admits the worthy to contemplation and keeps out the unworthy.
 '''

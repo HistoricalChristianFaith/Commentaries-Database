@@ -1,13 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "5800661aa544f6de"
 covering_hash = "5800661aa544f6de"
 input_count = 4
 text = '''
-[Gregory](#c-b640f1c50b304649) hears the question as the cry of the simple faithful, saddened at the heretics' fall: "If such wise men and philosophers are deceived in the knowledge of the highest truth, when can the unlearned and simple come to the knowledge of Him?" Yet they trust the Church, so "to whom shall He go up from us?" means seeking "a worthy teacher." He adds a reading about priests: the Beth-shemites are "dead priests and reprobate ministers of the sacred altar," who handle Christ's body and blood unworthily (1 Corinthians 11:29), while the faithful, trembling at so great a sacrament, look for worthier ministers. In another place [Gregory](#c-b26a62192383ff39) refers the fear to the burden of prelacy: to stand before God is to minister untouched by ambition or carnal desire, such ministers are rare, and "the little ones of Christ leave so great a burden to stronger men."
+Gregory and Bede send the ark in opposite directions. For [Gregory](#c-b640f1c50b304649), the men of Beth-shemesh are humble people looking for someone worthier than themselves to receive it; for [Bede](#c-23cbfc2566dc653e), they are contemplatives who pass on to lesser neighbors what they have been given.
 
-[Bede](#c-23cbfc2566dc653e) makes the men of Beth-shemesh, "the house of the sun," heaven's citizens on earth who, tasting a little of eternal light, "realize how much they are nothing of their own," then share with lesser neighbors the knowledge suited to them. For [Bede](#c-4d1ad48ccf6018f5) the ark's going from Beth-shemesh to Kirjath-jearim shows grace now kindling great hearts to contemplation and now helping beginners to bear good works.
+In the historical sense, [Gregory](#c-b640f1c50b304649) says, those who died were not worthy to see the ark, and the onlookers rightly ask who can stand: if the unworthy die by seeing, how will those who handle sacred things live? He also hears in the question simple believers who have watched wise men and philosophers be deceived about the highest truth. They doubt their own capacity, but not that the gift of divine knowledge is present in the Church, so "to whom shall He go up from us?" is a search for a teacher who does not stray from the truth. He then applies the verse to the Eucharist: the faithful tremble at so great a sacrament, fear to undertake its ministry, and seek ministers of a higher life.
+
+In a further reading, [Gregory](#c-b26a62192383ff39) refers the men's fear to the burden of church office: the Bethshemites are said to be struck down because "many who live well as subjects die as prelates," coveting the ark's outward glory. The one who stands before God is the minister of worthy life whom neither appetite for ecclesiastical honor nor carnal desire overcomes. Because such ministers are rare, the men ask who can stand; and because the "little ones" of Christ leave so great a burden to stronger men, they add the second question, to whom the ark shall go up.
+
+[Bede](#c-23cbfc2566dc653e) takes the men of the "house of the sun" as citizens of heaven still wandering on earth. Even a small taste of the eternal light shows them that they are nothing of their own; someone may seem to stand by human judgment, yet lies low in God's sight. After that ardor they share with their lesser neighbors as much spiritual knowledge as suffices for them. So [Bede](#c-4d1ad48ccf6018f5) explains the ark's move to Kirjath-jearim, the "city of forests": it signifies the active life, a great perfection but less than the contemplation signified by Beth-shemesh. Grace now kindles the great to contemplate, now helps humble beginners bear the fruit of good works.
 '''

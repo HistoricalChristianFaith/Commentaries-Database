@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "13f33b5c3967019b"
-covering_hash = "02b92c675e3ed916"
-input_count = 3
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "638409fb4e405de0"
+covering_hash = "638409fb4e405de0"
+input_count = 6
 text = '''
-[Gregory](#c-b5b61d26a225b4d2), in two passages of his Commentary on 1 Kings, and [Bede](#c-8ceeea47d1f6772b) read the verse allegorically: the ark is divine knowledge or heavenly mysteries, and for Gregory the new cart is a new way of life that carries it.
+Sending the ark away on a cart is read here both as a real trial of God's hand and as a figure of the Church and the soul. [Gregory the Dialogist](#c-f9162b3ce1f12f54) gives the fullest reading, explaining why the gold lies at the ark's side and what it means to let the ark go.
 
-**The ark on the cart.** For [Gregory](#c-b5b61d26a225b4d2) the ark is set on the cart because "the grace of divine knowledge is more widely opened" to such preachers; he also sees in it the ranks of prelates in the Church. [Bede](#c-8ceeea47d1f6772b) reads it as placing "the more secret parts of the heavenly mysteries, imbued with the new commandment of Christ," upon the cart and sets them forth as an example for all to follow, so that the Church may be sent to seek the remnant of Israel.
+**A trial God honored.** [Chrysostom](#c-8c4e65549bbcd944) recounts how the Philistines' own prophets told them to let the heifers go "with no man to guide them", so that it would be evident whether the plague was from God or an accident. God, he says, condescended to fulfil what these prophets had said, because the good was greater when his very enemies bore witness to his power. [Justin Martyr](#c-9d535c795757fb34) tells Trypho that the cows, led by no one, went to the field of a man named Oshea, the name Joshua (Jesus) first bore, and so were "guided by the name of power", as the people had been guided into the land by Joshua; he tells it to help Trypho know Jesus, the Christ. [Theodoret](#c-e37deade54aade07) sees in the ark's return with votive offerings a people brought back to their senses after Dagon's falls.
 
-**The golden vessels and the sending.** [Gregory](#c-f9162b3ce1f12f54) asks why the tumors and mice are now called golden vessels: sins already washed away by long weeping are recalled not in their ugliness but for humility and God's praise. They hang at the ark's side, not before it, "lest, while we gaze upon our weaknesses too immoderately, we become unable to be raised up to heavenly things." Letting the ark go means rulers free well-taught, proven subjects to order their own lives, only so they may hasten to the homeland, while still watching how they live.
+**The ark upon the cart.** For [Gregory](#c-b5b61d26a225b4d2) the cart is either the whole Church or each faithful soul, made new by love. It carries the ark when someone advances toward the eternal homeland with knowledge of spiritual mysteries, keeping what Scripture has taught by a new way of life.
+
+**The gold at its side.** The golden objects are the likenesses of tumors and mice, which to [Gregory](#c-f9162b3ce1f12f54) signify the memory of sins and temptations. They now have a more honorable name because sins not yet cleansed by tears must be looked at closely in their deformity, while those already washed away are only to be recalled from time to time, in humility. They lie beside the ark, not before it, lest gazing too much on our weaknesses keep us from rising to heavenly things.
+
+**"Send it away."** [Gregory](#c-f9162b3ce1f12f54) applies this to rulers who let those under them live "no longer by the command of a superior, but by the judgment of their own reason". Such freedom is only for those both taught in spiritual doctrine and firm in good conduct, and only so that they may reach heaven more swiftly; even then, good rulers keep watching over them. [Bede](#c-8ceeea47d1f6772b) sees instead the Church, adorned with the mysteries of faith and examples of virtue, sent to seek the remnants of the people of Israel.
 '''

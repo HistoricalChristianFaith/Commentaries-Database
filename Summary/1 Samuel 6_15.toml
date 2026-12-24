@@ -1,11 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "cd070c46d6c5b54f"
 covering_hash = "cd070c46d6c5b54f"
 input_count = 3
 text = '''
-[Gregory](#c-de6d4bb1b631457e) reads the Levites, "the assumed," as perfect preachers. Setting the ark and the box of gold on the great stone is humbling their hearers' knowledge and virtues by recalling Christ's humility (Philippians 2), for "amid sublime gifts, those can more truly think humbly of themselves who have learned more frequently to recall the greatness and humility of the Redeemer." "That day" is the light of preaching; the burnt offerings are contemplative union with God, and the sacrifices joined to them the humility that credits it all to divine goodness. [Bede](#c-0b126f17bca7fe38) gives two readings: ministers of the word lay the faith and the saints' examples in hearts "firm in Christ"; or the stone is "the people who glory in the law (for the law is written on stone)," receiving the ark when they accept the faith of grace. In another note [Bede](#c-021d612d2732d9b5) makes the burnt offerings those who have "crucified the flesh with its vices and desires" and present their bodies a living sacrifice.
+[Gregory](#c-de6d4bb1b631457e) and [Bede](#c-0b126f17bca7fe38) each see preachers in the Levites who set down the ark, but they explain the great stone differently. For [Gregory](#c-de6d4bb1b631457e), the stone points to Christ's humility. Perfect preachers set down the ark when they warn their people not to be puffed up by spiritual knowledge, and the box of gold when they speak to them about the splendor of life in such a way that they think more humbly of themselves. Those who have learned to recall often "the greatness and humility of the Redeemer" can more truly be humble amid sublime gifts, and he cites Philippians on Christ, who, being in the form of God, "emptied Himself".
+
+For [Bede](#c-0b126f17bca7fe38), the ministers of the word receive the faith and the examples of the saints from those who went before them in Christ, and place these not in a "base and lowly earthly breast" but in hearts they see are "firm in Christ". He also allows a second reading: the stone can be the people who glory in the law, which was written on stone, and the ark rests on it when they receive "the faith of grace".
+
+The offerings of the men of Beth-shemesh are, for [Gregory](#c-de6d4bb1b631457e), those of the perfect. Their burnt offerings are contemplation, which unites them to God in love; their sacrifices are the humility that credits this joy to God's goodness and not to their own merits. Someone who delights in heavenly things but does not overcome hidden pride by humility offers the first without the second. [Bede](#c-021d612d2732d9b5) explains the offerings by two texts of Scripture: those who belong to Christ "have crucified the flesh with its vices and desires", and believers are to present their bodies as "a living sacrifice".
 '''

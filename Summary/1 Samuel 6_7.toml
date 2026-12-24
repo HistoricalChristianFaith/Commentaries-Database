@@ -1,15 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "fef4709ffb2de536"
-covering_hash = "fef4709ffb2de536"
+covering_hash = "259f6ea9b397eebb"
 input_count = 4
 text = '''
-[Justin](#c-9d535c795757fb34) and [Chrysostom](#c-8c4e65549bbcd944) tell the episode as a test of whether God had sent the plague; [Gregory](#c-b5b61d26a225b4d2) and [Bede](#c-fb425aa2e048b9e5) read the cart and the kine allegorically.
+[Chrysostom](#c-8c4e65549bbcd944) explains why the Philistines' prophets asked for such unlikely animals. If untrained cows broke the yoke, or turned back to their lowing calves, the plague could be called chance; if they went straight on, it was plainly the hand of God. God stooped to bring the prophets' prediction to effect, he says, and the good was greater because "His very enemies themselves bore witness to the power of God." [Justin](#c-9d535c795757fb34) also takes the cows as a trial of whether God had sent the plague, but uses it to point Trypho to Jesus: led by no man, they went to the field of a man named Oshea, the name Joshua (Jesus) had first borne, and so were "guided by the name of power."
 
-[Chrysostom](#c-8c4e65549bbcd944) explains the diviners' reasoning: untamed heifers with first calves, unguided, would stray or turn toward their lowing young if the plague were chance. God "followed up the counsel of the prophets" so that "His very enemies themselves bore witness to the power of God." [Justin](#c-9d535c795757fb34) recounts the same test of cows "that had recently calved" and stresses where they went: to the field of a man named Oshea, Joshua's former name, showing they were "guided by the name of power."
+[Gregory](#c-b5b61d26a225b4d2) reads the verse as a figure of the Church. The cart is the whole Church or each faithful soul, and it is made new when one puts on the new man through the commandment of love. The two cows are holy preachers, who have the twofold love and bring converts to birth; they have known no yoke because no burden of crime subjects them to the devil. The calves are earthly desires, shut up at home when they are crushed at their first suggestion. Even holy preachers must keep doing this, since they have no lasting security in this life.
 
-For [Gregory](#c-b5b61d26a225b4d2), the cart is the Church or each faithful soul, its wheels the two Testaments, made new by Christ's commandment of love (John 15:12). The two cows are the preachers; their calves, shut up at home, are earthly desires crushed at their first suggestion; the absent yoke is the devil's dominion through crime. [Bede](#c-fb425aa2e048b9e5) makes the new cart putting off the old man and putting on the new (Ephesians 4); the unyoked kine are teachers in the twin love of God and neighbor, "free from the yoke of sin"; the calves kept home are "little ones and infants still in Christ" held under counsel until they grow.
+[Bede](#c-fb425aa2e048b9e5) likewise sees in the new cart the putting on of the new man, in one's own heart or in the brethren's, and adds that this is to be done "in the unity of Catholic peace." For him too the cows are teachers with the twin love of God and neighbor, free from the yoke of sin, who take up the burden of preaching or of the brethren's needs. But his calves are not desires: they are those still infants in Christ, to be held back "until they grow into a perfect man."
 '''
