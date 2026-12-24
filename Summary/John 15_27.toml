@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "38470bcc4c8822a9"
+covering_hash = "38470bcc4c8822a9"
+input_count = 9
+text = '''
+Christ names two witnesses, the Spirit and the disciples, and these commentaries ask how the two are joined and what fits the disciples for the task. [Augustine](#c-c81a979abdfcbf78) makes the first the cause of the second: because the Spirit shall bear witness, they shall too, "He in your hearts, you in your voices; He by inspiration, you by utterance."
+
+**How the Spirit's witness joins theirs.** [Bede](#c-24bcc82f625c804e), who reads the promise alongside the apostles' words in Acts, "we are witnesses of these words, and the Holy Spirit," explains it much as Augustine does: the Spirit inspires them to speak, and they provide the "outward testimony." [Theodore of Mopsuestia](#c-af4ad127feb51ca5) looks instead to miracles: when they speak, the Spirit will confirm their words "with evident signs."
+
+**"Because ye have been with me."** [Chrysostom](#c-af5e57954e9e3208), followed by [Theophylact](#c-9ee0a3e65dbf416a), takes this as the disciples' right to be believed: they have not heard from others, but were with Christ themselves, and the apostles later appeal to having eaten and drunk with him. The Spirit's witness then shows that their words are not said merely to please. Theophylact adds what they will attest: that by words and deeds Christ has left his opponents "without excuse."
+
+**"From the beginning."** [Aquinas](#c-93444fb3c1316de3) understands the beginning of Christ's preaching and miracles, so that they can testify to what they have seen and heard. He concludes that Christ worked no miracles in his youth, as some apocryphal gospels relate, but only from the time he called his disciples.
+
+**"Shall bear witness": not yet, but after the Spirit comes.** [Augustine](#c-793ac49748fc9c56) says that having been with Christ lets them preach what they know, but that they cannot do so at present, because the fullness of the Spirit is not yet in them. The love the Spirit sheds in their hearts will give the confidence they need. Peter is his example: frightened into denial by a maid's question, he was later the first to speak out for Christ before the crowds. [Bonaventure](#c-e063d760084f9ca3) likewise places this testimony after the Spirit's coming, and contrasts Peter's denial with his later answer to the chief priest: "We ought to obey God rather than men."
+'''

@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c632379e5314accb"
+covering_hash = "c632379e5314accb"
+input_count = 8
+text = '''
+[Augustine](#c-d64e91585065a842) hears Christ telling the disciples whose quarrel this is: "they will hate me in you, they will persecute me in you", and will not keep your word "just because it is mine". The main questions here are in what sense this is done for Christ's name, what comfort it gives, and what the persecutors do not know.
+
+**"For my name's sake."** [Augustine](#c-d64e91585065a842) takes up the question how the wicked can do this for Christ's name when they act from their own iniquity, and offers two ways to take the phrase: you will suffer at their hands for my name's sake, or they will do this because of my name, "which they hate in you". [Aquinas](#c-a342888eb536b37b) states the contrast directly: they act on Christ's account "not because they love me, but because they hate me", while the apostles suffer on his account because they love him. For [Bonaventure](#c-d709949cec33ca21) the persecutors' aim is to destroy the name.
+
+**Comfort for the persecuted.** [Chrysostom](#c-ecf0f31d2d99267a), followed by [Theophylact](#c-be65fb46fc543ef3), finds consolation in the fact that the Father is insulted along with the disciples. Theophylact adds an appeal: "if you love Me, endure what you suffer for My sake". [Cyril](#c-5f512d53761cf229) points to the reward: no one suffers for God without it, so the disciples may welcome the perils they might have dreaded, as the apostles rejoiced after being beaten by the council.
+
+**"They know not him that sent me."** [Cyril](#c-5f512d53761cf229) argues from the Son's oneness with the Father: whoever knew the Father's nature would know that the Son was begotten of him, so sin against the Son proves ignorance of the Father. He thinks the words "him that sent me", rather than "My Father", hint at "a double transgression": besides being ignorant of the Son's origin, the persecutors oppose the Father's wisdom in sending his Son to restore what had fallen. [Aquinas](#c-a342888eb536b37b) specifies that the knowledge they lack is perfect knowledge, a faith that "perfects the intellect and joins the affections to God". [Augustine](#c-d64e91585065a842) says that those who know the Father in this verse's sense cannot persecute the people Christ is gathering, since they are being gathered with them.
+
+**Can they hate one they do not know?** [Augustine](#c-f661c41e20a1a515) raises this elsewhere, because Christ goes on to say that they hate his Father. His answer is that people can hate a thing without recognizing it. The Jews of whom Christ spoke would have said, with no intent to lie, that they loved God. Yet they hated the truth that condemned their conduct, not knowing it to be the truth, and so they both did not know and hated the Father from whom it is born.
+'''
