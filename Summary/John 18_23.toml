@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a9b8589760707be4"
+covering_hash = "b67ed72b5d7d88be"
+input_count = 20
+text = '''
+Struck by an officer, Jesus answers with a question. [Augustine](#c-5b83cc8041f2f28e) asks what could be "truer, meeker, juster" than this reply, and then why Jesus did not turn the other cheek, as he had commanded. Other commentaries ask which words of his the officer is challenged to disprove, what the reply teaches about anger and about respect for priests, and how the Word of God can say "me" of a blow to his body.
+
+**"If I have spoken evil":** [Chrysostom](#c-ee4ba6b4189dd391) paraphrases: if you can lay hold on my words, declare it; if not, why strike me? The court should have refuted Jesus' answer or accepted it; a blow instead shows "a conspiracy, and a deed of tyranny." [Cyril of Alexandria](#c-8edaddfe6e51b414) calls this sort of reading the usual one but prefers another, which he offers as a possibility: the officer's sin is greater because he had earlier marveled at Jesus' teaching and exclaimed, "Never man so spake." [Theophylact](#c-570ea094816d6e65) also gives two readings. In his second, the officer is to tell the high priest of anything wrong Jesus taught in the synagogues; if he taught well and the officers marveled, why strike him now? [Aquinas](#c-44b72e7fb920eba7) likewise allows a reference either to the answer just given or to the earlier public teaching.
+
+**The other cheek:** [Augustine](#c-5b83cc8041f2f28e) replies that Jesus was ready to give his whole body to the cross, and so showed that such precepts are fulfilled "not by bodily ostentation, but by the preparation of the heart"; even an angry man can hold out his cheek. [Augustine](#c-2404e7d445646083), in a letter, adds that the outward act should be whatever seems most likely to benefit the other person. [Bonaventure](#c-d90ef41f8b3ff8d9) quotes Augustine's answer, and finds in the reply a kindness that "not only endured but also instructed," as Leviticus bids us reprove a brother openly. [Aquinas](#c-44b72e7fb920eba7), citing Augustine, argues that Scripture's commands are to be understood from how Christ and the saints acted: we must be ready to turn the cheek if it proves necessary, without being inwardly stirred up against the striker.
+
+**A lesson against anger:** [Chrysostom](#c-24ee5c9012857792) tells his hearers to repeat this verse as "a divine and continual charm" when anger comes, considering that the Master of the angels here gives account to a household slave. [Ambrose](#c-d8fe7d7f1abf8b0c) says that Christ, though able to avenge himself, "preferred to complain rather than to punish." [Jerome](#c-ebe9b9098aa17b7c) contrasts this patience with Paul's retort when he was struck, "God shall strike thee, thou whited wall," while insisting that he does not disparage the Apostle.
+
+**Honor for the priesthood:** [Cyprian](#c-6126c248a8fa8d3b) notices what Jesus leaves unsaid: he maintains his innocence but says nothing against the high priest. By behaving so toward false priests, he taught that true ones are to be fully honored.
+
+**"Why smitest thou me?":** For [Athanasius](#c-186b90fa5ce8c4b5), the Word, who cannot suffer in his own nature, says "Me" because the body struck was his own; he ascribed its sufferings to himself so that we might partake of his Godhead. [Ambrose](#c-2275126a16339f04) uses the same words against those who think Christ was injured in his divine nature: it "did not feel the stroke," yet the Word suffered by the flesh he had assumed.
+'''

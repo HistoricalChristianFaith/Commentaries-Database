@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3c87c13f80ce21d4"
+covering_hash = "3c87c13f80ce21d4"
+input_count = 16
+text = '''
+The main questions raised here are what moved Peter to follow, who the unnamed disciple is, and why the Gospel says that he knew the high priest. [Chrysostom](#c-27bd64a7285153d7) marvels that Peter, though so afraid, came as far as the hall when the others had retreated: love brought him there, and distress and fear kept him from going in, though he would have entered had he been permitted. He takes the other disciple to be the evangelist, playing down his own part.
+
+**"Simon Peter followed Jesus."** [Cyril](#c-70c205acde8e36b8) says that Peter, always moved by a more fervent passion, clings to his love for Christ and follows him "at the peril of his life", and that the other disciple goes with him with like courage. [Jerome](#c-ac79e8d0dc7936a9), commenting on Matthew's account, leaves open whether it was a disciple's love or human curiosity that made Peter wish to know what the high priest would decide, but still sets him apart from the ten who fled. Elsewhere in that work, [Jerome](#c-6ee04f05e24074ba) ties the distance to what was coming: "He who was going to deny the Lord followed from afar." For [Bonaventure](#c-b4077e8992356cd7) this following is itself the occasion of the denial: Peter was weak, yet wished to follow, and he did so imperfectly, from afar and with another as guide.
+
+**"Another disciple."** [Augustine](#c-c3719dcd68289418) will not affirm with confidence who this is, since the text does not say; perhaps it is John, who usually refers to himself this way, though with the addition "whom Jesus loved." [Cyril](#c-70c205acde8e36b8) says it is John, who withholds his name for fear of seeming boastful, since the righteous do not proclaim their own virtue. Why then mention himself at all? [Chrysostom](#c-27bd64a7285153d7), followed by [Theophylact](#c-0cdc6aae4b6b60ff), answers that readers should know he reports events in the hall more exactly than the other evangelists, having been inside.
+
+**"Known unto the high priest."** [Chrysostom](#c-27bd64a7285153d7) reads this as John turning praise away from himself: he got in through an acquaintance, not through greater courage. [Theophylact](#c-0cdc6aae4b6b60ff) and [Aquinas](#c-6946cf350a3330a6) explain it in the same way. [Cyril](#c-df9c7d815a80c61b) finds a different purpose: the detail shows how John could enter, and so that he himself "saw and heard what passed". Cyril also notes that John speaks of knowing the high priest, not of friendship. [Jerome](#c-aa94bf161fccd207), in a letter, does praise John's boldness: though of noble birth and known to the high priest, he was undaunted and brought Peter in. [Theodore](#c-91ffd442a9e61209) too says that John went in without fear, and adds that his frankness allowed him to be familiar with the high priest. [Aquinas](#c-6946cf350a3330a6) explains how a fisherman came to be known there: his father was either the high priest's servant or his relative. [Wilson](#c-ab85e5777e1ddc74), a modern writer, cites the verse as a sign that John's family was well-to-do and had respectable connections.
+
+**The two disciples together.** [Aquinas](#c-23486e1741ca3c0d) says that these two followed because they loved Christ more than the others did, and came together because a stronger love united them. Mystically, he takes Peter as the active life, which follows Christ by obedience, and John as the contemplative life, which follows by knowledge and contemplation. So, [Aquinas](#c-6946cf350a3330a6) continues, John enters with Jesus because contemplation is familiarity with him, while Peter stands outside because the active life is busy with exterior things.
+'''
