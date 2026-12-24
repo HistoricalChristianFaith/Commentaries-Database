@@ -1,17 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "1520d2de702bd4b3"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "da1947dd28db19f3"
 covering_hash = "da1947dd28db19f3"
-input_count = 5
+input_count = 6
 text = '''
-Most of the inputs treat David's oath as a rash vow not to be copied ([Augustine](#c-1febc6f70740000e), [Cassian](#c-94ae241a16972f4c), and [Bede](#c-cb3ffec92e3621e9) in a homily); [Origen](#c-7c8297e0483a1693) explains its crude phrase, and Bede's commentary reads it as a figure of the judgment hanging over the faithless ([Bede](#c-59e73c2c7d55fc3b)).
+David swears to wipe out Nabal's men by morning, and then does not do it. [Augustine](#c-1febc6f70740000e) and [Cassian](#c-94ae241a16972f4c) both trace the oath to anger and say that such rash swearing is not to be imitated. In his commentary on Samuel, [Bede](#c-59e73c2c7d55fc3b) reads David's threat as a figure of the Lord's judgment, deferred by mercy.
 
-**The rash oath.** [Augustine](#c-1febc6f70740000e) sets David beside Lot: "just as fear confounded the one [Lot] so that he was willing to prostitute his daughters, so did anger confound the other [David] so as to swear rashly." David's later forbearance was right, but the oath is no model, and he ought not to have let anger prevail so far, even against an ingrate. [Cassian](#c-94ae241a16972f4c) agrees that the oath, born of "anger and disturbance of mind," is not to be imitated, while David's choice to be "a breaker of his word" rather than keep it by cruelty is to be followed. [Bede](#c-cb3ffec92e3621e9), in a homily, draws the rule: when a careless oath would lead to "another more serious crime," it must be broken, and David, at Abigail's first entreaty, put his sword back and "did not feel that he had contracted any guilt."
+**The rash oath.** For [Augustine](#c-1febc6f70740000e), anger clouded David's sight, as fear had clouded Lot's, so that he did not see what he ought to have seen. We might with reason tell the righteous David, he adds, that he should not have become angry, not "even with an ingrate who returned evil for good"; and if anger did creep upon him, "as it does upon a man", it should not have prevailed so far that he swore to something he must either do in rage or leave undone and be forsworn.
 
-**"Any that pisseth against the wall."** [Origen](#c-7c8297e0483a1693) explains the phrase literally: "No one urinates standing, and that against a wall, unless he is at leisure," so David threatens even the carefree man who expects no harm, so long as he belongs to Nabal.
+**Breaking it.** [Cassian](#c-94ae241a16972f4c) uses the oath to show that we "neither can nor should carry out everything which we determine either with peace or disturbance of mind": David preferred to be thought a breaker of his word rather than keep his oath by a cruel deed, and it is this pardon and change of mind that we should follow. In a homily, [Bede](#c-cb3ffec92e3621e9) draws a rule for oaths sworn carelessly whose fulfilment would have dire consequences: we should willingly change them, and break the oath rather than commit a more serious crime to keep it. David, he says, did not feel that he had incurred any guilt by doing so. [Ambrose](#c-b3d402efd1044330) looks to Abigail's part in holding back David's revenge, and concludes that we should not only yield to timely entreaties but be pleased with them.
 
-**Under the figure of David.** In his commentary [Bede](#c-59e73c2c7d55fc3b) reads the threat to leave no one by morning as the Lord's judgment until "the morning of the universal judgment": not that every faithless Jew will die before then, but that all deserve death. As at Korah's rebellion, where Moses and Aaron's intercession turned the threatened destruction to mercy, the Lord defers the sentence through the intercession of the faithful.
+**"By the morning light".** In the commentary, [Bede](#c-59e73c2c7d55fc3b) hears in David the Lord speaking against the Jews who repaid his grace with faithlessness, persecution and the cross; the morning is that of the universal judgment. The words, he explains, do not mean that all the faithless among them will die before that day, but that they deserve death and damnation. As when Moses and Aaron interceded after Korah's sedition, what just judgment showed to be deserved is changed by mercy through the intercession of the faithful.
+
+**"Any that pisseth against the wall".** [Origen](#c-7c8297e0483a1693) takes the phrase as a picture of someone at ease, since no one does this "unless he is at leisure". David thus means that even the carefree man who expects to suffer nothing is included, provided he belongs to Nabal.
 '''

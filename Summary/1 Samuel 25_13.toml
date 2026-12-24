@@ -1,13 +1,15 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
 input_hash = "99f19192cbf1764a"
 covering_hash = "99f19192cbf1764a"
 input_count = 3
 text = '''
-Ambrose reads David's arming as anger held in check: "The warriors, too, prepared to take vengeance against Nabal, Abigail restrained by her prayers," and David was pleased to be stopped, showing that timely entreaties should be welcomed ([Ambrose](#c-b3d402efd1044330)).
+[Ambrose](#c-b3d402efd1044330) takes the scene morally, as a case of anger held in check. David's warriors were ready to take vengeance on Nabal, but Abigail restrained them by her prayers, and David was so pleased to be kept from his desire for revenge that he blessed her. So we ought "not only to yield to timely entreaties, but also to be pleased with them." The heathen make much of a philosopher who told his bailiff he would have punished him had he not been angry; David, Ambrose says, had already held back his armed hand in his indignation.
 
-[Bede](#c-9cc2344cf0d53279) weighs two allegories of the sword. It could be "the sword of the Spirit, which is the word of God," girded on by Christ and his preaching disciples; but since David is later stopped by Abigail's intercession, and the Church never prays that Christ withhold "the saving wound of his word," he prefers the sword as the destruction threatening the Jews after the Passion, which Christ and his ministers foretold rather than inflicted, and which the Church's intercession suspended "for more than LX years." [Bede](#c-ec877fae98d76e60) also reads the numbers: the four hundred are those "perfect in prudence, fortitude, temperance, and justice" who went out to preach, while the two hundred by the stuff, "content with the twin perfection of charity," stayed quietly with those they had already won for Christ.
+[Bede](#c-9cc2344cf0d53279) reads the arming of David and his men as a figure of Christ and his disciples. The sword can be understood as the word of God, with which Christ was girded when he preached the Gospel, and his disciples when they preached it too. But Abigail will plead against this sword, and the Church never prays that Christ should withhold "the saving wound of his word" from unbelievers. So Bede thinks it better here to see the destruction that threatened the Jews after the Lord's passion. Christ and his ministers wore that sword not by inflicting the punishment but by warning sinners that it would come unless they repented; and the Church's intercession held off the blow for more than sixty years.
+
+In the division of the company, [Bede](#c-ec877fae98d76e60) sees two ways of serving Christ. Those who followed are those found perfect in prudence, fortitude, temperance and justice, who followed the Lord into the work of preaching. Others, "content with the twin perfection of charity," preferred to live quietly with those they had already won for Christ rather than arm themselves for spiritual battles to win more.
 '''

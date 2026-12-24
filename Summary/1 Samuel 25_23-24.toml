@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on these verses (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6e8cb1cf5763fcbe"
+covering_hash = "6e8cb1cf5763fcbe"
+input_count = 4
+text = '''
+[Bede](#c-c8a5c83744251350), in his commentary on Samuel, reads Abigail's meeting with David as the synagogue coming to Christ. She hurries down from the donkey as the synagogue, recognizing Christ, "or rather, having itself been recognized by Christ," hastened to renounce its old way of life, which had zeal for God "but not according to knowledge." She bows to the ground and falls at his feet as it humbly owned itself "dust and ashes" and began to worship "the steps of the Lord's incarnation." Her plea is its prayer, either repenting for itself so as to be accepted by the Lord, or interceding for its people and unbelieving leaders, that they may not be struck corporally, while it testifies that the wicked are reserved for eternal punishment.
+
+The other texts look at what her entreaty did to David. [Ambrose](#c-b3d402efd1044330) draws from it that we should not only yield to "timely entreaties" but be pleased with them, as David was when he blessed her for holding him back from revenge. For [Cassian](#c-94ae241a16972f4c), in a conference of Abbot Joseph, it shows that not everything we determine should be carried out: when she interceded, David chose to be thought a breaker of his word rather than keep his oath by a cruel act. His rash oath, sworn in anger, is not to be copied, but his pardon and change of mind are. [Bede](#c-cb3ffec92e3621e9), in a homily, makes a similar point about an oath sworn carelessly: if keeping it would lead to a more serious crime, it should be broken, as David took back his threats at her "first entreaty" and did not feel he had contracted any guilt.
+'''
