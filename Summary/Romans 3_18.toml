@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "32ce7e1106d561ee"
-covering_hash = "0bb7371b986598fd"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "af7a8fea570c0d94"
+covering_hash = "167abbb0d849c5e0"
+input_count = 14
 text = '''
-[Origen](#c-131a8ded2737f5d1), [Ambrosiaster](#c-cfd619d639535f1f) and [Aquinas](#c-da47e9a3e64be18e) each explain "before their eyes," and [Bonaventure](#c-77c0f54a924c2493) treats the missing fear of God as the root of the vices listed before it.
+This verse closes the string of Old Testament sayings with which Paul, as [Origen](#c-11c55b1ebd92765e) explains, supports his charge that Jews and Greeks are all under sin. Some of these commentaries ask what it is to have, or to lack, the fear of God before one's eyes. Others ask where the words come from and whom they accuse.
 
-**"Before their eyes"** For [Origen](#c-131a8ded2737f5d1) the fear of God belongs "not these eyes of the flesh... but before the eyes of the mind": it is before the eyes of one who always asks what pleases and displeases God, taught by the law not to fear where no fear is needed. Whoever fears God fears neither human powers nor "the spiritual forces of wickedness," and this fear "renders a man perfect." He closes that the listed vices are not all found in each person, but together in all. [Ambrosiaster](#c-cfd619d639535f1f) notes that Paul did not simply say they lack fear: "seeing their own wicked deeds and not shuddering, they are said not to have the fear of God before their eyes." [Aquinas](#c-da47e9a3e64be18e) glosses it "in their plans."
+**"Before their eyes."** [Origen](#c-b8dee270c13dd5ce) takes these as "the eyes of the mind", not of the flesh. The fear of God is before the eyes of anyone who always thinks upon it and asks what pleases and displeases God, but such a person must be taught from God's law, so as not to fear where there is no need. [Ambrosiaster](#c-cfd619d639535f1f) notes the wording: Paul says there is no fear of God "before their eyes" because they see their own wicked deeds and do not shudder. [Aquinas](#c-da47e9a3e64be18e) explains the phrase as "in their plans".
 
-**Fear as restraint and root** [Ambrosiaster](#c-cfd619d639535f1f) ties the lack of fear to lack of understanding, since "the fear of the Lord is the beginning of wisdom." [Aquinas](#c-da47e9a3e64be18e) makes fear the second restraint from evil, citing Sirach that "without fear a person cannot be justified." [Bonaventure](#c-77c0f54a924c2493) reads the whole list as flowing from this verse: "Where there is no fear, there is neither wisdom nor justice nor grace," so the fear of God is necessary for anyone who would have them. [Augustine](#c-5efaf770a0ffc604) observes that these people do not say "There is no God," yet they do not fear him.
+**Not a denial of God.** [Augustine](#c-5efaf770a0ffc604) observes that these people do not say, "There is no God;" and yet they do not fear him.
 
-**Its source** [Origen](#c-8e80f965e55c3f09) notes that it is written in the Psalms, and [Jerome](#c-ad673871050ec580) that it stands "at the beginning of the thirty-fifth psalm," the eighth and last verse of Paul's chain. [Theophylact](#c-16a9e3281e29720f) says that after Isaiah's words Paul again brings in David's, showing the prophets in agreement against the Jews; [Theodoret](#c-b32c20c45b3a0b9d) speaks of "the testimony of David as exactly adapted to the matter in hand."
+**What the fear of God does.** For [Origen](#c-b8dee270c13dd5ce), whoever fears God fears neither the powers of this world nor the spiritual forces of wickedness, and this fear so perfects a person that nothing is lacking. [Bonaventure](#c-77c0f54a924c2493) makes its absence the reason for the evils listed before it: without fear there is "neither wisdom nor justice nor grace", the mind turns to malice, iniquity in deed follows, and the way of peace, which he takes as the way of the grace of the Holy Spirit, stays unknown. [Cyprian](#c-1e93c2c10b194b3a) applies Paul's description, ending with this verse, to the envious, whose hatred makes them ready for violence.
+
+**Where the words come from.** [Jerome](#c-ad673871050ec580) answers a question from Eustochium: why does Paul use eight verses that the churches read in the thirteenth psalm but the Hebrew lacks? Paul, he replies, wove them together from the Psalms and Isaiah, and this last one stands at the beginning of the thirty-fifth psalm (as he numbers it). People who missed this art, he says, then looked for a place in Scripture to put the passage. [Theophylact](#c-16a9e3281e29720f) also gives this verse to David, and thinks Paul returns to him after Isaiah to show the prophets in complete agreement. [Theodore of Mopsuestia](#c-d57976ba4bab93ee) says Paul did not treat the passage as prophecy: what David said of transgressors was still a good summary of Paul's own day, much as preachers apply such texts to their congregations.
+
+**Who is accused.** [Origen](#c-11c55b1ebd92765e) hears Scripture itself charging Jews and Greeks alike, so that neither can boast against the other, since each is saved by God's mercy. [Origen](#c-cc22532d710bea91) also thinks that not every vice listed is found in each person, but one in one and another in another, the whole range being filled by all together. [Ambrosiaster](#c-cfd619d639535f1f) limits the "all" of the passage to the wicked portion of the people, who can still be converted if they wish. [Chrysostom](#c-a3f3967ff6f424c0) sees Paul turning again to accuse the Jews, using the prophets to restrain them before he speaks openly of salvation by grace.
 '''

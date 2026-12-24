@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "be55080e7f657885"
-covering_hash = "be55080e7f657885"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ca0842bfb4c47874"
+covering_hash = "ca0842bfb4c47874"
+input_count = 10
 text = '''
-On "much every way", [Theodoret](#c-da3fec66f40fffe4) lists what the phrase covers (God chose their ancestors, freed them from Egypt, worked miracles, gave the law and prophets) and says Paul names only the law because it was "the highest honour", other nations having only "that knowledge which nature gives". [Ambrosiaster](#c-4ca337b0803c2e57) also has Paul mention only the Law as "their greatest praise", through which they learned right from wrong; with it came their other privileges, though the advantage belongs to "those who believe". [Aquinas](#c-cbae05e6fe9a6642) reads "much" as the size and "every way" as the number of advantages, the chief being that God's words were committed to them "as to his friends". For [Eusebius of Emesa](#c-e5d064895ed7f0e6), "To begin with" starts no list: what Paul begins with "is comprehensive of all good things".
+What advantage does Paul grant the Jew? [Chrysostom](#c-7b02c5faef339f8e), followed by [Theophylact](#c-44bfeffb7e484fdf), stresses that he names a gift of God and not anything the Jews had done well. [Origen](#c-a05660a836e5f9fb) asks who among them truly received the oracles, and [Ambrosiaster](#c-4ca337b0803c2e57) limits the advantage to Jews who believe.
 
-**"Committed"**: [Chrysostom](#c-7b02c5faef339f8e) notes that Paul counts "not their well doings, but the benefits of God", as [Theophylact](#c-5e08f01eddfbaec1) also says ("not the merits of the Jews, but the gifts of God"). Chrysostom rejects taking "entrusted" as "the Law was believed in", since the next verse ("what if some did not believe?") rules it out: it means "that God entrusted the same to them". [Theophylact](#c-44bfeffb7e484fdf) glosses it "Given, committed to their care", "a benefaction of God, not their own superiority".
+**"Much every way: chiefly"** Paul names only one advantage. [Theodoret](#c-da3fec66f40fffe4) says the phrase covers much more, including the choice of their ancestors, the rescue from Egypt, the miracles and the prophets. Paul is content to mention the law because it was "the highest honour": other nations had only the knowledge nature gives. [Eusebius of Emesa](#c-e5d064895ed7f0e6) explains that no second item follows because the first is "comprehensive of all good things". [Aquinas](#c-cbae05e6fe9a6642) takes "much" of the greatness of the advantages and "every way" of their number. The chief one is that God's words were committed to the Jews "as to his friends".
 
-**Oracles, not letters**: [Origen](#c-a05660a836e5f9fb) asks whether books or sense are meant, since many Jews learn all their lives without reaching the truth. The oracles were truly entrusted to Moses, the prophets, the wise, the seven thousand and the apostles; "to those who read and do not understand, and who read and do not believe, the letter alone has been entrusted". In another passage [Origen](#c-9de6dfc8336ef2bd) grants the Jews more in "laws and letters" but the Gentiles more in faith; denies the oracles to Samaritans, who reject the prophets and so lack even the killing letter, and to heretics, who keep only the letter that kills; reads Moses breaking the tablets as showing that "the honor and the power of the law lay not in the letters, but in the spirit"; and urges each to receive the oracles as he can bear them, keeping them in chastity of heart and body.
+**"Were committed"** [Chrysostom](#c-7b02c5faef339f8e) takes this to mean that God held the Jews of such account that he put the Law into their hands. He rejects the view of some that it means the oracles were believed, since Paul is showing their ingratitude and at once adds, "what if some did not believe?"
+
+**The letter or the oracles?** [Origen](#c-a05660a836e5f9fb) notes that Paul says "oracles", not "letters". Those who read without understanding or believing have been entrusted with the letter alone. The oracles belong to those who understand and believe what Moses wrote, and so believe also in Christ. Among the Jews he counts Moses, the prophets, the wise and the apostles. The Gentiles now have the oracles too, but the Jews had them first. [Origen](#c-9de6dfc8336ef2bd) adds that where laws and letters are in question the Jews have more, but where faith is in question, the Gentiles do. He then urges each reader to take in the oracles according to their strength, whether as solid food, milk or vegetables.
+
+**Does this contradict Galatians?** [Jerome](#c-5069586b32526735) faces the objection that, if Christ profits nothing to those who have been circumcised, circumcision cannot profit those who keep the Law, as Romans says it does. He answers that Romans was written to believers from both peoples, and that Paul tempered his judgment so that neither would be offended. Galatians addressed Gentile believers who were turning back to the Law. Jerome still holds that circumcision profits nothing.
 '''

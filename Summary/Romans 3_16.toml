@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "d3c4685d3c960334"
-covering_hash = "eef2b6153fefa4b3"
-input_count = 10
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "58d950c47d7151cf"
+covering_hash = "0eee6c584e6cb502"
+input_count = 16
 text = '''
-The readings differ over what "destruction and misery" are: the sinners' own wrecked course, the harm they do to others, or the punishment awaiting them. [Aquinas](#c-ddacd0573457aecb) gives the last two as alternatives.
+Is this the ruin sinners bring on others, or the ruin they meet themselves? [Aquinas](#c-ddacd0573457aecb) allows both. The words may name injuries: the wicked "crush others by oppressing them" and strip them of their goods. Or they may name punishment: their deeds, like paths, lead them to misery, with destruction as the oppressive punishment they suffer for their sins and misery as damnation, the loss of eternal happiness.
 
-**The ruin of their own way**: Reading "contrition and misery," [Origen](#c-bd603e6c26494007) excludes the contrition of the repentant heart; this is the contrition "by which sinners are said to break the yoke of the Lord and to cast it from their necks," and the misery is that of the man who "though he was in honor, did not understand" and became like the senseless beasts. [Theophylact](#c-ec9ff8b7c6704514) identifies destruction and misery with sin itself, "for nothing destroys the soul like sin, by its crooked path": virtue, natural to us, makes the path smooth and level, while vice, against nature, with its deficiencies and excesses, makes it uneven, and also prepares punishment afterward. [Ambrosiaster](#c-faca1589e12cfe9d) says that because they were quick to do evil, their path is "troubled and unhappy." For [Augustine](#c-5efaf770a0ffc604) "all the ways of evil men are full of toil and misery," which is why the Lord calls the weary to his easy yoke.
+**A hard road for those who walk it.** [Augustine](#c-5efaf770a0ffc604) says that all the ways of evil men are "full of toil and misery", and hears Christ's answer in the call to those who labour and are heavy laden: his easy yoke and light burden are the way of peace they have not known. For [Theophylact](#c-ec9ff8b7c6704514) the "destruction and misery" is sin itself, since "nothing destroys the soul like sin". Virtue, our natural good, makes a smooth and level path; vice, contrary to nature, carries us now up, now down, and prepares punishment afterward as well.
 
-**Harm or punishment**: [Aquinas](#c-ddacd0573457aecb) first reads the words as injuries they inflict, crushing others by oppression and reducing them to wretchedness by taking their goods; alternatively, the words designate "the punishment rather than the sin," destruction being the punishment they suffer for their sins and misery the damnation that refuses them eternal happiness.
+**"Destruction."** [Origen](#c-bd603e6c26494007), whose text reads "contrition", warns that this is not the contrite heart of repentance, which God does not despise, but the breaking by which sinners "break the yoke of the Lord" and cast it from their necks. The misery is that of a man who was in honor, did not understand, and became like the senseless beasts.
 
-**Sources**: [Origen](#c-8e80f965e55c3f09) does not recall where the line is written but suspects one of the prophets. [Jerome](#c-3cecdf02aa3ab662) found it in Isaiah, noting that many wrongly think it taken from Psalm 13, and [Theophylact](#c-16a9e3281e29720f) likewise assigns it to Isaiah, alongside David, in accusing the Jews. [Theodoret](#c-b32c20c45b3a0b9d) speaks of Paul adding "the testimony of David," cited briefly where all the prophets could have been called.
+**Where the words come from.** [Origen](#c-11c55b1ebd92765e) could not fully recall, but suspected one of the prophets. [Jerome](#c-ad673871050ec580) traces them to Isaiah: Paul wove several psalms and Isaiah together, and people who did not know this art of his looked for a place to put the whole passage and set it in the thirteenth psalm, though the Hebrew does not have it there.
+
+**Whom they accuse.** [Origen](#c-11c55b1ebd92765e) takes the chain of testimonies as proof from Scripture that Jews and Greeks are all under sin, so that neither can boast against the other. [Origen](#c-cc22532d710bea91) adds that not every vice listed is found in each person, but one in one and another in another, so that the whole range is filled up in all of them together. [Chrysostom](#c-a3f3967ff6f424c0) sees Paul turning again to accuse the Jews through the prophets, to hold them in check before he speaks of salvation by grace; [Theophylact](#c-16a9e3281e29720f) too has David and Isaiah stand as accusers of the Jews. [Theodore of Mopsuestia](#c-d57976ba4bab93ee) says Paul did not treat the passage as prophecy: what David said about transgressors was still a good summary of Paul's own day, as preachers still apply such texts to their congregations.
+
+**Applied to envy and to the fear of God.** [Cyprian](#c-1e93c2c10b194b3a) finds the envious described here, with their threatening looks, mad words and hand ready for slaughter. [Bonaventure](#c-77c0f54a924c2493), in the 13th century, ties the verse to the one that ends the list: where there is no fear of God there is "destruction and unhappiness", so whoever wants grace, justice and wisdom needs that fear.
 '''
