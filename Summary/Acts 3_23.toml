@@ -1,19 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "2c6971af4341881a"
-covering_hash = "20b75fa27465732f"
-input_count = 8
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "9ea33987f33eacc0"
+covering_hash = "127c8d37760dd5cd"
+input_count = 10
 text = '''
-The threat is read as the sanction behind "him shall ye hear" ([Chrysostom](#c-1538a6df25b00fb2)); [Ambrose](#c-b9ba29fa94c19aef), [Bede](#c-1038631f9fab6a0a) and [Theophylact](#c-376e96006705d2ec) ask who is destroyed and what the destruction is.
+What does it mean for a soul to be "destroyed from among the people"? [Theophylact](#c-376e96006705d2ec) answers that the soul, being immortal, "is not completely destroyed" but falls from the good state in which it had been placed, as Judas was destroyed by being shut out from the ranks of the apostles. Its destruction is the loss of the blessings it would have tasted had it lived in a way pleasing to God. [Bede](#c-b96c79d0da54e71d) understands it as exile from "the ranks of the elect".
 
-**The threat**: [Chrysostom](#c-1538a6df25b00fb2) notes that Peter does not stop at "hear him" but adds the threat; "And then the greatness of the punishment" ([Chrysostom](#c-3ce08b67697d5c43)): the text, like "Until He put His foes under His feet" in Peter's first speech, holds subjection, disobedience and punishment together. The threat also shows Christ was not simply like Moses, and that "Moses himself threatens those that should not hear" ([Chrysostom](#c-2d8f1555dcd474f7)). [Bede](#c-7eaabe094c9ec47c) sums it up: with the law and prophets as witness Peter teaches "that the Lord must be listened to by all nations, condemning indeed the unbelievers and granting the faithful eternal blessing."
+**Peter's wording.** [Bede](#c-b96c79d0da54e71d) notes that Peter keeps the sense of Moses' sentence, not its words. Deuteronomy has God say, "I will be the avenger"; Peter puts "cut off from the people" to show more plainly what form that vengeance takes. Bede finds the same freedom in many other places where the apostles and evangelists draw on the Old Testament, so that the matter may be clear.
 
-**Who is cut off**: [Ambrose](#c-b9ba29fa94c19aef) applies it to the Jewish people, which, not hearing this prophet, "was destroyed from the people," ceasing to be the people of God. [Bede](#c-1038631f9fab6a0a) draws a parallel: as those who disdained Moses' law were expelled from the promised land by enemy nations, so "those who have scorned the teaching of evangelical grace will be cast out from the assembly of the saints by avenging spirits."
+**Like Moses, and more.** For [Chrysostom](#c-2d8f1555dcd474f7), the threat itself shows that Christ "was not simply like unto Moses", since every soul that will not hear him is to be destroyed. He adds that it is Moses himself who threatens those who refuse to hear. [Bede](#c-1038631f9fab6a0a) draws out the likeness: as those who disdained Moses' law were driven from the promised land by enemy nations, so those who scorn the teaching of the Gospel will be cast out from the assembly of the saints "by avenging spirits".
 
-**Peter's wording**: [Bede](#c-b96c79d0da54e71d) observes that Deuteronomy 18 has God say "I will be the avenger"; Peter kept "the sense" rather than the words, putting "cut off from the people" to show that divine vengeance makes those who scorn heaven's commands "exiles from the ranks of the elect." The apostles, he says, commonly quote the Old Testament this way.
-
-**"Destroyed"**: [Theophylact](#c-376e96006705d2ec) denies that the immortal soul is annihilated: its destruction is "the deprivation of those blessings which it would have tasted if it had lived in a manner pleasing to God," as Judas was destroyed by exclusion from the ranks of the apostles.
+**Who must hear.** [Bede](#c-7eaabe094c9ec47c), in his commentary, takes the verse to teach that all nations must listen to the Lord, with condemnation for unbelievers and eternal blessing for the faithful. [Ambrose](#c-b9ba29fa94c19aef) applies it to the Jewish people: because they did not hear this prophet, they "ceased to be the people of God". Christ is the true prophet, he says, because he knows the future without another's gift and himself spoke in the prophets. The [Pseudo-Clementine Homilies](#c-27d74eec7940a0b8) have Christ claim the prophecy as his own, with the warning that whoever will not hear that Prophet "shall die".
 '''

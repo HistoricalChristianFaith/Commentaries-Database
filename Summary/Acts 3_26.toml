@@ -1,17 +1,17 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "ce0def832cbc35f9"
-covering_hash = "58b5982598cf0c09"
-input_count = 10
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "dd5ef7bf05b5114f"
+covering_hash = "dd5ef7bf05b5114f"
+input_count = 9
 text = '''
-The verse is read for why the Jews are addressed "first," even those who crucified him ([Chrysostom](#c-aa7ab97c5ec4f5fd)), for what "having raised up his Son" implies, and for the kind of blessing Christ brings.
+[Chrysostom](#c-b06a9340e8803c0f) is struck by who is being blessed. Peter's hearers have done "deeds worthy of condemnation" and may still obtain pardon; and Peter says not that the Son was sent to save them, "but what is greater; that the crucified Jesus blessed His crucifiers."
 
-**"Unto you first"**: [Chrysostom](#c-aa7ab97c5ec4f5fd): "To others indeed also, but to you first who crucified Him." [Oecumenius](#c-fb64f08602db847c) says the same, adding that he was sent before the cross and after the resurrection, and [Theophylact](#c-cdc8c2cefbd27d56) follows: "but to you, who crucified and killed Him, He sent Him first." For [Chrysostom](#c-918dc33103fa01fd) the word means they are not castaways but are to become "promoters and authors of them to others." [Hilary](#c-3e9772f36bfbc9d7) says the Lord came to his own, "awaiting the first fruits of faith from those people he took his roots from," the others to be saved by the apostles' preaching. [Remigius](#c-1c5443d0e109f975) says he was sent especially to the Jews "because He taught them by His bodily presence." For [Bede](#c-38efc8a0e1610e1a) Peter soothes his hearers to make them readier to believe: "the Healer of the whole world chose to visit and bless them first."
+**"Unto you first."** The Son was sent to others also, [Chrysostom](#c-aa7ab97c5ec4f5fd) explains, "but to you first who crucified Him"; [Theophylact](#c-cdc8c2cefbd27d56) says the same. [Chrysostom](#c-918dc33103fa01fd) adds that they are "not to feel like castaways": far from having no share in these blessings, they are meant to become "promoters and authors of them to others." [Bede](#c-38efc8a0e1610e1a) hears Peter soothing the Jews to make them readier to believe, since "the Healer of the whole world chose to visit and bless them first."
 
-**"Having raised up his Son"**: [Chrysostom](#c-918dc33103fa01fd) stresses that the Son was sent after the crucifixion and resurrection, and that "to bless you" shows the favor is the Father's, not Peter's. [Bede](#c-076202aa24ebb7d7) notes that Peter calls the same Son of God the seed of Abraham, "due to the twofold nature of Christ," against the error of Manes and Nestorius.
+**"Having raised up his Son."** [Chrysostom](#c-918dc33103fa01fd) takes these words of the Resurrection: the Son is sent to them even after he had been crucified. [Oecumenius](#c-fb64f08602db847c) says he was sent both before the cross and after the resurrection. [Bede](#c-076202aa24ebb7d7) notes instead that the one called Son of God here is the same who is called the seed of Abraham, because of Christ's twofold nature. No one should think him merely a man, or suppose one son human and another divine, the snare in which he says Manes and Nestorius were caught. [Irenaeus](#c-4531c54a5b0f4f10), quoting the whole speech, finds in it no other god proclaimed, but the Son of God who was made man and suffered, and by whom the promise made to the fathers was fulfilled.
 
-**"To bless you, in turning away"**: [Chrysostom](#c-b06a9340e8803c0f) says Peter puts not "To save you, but what is greater; that the crucified Jesus blessed His crucifiers." The blessing is a great one, more than remission: a transgressor released from his sins is not thereby blessed; "he is simply released from his sins" ([Chrysostom](#c-918dc33103fa01fd)). [Oecumenius](#c-fb64f08602db847c) makes it conditional: "To bless and save you, if then you yourselves would choose to turn away from your wickedness," and [Theophylact](#c-cdc8c2cefbd27d56) says the same. [Cassiodorus](#c-ff03bf9f42027ff9) speaks of the Lord "who would be able to save every man from his own wickedness."
+**"In turning away every one of you from his iniquities."** This is how Christ blesses, says [Chrysostom](#c-918dc33103fa01fd), "not in a general way." He calls the blessing a great one, for turning from sins is not in itself enough to remit them, much less to confer a blessing; a transgressor released from his sins is not thereby also blessed. [Oecumenius](#c-fb64f08602db847c) and [Theophylact](#c-cdc8c2cefbd27d56) attach a condition: he was sent to bless and save them, if they themselves choose to turn from their wickedness. [Cassiodorus](#c-ff03bf9f42027ff9), summarizing the speech, gives the promise as this: that from Abraham's seed would come the Lord, who "would be able to save every man from his own wickedness."
 '''

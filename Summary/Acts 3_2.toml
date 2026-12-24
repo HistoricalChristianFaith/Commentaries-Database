@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "02795a66ec8b800e"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "77627855d7163989"
 covering_hash = "d70379ac6881c022"
-input_count = 9
+input_count = 10
 text = '''
-[Chrysostom](#c-5f36982ec7dd9b10) stresses how hopeless the case was: "The disease was in the nature of the man, and baffled the art of medicine"; he had been lame forty years, as [Cyril of Jerusalem](#c-fe6086e70798fe66) also says, could not earn his own bread, and was "conspicuous both from the place, and from his malady." He asked alms "and he did not know who the men were."
+Some of these commentators ask what the verse's details prove about the healing that follows: a lifelong disease, a public place, a man left unnamed. [Arator](#c-8b5845dd3f81d924) and [Bede](#c-17d263a3dee8dad0) read the scene as a figure, with Israel as the lame man and Christ as the Beautiful Gate.
 
-**Why he was not brought to Christ**: [Chrysostom](#c-73cc20c94aab8d90) suggests his bearers were "certain unbelieving men, that haunted the temple," since they did not bring him to the apostles either; [Oecumenius](#c-2f73e96d5244a55c) gives unbelief, and for their not bringing him to the apostles either, envy of Christ or unbelief; [Theophylact](#c-6d27b2940e3418e3) gives unbelief in Christ's healings. Chrysostom adds that Luke names the places "to give evidence of what he relates." [Erasmus](#c-55167092ac2e3ac7) is blunter: others set him at the crowded gate "for gain," since those entering a temple give freely, "or wish to seem so disposed."
+**"Lame from his mother's womb".** For [Chrysostom](#c-5f36982ec7dd9b10) the disease was "in the nature of the man, and baffled the art of medicine": the most obstinate diseases are those people are born with, and in forty years no one had cured him. [Cyril of Jerusalem](#c-fe6086e70798fe66) sees in his healing the fulfilment of the prophecy that the lame man shall "leap as an hart".
 
-**Why he is unnamed**: [Oecumenius](#c-2f73e96d5244a55c), closely matched by [Theophylact](#c-6d27b2940e3418e3), answers "because even the apostles did not know him," which removes any suspicion of favor or of friends staging cures; afterwards they "had no leisure" for what profits nothing, and the man was known to all simply by his ailment. Theophylact adds that his lameness from birth was known "From common report," or from the man himself after the healing.
+**Laid at the gate for alms.** [Chrysostom](#c-73cc20c94aab8d90) says that the writer mentions the places "to give evidence of what he relates". [Erasmus](#c-55167092ac2e3ac7), in the 16th century, looks at the business of begging: the man was put there for gain, at the most crowded gate, and his misfortunes supported many. Beggars know that people entering a temple are disposed to give alms quite freely, "or wish to seem so disposed".
 
-**Israel at the gate**: [Arator](#c-8b5845dd3f81d924) reads the man as "Israel, lame in its heart," whose guilt bars entrance, carried by Isaiah, Daniel and the prophets to the gate "which signifies Jesus by its name." [Bede](#c-17d263a3dee8dad0) likewise: "The Beautiful Gate of the temple is the Lord"; the law and the prophets carry weak Israel there, but it is Peter's, holder of the keys, to lead him in. Elsewhere [Bede](#c-d6d9f541da423371) takes "from his mother's womb" as Israel rebellious "from the very first times of the given law," like Jacob, blessed but limping.
+**Why he is not named.** [Oecumenius](#c-2f73e96d5244a55c) answers that the apostles themselves did not know him, so no one could suspect them of favoring an acquaintance or of a pretended cure. [Theophylact](#c-6d27b2940e3418e3) gives much the same reasons, though he offers the avoidance of suspicion only as a possibility, and adds that it seems to him many people did not know the name either, and called him simply "the lame man" because his illness was so well known.
+
+**Why he was not brought to Christ.** [Chrysostom](#c-73cc20c94aab8d90) suggests that his bearers were perhaps unbelievers, since they did not present him to the apostles either. [Theophylact](#c-6d27b2940e3418e3) likewise thinks that perhaps some who frequented the temple did not believe in Christ's healings. [Oecumenius](#c-2f73e96d5244a55c) too suggests that perhaps some at the temple were unbelieving. For the failure to bring him to the apostles, he gives two possible reasons: envy of Christ, or unbelief, since people did not yet think so great a miracle could be worked.
+
+**Israel at the gate that is Christ.** In [Arator](#c-8b5845dd3f81d924), guilt keeps the lame man from entering, and those who carry Israel, "lame in its heart", to the gate are prophets such as Isaiah and Daniel, who proclaim Christ's miracles in obscure words. [Bede](#c-17d263a3dee8dad0) has Israel, unable to go on its own, carried by the law and the prophets. They can only set their hearers at the gate; to lead them inside belongs to Peter, who received the keys of heaven for his confession. [Bede](#c-d6d9f541da423371) also explains the lameness from birth: Israel was rebellious from the first days of the law, not only toward the incarnate Lord. He finds this figured in Jacob, who came from wrestling the angel blessed but limping, as the people were partly blessed through faith and partly lame through disbelief.
 '''

@@ -1,17 +1,21 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-19"
-model = "claude-opus-5-5"
-input_hash = "1820db90abb3b045"
-covering_hash = "deea9dcd180bfa89"
-input_count = 9
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "0d908cef1273f05b"
+covering_hash = "0d908cef1273f05b"
+input_count = 11
 text = '''
-Comment on this verse centres on the title "Prince of life," which [Oecumenius](#c-1c56f403da06766c), [Theophylact](#c-09dc72e1e6edb4f6) and [John Cassian](#c-81d96e858eca04ea) give as "Author of life," and on the apostles' claim to be witnesses.
+In the title "Prince of life" (or "Author of life") [Chrysostom](#c-cc3582bdf99f211e) hears a covert statement of Christ's power. The prince of evil would be the one who first brought forth evil; so the Prince of life must be "He Who has Life from Himself", and he takes Peter to be showing that Christ raised Himself. [Oecumenius](#c-1c56f403da06766c) and [Theophylact](#c-b9a24d747c7efb02) draw the same conclusion from the title.
 
-**"Killed the Prince of life"** [Chrysostom](#c-913c99b14249bce0) notes that Peter now says not only "Ye denied" but "Ye slew" Him: he held back while his hearers were hardened, and "when their minds are most moved, then he strikes home," as one chides drunk men only once they are sober. [Theophylact](#c-09dc72e1e6edb4f6) sharpens the contrast with the previous verse: "they freed a criminal and killed a benefactor." [Ambrosiaster](#c-1b0f96423956f503) says the Jews deserved punishment all the more for not knowing "Christ the Creator": "At God's behest we recognize Him as the author of our life," and God adds the Gentiles to this gift.
+**"Whom God hath raised"**: Why then does Peter say that God raised Him? [Chrysostom](#c-e7c2ba59ef079f4a) answers that Peter "did but condescend to their low attainments": one whose name raised up a lame man needed no other's help to rise.
 
-**The title and the resurrection** In another passage [Chrysostom](#c-cc3582bdf99f211e) finds Peter speaking "covertly concerning Christ's power, showing that He raised Himself": as the author of murder is he who first originated it, "so also the Prince (or Author) of Life must be He Who has Life from Himself." So "Whom God hath raised," he adds, was a condescension to their weakness, for He whose name raised the lame man "needed not Another's help for His rising again" ([Chrysostom](#c-e7c2ba59ef079f4a)). [Oecumenius](#c-1c56f403da06766c) states the same inference briefly, and [Theophylact](#c-09dc72e1e6edb4f6) gives it as "having life in Himself and as the Cause of life, He raised Himself." [John Cassian](#c-81d96e858eca04ea) uses the phrase against those who measure God by human rules: "how can we think that the Author of life was Himself deprived of life," yet Peter says it, so the God born of Mary is the God who was crucified.
+**"And killed"**: [Chrysostom](#c-913c99b14249bce0) notes that Peter does not stop at saying they denied Christ, but says they slew Him. He held back such language while his hearers were hardened, and strikes home once they are able to feel it, as we rebuke drunkards only when they are sober. [Theophylact](#c-b9a24d747c7efb02) stresses that they had the opportunity to release Christ: if they released a robber, they could all the more have released an innocent man, yet they "freed a criminal and killed a benefactor".
 
-**"Whereof we are witnesses"** [Chrysostom](#c-14ef79bf5aed29f0) observes that Peter no longer appeals to David and the prophets but to "the College of Apostles," since he now has a right to be believed; [Oecumenius](#c-1c56f403da06766c) and [Theophylact](#c-09dc72e1e6edb4f6) make the same point. In his Genesis homilies [Chrysostom](#c-4c913145320a9cab) points to a further witness: the man who feared a servant girl now accuses the multitude alone, and "the clearest proof of the resurrection would be the freedom of speech of this blessed man."
+**How can the Author of life die?** [Cassian](#c-81d96e858eca04ea) uses the verse against measuring God by human rules. If it seems unreasonable that Mary bore God, who was before her, it must seem just as unreasonable that the Author of life was deprived of life; yet Peter says so. [Irenaeus](#c-4531c54a5b0f4f10), quoting the whole speech, says that Peter was not proclaiming another god, but the Son of God, "who also was made man, and suffered".
+
+**"We are witnesses"**: Peter had earlier cited David for the resurrection, says [Chrysostom](#c-14ef79bf5aed29f0); now that he has a right to be believed, he appeals to the apostles themselves. [Chrysostom](#c-e7c2ba59ef079f4a) adds that, had they not been truly persuaded that Christ had risen, they would not have sought a dead man's honor instead of their own. In a homily on Genesis, [Chrysostom](#c-4c913145320a9cab) finds the clearest proof of the resurrection in Peter's boldness: the man who before the cross could not bear a servant girl's threat now says such things to a raging crowd.
+
+**The author of our life**: [Ambrosiaster](#c-1b0f96423956f503) turns to believers, who at God's behest recognize Christ as the author of their life. To this gift God adds the Gentiles, a sign that we are saved by grace.
 '''
