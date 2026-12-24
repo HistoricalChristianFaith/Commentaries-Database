@@ -1,15 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-22"
-model = "claude-opus-5-5"
-input_hash = "7039ad50dcb1daac"
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "b254c3fc3a518f86"
 covering_hash = "b254c3fc3a518f86"
-input_count = 8
+input_count = 9
 text = '''
-[Chrysostom](#c-79e232212ce9f2b6) finds "two gifts of God" here: freedom from sin, and being made servants of righteousness, "which is better than any freedom," as if someone freed an orphan carried off by savages and also gave him a kind father and "very great dignity". [Theophylact](#c-281702d4b8c17ad8) follows him: two benefits, the second of which "constitutes great glory for you." [Origen](#c-f76f1afddbe53a42) calls the verse "an exposition of the things he said above" and asks who frees from sin: "It is therefore the truth that frees from sin, and the knowledge of the truth." Since justice is one of a choir of virtues, serving it means serving truth, wisdom, chastity and piety too: "there is one hall of all the virtues."
+[Chrysostom](#c-79e232212ce9f2b6), followed by [Theophylact](#c-281702d4b8c17ad8), finds two gifts of God in this verse: being freed from sin, and being made servants of righteousness. Chrysostom calls the second "better than any freedom". It is as if someone rescued an orphan carried off by savages, and then also set a kind father over the child and gave the child great dignity. So God did more than free us from our old evils: he handed us over "to the safe keeping of righteousness" and led us to an immortal life.
 
-**Whose service.** [Ambrosiaster](#c-9d1c1f528dc471ae) identifies righteousness with Christ, "for he himself is righteousness," and says we serve it "from the will, not from fear." [Ambrose](#c-84ba67b441d2d253) draws from this verse and the one before it that "Justice, therefore, can be acquired by learning," and urges zeal for "the form of the Gospel teaching." [Pelagius](#c-9e4c6df933b91ac1), whom a council condemned, says this freedom follows "the teaching and example of Christ, who has taught us to get rid not only of sins but also of opportunities to sin."
+**"Made free from sin."** [Origen](#c-f76f1afddbe53a42) asks who does the freeing, and answers that it is the truth and the knowledge of it, since Jesus told those who had believed in him that, if they believed his word, they would know the truth and it would set them free. [Pelagius](#c-9e4c6df933b91ac1), whom a council condemned, points to Christ's teaching and example, by which we learn to get rid "not only of sins but also of opportunities to sin".
 
-**No return.** [Theodoret](#c-a06717ea0429c9d3) and [Aquinas](#c-21de90e9a0cb72f9) both draw the consequence that the two services exclude each other. Theodoret: having taken "the yoke of righteousness," "it is not possible therefore that bearing the latter you should yield to the commands of the former." Aquinas: "it is not lawful for a slave to subject himself to the dominion of an opposite master," so it is not fitting to desert justice, since "you were bought with a price".
+**"Servants of righteousness."** For [Origen](#c-f76f1afddbe53a42), righteousness (or justice) here stands for all the virtues: whoever is freed from sin will also serve truth, wisdom, chastity and piety. He understands the psalm's "gates of justice" in the same way: they open on all the virtues, since "there is one hall of all the virtues". [Ambrosiaster](#c-9d1c1f528dc471ae) takes serving righteousness as obeying Christ, who "himself is righteousness". This service comes from the will and not from fear, and he says we serve God through the law of nature, not the law of Moses: by nature, which God fashioned, we know our Creator and have been led to faith.
+
+**How righteousness is reached.** [Ambrose](#c-84ba67b441d2d253) reads the verse with the one before it, on obeying the "form of teaching": if teaching brings us to justice, then justice "can be acquired by learning", and we should apply ourselves with zeal to the Gospel. [Ambrose](#c-80cc085e1f1f9519) also asks, since we serve either sin or justice, which slavery is more tolerable and richer in fruit. Sin's wage is death, which has no fruit, only shame at what we have done.
+
+**No going back.** [Theodoret](#c-a06717ea0429c9d3) reasons that whoever has cast off sin's slavery and taken up the yoke of righteousness cannot, while bearing it, yield to sin's commands. [Aquinas](#c-21de90e9a0cb72f9) gives two reasons against returning to sin. It is unfitting for someone freed by another's graciousness to go willingly back into slavery, and it is not lawful for a slave, here of justice, to submit to an opposite master.
 '''
