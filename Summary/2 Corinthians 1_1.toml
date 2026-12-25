@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "14b58db890c5bb5c"
+covering_hash = "c2361eec105af6cf"
+input_count = 7
+text = '''
+Several of these commentators read details of this greeting as fitted to the Corinthians' situation. On why Paul calls himself an apostle here, two explanations pull apart. For [Ambrosiaster](#c-10fcfbb8f976b2e7) he is "secure about them" now and so proclaims the title confidently, whereas in the first letter he said he was called an apostle, though those led away from his tradition did not approve him. For [Aquinas](#c-bddc0e53a4dd87cc) the Corinthians were "obstinate and rebellious", and the dignified name is meant to curb their boldness; to the quarrelling Romans he had called himself a servant, to teach them humility.
+
+**Paul's name and authority.** [Pelagius](#c-144d7b3027efee3e), whom a council condemned, asks why Paul names himself before his addressees, against the normal custom: he writes as an apostle to people accountable to him, as secular judges do to those under their authority. Paul also avoids saying "Paul and Timothy", since they were not both apostles; he did say it to the Philippians, where stressing his authority was less necessary.
+
+**"By the will of God."** [Ambrosiaster](#c-10fcfbb8f976b2e7) takes this as proof that the apostleship is valid: Paul was made an apostle by the will of Christ, who always does what pleases the Father. [Aquinas](#c-bddc0e53a4dd87cc) hears two things denied: Paul does not come as a false apostle who was never sent, nor was he given to the people in God's anger.
+
+**"Timothy our brother."** [Chrysostom](#c-988a46f92b68a3db), followed by [Theophylact](#c-17a0dbd0dd5fe1f1), explains that Timothy had been sent to Corinth, had proved his worth there and had returned to Paul; "brother" makes him an object of respect. Chrysostom adds that it shows Paul's humility, since Timothy was far inferior to him. [Ambrosiaster](#c-10fcfbb8f976b2e7) thinks Timothy's name tells the Corinthians that Paul has heard from him of their good will in accepting rebuke. [Aquinas](#c-bddc0e53a4dd87cc) gives a different reason: they might have believed that Timothy had maliciously reported to Paul the things he writes about. He is a brother, Aquinas says, by faith and also by dignity, as a bishop. Titus too had been sent to them, [Theodoret](#c-b0250c02e1a29df7) notes, but is not named with Paul because he was carrying this letter.
+
+**"The church of God ... with all the saints."** [Chrysostom](#c-988a46f92b68a3db) says "Church" binds the Corinthians together, for it could not be one while its members stood apart; greeting all Achaia through them both honours them and unites the whole nation. "Saints" implies that anyone impure has no share in the greeting. [Theophylact](#c-17a0dbd0dd5fe1f1) follows him, adding that all in Achaia were wavering and so are offered "a common remedy". For [Theodoret](#c-b0250c02e1a29df7) the wider address declares that all deemed worthy of salvation "are one body"; for [Ambrosiaster](#c-10fcfbb8f976b2e7), being joined to the saints of other churches lets the Corinthians know they have made progress. [Didymus](#c-de37897380fdee32) finds "with all the saints" ambiguous: either the saints who were with Paul, or all those at Corinth.
+'''

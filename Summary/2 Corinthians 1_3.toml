@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "6b0b09510a63b0c3"
+covering_hash = "6b0b09510a63b0c3"
+input_count = 14
+text = '''
+[Chrysostom](#c-d286d9081fb72dcc), followed by [Theophylact](#c-c81779fe2fa4a919), hears in this blessing Paul's answer to a complaint. The Corinthians were hurt that he had not come as promised and seemed to prefer others. By thanking God for mercy, Paul hints at the great dangers that held him back and from which he was delivered. Both also note his humility: he credits the rescue to God's mercies, not to his own merit. [Ambrosiaster](#c-97f935f4e3a7cecd) connects the verse instead with Paul's earlier rebuke: it consoles those who were grieved by it and gives them hope of mercy once they are converted.
+
+**"God, even the Father of our Lord Jesus Christ."** [Theodoret](#c-62dfc4f9b8da60e5) puts a stop after "Blessed be God", because "he is our God, but the Father of our Lord Jesus Christ." [Theophylact](#c-c81779fe2fa4a919) punctuates the same way, but allows the words to be taken together: the one Christ has him as God by his humanity and as Father by his divinity. [Aquinas](#c-59a8495fbc5dba41) takes "God" as the entire Trinity and "Father" as the person of the Father. For [Cyril of Jerusalem](#c-4e9b20fd0a758946), to think of God is to think at once of the Father, so that Father and Son are given one undivided glory.
+
+**What "blessed" means.** [Didymus](#c-8add7e8ead3823de) says God alone is blessed, because he gives blessing and does not receive it from another. [Aquinas](#c-59a8495fbc5dba41) distinguishes two kinds of blessing: God's produces good in us, while ours only acknowledges that he is good and the giver of all good.
+
+**"The Father of mercies."** [Chrysostom](#c-d286d9081fb72dcc) says Paul, like David, names God to suit the occasion, here a rescue from "the very gates of death"; he adds that the title fits because mercy is God's own special attribute, the "most inherent in His nature." [Bernard](#c-6daf56e2612cc217) says God has the title because it is innate in him "always to have mercy and to spare." [Ambrosiaster](#c-97f935f4e3a7cecd) explains the plural "mercies" by the variety of sins, and takes the title to show that through mercy God remakes penitents, so that they are not only pardoned but restored to their former state.
+
+**"The God of all comfort."** [Aquinas](#c-59a8495fbc5dba41) separates the two titles: mercy takes misery away, while comfort supports us under evils that come. Other things may comfort us in some evils, but only God does so in all. [Chrysostom](#c-3086de4ac0c94681), in another homily, uses the titles to urge sinners to run to God, whose "unceasing work" is to comfort the afflicted, "even if they have countless sins."
+
+**Against Marcion and the Arians.** [Tertullian](#c-756c1ebd8e173ef3) argues that the "Father of mercies" can only be the Creator, who spared the Ninevites and pardoned David, and not Marcion's god, who is given the title only from the time of his alleged revelation and has not first been shown to exist. [Ambrose](#c-7634c29db0ebf3ff) answers Arians who thought the name Paraclete, "consoler", lowered the Holy Spirit: the Father too is called "God of consolation".
+'''

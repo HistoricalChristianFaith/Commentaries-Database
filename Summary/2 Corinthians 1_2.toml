@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "303aa3b7b0279d50"
+covering_hash = "df0898ab84fd6c78"
+input_count = 3
+text = '''
+Why does Paul name both the Father and Christ in his greeting? [Ambrosiaster](#c-03bbfa5b76444526) answers that "the gift of God and of Christ is one": Paul wishes the Corinthians a share in the grace of God, which is also Christ's. [Didymus the Blind](#c-01486d8e8fca93b5) says that the Son does the works the Father does and gives the gifts the Father gives. From this he concludes that, though we know God as Father, we are still servants of Jesus Christ. We call him Lord, not "brother", because he is the only begotten Son "by nature, not by adoption", and Lord of all who have been made children of God.
+
+[Thomas Aquinas](#c-6d0ad63e8708d18b) first explains the two gifts as extremes that contain all other goods between them: grace is the beginning of all good things, and peace is "the general end of the mind". He then allows two readings of "God our Father". It can mean the whole Trinity, which is our Father by creation and governance; Christ is then added not as an additional person but because of the humanity he assumed, since all good things come to us from the Trinity through his Incarnation. Or it can mean the person of the Father alone, who is our Father "by appropriation", although the entire Trinity is our Father; "the Lord Jesus Christ" can then refer to the person of the Son. The Holy Spirit is then not mentioned because, as Aquinas cites Augustine, he is the bond of Father and Son and is understood whenever the two are named.
+'''

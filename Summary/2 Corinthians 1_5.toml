@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "74ffb8ccb74e9bda"
+covering_hash = "74ffb8ccb74e9bda"
+input_count = 9
+text = '''
+Two questions come up in several of these commentaries: whether the consolation matches the sufferings or outstrips them, and what makes the sufferings "of Christ". [Origen](#c-b0213bd2f877187c) reads Paul as giving an equal measure in the present life, while [Chrysostom](#c-b5040068e7aa9f31), followed by [Theophylact](#c-d98325a67537a04b), says the comfort far exceeds the affliction.
+
+**How much consolation?** [Origen](#c-b0213bd2f877187c) notes that Paul did not say consolation abounds "beyond measure": "as great as the sufferings are, so great also are the consolations." But he limits this to the consolation given to the just in the present life; the future glory is not according to the measure of the sufferings, but beyond it. Exhorting to martyrdom, [Origen](#c-5cc10fd566a3563e) draws the consequence: all who mourn shall be comforted, "yet perhaps not equally", since they share in the consolation in proportion to their share in Christ's sufferings. Whoever longs for abundant consolation should therefore eagerly welcome those sufferings. [Chrysostom](#c-b5040068e7aa9f31) argues from the same word the other way: Paul does not say that "our comfort is equal to our sufferings" but that it "aboundeth". [Theodoret](#c-169f1295a774709a) observes only that the word is used of both, to show the greatness of each.
+
+**"The sufferings of Christ".** For [Chrysostom](#c-b5040068e7aa9f31), calling the sufferings Christ's is already a comfort, prior to the consolation itself, since nothing gives such joy as to be partaker with Him. He also takes "abound" to mean that the apostles suffered even more than Christ did. This is not presumption, he says: as they did greater works than His, yet all by Him, so their greater sufferings are all of Him who comforts them and fits them to bear them. Paul therefore restrains the bold saying by adding "through Christ". [Aquinas](#c-2485be3ef35113d7) offers two senses: sufferings begun by Christ, who bore our sins, and continued in the apostles, then the martyrs, and finally sinners who patiently bear God's anger for their sins; or sufferings endured for Christ.
+
+**Consolation through Christ.** [Ambrosiaster](#c-1bc1ebeed0a1639c) explains that he for whom we suffer is himself present, consoling us by rescuing us from affliction. [Ambrose](#c-645c7aad6e81e6e6) adds a limit: "not every suffering is worthy of consolation", but the suffering which is through Christ. He also urges those facing greater temptations to ask the Word of God all the more for exhortation, lest they give way.
+
+**The contemplative reading.** [Isaac of Nineveh](#c-a9ae80ca6ff40d8f) applies the verse to the soul's knowledge of the cross, which is hidden within its sufferings and perceived by sharing in them. The consolation that grows with Christ's suffering in us "means contemplation, which is psychic sight", and it is in contemplation that the Father quickens the soul that has died the death of Christ.
+'''
