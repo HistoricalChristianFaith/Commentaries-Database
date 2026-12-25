@@ -376,9 +376,12 @@ def newest(rows, key):
 
 
 def settled_rows(tool, book, n, ledger, key):
-    """A check's outcomes in a chapter: of its last finished run, which judged everything there; before that has ended, by the ledger."""
-    r = load(run_dir(tool, book, n) / 'result.json')
-    return r['outcomes'] if r.get('status') == 'done' else newest(ledger, key)
+    """A check's outcomes in a chapter: of its last finished run, with those of earlier runs whose blocks it did not read again;
+    before that has ended, by the ledger."""
+    r, old = (load(run_dir(tool, book, n) / f) for f in ('result.json', 'earlier.json'))
+    if r.get('status') != 'done':
+        return newest(ledger, key)
+    return newest([*old['outcomes'], *r['outcomes']], key) if old.get('signature') == r['signature'] else r['outcomes']
 
 
 def waiting_filing(book, n, ledger):

@@ -424,6 +424,19 @@ if prompt.startswith('# Filing reviewer') and 'for abroad' in prompt:
         self.go()
         self.assertEqual((kinds(), self.result()['kept']), (['only copy', 'LONG summary'], 0))
 
+    def test_what_waits_stays_listed_when_only_new_blocks_are_read(self):
+        """A chapter finished under an earlier prompt gets a new block: the proposals left to the owner there are still listed."""
+        self.a_book()
+        self.go()
+        for path in self.pipe.glob('runs/Colossians_*/result.json'):
+            path.write_text(json.dumps({**json.loads(path.read_text()), 'signature': 'c3ae7661ec154cd3'}))
+        prompt = self.pipe / 'prompts/read.md'
+        prompt.write_text(prompt.read_text() + '\nchanged\n')
+        self.put('Basil/Colossians 2_9.toml', block('a newcomer'))
+        self.commit()
+        self.go()
+        self.assertIn('only copy', [w['kind'] for w in self.result()['waiting']])
+
     def test_agents_of_a_killed_tool_are_ended(self):
         self.put('Abel/Colossians 4_1.toml', block('slow'))
         self.commit()

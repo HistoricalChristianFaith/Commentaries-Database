@@ -21,6 +21,8 @@ The agents can only read, search and list files. GK Chesterton, CS Lewis and JRR
 It applies nothing if a job failed, the git index has staged changes, or a father folder it would touch has uncommitted
 changes (another session). Fix that and run the same command: finished work is kept, unless its packet, prompt or model
 changed. A finished chapter is not read again unless blocks came in since, other than from the two checks; to force it, delete its folder in `runs/`.
+So that a change of prompt doesn't have every finished chapter read again, add the old signature (in `result.json`) to `STILL_GOOD` in
+check_filing.py; then only blocks that came in since are read, under the new prompt.
 
 A removal is applied only if the father has the same passage under another filing; otherwise it is listed for the owner.
 

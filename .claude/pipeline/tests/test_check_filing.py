@@ -458,6 +458,64 @@ class Case(unittest.TestCase):
             self.assertIn('already done', self.go())
         self.assertEqual((len(self.calls()), len(self.commits()), len(self.decisions())), (2, 2, 1))
 
+    def test_chapter_done_under_an_earlier_prompt(self):
+        self.put('Abel/Colossians 4_1.toml', block('one'))
+        self.go()
+        path = self.pipe / 'runs/Colossians_4/result.json'
+        done = self.result()
+        for signature, kept in ((check_filing.Chapter.STILL_GOOD[0], True), ('0' * 16, False)):
+            path.write_text(json.dumps({**done, 'signature': signature}))
+            self.assertEqual('already done' in self.go('--no-apply'), kept)
+        path.write_text(json.dumps({**done, 'signature': check_filing.Chapter.STILL_GOOD[0]}))
+        self.put('Abel/Colossians 4_2.toml', block('new'))  # a new block is still read
+        self.commit()
+        self.assertNotIn('already done', self.go())
+        self.assertIn('new', self.calls()[-1]['prompt'])
+
+    def test_new_block_under_a_new_prompt(self):
+        """Only the new block is read, also when the first try stops at the usage limit."""
+        self.put('Abel/Colossians 4_1.toml', block('one'))
+        self.put('Abel/Colossians 4_9.toml', block('nine'))
+        self.go()
+        path = self.pipe / 'runs/Colossians_4/result.json'
+        path.write_text(json.dumps({**self.result(), 'signature': check_filing.Chapter.STILL_GOOD[0]}))
+        prompt = self.pipe / 'prompts/read.md'
+        prompt.write_text(prompt.read_text() + '\nchanged\n')
+        self.put('Abel/Colossians 4_2.toml', block('new'))
+        self.commit()
+        before = {c['prompt'] for c in self.calls()}
+        self.plan({'new': [{'special': 'limit'}, {}]})
+        self.go(code=3)
+        self.go()
+        asked = ''.join(c['prompt'] for c in self.calls() if c['prompt'] not in before)
+        self.assertEqual([w in asked for w in ('<<<\none', '<<<\nnine', '<<<\nnew')], [False, False, True])
+        self.assertIn('already done', self.go())
+        self.assertEqual([len(self.result()['covered'])], [3])
+        prompt.write_text(prompt.read_text() + '\nchanged again\n')  # and the prompts since then are not still good
+        before = {c['prompt'] for c in self.calls()}
+        self.go()
+        asked = ''.join(c['prompt'] for c in self.calls() if c['prompt'] not in before)
+        self.assertEqual([w in asked for w in ('<<<\none', '<<<\nnine', '<<<\nnew')], [True] * 3)
+
+    def test_stopped_under_a_prompt_that_is_still_good(self):
+        """A stop at the usage limit, then another change of prompt; the one before is still good too."""
+        self.put('Abel/Colossians 4_1.toml', block('one'))
+        self.go()
+        path = self.pipe / 'runs/Colossians_4/result.json'
+        path.write_text(json.dumps({**self.result(), 'signature': check_filing.Chapter.STILL_GOOD[0]}))
+        prompt = self.pipe / 'prompts/read.md'
+        prompt.write_text(prompt.read_text() + '\nchanged\n')
+        self.put('Abel/Colossians 4_2.toml', block('new'))
+        self.commit()
+        self.plan({'new': [{'special': 'limit'}, {}]})
+        before = {c['prompt'] for c in self.calls()}
+        self.go(code=3)
+        also = self.result()['signature']
+        prompt.write_text(prompt.read_text() + '\nchanged again\n')
+        self.go(patch=f'check_filing.Chapter.STILL_GOOD += ({also!r},)')
+        asked = ''.join(c['prompt'] for c in self.calls() if c['prompt'] not in before)
+        self.assertEqual([w in asked for w in ('<<<\none', '<<<\nnew')], [False, True])
+
     def test_blocks_from_the_duplicate_check_are_known(self):
         self.put('Abel/Colossians 4_1.toml', block('one'))
         self.go()

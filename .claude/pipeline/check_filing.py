@@ -114,8 +114,9 @@ def past_rulings(b):
         if e.get('hash') != b['hash'] or common.nfc(file).split('/')[0] != b['father'] or action == 'flag':
             continue
         if e.get('tool'):
+            old = ' (Made under a stricter rule on parallels, since dropped.)' if e['date'] <= '2026-12-24' else ''
             out.append(f'- {e["date"]}, {status}: {describe(e, Path(file).stem)}. The last reviewer: '
-                       f'{e["reviews"][-1]["reason"]}')
+                       f'{e["reviews"][-1]["reason"]}{old}')
             continue
         # The verse-summary skill's rows keep only the proposer's reason, not the reviewer's.
         if status == 'edited':
@@ -134,6 +135,7 @@ def past_rulings(b):
 class Chapter(common.Chapter):
     TOOL, HEADING, UNIT = 'check_filing', 'Filing check', 'verse'
     PROMPTS, REVIEW_SCHEMA = {'read': 'read', 'review': 'review'}, REVIEW_SCHEMA
+    STILL_GOOD = ('c3ae7661ec154cd3',)  # until 2026-12-24; then the rule on parallels was loosened, for books to come
 
     def scan(self):
         """Every block whose filed range starts in this chapter, in verse order."""
@@ -160,12 +162,29 @@ class Chapter(common.Chapter):
         finally:
             self.blocks = blocks
 
+    def judged_earlier(self):
+        """{'blocks': [[file, hash]], 'outcomes': [...]} of the runs under prompts that are STILL_GOOD. Those blocks are not read
+        again beside a new one: the saved answers serve only the prompt they were given for."""
+        saved, r = (common.read_json(self.dir / f, {}) for f in ('earlier.json', 'result.json'))
+        parts = [saved] if saved.get('signature') in (self.signature(), *self.still_good()) else []
+        if r.get('status') == 'done' and r.get('signature') in self.still_good():
+            parts.append({'blocks': r['covered'], 'outcomes': r['outcomes']})
+        return {k: [x for p in parts for x in p[k]] for k in ('blocks', 'outcomes')}
+
+    def run(self, apply):
+        if not self.already_done() and (old := self.judged_earlier())['blocks']:  # kept apart: result.json is overwritten
+            common.write_json(self.dir / 'earlier.json', {'signature': self.signature(), **old})
+        return super().run(apply)
+
     def read_jobs(self):
         """[(name, verse, blocks)]: a job per verse, more when its quotes pass PACKET_CHARS."""
-        out = []
-        for v in sorted({common.parse_range(b['stem'])[1] for b in self.blocks}):
+        out, old = [], {tuple(x) for x in self.judged_earlier()['blocks']}
+        if old:
+            old |= {tuple(x) for e in common.read_jsonl(common.DECISIONS) if e.get('tool') == 'check_filing' for x in e.get('now', [])}
+        blocks = [b for b in self.blocks if (b['file'], b['hash']) not in old]
+        for v in sorted({common.parse_range(b['stem'])[1] for b in blocks}):
             parts, size = [[]], 0
-            for b in self.blocks:
+            for b in blocks:
                 if common.parse_range(b['stem'])[1] == v:
                     if parts[-1] and size + len(b['quote']) > PACKET_CHARS:
                         parts.append([])

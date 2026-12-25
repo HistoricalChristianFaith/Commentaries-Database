@@ -814,13 +814,18 @@ class Chapter:
 
     # -------- the whole chapter
 
+    STILL_GOOD = ()  # signatures of earlier prompts whose finished chapters are not to be read again
+
     def signature(self):
         return sha16('|'.join([self.claude.model, READ_EFFORT, REVIEW_EFFORT, *self.prompts.values()]))
+
+    def still_good(self):
+        return self.STILL_GOOD if self.claude.model == MODEL else ()  # another model was asked for: judge afresh
 
     def already_done(self):
         """Every block here was judged by a finished run (or put here by an applied proposal)."""
         r = read_json(self.dir / 'result.json', {})
-        if r.get('status') != 'done' or r.get('signature') != self.signature():
+        if r.get('status') != 'done' or r.get('signature') not in (self.signature(), *self.still_good()):
             return False
         known = {tuple(x) for x in r['covered']}
         known |= {tuple(x) for e in read_jsonl(DECISIONS) if e.get('tool') == self.TOOL

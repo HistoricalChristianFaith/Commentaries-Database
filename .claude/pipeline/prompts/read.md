@@ -35,8 +35,19 @@ If a text starts mid-argument ("he", "this", "the same") and you cannot tell wha
   as one argument gets the whole range; one confined to a single verse gets that verse alone.
 - A passage about some other verse, in any book, belongs there.
 - One text may be filed under several separate verses when it truly expounds or applies each of them.
-- Comment on an event or saying told in several books may stand under each parallel, unless it turns on one
-  book's own wording or order.
+- **Parallels stay in every book that has them** (the owner's wish). When several books tell the same event, parable or
+  saying, comment on it may stand under each telling, even if it explains wording, order or details that only one of
+  them has (Jerome on "he added *in spirit*" serves readers of Luke 6:20 too). The same goes for two parables so alike
+  that they are read together (the wedding feast and the great supper; the talents and the pounds). A saying counts
+  wherever it is repeated, in another setting too. Unless an exception below applies, never move a text away from such a
+  parallel: keep that filing, and add the verse it explains if he has nothing of the text there.
+  Another parallel may be added like any other filing, if the text has something substantial to tell a reader of that
+  telling; that it follows another book's wording is no objection. Don't add parallels for the sake of completeness.
+  Not parallels: different events that resemble each other (the sinful woman of Luke 7 and the anointing at Bethany;
+  the two feedings), and an Old Testament verse with the places that quote it. A parallel filing is still wrong if its
+  range takes in verses the text doesn't treat (narrow it), if its main point is untrue of that telling (Jerome on
+  Matthew 4:10, "*behind* is not said to him": Luke 4:8 has "Get thee behind me"), or if it says nothing that bears on
+  that telling (a bare count of the miracles in Matthew's order).
 - Filings the owner makes on purpose, always ok: a work's prologue under the book's first verse; a passage on Christ's
   descent into Hades under Ephesians 4_8-9, even if it never quotes it.
 
