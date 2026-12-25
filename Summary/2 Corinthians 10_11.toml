@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "11f8026eecbce4cb"
+covering_hash = "11f8026eecbce4cb"
+input_count = 6
+text = '''
+Paul answers those who called his letters weighty but his presence weak: he is the same man absent and present. These commentaries differ over what that sameness is. [Theophylact](#c-fd785192cf156df1) hears a warning: "we not only threaten in our epistles, but in personal presence we can also carry out our threats." [Theodoret](#c-7bec9f721a22a1c7) has Paul say that he is able to reveal "the greatness of the apostolic dignity" and to show that his deeds agree with his letters. [Chrysostom](#c-a677e3b8e379ebcd) hears something quieter. Paul did not say that, as he writes great things, so he does great things when present; he chose a "more subdued phrase" than the vehement one he had used toward others, and meant that, present or absent, he is "lowly, modest, no where boasting."
+
+**Why he is the same in both.** [Ambrosiaster](#c-2489862e4a62689f) finds the reason in Paul's commission. Someone who has not been given power can be bold at a distance but is put to shame when present; Paul had received his from the Lord, and so does not blush when he rebukes. Ambrosiaster thinks he says this because of those who preached with flattery without being sent, wanting to commend themselves.
+
+**Why he had seemed weak.** [Aquinas](#c-6c8ac5f4edd17c55) takes Paul to promise that he will be in person what he is by letter, "if it is necessary." His earlier humility had a purpose: the Corinthians were not firm in faith, and he wanted to strengthen them by gentleness. He spoke plainly because they were not yet ready for deeper doctrine.
+
+**Present by letter.** [Ambrose](#c-001ad31f81bb5a57) applies the verse to what a letter can do. Paul both condemned and absolved by epistle while absent, for his epistle was "a certain image of his presence and form of his work." Ambrose cites the verse to show that what Paul taught by letter matched the substance of what he did.
+'''
