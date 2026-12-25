@@ -3,9 +3,9 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "5ec9f639d6bacaa6"
-covering_hash = "c9631227b6848543"
-input_count = 15
+input_hash = "1085380c7d691600"
+covering_hash = "f6acec5ea53d3f80"
+input_count = 16
 text = '''
 Who, asks [Origen](#c-c4344bbf29d5c8c1), will not say that this nobleman is Christ? The commentaries differ over his journey. For some it is the ascension, with heaven as the far country; for others it is his coming into this world, or his going to the Gentiles. [Cyril](#c-65037f4f0b2c1557) and [Ambrose](#c-3a0c155e59790022) also ask how one who is already King can receive a kingdom.
 
@@ -15,7 +15,7 @@ Who, asks [Origen](#c-c4344bbf29d5c8c1), will not say that this nobleman is Chri
 
 **The far country as this world or the Gentiles.** [Ambrose](#c-3a0c155e59790022) sees the journey in Christ's taking a body, entering human ways "as though upon a strange journey". [Basil](#c-731f47cae60a0f4f) too has him come to this earthly country, to receive the kingdom of the Gentiles; it is far from God "not so much by distance of place as by actual condition", for God is near to us when good works bind us to him, and far off as often as we remove ourselves from him by clinging to destruction. [Augustine](#c-7c680a515c5a8930) and [Bede](#c-eb6060bc7887e0da) identify it as the Church of the Gentiles. Bede gives two reasons for calling it far: it cries to the Lord from the ends of the earth, or salvation is far from sinners.
 
-**"To receive for himself a kingdom."** [Cyril](#c-65037f4f0b2c1557) answers that the Son, who reigns over all with the Father, is given a kingdom in respect of his having become man. [Ambrose](#c-3a0c155e59790022) says that the eternal King came to receive a kingdom "from us", the one of which he says, "The kingdom of God is within you." [Chrysostom](#c-cf1f8f10c15b8c40) distinguishes God's kingdom over all by creation from his reign over the just, who submit willingly; the second is the one received here. [Tertullian](#c-d82112d32789a5b5) identifies it with the everlasting rule over all nations given to Daniel's Son of man, and connects it with Christ's glorious coming from heaven.
+**"To receive for himself a kingdom."** [Cyril](#c-65037f4f0b2c1557) answers that the Son, who reigns over all with the Father, is given a kingdom in respect of his having become man. [Ambrose](#c-3a0c155e59790022) says that the eternal King came to receive a kingdom "from us", to whom he says, "The kingdom of God is within you"; this is the kingdom he has received and has delivered to the Father. [Chrysostom](#c-cf1f8f10c15b8c40) distinguishes God's kingdom over all by creation from his reign over the just, who submit willingly; the second is the one received here. [Tertullian](#c-d82112d32789a5b5) identifies it with the everlasting rule over all nations given to Daniel's Son of man, and connects it with Christ's glorious coming from heaven.
 
 **"And to return."** For [Eusebius](#c-6d68bcaa5087fc7e) this is the second appearance, when Christ comes as King in great glory; [Bonaventure](#c-883d8f01c181fd96) adds that he returns for judgment. [Augustine](#c-7c680a515c5a8930) says he went so that the fulness of the Gentiles might come in, and will return so that all Israel may be saved. [Aphrahat](#c-93b83a51337986e5) draws a conclusion about the dead: since the King has not yet returned, no one has yet received his reward, neither the righteous the kingdom nor the wicked the torment.
 '''
