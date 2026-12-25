@@ -1,0 +1,25 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a595c7d5f6437587"
+covering_hash = "db5cf42e8b3c48ac"
+input_count = 36
+text = '''
+Paul plainly distinguishes wisdom from knowledge here, [Augustine](#c-b5a019dfb51dc114) observes, but does not explain the difference. Several of these commentaries try to supply it. Others ask why wisdom is named first, or what it means that one Spirit gives both.
+
+**Able to teach, or only to know.** For [Chrysostom](#c-5b25dc8627ec1003), the word of wisdom is what Paul and John had, while the word of knowledge is what most of the faithful had, who knew but could not teach or easily convey it to another. [Theophylact](#c-879c8f91e2367b82) follows him, adding that wisdom teaches because it is a kind of clarity that reveals even what is hidden. [Theodoret](#c-ab54de7e8fa3b13d) says that by the word of wisdom Paul means "not eloquence, but the true teaching": unlettered fishermen could not have dared to speak in public, or written with such power, without wisdom from the Spirit. Those who knew the doctrines but could not speak in the same way also had a gift. [Severian](#c-c3810401f9ddce9d) instead has both gifts shared with others: wisdom understands and communicates what God said through prophets and evangelists, while knowledge is the revelation of forgotten things.
+
+**Things eternal and things temporal.** Drawing on Job, [Augustine](#c-b5a019dfb51dc114) assigns wisdom to the contemplation of eternal things, and knowledge to action, the good use of temporal things. [Augustine](#c-816bf29ced7cdc9c) grants that in looser speech either name can cover both. On this distinction, what the Word made flesh did in time belongs to knowledge, and true speech about the eternal Word to wisdom, so that Christ is both our knowledge and our wisdom. Nor does [Augustine](#c-befd3170d4853c17) count all human learning as this knowledge, but only what begets, nourishes, defends and strengthens saving faith. In the Confessions, [Augustine](#c-d4ebdb161c174685) likens wisdom to the greater light, knowledge to the lesser, and the other gifts to stars, lights for those not yet able to look upon the Sun.
+
+[Ambrosiaster](#c-2ae49a0343aec6de) comes close to reversing this: wisdom is prudence, kindled by the Spirit and not by letters, to discern what to avoid and what to follow, and it is knowledge that concerns divine things.
+
+**"The word of."** [Aquinas](#c-b588cc10bbbf2161), using Augustine's distinction, stresses that Paul lists not wisdom and knowledge themselves, which are among Isaiah's seven gifts, but their utterance: the ability to persuade others, about divine things directly or by showing the things of God through creatures. [Tertullian](#c-5b594b68c5606987), arguing against Marcion that apostle and prophet agree, had simply matched the word of wisdom to Isaiah's "spirit of wisdom" and the word of knowledge to the "spirit of understanding and counsel."
+
+**Why this order.** [Origen](#c-8a099d91259bafd3) takes the list as a ranking: wisdom, then knowledge as inferior to it, then faith, with miracles lower than the gifts of the word. Faith comes third, [Origen](#c-4d5f5142f4e15be4) says, because simpler believers must be saved too. For [Hilary](#c-3a85ad49edf00c90), wisdom leads because without it Christ could not be understood to be Lord; knowledge follows so that we may speak with understanding; and both would be unprofitable without faith.
+
+**"By the same Spirit."** [Chrysostom](#c-5b25dc8627ec1003) hears consolation in the repeated phrase: all receive from the same root and the same streams. [Ambrose](#c-aec649925554b5bf) argues from the passage to doctrine: the Father works all in all, yet the Spirit works these gifts, so their will, operation and substance are one. [Origen](#c-62a389ca62716960) thinks that in each person who has deserved to share in him the Spirit himself becomes that quality, or is understood to be what that person needs, and [Origen](#c-f8fc553a4a19b63c) elsewhere that the gift of wisdom comes to those the Spirit has already sanctified.
+
+**Given to one for others.** Since no one can receive every gift, [Basil](#c-87be21c6560d279d) argues for life in community, where each person's gift becomes common property; someone living alone may bury it. [Augustine](#c-081e57a1f6eceed3) tells the hearer who may have none of these gifts that whoever loves unity shares in what others hold: "Take away envy, and what I have is thine too." [Basil](#c-961d12f107270f96) also draws a practical rule, that necessary conversation with visitors be left to those entrusted with the gift of utterance, since few have it.
+'''

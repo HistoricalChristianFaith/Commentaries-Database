@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3cca564aa52759c8"
+covering_hash = "a048601ac8375f6d"
+input_count = 28
+text = '''
+Much of the comment here asks how the "operations" of God relate to the gifts of the Spirit and the ministries of the Lord in the two verses before. [Chrysostom](#c-bc9671d4598e7655) answers that the three are "mere differences of names": what the Spirit bestows, God also works and the Son also grants, which shows equal honor without confusing the Persons. Others dwell on the last words, asking what it means that God works everything in everyone.
+
+**"Operations".** [Theodoret](#c-ac3621dabb954277), who also takes the three as the same things, explains each name: gifts, because God gives them generously; ministries, because they come through human beings appointed to this; workings, because the divine nature works them. [Aquinas](#c-3fef5d2e70dbbfde) instead distinguishes them: by operations a person works the good in himself, as by ministries he serves his neighbor.
+
+**One work of the Trinity.** [Origen](#c-3b8b722368cc754f) says the gift of the Spirit is "made known through the Son, and operated by God the Father", and finds here one power of the Trinity. [Ambrosiaster](#c-193f14523ec9f5ac) says Paul calls even the Spirit's gift and the Lord's grace the operation of the one God, so that no one divides them according to the Persons. [Ambrose](#c-aec649925554b5bf) argues that if the Father works all, he works what the Spirit works; and since the Spirit divides the gifts as he wills, their will and operation are one. "The same" means one in substance and power, not one Person. [Hilary](#c-3b3e96617bd25a09) uses the verse against anyone who says that the one who distributes the gifts and the one in whom they are distributed are the same Person; yet it is always God who works, "but in such a way that Christ works, and the Son in His working performs the Father's work".
+
+**Why God is named last.** [Basil](#c-9c23966752364647) denies that the order Spirit, Lord, God reverses their rank: receiving a gift, we think first of its distributer, then of the sender, then of its "fountain and cause". [Gregory of Nyssa](#c-762d48cb3b2a1182) turns the order against an opponent who ranks the Spirit lower for being named third elsewhere: by that reasoning the Father, third here, would be subject to the Son and the Spirit.
+
+**"Worketh all in all".** For [Aquinas](#c-3fef5d2e70dbbfde), God is the first cause creating all actions, and "in every one" is added so that other causes do not seem superfluous: the first cause works in them. [Leo](#c-f40c5bd5b4868412) concludes that God is the author of all just works, so whatever any Christian does well is part of Christ's glory. [Augustine](#c-8c6e220368f86438) corrects his own earlier argument that, since Scripture never says "God believeth all in all", our faith is our own: he had not yet known that faith too is among God's gifts. Believing and doing good are both ours by the choice of the will, and yet both given. In [Cassian](#c-4d0d2ac9351f7b57), God works like a kind father and physician, in varied ways: now he puts the beginnings of salvation into us, now he completes the good; he assists some who are already willing and draws others who resist.
+
+**"Diversities".** [Irenaeus](#c-867f69d4038c4390) takes the variety as a mark of our state on earth, where we know only in part and should leave difficult questions to God. [Jerome](#c-abf163030671bd21), against the Pelagians, cites the verse to show that graces differ: to look for all virtues in each person does away with the variety of the Creator's work.
+'''

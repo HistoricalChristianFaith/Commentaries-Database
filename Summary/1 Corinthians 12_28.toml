@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a9c666fa29d2e9a3"
+covering_hash = "d8028f2b290b50e5"
+input_count = 19
+text = '''
+Paul's numbering is deliberate, says [Chrysostom](#c-9d491f908af2efce): it marks "the more honorable and the inferior", and tongues come last because the Corinthians prided themselves on them. [Theodoret](#c-b649d0f725b1f067) adds the aim, that they might care for "the more necessary ones". [Jerome](#c-9487cb2370b4efc2) uses the list to deny that all the members of the one body have the same rank.
+
+**"God hath set some in the church"**: [Irenaeus](#c-7d2744d02ee39a59) concludes that truth must be learned where God placed these gifts, from those who have the succession from the apostles, sound conduct and uncorrupted speech. [Irenaeus](#c-b3483dfb7a6512ac) also counts apostles, prophets and teachers among the means through which the Spirit works, in which those who do not join themselves to the Church have no share. [Hilary](#c-c7cb225766611588) answers anyone who would argue that Christ did not ordain these ministers because God did: Paul himself also says that Christ gave apostles and prophets, so the gifts are both Christ's and God's. [Basil](#c-0fccb67d719753c0) sees here that the Church is ordered through the Spirit.
+
+**"First apostles"**: [Ambrosiaster](#c-e11b4d2168e5728f) identifies them with the bishops, citing Peter's words about Judas's "bishopric". [Theodoret](#c-b649d0f725b1f067) includes the seventy and later apostles such as Paul, Barnabas and Epaphroditus. For [Aquinas](#c-bdcc9a33fc93cfc6) they come first because the government of the Church belongs to them in a special way; miracles serve teaching, and teaching serves government.
+
+**"Secondarily prophets"**: [Theodoret](#c-b649d0f725b1f067) and [Theophylact](#c-2d2e6da146649cd3) take these as prophets of the New Testament, such as Agabus, not the Old. [Aquinas](#c-bdcc9a33fc93cfc6) notes that prophets "even existed in the Old Testament", and explains that the saying that they prophesied "until John" is meant of those who foretold the coming of Christ. [Ambrosiaster](#c-e11b4d2168e5728f) understands both those who foretell and those who reveal the Scriptures. [Victorinus](#c-e15ca0d5ac10bf6e) thinks of interpreters who follow the apostles, and whose interpretation is to be judged by its agreement with the prophetic writings. [Origen](#c-b42cdcae4fc2fe73) asks why prophecy is second here but comes after miracles and healings in Paul's earlier list. His answer is two kinds of prophecy: a greater, like that of Isaiah and Jeremiah, which not all have, and a lesser, open to all, which lays bare the secrets of the heart.
+
+**"Thirdly teachers"**: The prophet speaks wholly from the Spirit, says [Chrysostom](#c-9d491f908af2efce), followed by [Theophylact](#c-006ef7f9264bc379), but the teacher also from himself; Chrysostom adds that what he says agrees with the Scriptures. [Theodoret](#c-b649d0f725b1f067) calls the teachers too "inspired by the divine grace". They still precede miracles because, for both Chrysostom and Theodoret, miracles exist for the sake of the teaching. [Ambrosiaster](#c-e11b4d2168e5728f) thinks instead of those who taught boys letters and readings in the Church, after the synagogue's custom.
+
+**"Miracles, then gifts of healings"**: For [Chrysostom](#c-9d491f908af2efce), followed by [Theophylact](#c-20b0a91e88d1bbc2), the first power is greater because it both punishes and heals, while the second only cures. [Aquinas](#c-bdcc9a33fc93cfc6) divides them otherwise: miracles affecting the elements, and miracles done on human bodies.
+
+**"Helps, governments"**: [Chrysostom](#c-9d491f908af2efce) explains helps as supporting the weak. [Theophylact](#c-78a386c7db0efc90) agrees, and adds the management of the brethren's property; our own effort enters into this, he says, yet Paul calls it God's gift so that we may be grateful and not puffed up. [Theodoret](#c-b649d0f725b1f067) sees the administration of the churches, and [Aquinas](#c-bdcc9a33fc93cfc6) finds assistants to the higher prelates, such as archdeacons, and administrators such as parish priests.
+'''

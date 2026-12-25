@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d1d48d8168f13948"
+covering_hash = "c3908403557c64f9"
+input_count = 31
+text = '''
+Several of these commentaries take the five gifts one by one, asking how miracles differ from healings, what prophecy is, and why tongues come last. [Hilary](#c-ce77ffe1d3ab1f67) gives each gift its use: miracles, for instance, are given so that what we do may be understood as God's power. Others apply the list to life together in the Church, or to the divinity of the Spirit who gives it.
+
+**"The working of miracles."** For [Chrysostom](#c-5b25dc8627ec1003) this is not the same as healing: a healer only cured, while one with this power also punished, as when Paul inflicted blindness and Peter slew. [Theophylact](#c-8024d12d15b1171b) follows him, and [Theodoret](#c-ba617ff0be6fc4fe) counts even the resurrection of the dead among the healings, but the blinding of Elymas and the deaths of Ananias and Sapphira among the workings of power. [Aquinas](#c-403d57ce6d0f3911) thinks instead of signs that persuade solely by their greatness, such as the dividing of the sea. The [Apostolic Constitutions](#c-cf6cb968456083e5) forbid the miracle worker to exalt himself: piety comes from one's own good disposition, wonders from God's power.
+
+**"Prophecy."** [Ambrosiaster](#c-dcb179ca656b6247) understands the telling of things to come, and [Aquinas](#c-403d57ce6d0f3911) a revelation of future events that God alone can know. [Hilary](#c-ce77ffe1d3ab1f67) speaks rather of an understanding of doctrine that shows we are taught by God. [Origen](#c-b42cdcae4fc2fe73) asks why prophecy stands so low here when Paul elsewhere ranks prophets second after apostles. He answers that the word has two meanings: the greater prophecy resembles that of Isaiah and Jeremiah, while the lesser, possible for all, lays bare the secrets of a hearer's heart.
+
+**"Discerning of spirits."** [Chrysostom](#c-5b25dc8627ec1003), followed by [Theophylact](#c-07b26712395d5171), explains it as knowing who is spiritual and who is not, who is a prophet and who a deceiver; Chrysostom adds that false prophets were then numerous. [Theodoret](#c-a81951e2060ee098) points to the soothsayers of the time. For [Origen](#c-a4be2133cb9da216) it takes this grace to recognize a mouth that the devil opens. In [Cassian](#c-9026c06bc4221401), Abbot Moses turns the gift inward: it is the monk's discretion over "the spirits that rise up in him", a prize of grace that must still be pursued with all zeal. [Basil](#c-7a55298bcf0b207f) tells a critic that, if Basil's gifts are spiritual, whoever judges them must prove that he has this one.
+
+**Tongues and their interpretation.** [Chrysostom](#c-5b25dc8627ec1003) says Paul put tongues last because the Corinthians boasted of them, and teaching first because the other gifts exist for its sake. [Theodoret](#c-a81951e2060ee098) likewise says the others were given so that the preaching might be believed. [Theophylact](#c-4ef3cc900ae93943) ranks interpretation, too, above simply speaking in tongues. Theodoret pictures an interpreter who knew only Greek explaining a speech in the language of Scythians and Thracians. [Aquinas](#c-403d57ce6d0f3911) takes interpretation to be of difficult scriptures, and [Ambrosiaster](#c-dcb179ca656b6247) of the sayings of those who speak "in tongues or in letters".
+
+**"To another ... to another."** [Cyril of Jerusalem](#c-e48bf2ad71dc1f0a) compares the Spirit to rain, one in nature yet white in the lily and red in the rose. [Basil](#c-87be21c6560d279d) argues from the divided gifts for life in common, since each is held as much for others as for oneself. [Augustine](#c-081e57a1f6eceed3) tells the person who may have none of them that, if he loves unity, "whoever has aught in that unity has it also for thee". In the Confessions [Augustine](#c-d4ebdb161c174685) likens these gifts to stars, lesser lights than wisdom, but needed by those not yet ready for solid food.
+
+**One Spirit, who is God.** [Ambrose](#c-aec649925554b5bf) reasons that the Father also works whatever the Spirit works here, so they are one in will and substance, though not one and the same Person. [Augustine](#c-9b53e2164ce3a2cd) asks who but God could work such great things. [Tertullian](#c-5b594b68c5606987), writing against Marcion, matches Paul's list with the spirits promised by Isaiah: healings and miracles are "the spirit of might", and the remaining gifts of this verse "the spirit of knowledge".
+'''

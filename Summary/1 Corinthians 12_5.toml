@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "b75f451eb5fd107e"
+covering_hash = "b1ae56f3c74964b0"
+input_count = 24
+text = '''
+Two questions run through these commentaries: what Paul means by "administrations" (or ministries), and what it says of Christ that they are assigned to "the same Lord", named between the Spirit and God. [Chrysostom](#c-14de2a3db8057205), followed by [Theophylact](#c-722b43fa0b69ad79), hears comfort in the word. Someone who has received a smaller "gift" might grieve, but a ministry means labor, so why grieve if another was told to labor more and you were spared?
+
+**"Administrations":** For [Chrysostom](#c-bc9671d4598e7655), gift, ministration and working are "mere differences of names, since the things are the same", and [Theophylact](#c-d1d09b5a08a5b514) says so too. [Theodoret](#c-ac3621dabb954277) also takes them as the same things, but explains each name: gifts, because God gives them generously; ministries, because they were given through people appointed to that ministry; workings, because the divine nature works them. [Aquinas](#c-9a2271e116cbec11) instead sees here the offices needed to govern the Church, whose variety belongs to its beauty and perfection, though all serve one Lord. [Aquinas](#c-3fef5d2e70dbbfde) distinguishes them from the "operations" of the next verse: by services a person does good to a neighbor, by operations in himself.
+
+**"The same Lord":** [Irenaeus](#c-78228065b299c1c4) finds the Son's part in God's self-revelation here: the Spirit works, the Son ministers, the Father approves. [Origen](#c-72915784ec4b9960) says that the gifts are made powerful by God, ministered by Christ, and owe their existence in men to the Holy Spirit; [Origen](#c-3b8b722368cc754f) elsewhere concludes from these verses that there is no difference in the Trinity. [Hilary](#c-c7cb225766611588) meets the objection that Paul divides Lord from God by giving ministrations to one and workings to the other. The members who minister are also those who work, and Paul says both that God set them in the Church and that Christ gave them. [Ambrose](#c-aec649925554b5bf) sees "diversities of offices, not severances of the Trinity": the three are the same in substance and power, but not one and the same Person. [Aquinas](#c-3fef5d2e70dbbfde) allows two readings: Spirit, Lord and God may name the three Persons, or all three may be said of the Holy Spirit.
+
+**Why the Lord comes second and the Father last:** [Basil](#c-9c23966752364647) denies that their rank is reversed. Paul follows our habits of thought: receiving a gift, we think first of the distributer, then of the sender, then of its source. [Gregory of Nyssa](#c-762d48cb3b2a1182) turns the order against Eunomius: if being named third made the Spirit inferior, the Father, third here, would be subject to the Son and the Spirit. [Ambrosiaster](#c-ab38534c7a967372) likewise answers those who rank the Spirit lower for standing third: Scripture varies the order without injury to any, because their divinity is one.
+
+**Differences among believers:** [Irenaeus](#c-867f69d4038c4390) applies the verse to the limits of our knowledge: while on earth we know only in part, and should leave difficult questions to God. [Jerome](#c-9487cb2370b4efc2) uses the passage against Jovinian to show that members of the one body do not all have the same rank. Against the Pelagians, [Jerome](#c-abf163030671bd21) argues from it that to look for every virtue in each person does away with the difference of graces.
+'''
