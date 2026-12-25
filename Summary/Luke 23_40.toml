@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "4e3c15c1af16e569"
+covering_hash = "c5db4ebc397151ca"
+input_count = 24
+text = '''
+One dying robber rebukes the other. For [Bonaventure](#c-afde2fb43aefcd64) this is the mark of a true penitent, who detests another's fault and then also his own. Much of the comment on the verse asks how it fits with Matthew and Mark, who say that the robbers, in the plural, reviled Christ; the rest asks what the rebuke shows about the man who spoke it, and whom the two robbers represent.
+
+**Did he first revile Christ too?** [Chrysostom](#c-e8e5c08e4b662ae5) says that both did at the beginning, and that one was converted when the earth shook and the sun was darkened. The man is shown still wicked on the cross, he says, so that we may see the change came "from within and out of his own heart assisted by the grace of God". [Chrysostom](#c-aaa618f37ea72200) elsewhere adds that his earlier insolence proves nothing had been arranged beforehand. [Jerome](#c-e1faacb27db1ca6b) also has both blaspheme until the signs came, though noting too a figure of speech that names both in place of one. [Theophylact](#c-209629d1a28eb9ed) thinks it probable that both reviled, but finds the turning point in Jesus' words "Father, forgive them", which revealed love and authority.
+
+[Augustine](#c-dc60a16f36e79492) solves it by grammar instead: Matthew and Mark use the plural for the singular, as people commonly do, and there would be a real discrepancy only if they had said that "both" reviled. [Ambrose](#c-cf0870eb767cf0fb) allows either answer. [Origen](#c-c0ba79d2ef0e08ec) holds that one of the two was converted, or else that Luke's robbers are perhaps a different pair from the two who both blasphemed.
+
+**What the rebuke shows.** In a passage quoted by Aquinas, [Chrysostom](#c-35ab3cd5f9e1c1e0) remarks that here "the condemned performs the office of judge", and that in rebuking his fellow he taught the bystanders. [Cyril of Alexandria](#c-7aea58b9cbfc9c5e) hears the rebuke as aimed at the outcries of the Jews as well as at the other robber. [Gregory](#c-8105e8e179e1f069), also quoted by Aquinas and closely matched by [Bede](#c-cf08b71f0fb9e95c), says that only the heart and tongue of the rebuking thief were free from torture, and that by God's inspiration he offered both. The rebuke was his charity, beside the faith and hope of his plea to Christ; Bede adds that he preached to his fellow "the life he had come to know".
+
+**Made righteous by a few words.** In a homily on repentance, [Chrysostom](#c-d793d0d9589c9559) takes this question about fearing God, with the admission of guilt that follows, as the confession by which the thief was not merely spared punishment but brought into paradise righteous. [Cassian](#c-a26a6f11c81dae18) says that the thief, admitted into paradise by reason of a single confession, did not acquire such bliss "by the merits of his life" but by the gift of a merciful God.
+
+**The two robbers as figures.** [Jerome](#c-e1faacb27db1ca6b) sees in them the Gentiles and the Jews, who both blasphemed at first; the one that repented "to this day rebukes the Jews when they blaspheme". For [Ambrose](#c-cf0870eb767cf0fb) they are two sinful peoples to be crucified with Christ through baptism, and the rebuke reveals that the cross would be a scandal even among believers. [Bede](#c-a2032b1e7acaea22) reports that some apply them to two kinds of the baptized: those who praise the suffering God with faith, hope and charity, and those who refuse the faith or the works of baptism and lose the gift they received. [Leo](#c-75901a3a4d96f2f1) takes the believing robber as a type of those who will be saved and the blasphemer as a figure of the damned. [Augustine](#c-4e3828ca1199e507) sees Christ, set as judge between the two, already showing what he will do with the living and the dead.
+'''

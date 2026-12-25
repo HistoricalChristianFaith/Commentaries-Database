@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "13828f05d840ccda"
+covering_hash = "41edbe898b2acbbb"
+input_count = 15
+text = '''
+Luke has Simon carry the cross, while John says that Jesus carried his own. [Chrysostom](#c-b01ebd781d1c5183), [Jerome](#c-c62cc601708cb4c2) and [Augustine](#c-85ef72ea7ccc41a9) answer that both happened: Jesus carried it as he went out, and it passed to Simon on the way. Other commentaries ask what each part of that sequence means: why Christ carried it first, why a foreigner took it up, and what it says of a man that he was forced to.
+
+**Christ first, then Simon.** [Ambrose](#c-af5be74e7c86e039) calls the cross a trophy, which Christ raises first and then hands to the martyrs; Simon follows and does not go before, as Christ commanded. [Theophylact](#c-cd93839e22d6a049) takes the cross as the stilling of the passions: the Teacher must first take it up himself, and only then lay it on the obedient, "for Simon means 'obedience.'" He also explains why Jesus bore it at first: none of the others would carry what they considered "a cursed tree"; Simon was then found and compelled to take what they shunned. [Origen](#c-ef4e38e0bf904e35) distinguishes two conceptions of the cross, the one Jesus bears for himself and the one Simon bears; Simon "perhaps" stands for us, who take up the cross of Jesus because of him.
+
+**Why Jesus carried it at all.** [Cyril](#c-0ec23828369bd68b), followed by [Theophylact](#c-cd93839e22d6a049), sees Isaiah's words about the government on his shoulder fulfilled, since through the cross Christ was exalted and reigns. Cyril adds that Isaac, carrying the wood for his own sacrifice, was a type of Christ. For [Ephrem](#c-172a8a5c4e8e5e17), it was the sign of his victory, and he went to death under no one's pressure.
+
+**"A Cyrenian."** [Leo](#c-0220869a12022a11) holds that it was no accident that a foreigner was found to share Christ's sufferings: it foreshadowed the faith of the Gentiles, for whom the cross would be "not shame but glory." [Ephrem](#c-172a8a5c4e8e5e17) says the Jews, in rejecting Christ, threw the cross away to the Gentiles, who received it. [Bede](#c-18f15180081aad20) finds the Gentiles in the details: Simon means obedient and Cyrene heir, and his coming in from the countryside is the nations leaving pagan rites to follow the Lord's passion. [Theophylact](#c-cd93839e22d6a049) reads that last detail morally, of one who leaves this world and its affairs and strives toward the Jerusalem above.
+
+**Carrying it under compulsion.** [Gregory](#c-9ecb5ec16a34dec6) makes Simon a warning. He stands for people who fast but are arrogant: they afflict the body, yet live to the world through desire for glory, and so Simon "carries the cross but does not die." [Bonaventure](#c-8ef41f49ed8d2dbf) keeps both senses. By name and nation Simon signifies the obedience of the Gentiles; as one compelled, a point he takes from Mark, he signifies hypocrites who seek human praise, or else the slothful who bear the cross with murmuring and reluctance.
+
+**Led to the cross.** [Cyril](#c-045c413ef5fdae0a) sees the devil behind the leading of Jesus to the cross, and digging a pit for himself by it: Christ, once lifted up, would draw all men to himself and leave the devil stripped of his worshippers.
+
+**A claim that Simon was crucified.** *Against All Heresies*, a work under [Tertullian](#c-d8ece3ead207d7a5)'s name but titled as Pseudo-Tertullian's, reports among the heresies a teacher who said that Christ came as a phantasm without flesh, and that Simon was crucified in his place, so that no one should believe on the crucified.
+'''

@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "e9a675db9dbfa710"
+covering_hash = "af5c3b0a13235574"
+input_count = 10
+text = '''
+Two questions recur here: why Pilate asks only about kingship, and what Jesus means by "Thou sayest it." [Theophylact](#c-8a9c4215780b139d) hears two possible senses in the reply: either "I truly am" the King of the Jews, so that Pilate has spoken the truth, or "I do not say it; you say it". For [Jerome](#c-e1981782133fd5cc), Christ answered so that he spoke the truth and yet gave no opening to a false accusation.
+
+**"Art thou the King of the Jews?"** [Bede](#c-eabd003da4ec8cc7) suggests that Pilate may have heard of Christ's saying about rendering to Caesar what is Caesar's, and so took the charge about tribute for a lie born of envy and thought only the claim to kingship worth examining. [Bonaventure](#c-c9e978e0d0bdfa70), quoting the Gloss to the same effect, adds that Pilate acted rightly in this, as Job investigated the case he did not know. [Jerome](#c-09a22f0b198e9504), commenting on Matthew's account, turns the single question against the accusers: they could find nothing else, "even falsely", to lay against the Savior. In [Theophylact](#c-38e05e2142a0487f)'s opinion the question itself mocks the slander, since a poor and helpless man is accused of a plot that would need wealth and supporters.
+
+**"Thou sayest it."** [Tertullian](#c-0e9b5fd35bdf8deb), arguing that Jesus is no rival god's Christ, compares the reply with "Ye say that I am", which he takes as an admission before the council that he is the Son of God. Jesus answers Pilate in the same way, so as not to seem driven by fear of his power to give a fuller answer. [Bede](#c-eabd003da4ec8cc7) also links the two replies, but says their purpose is that the governor and the chief priests "might be condemned by their own judgment". [Ambrose](#c-cdf89378f518b7a0), reflecting on the Lord's silence under accusation, says that he chose to prove himself a king rather than to say so, leaving those who confess the very thing they charge no ground for condemning him.
+
+**Did Pilate deserve an answer?** [Jerome](#c-e1981782133fd5cc) says that Pilate, who passed sentence unwillingly, was answered "in some part", while the priests and rulers were judged unworthy of Christ's speech. [Theophylact](#c-8a9c4215780b139d) contrasts him with Herod: Pilate was better intentioned and so was answered, "though not entirely clearly", but Herod, a resolute mocker, was not answered at all. [Bonaventure](#c-c9e978e0d0bdfa70) judges Pilate more harshly. He was incredulous and unfit to receive the truth, so Christ did not affirm it to him; in John he asks what truth is and leaves without waiting for the answer.
+
+**The other Gospels.** John has Jesus first ask whether Pilate says this of himself. [Augustine](#c-32900da5cbba0ebd) holds that both replies were spoken, the other evangelists having passed over in silence what John records before he comes to "Thou sayest that I am a king". Nor, [Augustine](#c-cda20561fed9e98c) says of Luke's account, is the truth affected by the order of narration or by one writer's omitting what another specifies.
+'''

@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "364190d29cf3fea6"
+covering_hash = "364190d29cf3fea6"
+input_count = 20
+text = '''
+Luke says that one of the malefactors railed on Jesus, while Matthew and Mark, as [Augustine](#c-dc60a16f36e79492) points out, say it of the robbers in the plural. Much of the comment here asks how these accounts fit together. Other comments ask what was wrong with the man's demand, and whom the two robbers represent.
+
+**Did one revile, or both?** [Augustine](#c-dc60a16f36e79492), followed by [Bede](#c-e85874ed9f75b43b), takes the plural in Matthew and Mark as a common way of speaking of one person, as when Hebrews says "they stopped the mouths of lions" though Daniel alone is meant. Augustine adds a limit: this would not work if the other evangelists had expressly said "both".
+
+Others think that both men reviled at first and one then changed. [Jerome](#c-e1faacb27db1ca6b) names the figure of speech, but explains that both blasphemed until the sun fled and the earth shook, when one believed. [Chrysostom](#c-e8e5c08e4b662ae5) also points to these signs. He says the man is shown still in his wickedness on the cross so that we may see that no force constrained him: his conversion came "out of his own heart assisted by the grace of God". [Theophylact](#c-209629d1a28eb9ed) thinks both "probably" reviled, but that one was won by hearing "Father, forgive them", words that showed both Jesus' love and his authority.
+
+Some leave more than one answer open. [Ambrose](#c-cf0870eb767cf0fb) and [Bonaventure](#c-5f1677f08b304870) each offer both of these solutions. [Origen](#c-c0ba79d2ef0e08ec) finds it fitting that both blasphemed before one was converted, but allows that perhaps Luke's two robbers are a different pair from the two who both blasphemed.
+
+**"Save thyself and us."** For [Bonaventure](#c-5f1677f08b304870) this was blasphemy because the man was not truly seeking to be saved, but mocking; and it was worst of all that one wretched man should mock another who was afflicted. Christ gives him no reply, as an example of patience. The [Apostolic Constitutions](#c-04180927623742f1) say he reproached Christ "as though He was weak and unable to deliver Himself". [Cyril of Alexandria](#c-7aea58b9cbfc9c5e) hears in him the same words that Jesus' Jewish opponents used. [Cyril of Jerusalem](#c-53f740fd79af7508) calls him "a transgressor to the end", who, with his hands fastened, still struck with his tongue. [Ephrem](#c-e59341f733c4d8e5) explains why the Lord did not take him down as he asked: it was to exalt the other robber, who believed in a crucified Savior. To win anyone as a disciple by a miracle would have been easy; it was a more powerful miracle to bring a scoffer to adore him through the weakness of the cross, since, as the apostle said, God's weakness is stronger than human beings.
+
+**Whom the two robbers represent.** [Augustine](#c-4e3828ca1199e507), in his work on John, calls the cross a judgment-seat: with the Judge in the middle, the believer was delivered and the reviler condemned, a sign of those who will stand at his right and his left. [Leo](#c-75901a3a4d96f2f1) likewise sees in the blasphemer those who are to be damned. [Jerome](#c-e1faacb27db1ca6b) sees Gentiles and Jews, who both blasphemed at first, until one repented and now rebukes the other. [Bede](#c-a2032b1e7acaea22) reports that some apply the pair to two kinds of baptized people: both are crucified with Christ, but some are crowned, while others refuse the faith or the works of baptism and lose the gift they received. [Gregory of Nazianzus](#c-78239a84561dfde3) turns the scene into an appeal: if you are crucified with Christ as a robber, be the penitent one, and "let the murderer die outside with his blasphemies".
+'''
