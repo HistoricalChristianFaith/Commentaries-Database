@@ -1,10 +1,10 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-24"
+generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "3809d3a33a9223b3"
-covering_hash = "3809d3a33a9223b3"
+input_hash = "a45572aa3741b1c1"
+covering_hash = "be70ccb7f2a3b14d"
 input_count = 20
 text = '''
 The charge answers Jesus' words "I and my Father are one", and much of the comment asks how well his accusers understood them. [Augustine](#c-9fffdc58d650a679), followed by [Aquinas](#c-31a55f39df9a63b7), says they grasped what the Arians do not: such words could be said only if Father and Son are equal. Their error, on several readings here, was to see only a man in the one who said them.
@@ -13,7 +13,7 @@ The charge answers Jesus' words "I and my Father are one", and much of the comme
 
 **"Being a man."** [Theodoret](#c-2a6326c5c39518c1) takes these words as proof that they recognized the nature they saw and were wholly ignorant of the invisible one. For [Aquinas](#c-31a55f39df9a63b7), the distance between God and man made it unbelievable to them that someone with a human nature could be God, though he adds that words in the Psalms and Habakkuk could have dispelled this unbelief. [Athanasius](#c-dabde55f035e577d) says the question should have been reversed, since his works proved him God: "Why hast Thou, being God, become man?" [Bonaventure](#c-f69b81dc9b707637) answers in the same direction: he did not make himself God from being a man, but being God was made man.
 
-**"For blasphemy."** [Bonaventure](#c-f69b81dc9b707637) explains the charge from the Law: a man who makes himself God says there are many gods. [Aquinas](#c-31a55f39df9a63b7) distinguishes attributing to God what does not befit him from giving another what is God's alone; Jesus was accused of the second. [Cyril](#c-444d27c047984ddd) turns the charge around: they were the blasphemers, wishing to stone one who was truly God, because they did not know he was to come incarnate and not in undisguised Godhead.
+**"For blasphemy."** [Bonaventure](#c-f69b81dc9b707637) explains the charge from the Law: a man who makes himself God says there are many gods. [Pseudo-Chrysostom](#c-c0cab62e3c738c00), in an oration on the palms and not on this scene, has objectors put the same question after citing God's word by the prophet, "My glory will I not give unto another", and dwells on the patience of Christ's answer to them there: he keeps their wrath in check and calls the Scriptures to their remembrance. [Aquinas](#c-31a55f39df9a63b7) distinguishes attributing to God what does not befit him from giving another what is God's alone; Jesus was accused of the second. [Cyril](#c-444d27c047984ddd) turns the charge around: they were the blasphemers, wishing to stone one who was truly God, because they did not know he was to come incarnate and not in undisguised Godhead.
 
 **"For a good work we stone thee not."** [Alcuin](#c-457e93358767e3c4) hears a reluctant admission of the benefits they had received. [Aquinas](#c-31a55f39df9a63b7) finds a contradiction: they grant his good works, yet he could not have done miracles from God if he blasphemed God.
 
