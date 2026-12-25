@@ -3,9 +3,9 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "86eb6cf067197b3c"
-covering_hash = "86eb6cf067197b3c"
-input_count = 9
+input_hash = "e4f328f4d9e57578"
+covering_hash = "e4f328f4d9e57578"
+input_count = 10
 text = '''
 [Bede](#c-b2a4d631bdc1afb1) and [Bonaventure](#c-00881246a3ddf4a2) identify the master of the house as Christ, and [Theophylact](#c-5af6865aa099df59) as the Lord. Each of the three explains the shut door as the end of something open to people now.
 
@@ -13,7 +13,7 @@ text = '''
 
 **"Lord, Lord, open unto us."** [Bonaventure](#c-00881246a3ddf4a2) hears belated penitence here: once mercy is withdrawn, people recognize their misery, and this drives them to insistent prayer. [Theophylact](#c-5af6865aa099df59) says that those who lived negligently seek the path of virtue only then, with useless repentance, and that their knocking is a call of "bare words, without deeds". [Jerome](#c-d745b8681c34517b), commenting on the same cry from the virgins in Matthew, grants that calling him Lord is an excellent confession and repeating it a sign of faith, but asks what it profits "to call with the voice on him whom you deny by your works".
 
-**"I know you not whence ye are."** How can God not know? [Gregory](#c-3c5df1bb095984df), as quoted by Aquinas, answers that for God not to know is to reject, as a truthful man is said not to know how to lie because he scorns to do it, not because he could not. [Bede](#c-2e8a55b400be797c) argues that Christ must know the reprobate in order to judge them, yet does not know them in the sense of approving them. [Cyril](#c-983fb5ab78c907a7) gives the reason for the refusal: light has no communion with darkness, and no one whose stain of sin "is not yet washed away" can be near the perfectly pure God. [Augustine](#c-d3ad945c7a89dd27) applies the rejection to Christians in name who live unrighteously, and who are Christ's hidden enemies even though they eat and drink him.
+**"I know you not whence ye are."** How can God not know? [Gregory](#c-3c5df1bb095984df), as quoted by Aquinas, answers that for God not to know is to reject, as a truthful man is said not to know how to lie because he scorns to do it, not because he could not. [Bede](#c-2e8a55b400be797c) argues that Christ must know the reprobate in order to judge them, yet does not know them in the sense of approving them. [Cyril](#c-983fb5ab78c907a7) gives the reason for the refusal: light has no communion with darkness, and no one whose stain of sin "is not yet washed away" can be near the perfectly pure God. [Jerome](#c-f197c5934c45f837), on the bridegroom's like answer to the virgins in Matthew, says that "he who does not know will not be known": though they glory in purity of body and in confessing the true faith, they lack "the oil of knowledge", and it is punishment enough that the bridegroom does not know them. [Augustine](#c-d3ad945c7a89dd27) applies the rejection to Christians in name who live unrighteously, and who are Christ's hidden enemies even though they eat and drink him.
 
 **One Judge.** [Tertullian](#c-8c4bbfe825eb364c), arguing against Marcion, compares the master's rising with Isaiah's "When He ariseth to shake terribly the earth". He reasons that the one who shuts the wicked out is also the one who punishes them. It makes no sense for one god to punish and another to liberate, so judgment and kingdom belong to one power, and the Christ who judges is the Creator's.
 '''

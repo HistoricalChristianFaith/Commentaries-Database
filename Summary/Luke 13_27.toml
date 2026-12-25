@@ -3,17 +3,19 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "fecd3d0e3a6f0fd7"
-covering_hash = "fecd3d0e3a6f0fd7"
-input_count = 10
+input_hash = "d19c24db9c983c75"
+covering_hash = "d19c24db9c983c75"
+input_count = 12
 text = '''
 How can the Lord say "I know you not" to anyone? [Augustine](#c-18e8a10a5080e5a4) answers that God is not ignorant of these people "so far as mere knowledge is concerned"; the expression signifies their rejection. [Ambrose](#c-ef5d2f0b5ee5ad8f) likewise denies any ignorance: they are not known because they are unworthy of the knowledge of God. Elsewhere [Ambrose](#c-db74594719ce9a3f) adds that they themselves chose not to know him, and that their deeds disprove their claim: "even if you say that you know me, your sins refute you."
 
-**"I know you not whence ye are."** For [Bonaventure](#c-bbd273667a56f330) the denial concerns only conduct; it does not mean that the persons are strangers, the point against which they plead familiarity. He quotes Chrysostom, "I do not recognize my image in you", and explains that this means the image given in re-creation, not the one given in creation.
+**"I know you not whence ye are."** For [Bonaventure](#c-bbd273667a56f330) the denial concerns only conduct; it does not mean that the persons are strangers, the point against which they plead familiarity. He quotes Chrysostom, "I do not recognize my image in you", and explains that this means the image given in re-creation, not the one given in creation. [Jerome](#c-c9cd35188f8b3707), on the similar saying in Matthew, notes that the Lord had for a long time refrained from telling them "I do not know you"; only then does he declare it.
 
 **Who is sent away?** [Cyril of Alexandria](#c-40b9160efdb5aeed) thinks first of the Israelites, who ate before God at their sacrifices and heard Moses read in the synagogues; but the blood of sacrifices justifies no one, hearing the law does not cleanse a man who does nothing it commands, and they could not enter the kingdom while they refused the faith. He then adds Christians who keep the festivals and hear the Gospel in church, yet store up nothing of it and bear no spiritual fruit. [Justin](#c-cda37d2253a0fbc9) turns the words on those who profess Christ's precepts "with the lip" but do not live as he taught: they are not Christians at all. [Basil](#c-839c0492d65207d6) suggests that the Lord "perhaps" speaks to people with great gifts, knowledge and even generosity but no charity, since what is done for human praise, not for love of God, wins no praise from God.
 
 **"Depart from me."** [Cyril](#c-983fb5ab78c907a7) gives the reason: light has no communion with darkness, and no one still held by the pollutions of sin can be near the perfectly pure God. [Bonaventure](#c-bbd273667a56f330) also appeals to light and darkness, and hears in the words the final judgment, where people are judged by the strength of their work, not the greatness of their knowledge.
+
+**"Workers of iniquity."** [Jerome](#c-37c720fa36cface6), on the parallel words in Matthew, weighs the present tense. The Lord does not say "you who have worked iniquity", lest he seem to take away repentance; he says "you who work", because even at the hour of judgment, when they no longer have the opportunity of sinning, they "still have the inclination."
 
 **One judge.** [Tertullian](#c-8c4bbfe825eb364c) uses the verse against Marcion, who set a good God against the Creator. If the one shuts the wicked out and the other punishes them outside, then the first is either overruled by the Creator or a willing party to the punishment, and so no better than he. Judgment and kingdom must therefore belong to one power, and the Christ who judges is the Creator's.
 '''
