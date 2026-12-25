@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "5925ce45fb90a413"
+covering_hash = "5925ce45fb90a413"
+input_count = 9
+text = '''
+Luke goes straight from the Temple to Nazareth, while Matthew tells of a flight into Egypt and a return to Nazareth only after Herod's death. Most of the comment here asks how the two fit together, and two answers are given. [Chrysostom](#c-7b99c87414adc096) holds that Luke describes an earlier homecoming, before Egypt; [Augustine](#c-1b67c329bb2ca228) holds that Luke has passed over Egypt in silence.
+
+**A return before Egypt.** For [Chrysostom](#c-7b99c87414adc096), God would not bring the family down to Egypt before Mary's purification, so "that nothing should be done contrary to the law"; they went first to Nazareth, and only afterwards to Egypt. No divine warning sent them home this first time: they went of their own accord, longing for their native place, since they had gone up only for the taxing and had nowhere to stay. The command to go to Nazareth came later, after Egypt. The [Greek Expositor](#c-bee6773abe1b2954) quoted by Aquinas, in an excerpt headed Metaphrastes, gives the same order, and also says that they went home of their own accord once the taxing was done, adding that they lived "more freely in their own country".
+
+**A return after Egypt.** [Augustine](#c-1b67c329bb2ca228) explains that each evangelist keeps silent about what he does not intend to tell, and joins the rest so that it reads as continuous. Matthew thus omits the events in the Temple, and Luke omits Egypt, introducing the return to Nazareth "as if it were immediately consecutive". In his own combined narrative, [Augustine](#c-2815305d8c02960c) puts the angel's warning to flee directly after the words "when they had performed all things according to the law of the Lord". [Bede](#c-3b35a433369181cc) takes the same view, adding that evangelists leave out certain things which they saw others had mentioned, or foresaw in the spirit that others would. [Bonaventure](#c-976988b62a20aa16) also places Egypt first, citing Augustine.
+
+**"Their own city Nazareth."** [Augustine](#c-c4220120b6837fb8) asks why Matthew gives fear of Archelaus as the reason for going to Galilee, if Nazareth was their city anyway. He offers two solutions: Joseph at first took "the land of Israel" to mean Judaea, but on learning that Archelaus reigned there he avoided the danger, since the phrase could cover Galilee too; or the parents may have thought they were called to live with such a child in Jerusalem, where the Temple was, and would have settled there but for their fear of Archelaus. [Theophylact](#c-58a499f237109c5a) notes that Bethlehem was also their city, but as their homeland, while Nazareth was where they lived.
+
+**Law and prophecy completed.** [Bonaventure](#c-976988b62a20aa16) finds two fulfilments in the verse: of the Law, which Christ came not to destroy but to fulfil, and, in the return to Nazareth, of prophecy: "He shall be called a Nazarene", to which he joins Isaiah's words on "Galilee of the Gentiles". The scribes, he says, did not know this when they said that no prophet arises from Galilee.
+
+**Dating the Magi.** [Aquinas](#c-763748e16af39f46) uses the verse to support his dating of the Magi's visit to the thirteenth day after the birth. Had they come a year or two later, they would not have found Christ in Bethlehem, since the family returned to Nazareth after offering him in the Temple.
+'''
