@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "6db7ff4b935ca748"
+covering_hash = "6db7ff4b935ca748"
+input_count = 5
+text = '''
+Paul's short farewell raises three questions here: why he signs with his own hand, which [Ambrosiaster](#c-b47bb87b8d39e6fb) says is to confirm the epistle; what remembering his chains should do for the Colossians; and how the closing "grace" bears on those chains, which [Chrysostom](#c-2dfd35edbe94a3d2) says are themselves a gift of grace.
+
+**"By the hand of me Paul."** [Aquinas](#c-b1f17678eef665f9) explains that Paul's practice was to have someone else write the letter and to add something himself at the end, here so that the Colossians "will not be deceived". [Theodoret](#c-9f23ecd4028acb71) hears boldness in it: Paul adds the greeting to teach that he commands them with boldness not to keep the Law. [Chrysostom](#c-2dfd35edbe94a3d2) looks instead at the readers, and finds a proof of their affection, since they would look at his handwriting with emotion.
+
+**"Remember my bonds."** For [Chrysostom](#c-2dfd35edbe94a3d2) this is a consolation, enough to make them bear their own trials more nobly, and it also draws them closer to Paul. [Theodoret](#c-9f23ecd4028acb71) takes it as a call to imitate Paul's bonds by bearing griefs steadfastly. He extends it to his own readers, with a caution: we should pray not to enter into temptation, but if it comes, accept God's dispensation with love, show courage and call on grace. [Ambrosiaster](#c-b47bb87b8d39e6fb) stresses for whom Paul suffers: it is for the salvation of the Gentiles, and they should live so that he would not regret suffering injuries for them.
+
+**"Grace be with you."** [Chrysostom](#c-2dfd35edbe94a3d2), followed by [Theophylact](#c-b8f8915d10cbc630), ties this to the chains: being bound is itself a gift of grace, as the apostles rejoiced to be "counted worthy" to suffer dishonor for Christ's name (Acts 5:41). Chrysostom argues from love: if someone counts it gain to suffer for a person he loves, how much more for Christ. Theophylact adds that where grace is present no affliction will overcome them, and prays that grace may strengthen our weakness, so that afflictions benefit us by "dispelling the darkness of our sins".
+'''

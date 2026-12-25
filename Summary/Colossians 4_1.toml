@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "3432d08b39cee7c9"
+covering_hash = "3432d08b39cee7c9"
+input_count = 10
+text = '''
+The verse raises two questions: what a master owes a slave, and what it changes that the master has a Master too. [Ambrosiaster](#c-f3c83958fd68ba13) goes back to how there came to be slaves at all: Paul restrains the pride of masters so that they may see that God "created not slaves and free men, but all freeborn." Slavery came through "the iniquity of the world", as captives were led away in war; before God, the slave is the one who has sinned. Earthly masters are masters only "in an image", "of bodies, not of souls", and should exact from slaves only such service as they would want their common Lord to exact from them.
+
+**"Just and equal."** [Chrysostom](#c-5c664105aa7c8a3d), followed by [Theophylact](#c-7f5316048cf0c920), takes this as repaying slaves for their labors and supplying them so fully that they need no one else's help; that God will reward them is no excuse for a master to withhold what is theirs. [Theodoret](#c-2f5017861685cbda) says the equality meant is "not equality of honor, but the fitting care" slaves should have from their masters. [Aquinas](#c-c98693957b0103ba) finds two kinds of oppression ruled out: cruelty that breaks the laws, and demanding every last duty where Christian gentleness would ask less.
+
+**"Ye also have a Master in heaven."** For [Aquinas](#c-c98693957b0103ba) this is the reason for the command: as masters act toward their slaves, the Lord will act toward them. [Theophylact](#c-7f5316048cf0c920) gives that reading and another: masters have a Lord together with their slaves, and so should treat them as fellow servants. [Chrysostom](#c-5c664105aa7c8a3d) too says that Paul here "made the service common."
+
+**In the life of the Church.** The [Didache](#c-344b5f77a0a786a4) forbids giving orders in bitterness to slaves "who hope in the same God", lest they cease to fear the God who is over both. [Peter of Alexandria](#c-3fbe28ebd89b423b) imposes three years' penance on masters who compelled their "fellow-servants" to offer sacrifice to idols: the slaves could have escaped idolatry had they been given what is just and equal. The [Apostolic Constitutions](#c-a4b797cfd08fceb0) tell a master to love his slave and consider how they are equal, since he too is a man, and to love a believing slave "as a son or as a brother", though "still preserving the difference of a servant." [Clement of Alexandria](#c-e666578fe7358188) runs the verse into other words of Paul, so that heaven is where there is neither "bond" nor "free" but Christ is all, calls the earthly Church the image of the heavenly, and argues that a servant, even under a bad master, can hold to virtue and reach the highest excellence.
+'''

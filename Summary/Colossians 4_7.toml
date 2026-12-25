@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "48d3824d63b396f8"
+covering_hash = "48d3824d63b396f8"
+input_count = 6
+text = '''
+[Chrysostom](#c-486ef2fbc46df997) explains why Paul leaves some of his news to a messenger instead of writing it all down, and [Ambrosiaster](#c-5fc594e781307dff) why messengers are needed at all. Chrysostom and [Aquinas](#c-a8f08cf471e50903) each draw out what Paul's three titles for Tychicus are meant to show.
+
+**"All my state shall Tychicus declare":** [Chrysostom](#c-486ef2fbc46df997), followed by [Theophylact](#c-ff11234f946167a2), sees Paul's wisdom in putting only necessary and urgent things in his letters. This keeps them short, gives the messenger something of his own to relate, and shows Paul's affection for him, since he would not otherwise have trusted him with it. Some things, too, were not for writing. [Ambrosiaster](#c-5fc594e781307dff) looks at the other half of the errand: each side was to learn what the other was doing. Paul has said that he is present with them in spirit and sees what they do, yet messengers are still needed, because a man "becomes more careful when he sees someone coming to him to observe his conduct". God sees everything, but because we do not see him seeing us, we act otherwise than we should.
+
+**Brother, minister, fellowservant:** For [Chrysostom](#c-486ef2fbc46df997), again followed by [Theophylact](#c-ff11234f946167a2), the titles are grounds for believing Tychicus: as beloved he knew everything, as faithful he will not lie, and as a fellow-servant he has shared Paul's trials. [Aquinas](#c-a8f08cf471e50903) reads them as marks of character: charity, which makes a person "more precious than gold"; the trustworthiness required of stewards; and humility. He is a fellow servant "in the Lord" because a prelate should seek God's honor and the good of those in his charge.
+
+**Tychicus and Onesimus:** Reading on to verse 9, [Theodoret](#c-329c8283797eb1e8) notices that both men are to report Paul's news, but only Tychicus is said to encourage the Colossians. They knew Onesimus as a slave, and would likely have been displeased to find him suddenly teaching a whole church. So Paul honors him with a share in the report without offending them.
+'''
