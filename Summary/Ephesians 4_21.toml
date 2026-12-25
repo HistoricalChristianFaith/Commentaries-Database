@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "e3e2db2b4078042e"
+covering_hash = "68b8c3a75f6f720d"
+input_count = 11
+text = '''
+Two questions draw most of the comment here: whether Paul's "if" casts doubt on his readers, and what it means that "the truth is in Jesus". On the second, [Origen](#c-86d5b21f46b88ca9) says that truth in its original form is in him alone, [Jerome](#c-40669ec57f1ac164) weighs several readings, and [Chrysostom](#c-e2f2bcf80bfd2a4e) hears a call to a life as true as the doctrine.
+
+**"If so be that ye have heard him".** [Chrysostom](#c-46028e5dcd339afc), followed by [Theophylact](#c-0ab6c5169242c4d1), says that Paul is not doubting but strongly affirming; [Aquinas](#c-f9b8bc1406d1cdcd) takes "if" as equivalent to "because". [Jerome](#c-9ac529e89aafbb49) gives the condition more weight: if all who seem to hear Christ really heard him, Paul would never have written this to the Ephesians, to whom he had revealed Christ's mysteries. [Ambrosiaster](#c-3cedb84ba2907446) thinks of people in the Church who bear Christ's name but do not follow his truth. Only those taught as the truth is in Jesus can be seen to have heard him, for Christ teaches what he himself is, what hope there is in him, and what believers ought to be.
+
+**"Taught by him".** For [Origen](#c-86d5b21f46b88ca9), to hear Christ is to understand what he is called, such as Wisdom and Word, and whoever has received this will not walk in vanity of mind. He adds that we should not despair of being taught also by a divine power that suggests the true account of Christ to a purified mind. [Jerome](#c-9ac529e89aafbb49) urges us to run to anyone in whom Christ speaks, yet, like Origen, does not want us to despair of direct teaching: Christ may at some time teach us himself, without another's mouth, provided we are not subject to sin.
+
+**"As the truth is in Jesus".** [Origen](#c-86d5b21f46b88ca9) says that the "archetypal substance of the truth is in Jesus alone". He also suggests reordering the sentence, so that it means: as the truth is in Jesus, so will it be in you who have learned him and put off the old man. [Jerome](#c-40669ec57f1ac164) first takes "Jesus" here as the man assumed from the Virgin, the bodily temple in which God the Word dwells, while insisting that he does not divide Jesus from Christ. Or perhaps, he says, both terms refer to the Word, who is the truth and has the truth dwelling in him. Or else Paul means that the truth was in no patriarch, prophet or apostle, who knew only in part, but in Jesus alone.
+
+**Truth as a way of life.** [Chrysostom](#c-e2f2bcf80bfd2a4e) links the phrase to conduct: "As the doctrines are true, so is the life also." Sin is falsehood and a right life is truth, since temperance has a great end and profligacy ends in nothing. [Theophylact](#c-e598ff6243d63eb7) similarly calls sin a lie because "it lacks substance and has no purpose", while virtue is stable. For [Aquinas](#c-f9b8bc1406d1cdcd), those who have heard the faith preached, and how it must be put into practice, have been taught what Jesus is like, who "is himself the truth which is imparted to you"; so they must not behave like those who despair.
+'''
