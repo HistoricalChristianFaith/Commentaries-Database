@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "a710b79c305a25f2"
+covering_hash = "a710b79c305a25f2"
+input_count = 6
+text = '''
+Several of these commentators explain the "form" through the work of an artist. For [Chrysostom](#c-e24a0634dee47d0b), Paul is the artist: he has impressed on Timothy's soul "a sort of rule, and model, and outline of all things pleasing to God", so that Timothy need not look to others for examples. [Theophylact](#c-a1eb5499646f846e) has Paul draw a prototype from which Timothy is to paint in his turn. In [Theodoret](#c-dd7846c63b45dcd3) it is Timothy who must imitate the painters, keeping his attention on Paul's teaching as they do on their models. [Ambrosiaster](#c-59e7f912f7e6b578) takes the form to include Paul's deeds as well as his precepts.
+
+**"Which thou hast heard of me":** [Chrysostom](#c-e24a0634dee47d0b) stresses that Paul taught Timothy by word as well as by letter, and delivered many things "without writing"; so no one should suppose that anything of doctrine "was spoken imperfectly". [Oecumenius](#c-22595451c70b62c0) and [Theophylact](#c-a1eb5499646f846e) draw a similar conclusion about the epistles: they are not to be thought deficient because they do not cover everything, since Paul also taught orally. [Aquinas](#c-988e1abd265151e2) hears an assurance instead: Timothy has not been deceived, because Paul handed on what he himself heard from Christ.
+
+**"Sound words":** For [Aquinas](#c-988e1abd265151e2) the words are sound because they are free from "the weakness of being false", and the doctrine is called sound "because it makes us sound". He knows two versions of the verse, "hold" and "holding"; if the second is accepted, he takes Paul to mean that Timothy, because he holds this form, has no excuse if he is not prepared to suffer as Paul does, "even unto chains".
+
+**"In faith and love":** [Theodoret](#c-dd7846c63b45dcd3) takes these as what Paul's teaching was about. [Theophylact](#c-a1eb5499646f846e) does too, and explains them as dogmas and the proper life, so that Timothy should borrow from Paul's words whether he has to teach, speak or act. [Oecumenius](#c-22595451c70b62c0) says rather that the words themselves "came into being in faith and love" given through Christ. [Aquinas](#c-988e1abd265151e2) sees here what the hearer needs: someone who knew all the sound words but refused to believe would neither be strong in faith nor love, and would easily slip from true doctrine through adversity or prosperity. They are "in Christ Jesus", he adds, because true faith concerns what Christ taught, and true love is found in Christ, who gave the Holy Spirit "through whom we love God".
+'''

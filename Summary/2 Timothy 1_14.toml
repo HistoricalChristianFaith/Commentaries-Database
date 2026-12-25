@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "70c9b0013af96205"
+covering_hash = "70c9b0013af96205"
+input_count = 9
+text = '''
+Two questions come up in the commentaries on this verse, though not every author takes up both: what was entrusted to Timothy, and how anyone can keep it "by the Holy Ghost". On the second, [Chrysostom](#c-926dd4fb60151694) answers that the Spirit guards what no human soul is sufficient to keep, provided we do not drive Him out.
+
+**"That good thing"**: [Tertullian](#c-1abdfafc7555f7ea) writes against people who used this verse to claim that the apostles disclosed some doctrines only in secret and to a few. From the context he argues that it hints at no hidden teaching, but warns Timothy against receiving any doctrine other than the one he had heard from Paul, and heard, as Tertullian takes it, publicly. [Oecumenius](#c-22595451c70b62c0) understands the deposit as the faith and the care of the Church. [Theophylact](#c-68c624b07dc512e0) offers two possibilities: Paul's commands about faith and life, or the gift Timothy received. For [Aquinas](#c-4ed9c5f5d168cfb3) it is "the office of preaching", which Timothy must never give up out of fear; he adds that another version makes the verse an appeal to maintain sound doctrine and persevere in it.
+
+**"By the Holy Ghost"**: [Chrysostom](#c-926dd4fb60151694) says the soul is beset by "many robbers, and thick darkness", and by a devil whose hour of attack we do not know. He then asks why, if the Spirit is Himself our guard, a commandment is needed at all. His answer is that we must hold the Spirit fast and not banish Him by evil deeds. [Oecumenius](#c-22595451c70b62c0) and [Theophylact](#c-68c624b07dc512e0) likewise say that human strength is not enough and that bad conduct drives the Spirit away. Theophylact adds that the Spirit dwells in us through baptism, and that if we preserve Him, He will preserve for us all that we have from God. [Theodoret](#c-48dd9efaaf3000c2) reads the verse as encouragement: Timothy has the grace of the Spirit, sufficient for illumination, and by it should preserve his eagerness.
+
+**A trust that is not ours**: [Ambrose](#c-3b547acaa3c52844), discussing pledges and loans, reasons from the guardian to the thing guarded: the Holy Ghost does not keep silver or gold, so the trust must be a spiritual one. Christ "has entrusted to us what was not ours", and if we may not dishonestly violate what a man commits to us, much more must we keep the divine trust in good faith.
+'''
