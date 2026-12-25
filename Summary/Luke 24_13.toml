@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "2258a79c5d2f2655"
+covering_hash = "2258a79c5d2f2655"
+input_count = 9
+text = '''
+These commentaries ask who the two travellers were, why Luke records the distance, and how his account fits with Mark's. [Bede](#c-7503d23954c3cdf0) finds the disciples' half-formed faith measured in the miles they walked, and [Bonaventure](#c-3a5b08bf482e76df), who quotes him, goes on to read the road as the Church's own journey.
+
+**"Two of them."** [Augustine](#c-7751ec78efb933d9) notes that they were not among the twelve, yet were disciples all the same. [Cyril of Alexandria](#c-7a58cc8c761fa917) counts them among the seventy and names them Cleopas and Simon, "not Peter, nor he of Cana," but another of that number. [Ambrose](#c-569af69083d91fe0), as Aquinas quotes him, calls them Ammaon and Cleophas. [Theophylact](#c-4dca17cf6edf5ce8) reports that some take one of them to be Luke himself, who for that reason concealed the name. For [Bonaventure](#c-3a5b08bf482e76df) the number itself matters: that they were two lets us understand their concord, as when Christ sent disciples out two by two.
+
+**"Threescore furlongs."** Sixty stadia, [Bede](#c-7503d23954c3cdf0) reckons, are seven and a half miles, which suits people certain of Christ's death and burial but doubtful of his resurrection. They completed the sixth mile because they mourned his death on the sixth day, and the seventh because they did not doubt that he had rested in the tomb. Of the eighth, the number of the resurrection, they walked only half, "because they did not yet fully believe in the glory of the celebrated resurrection." [Bonaventure](#c-3a5b08bf482e76df) draws the lesson that the resurrection, as well as the death and burial, is to be believed "wholly and perfectly."
+
+**Emmaus.** [Bede](#c-7503d23954c3cdf0) identifies the village with Nicopolis, the name it bore after it was restored under Marcus Aurelius Antoninus. [Bonaventure](#c-3a5b08bf482e76df) interprets both names, "hastening mother" and "city of victory," as the Church Militant, which hastens toward its homeland and overcomes the powers opposed to it. Jerusalem is the Church Triumphant, and we pass from the one to the other "by hastening toward the good and triumphing against evil."
+
+**Luke and Mark.** [Augustine](#c-614fab2a2021e7fe) identifies this with the appearance Mark mentions briefly, and thinks it probable that it came next after the one to Peter. Mark's "country-seat" need not conflict with Luke's village, he argues, since the same place may have been called by either name. In a sermon [Augustine](#c-545033bcdf3e25df) tells his hearers not to be disturbed when one evangelist gives what another omits: one Spirit spoke through them all, so "even what only one writer gives is true."
+'''

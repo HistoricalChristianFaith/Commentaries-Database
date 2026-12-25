@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "f91ef56458dc0303"
+covering_hash = "74080b00f73ae60a"
+input_count = 7
+text = '''
+That the two disciples knew Christ only "in breaking of bread" is what [Bede](#c-4cd991526b67c32b) and [Augustine](#c-17464d1347748942) dwell on, and each turns it toward the bread Christians share. Other comments take up why the two told their story, when they told it, and how Luke's account fits with Mark's.
+
+**"Known of them in breaking of bread."** [Bede](#c-4cd991526b67c32b) says the truth was not deceiving the two; they were unable to perceive it. He also finds a mystery here: they did not recognize Christ until the bread, lest anyone suppose he has recognized Christ without being a partaker of his body, "that is, of the Church." He adds, as a view one may reasonably hold, that the hindrance in their eyes came from Satan, and that Christ permitted it only up to the sacrament of the bread, to show that the enemy's hindrance is removed by sharing in the unity of his body. [Augustine](#c-17464d1347748942), preaching on 1 John, applies the words to his hearers with a condition: the one who knows Christ in the breaking of bread is he who "eateth and drinketh not judgment to himself."
+
+**"They told what things were done."** For [Bonaventure](#c-a9d5cf876f5a89f7) Luke adds this because "the joys of the just ought to be shared in common." [Chrysostom](#c-1af7088c307cb50d), as Aquinas quotes him, sees a purpose in such reports: Christ did not show himself to all at once, so that one who had seen and was sure would tell the rest, and the word would prepare the hearer for the sight.
+
+**When they told it.** [Cyril](#c-953565724606d004) observes that Luke has the two rise up "that same hour" but does not say they found the eleven in that hour. He places their report on the fortieth day after the resurrection, the day Christ was taken up, with the events in Galilee falling in between. [Bonaventure](#c-a9d5cf876f5a89f7) instead counts the appearance to the two and the one to the gathered disciples without Thomas among five on a single day.
+
+**Luke and Mark.** Mark says the two told the rest and were not believed, while in Luke the others are already saying that the Lord is risen. [Augustine](#c-e360933b1369594e) answers that some of those present refused to believe what was related. Mark, he adds, simply passes over how the two came to know Christ, since they could not have told of someone they had not recognized; such omissions should not be mistaken for contradictions.
+'''

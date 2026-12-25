@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "11946eec8d7e0503"
+covering_hash = "11946eec8d7e0503"
+input_count = 16
+text = '''
+Much of the comment on this verse concerns time. How Luke's "very early in the morning" fits Matthew's "evening of the Sabbath", John's darkness and Mark's rising sun is a question that [Augustine](#c-f3ce5ce95a401d37) says is "not to be dealt with lightly"; a related one is what the women's arrival shows about the hour Christ rose. Other readings turn to the women's devotion, their spices and the meaning of the first day.
+
+**One visit or several?** [Augustine](#c-f3ce5ce95a401d37) holds that Luke, John and Mark all mean daybreak, when the sky begins to brighten though the sun itself need not yet be seen. Matthew's "evening" stands for the whole night, named from the hour when the Sabbath ended and bringing spices became lawful. [Bede](#c-2f0dd433e01720f3) explains Matthew differently: the women began in the evening, by preparing the spices, and reached the tomb at dawn. [Ambrose](#c-a215bcfe90de8e5c) instead infers four different times and different groups of women, some with ointment and some without, and suggests there were perhaps two Mary Magdalenes. For [Jerome](#c-97b9588126d918df) the different times are no sign of falsehood: the women kept going away and running back, unable to stay away from the tomb for long.
+
+**When did he rise?** [Dionysius of Alexandria](#c-e49417bf88610273) finds no exact hour given in Scripture, only that the Lord rose on that one night and that those who came found him already risen. [Ambrose](#c-a215bcfe90de8e5c) argues for the depth of the night, neither on the Sabbath nor on the Lord's day morning. [Bonaventure](#c-10d1e1a7e83cf94f) reports that some doctors say midnight and others dawn, and comments that "God knows who speaks more truly". He then offers two ways to reconcile them: Christ rose at midnight but this became known at dawn, or he rose at a point between the two, returning as the "Sun of Justice" when the sun returned.
+
+**"The first day of the week"** [Augustine](#c-a1bf846515eed75b), in a sermon, calls Sunday both the first day and the eighth. It represents the eternity we abandoned by sinning in our first parents and look forward to after the resurrection, so it was fitting for Christ to give the example of bodily resurrection then. [Bonaventure](#c-10d1e1a7e83cf94f) finds it fitting that Christ rose from the darkness of death on the day light was first made.
+
+**The women's devotion** [Tertullian](#c-ff74a509c278f2ea) sees their coming before daybreak foretold in Hosea: "To seek my face they will watch till day-light". He thinks the prophet's words were often in their minds, between sorrow at seeming deserted and hope of the resurrection. [Ambrose](#c-caf849a5580a750b) notes that they left the tomb later and returned earlier: "Although steadfastness is lacking, diligence is not lacking."
+
+**"Bringing the spices"** [Gregory](#c-0330feb9b46080e0) makes the visit a pattern for the Church: believers come to the tomb with spices when they seek the Lord with the fragrance of virtues and a reputation for good works. [Bede](#c-97353f636c2cb38c) takes the tomb as a figure of the altar. The early hour teaches us to approach the Lord's body with the darkness of vices dispelled, and the spices are the virtues and prayers we should bring. He connects this with the custom of consecrating the mysteries in pure linen, like the shroud in which Joseph wrapped Christ.
+'''
