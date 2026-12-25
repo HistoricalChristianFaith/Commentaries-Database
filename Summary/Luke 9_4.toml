@@ -3,11 +3,13 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "866b19fd10d28a68"
-covering_hash = "869ae1bae712dff7"
-input_count = 4
+input_hash = "4158602661574167"
+covering_hash = "2310d58916b48af7"
+input_count = 5
 text = '''
 [Ambrose](#c-5f82dba5431ef43f), followed by [Bede](#c-70dab96e98bc1f82), hears in this verse a general command of constancy: a preacher of the heavenly kingdom should not run from house to house and break the bond of hospitality. Both point to Matthew's instruction about the house the apostles enter, which Ambrose explains as a command to choose it, so that they will have no cause to change it. The host, Ambrose adds, is not told to be so careful in choosing guests, "lest, while a guest is being chosen, hospitality itself be lessened."
+
+[Jerome](#c-8d3a2be22da896a3), commenting on Matthew's form of the command, explains how the host is to be chosen. The apostles, entering a new city, could not know what sort of person anyone was, so they are to go by the report of the people and the judgment of the neighbors, "lest the dignity of the preaching be disfigured by the ill repute of the one who receives them." Though they ought to preach to all, one host is chosen, and he is to know that in lodging them he receives a favor rather than gives one.
 
 [Cyril of Alexandria](#c-eaf0ec04848e077f) finds here the answer to a question raised by the command to carry no supplies: how will the apostles live? Those who receive spiritual things from them will take care of their bodily needs, as Paul also taught. He gives two reasons for staying in one house: those who had once received the apostles should not be deprived of the gift, and the apostles should not hinder their own zeal in preaching by letting themselves be carried off to various houses by people who wanted, not to learn from them, but to set before them "a luxurious table, beyond what was moderate and necessary."
 

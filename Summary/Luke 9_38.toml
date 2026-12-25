@@ -3,13 +3,15 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "ce07c0ab67415929"
-covering_hash = "ce07c0ab67415929"
-input_count = 3
+input_hash = "997bd8bb9382e4bd"
+covering_hash = "997bd8bb9382e4bd"
+input_count = 4
 text = '''
-The commentaries differ over how well this father approached Jesus. [Titus of Bostra](#c-0d344df4867cc64d), as Aquinas quotes him, thinks him "a wise man": he does not tell the Saviour to do this or that, but only asks him to look on his son, since that look is enough to save. That he asks it for his son shows that he had good reason to be so forward as to cry out in the crowd. "Mine only child" means, in effect, that he can expect no one else to console his old age.
+[Titus of Bostra](#c-0d344df4867cc64d) and [Bonaventure](#c-6fa2f24afd341db3) think well of the way this father approached Jesus, while [Cyril of Alexandria](#c-1cdd4942e50938b4) finds fault with it; [Jerome](#c-befbec67a1f6b518) looks instead at the son. Titus, as Aquinas quotes him, thinks him "a wise man": he does not tell the Saviour to do this or that, but only asks him to look on his son, since that look is enough to save. That he asks it for his son shows that he had good reason to be so forward as to cry out in the crowd. "Mine only child" means, in effect, that he can expect no one else to console his old age.
 
 [Bonaventure](#c-6fa2f24afd341db3), in the 13th century, hears in the cry the feeling of one who prays, and takes the words one by one as a prayer "sufficiently perfect". "Master" confesses Christ's excellence, since the man considered that Christ could do and know more than the disciples, who had not been able to cure the boy. "I beseech thee" shows the humility and reverence that prayer especially requires. "Look upon my son" asks for mercy, and "mine only child" pleads his need, for an only son is tenderly loved and lost with grief.
 
 [Cyril of Alexandria](#c-1cdd4942e50938b4) judges the approach by the complaint that comes with it, that the disciples could not cast the spirit out. It was "not free from fault": the man cried out against the apostles when he should have honoured Jesus in asking his help. People who petition earthly rulers begin with praise, but he "did not simply ask the healing of the child, and in so doing crown the healer with praises"; he found fault with the grace given to the disciples, though it was his own want of faith that kept it from working. Cyril draws the lesson that Christ grants our request when we honour and trust in him, and that whoever draws near to him must have faith.
+
+[Jerome](#c-befbec67a1f6b518), commenting on Matthew's account, where the father calls his son "a lunatic" who often falls into fire and water, takes up the son's condition instead. A demon, he says, watches the course of the moon to seize men, and so tries to defame the Creator through what he has made. But in a figurative sense, as it seems to him, the lunatic is the person who turns to vices from moment to moment and "does not persist in what he has begun, but waxes and wanes", carried now into the fire that kindles the hearts of adulterers, now into the waters, "which cannot extinguish charity".
 '''
