@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "400d6025cc3ecfad"
+covering_hash = "400d6025cc3ecfad"
+input_count = 4
+text = '''
+[Chrysostom](#c-b514e03df21cc397), followed by [Theophylact](#c-2dfc88dd41fa0819), explains why Paul hands the judgment to his hearers here. He has just called the Corinthians' conduct idolatry, a grave charge, and now he softens it by making the accused themselves the judges, the mark of someone very sure of his case. [Theodoret](#c-011bc1f6fafca350) notices the praise in the word "wise": Paul joins it to the reproof so that the reproof will be accepted.
+
+[Chrysostom](#c-b514e03df21cc397) adds that this way of speaking raises the hearers up, since Paul does not lay down the law but advises them as friends and pleads before them. He contrasts this with God's way of speaking to the Jews, whom he calls "more foolishly and childishly disposed": they were given commands, and not in every instance the reasons for them, whereas Christians, because "we have the privilege of great liberty," are "even admitted to be counsellors." [Ambrosiaster](#c-bcd5c2b093ca6875) looks instead to Paul's method of persuasion: he adds examples, because they usually persuade the person "whom words do not satisfy."
+'''
