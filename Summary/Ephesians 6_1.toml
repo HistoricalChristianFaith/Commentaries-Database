@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "98e6bcbb3781ad94"
+covering_hash = "98e6bcbb3781ad94"
+input_count = 17
+text = '''
+Much of the comment on this verse turns on "in the Lord": whether it describes the parents or the obedience, a question [Origen](#c-2bc1f33a13304d00) raises, and what limit it sets when a parent commands something wrong, as [Chrysostom](#c-385466eae505f853) asks. Other comments ask why obedience is "right".
+
+**Which parents?** [Origen](#c-2bc1f33a13304d00) finds the wording ambiguous: children must obey either "their parents who are in the Lord", or their parents "in the Lord". He keeps both senses. Parents in the Lord, "such as Paul was to the Corinthians", must be obeyed; so must parents according to the flesh, but only when what they command is not contrary to the Lord's will. [Jerome](#c-af741210b9ce415d) gives the same two readings and likewise says both are to be done.
+
+**The limit on obedience.** [Chrysostom](#c-385466eae505f853) thinks that a father, even a foolish one, does not generally command foolish things, but that Paul has guarded against the case: obey "wherever you will not be offending against God". He applies this to a father who is a gentile or a heretic, who is no longer to be obeyed because the command is then not "in the Lord". [Theophylact](#c-c2267e22e95a539b) gives examples of commands to refuse: a father who urges impiety, wants to make his daughter a harlot, or would teach his son shameful conduct. [Aquinas](#c-7f5ca8170dd9721a) extends the rule to anyone who commands something contrary to God, and explains Christ's saying about hating father and mother in the same way: it applies "insofar as they are against God". [Jerome](#c-3f6dc05cbba4db0f), in a letter, answers someone who pleads this command against leaving family for Christ's service: "Yes, but whoso loves them more than Christ loses his own soul."
+
+**"For this is right."** [Ambrosiaster](#c-d8fc198322b04bc0) grounds the duty in origin: children owe reverence "to those through whom they exist". [Ignatius](#c-0c4e3e5b8c642405) asks them also to have affection for their parents, as "workers together with God" for their birth. For [Basil](#c-98e1c1f30eac827f), Paul here "teaches us nothing new; he only tightens the links of nature". [Aquinas](#c-7f5ca8170dd9721a) also calls obedience a natural duty of children while their parents are instructing them, "as the sick are to obey doctors", but he proves it just from divine law, which "commands only what is just".
+
+**Against two gods.** [Tertullian](#c-2dbeacc6478dd48d) uses the verse against Marcion: the apostle's teaching on parents and children is that of the old law, so "Of what use are two gods to me, when the discipline is but one?" [Origen](#c-2bc1f33a13304d00) argues similarly against those who separate a righteous God from a good one, since Paul gives the good God's disciples a command they would assign to the other, and calls it right.
+
+**Why children come here, and so briefly.** [Chrysostom](#c-1692abfa020fe230), followed by [Theophylact](#c-c2267e22e95a539b), compares Paul to someone forming a body from the head down: husband, then wife, then children, over whom the wife too has authority. Chrysostom adds that the exhortation is short because children "cannot follow up a long argument", and that if husband and wife are rightly disposed, the children's submission will give little trouble.
+
+**Parental authority after the fall.** [Lewis](#c-1ed73debab70f4f6), in the 20th century, holds that the authority of parent over child belonged to God's original plan. He nevertheless thinks the Father's authority "rightly abolished on the legal plane", not because it is bad in itself but because fathers are.
+'''
