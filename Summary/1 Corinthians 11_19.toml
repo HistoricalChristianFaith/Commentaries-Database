@@ -1,0 +1,25 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c2b9bdeaa74c7305"
+covering_hash = "8084991a4fe9b59f"
+input_count = 32
+text = '''
+These commentaries differ over whether Paul means false doctrine, as [Tertullian](#c-bcf79a2bfe0588ab) and [Aquinas](#c-8c9c5819a2900a49) take it, or the divisions at Corinth's common meals, as [Chrysostom](#c-4ff8ee957b7d809a) and [Theophylact](#c-c50f987d8dca5732) do. They also discuss in what sense such things "must be", and who the "approved" are.
+
+**"Heresies".** [Chrysostom](#c-4ff8ee957b7d809a) takes the word of the divisions over the tables, not of doctrine: the next verses speak of the suppers, and Paul would not have been so mild about corrupted teaching. [Theodoret](#c-9e2530039f08ae60) and [Theophylact](#c-c50f987d8dca5732) also exclude doctrinal differences, and [Severian](#c-a223563f6d0294f4) says Paul means "moral failures". [Tertullian](#c-bcf79a2bfe0588ab) reads it differently: Paul readily believed the report of schisms because he knew that a greater evil, heresies, was to come. [Aquinas](#c-8c9c5819a2900a49) too has Paul go beyond factions to heresy proper, which he defines, from Jerome's note that the Greek word means "choice", as obstinately following one's own error against the faith handed down by God.
+
+**"There must be".** For [Chrysostom](#c-4ff8ee957b7d809a) this is prediction, not compulsion, like Christ's saying that occasions of stumbling must come: they were foretold because they were going to happen, through people's evil mind. [Ambrosiaster](#c-c27fe9d3c5a473d4) says that Paul did not wish it but knew it would come. [Theophylact](#c-c50f987d8dca5732) explains that, people being human, it is inevitable that not everyone walks rightly. [Tertullian](#c-5e2a9cfcbe11e521) warns that the necessity of heresies does not make them good. [Cyprian](#c-a20be313a3e13930) says the Lord permits them while freedom of choice remains, and [Aquinas](#c-8c9c5819a2900a49) that God turns the malice of heretics to the good of the faithful.
+
+**Purpose or result?** [Tertullian](#c-5b81c81606837fd0) calls the trial of faith the "final cause" of heresies, so no one should be scandalized that they abound. [Chrysostom](#c-4ff8ee957b7d809a), followed by [Theophylact](#c-c50f987d8dca5732), holds that "that" marks here the outcome, not the cause.
+
+**"They which are approved".** In [Chrysostom](#c-4ff8ee957b7d809a) they are the poor who nobly bore contempt, and also those who kept the custom of the shared table. They were approved already, and the strife only made them visible, "even as the storm shows the pilot". [Ambrosiaster](#c-c27fe9d3c5a473d4) sees those who persevered in the tradition they had received, the ones who said "we are Christ's". For [Tertullian](#c-7c9e9bf166e88be5) they are those who stood firm under persecution and those who did not stray into heresy. [Clement](#c-21bfc36e537e8430) offers two possibilities: those coming to faith who test teaching as money-changers test coin, or those already approved in life and knowledge. [Origen](#c-3099209277332156) says in a homily that churchmen are shown approved by not being deceived by clever argument and misapplied texts. [Origen](#c-0225faf3c137b5c2) also answers Celsus with a comparison: as the approved physician has examined the rival schools and chosen the best, so the wisest Christian has carefully studied the heresies of Judaism and Christianity. For [Cyprian](#c-a20be313a3e13930), the faithful and the faithless are thus already being divided before the day of judgment.
+
+**How heretics serve the truth.** [Augustine](#c-36c1e2c9ab52fb1d) applies the verse to able teachers who lay hidden in the Church until heretics' questions brought them out; the Trinity, he says, was not perfectly treated before the Arians attacked it. [Augustine](#c-2d7e628392a896c2) insists elsewhere that this usefulness belongs to God's design and not to the heretics, who, like Judas, are repaid for their own intent.
+
+**Heresy and Scripture.** [Tertullian](#c-1c2e4a4cff0ba540) reasons that if heresies must be, and cannot be without the Scriptures, then God willed the Scriptures to be so arranged as to furnish heretics with material. The same Scriptures, [Tertullian](#c-2dcbae99059996dc) adds in another work, refute them.
+
+**Living with it.** [Leo](#c-4d1c538449b11ade) concludes that wrong opinions, once they show themselves, should not be concealed, lest they harm the innocent. [Archelaus](#c-7f0d4e4cf60a2a55) quotes the verse to hold back a crowd from bloodshed. [Chrysostom](#c-7ac04ad7ded82ca6) in another homily widens it to all the wicked, left among the good so that the good may shine brighter, though the gain is owed to the courage of the good.
+'''

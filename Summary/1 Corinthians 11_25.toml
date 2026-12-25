@@ -1,0 +1,25 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c5bdfb9224ff8050"
+covering_hash = "c5bdfb9224ff8050"
+input_count = 23
+text = '''
+[Chrysostom](#c-70ee3a054f882f72), followed by [Theophylact](#c-1eab19c5fb4ecd1f), explains the new covenant by the old: there too the blood of sacrificed animals was received in a cup, and Christ now gives his own blood in its place, so his hearers should not be troubled at the mention of blood. Other comments ask what "this cup" means, how it is Christ's blood, and what doing this "in remembrance" demands.
+
+**"The new testament in my blood."** For [Ambrosiaster](#c-473a32c1fbf343a9), the blood Moses sprinkled was a figure of this testament, which was established with blood "because blood is the witness of the divine benefit"; old and new therefore bear witness to each other, against heretics who think the old contrary to the new. [Aquinas](#c-494d34fbbe2ee056) gives two senses. As a pact, it is confirmed by Christ's blood as the old was by the blood of animals, but promises spiritual rather than temporal goods. As a will, it takes effect only by death, and expressly promises an eternal inheritance.
+
+**"This cup."** [Aquinas](#c-494d34fbbe2ee056) allows either what the cup contains or, as a metaphor, the passion. [Fulgentius](#c-a9c739e8ddbba439) also hears suffering in the word, citing Christ's question to the sons of Zebedee and his prayer that the cup be taken away. In the 20th century [Chesterton](#c-40b1b956ca131136) set Christ's cup against the one Omar offers: Omar says to drink, "for you know not whence you come nor why"; Christ says, "Drink, for I know of whence you come and why."
+
+**Is it his blood?** Since Christ said so, [Cyril of Jerusalem](#c-4c2fbfde7862a189) asks who could hesitate. [Ambrose](#c-5419d459bb1ecbcc) says the chalice holds wine and water until Christ's words are added; then it is blood. [John Damascene](#c-07a71469defc5027) attributes the change to the invocation and presence of the Holy Spirit, denies that the elements are merely figures, and says the manner "cannot be searched out", though he compares it to the way food and drink are changed into the body and blood of the one who takes them. [Theodore of Mopsuestia](#c-92803a58df27f6da) notes that Christ did not say "symbol of my blood": after the coming of the Spirit the elements are to be received not according to their nature but "as if they were the body and the blood of our Lord". He also says that in this world we take the spiritual food "in signs and symbols", which must fit our present condition.
+
+**Why a cup besides the bread?** [Theodore](#c-12e96f14cd6534c1) refers the words over the bread to the Passion and those over the cup to its severity and length, though he says the two elements are "one in power", since both belong to the one who suffered. [Aquinas](#c-494d34fbbe2ee056) holds that the whole Christ is under both species, but that blood consecrated separately especially represents the passion, which separated it from his body.
+
+**"When he had supped."** [Aquinas](#c-494d34fbbe2ee056) sees a reason for the timing: the body, given during the meal, represents the Incarnation, while the Law was still observed; the blood, given after it, represents the passion, which ended the Law's observances. [Augustine](#c-aa03741fbb24546f) suggests that "supper" might mean the bread they had just received, so the phrase is not the source of a custom of offering the sacrifice after eating on a certain day.
+
+**"This do ye."** [Cyprian](#c-39e705cf7ea055f9) takes this as a command to do just what the Lord did, and elsewhere in the same letter [Cyprian](#c-8ec3dd92bacb2652) insists that the cup be mingled with wine, since without wine it does not show forth Christ's blood. [Aquinas](#c-494d34fbbe2ee056) says water should be added, as Christ probably did and as a sign of the people joined to him, though wine can be consecrated without it; a priest who did so would sin by not observing the Church's rite.
+
+**"In remembrance of me."** [Chrysostom](#c-70ee3a054f882f72) turns this against those who despise the poor: they would invite them to a memorial for a dead son or brother, yet give them no share when remembering their Master. [Theophylact](#c-1eab19c5fb4ecd1f) asks how anyone can drink alone and get drunk when this cup "was given equally for all". For [Ambrosiaster](#c-60629ef0cada10ab), the eucharist, though celebrated during supper, is not a supper but "a spiritual medicine" that purifies the devoted person who tastes it with reverence; it is the memorial of our redemption, kept so that, mindful of the Redeemer, we may deserve greater things from him.
+'''

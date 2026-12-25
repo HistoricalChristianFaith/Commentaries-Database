@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "77173adfdee2279b"
+covering_hash = "77173adfdee2279b"
+input_count = 24
+text = '''
+Two questions run through these commentaries: what makes a person's eating and drinking unworthy, and in what sense that person is guilty of Christ's body and blood. The answers to the first range from contempt for the sacrament, in [Augustine](#c-ec017ad5402b125b), to neglect of the poor, in [Chrysostom](#c-fb23ce191d41d00f). On the second, several compare the offender to those who killed Christ, but they do not all press the comparison equally far: [Theophylact](#c-5dd9ceb3e6f4fbee) calls the dishonor equal, while [Aquinas](#c-aa70080701a70bdd) denies that the sins are.
+
+**"Unworthily."** [Chrysostom](#c-fb23ce191d41d00f), followed by [Theophylact](#c-5dd9ceb3e6f4fbee), finds the fault in how the Corinthians treated the poor: the communicant has tasted the Lord's blood, Chrysostom says, yet does not acknowledge his brother. [Augustine](#c-e33260cb7f4ea807) says Paul was dealing with people who took the Lord's body "like any other food, in an undiscerning and careless spirit"; in a sermon [Augustine](#c-ec017ad5402b125b) defines it as receiving "in mockery" and "in contempt". For [Ambrosiaster](#c-964057b1e142e5b9) it is celebrating the mystery otherwise than Christ handed it down, or approaching without the discipline of tradition and of way of life. [Theodoret](#c-256fb6de02b0c5c3) hears a rebuke to the ambitious, to the man who had committed fornication and to those who ate idol meats indifferently, and also to "us too" who receive with a bad conscience.
+
+**How far unworthiness extends.** [Aquinas](#c-aa70080701a70bdd), working from a Gloss, lists three kinds: departing from the rite Christ gave, lacking devotion, and intending to sin mortally. He limits the second: a distracted mind that keeps due reverence loses the sacrament's refreshment but does not incur this guilt, whereas contempt does. To the objection that Christ the physician came for the sick, he answers that this sacrament is food, and only the living are fed.
+
+**"Guilty of the body and blood."** [Chrysostom](#c-fb23ce191d41d00f) explains that those who pierced Christ meant to shed his blood, not to drink it, and whoever comes unworthily and gains nothing does the same. [Theophylact](#c-5dd9ceb3e6f4fbee) adds that such a person casts the King's tunic into the mud of his own soul, and is "guilty in equal measure" with those who tore it. [Aquinas](#c-aa70080701a70bdd) denies that the sins are equal: the crucifiers acted from malice, while unworthy communicants sometimes act from weakness, and the likeness is that "each concerns the same Christ". He also reports two other senses: the sin is against Christ's body and blood in the sacrament itself, or these make the person guilty, since a good thing "evilly received hurts". For [Ambrosiaster](#c-964057b1e142e5b9), to be guilty is to pay the penalty for the Lord's death.
+
+**Penance before communion.** [Cyprian](#c-4cfd96a0837e0334) turns the verse against presbyters who gave the eucharist to Christians who had lapsed under persecution, before penance, confession and the laying on of hands were complete; this, he says, is "to profane the sacred body of the Lord". [Aquinas](#c-aa70080701a70bdd) holds that confession with some satisfaction should ordinarily come first, though contrition is enough in necessity, as when confessors are lacking.
+
+**Warnings to communicants.** [Chrysostom](#c-d434df4f492703d6) elsewhere likens unworthy partakers to Herod, who spoke of worshipping Christ while meaning to kill him. [Pacian](#c-69012435f8f752fc) asks how one who violates the Lord's body can escape, if one guilty of a human life could not be absolved. [Jerome](#c-d71028e674aad68d) uses the verse to argue that the one sacrament, shared by master and servant alike, varies with the merits of those who receive it: Judas drank the same cup as the other apostles without being their equal.
+'''
