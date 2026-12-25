@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "0b1f64f7627f472a"
+covering_hash = "0b1f64f7627f472a"
+input_count = 13
+text = '''
+[Chrysostom](#c-dba4c8835ce215f7) hears in this verse the answer to a worry raised by the warning not to share in other men's sins (5:22): what if Timothy does not know of them? Some sins are manifest, Paul replies, and others unknown; but what escapes detection here will not escape hereafter, where "all things are laid open", and this is "the greatest consolation to those who do well." Other commentators ask who may judge hidden sins, or take the verse apart from ordination altogether.
+
+**Ordaining and hidden sins.** [Theophylact](#c-d30d76e1ffd088b4) follows Chrysostom on Timothy's objection, but adds that sins not evident at once can be uncovered by investigation, so Timothy must guard against these too. Or else, he says, the meaning is that sins which escape notice at an ordination made with no accusation against the man will not escape it in the world to come. [Oecumenius](#c-a886f2a4cee7446b) takes the sins that "follow" as those that come after the ordination: the ordainer shares in the obvious ones, since it is negligence not to know them, but not in the later ones.
+
+**Who may judge.** [Augustine](#c-ca445c63a71ae133) calls sins manifest when the intention behind them is clear; to judge these is not rash, but concealed ones are to be left to God until the time comes for them to be shown. [Aquinas](#c-722054ed5c9c146c) ties the verse to Timothy's duty to judge without prejudice: notorious sins need no examination, while hidden ones must be investigated without prejudice. [Theodoret](#c-b3f7712144a57abd) counsels waiting, since time detects what escapes notice today.
+
+**Open sinners and impostors.** [Ambrosiaster](#c-e072ae52b7337b37) finds no excuse here for those who cling to men whose sins are openly known and hold them in honor. The sins of others follow them because they are reckoned good while living and uncovered when dead. [Ambrosiaster](#c-72b9bfbb44ac8095) adds that the evil man who shows himself good is worse than the one who is openly evil. [Jerome](#c-742f392dde9d0ae9) explains that some sin so flagrantly that they are known at sight, while others' faults are learned only from later information; he draws from this a warning against boasting of one's chastity.
+
+**Sins in the balance.** [Ambrose](#c-f365bcb657020943) pictures each life being weighed. Where sins outweigh good deeds, they go before to judgment; where a person has lived soberly but sometimes erred through frailty, good deeds go before and sins follow. "So sins follow the just, they do not go before them". In a letter, however, [Ambrose](#c-dd6a4abc934bded0) dreads both for himself: woe if his offences go before, and "More terrible will it be if they follow after".
+
+**Sins that outlive the sinner.** Basil, as both [Oecumenius](#c-a886f2a4cee7446b) and [Theophylact](#c-d30d76e1ffd088b4) report, read the verse as unrelated to ordination. The sins that follow are those of people who leave behind them a cause of sin for others: Oecumenius's report names Nestorius and other heretics, Theophylact's the pagan philosophers and those who wrote against the Church's teaching. They answer for their followers' error as well as their own.
+'''

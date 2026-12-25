@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "380735964a634479"
+covering_hash = "380735964a634479"
+input_count = 11
+text = '''
+If no one should be judged without witnesses, why does Paul single out the elder? [Chrysostom](#c-315b4adc622dbf2f) answers that the rule holds for anyone, "but especially in the case of an elder". What makes the elder a special case depends on whether the word means an old man or a church's presbyter.
+
+**"Elder" as an old man.** [Chrysostom](#c-315b4adc622dbf2f) takes the word "not with respect to office, but to age", since the young fall into sin more easily. [Oecumenius](#c-f24f2d526cdb9c53) and [Theophylact](#c-f39295e71a55cb55) read it the same way. [Jerome](#c-ff858dbe0eba2810) counts both age and standing: an old man's "past life is itself a defence, and so also is his rank as an elder."
+
+**"Elder" as a presbyter.** [Ambrosiaster](#c-bdf63c2213f95185) argues from the honor of the order: presbyters are "vicars of Christ", so a crime by one of them ought to seem incredible, and a charge should not readily be admitted. Others point to the work itself. [Theodore](#c-5bbd6eb4d7c67630) says presbyters are open to charges because they must see and speak with women in their pastoral care, and because they administer penitential discipline. [Theodoret](#c-759d1d77125ed2a6) says that some sinners whom a presbyter has grieved turn hostile and "weave a slander", so the full number of witnesses must be demanded.
+
+**Receiving and condemning.** [Chrysostom](#c-315b4adc622dbf2f) notes that Paul does not say "do not condemn" but "receive not an accusation": the elder is not to be brought to judgment at all without witnesses. [Aquinas](#c-0ea9c54eae2492ed) also separates the two. No one may be condemned unless convicted by witnesses, but against a priest a charge should not even be received "unless it is evident."
+
+**"Two or three witnesses."** What if the witnesses lie? [Chrysostom](#c-315b4adc622dbf2f), followed by [Theophylact](#c-f39295e71a55cb55), replies that this is rare and can be discovered at the trial. Since offenses are committed in secret, Chrysostom adds, two witnesses should satisfy us. Where an offense is notorious but there is no witness, only a strong suspicion, he points back to Paul's earlier requirement of a good report from outsiders. For [Aquinas](#c-0ea9c54eae2492ed) two suffice, "if they are good."
+
+**The rule applied.** [Theodoret](#c-d44eadde634252df) tells in his history how Eustathius was condemned at Antioch as an adulterer on the oath of a bribed woman who admitted she had no witness; his judges, he says, "despised these divine laws", meaning the law's demand for two or three witnesses and the apostle's words here. [Jerome](#c-ff858dbe0eba2810) turns the verse against backbiting. Old men do sometimes fall into the sins of youth, so if he does wrong, he asks to be accused openly and not slandered in secret.
+'''
