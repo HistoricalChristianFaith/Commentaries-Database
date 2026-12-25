@@ -3,9 +3,9 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "7eae0c9c9f988af6"
-covering_hash = "7eae0c9c9f988af6"
-input_count = 11
+input_hash = "4e9d088b0cc1a697"
+covering_hash = "4e9d088b0cc1a697"
+input_count = 12
 text = '''
 Does "till" hold out an end to this prison? [Bede](#c-8f6229bb416a3b74) says it does not: those inside can always pay by suffering but never obtain forgiveness, "for there will be no place for forgiveness there". [Ambrose](#c-7197766d6e3eb34d), by contrast, speaks of a debt of sin that can be paid off, and [Origen](#c-883990146ad9a81b) will not say how long a great debtor must stay.
 
@@ -15,7 +15,7 @@ Does "till" hold out an end to this prison? [Bede](#c-8f6229bb416a3b74) says it 
 
 **The farthing as payment**: [Ambrose](#c-7197766d6e3eb34d) says the penalty of sin is discharged, like a loan repaid to the last coin, by charity and other acts or by any satisfaction. He also recalls the farthing paid at the baths: sin is washed away when the guilty person undergoes penalties until the punishment for the error is paid.
 
-**Staying out of the prison**: For [Cyril](#c-89499780b7f6024d) the accuser is Satan, and before life ends we should seize the grace of Christ, "which frees us from all debt and penalty". For [Augustine](#c-7bd780b52a43f2b9) the adversary is the word of God, which opposes our sinful will; whoever agrees with it in this life finds paradise instead of a prison.
+**Staying out of the prison**: For [Cyril](#c-89499780b7f6024d) the accuser is Satan, and before life ends we should seize the grace of Christ, "which frees us from all debt and penalty". For [Augustine](#c-7bd780b52a43f2b9) the adversary is the word of God, which opposes our sinful will; whoever agrees with it in this life finds paradise instead of a prison. [Jerome](#c-ef53bbe6e0640e7e), commenting on Matthew's form of the saying, judges from the context that its plain sense is a call to peace and concord with others while we travel through this world. He rejects the view that it concerns the flesh and the soul, since both must be imprisoned alike. He also reports a reading that some argue "in a more forced way": at baptism we make a pact with the devil by renouncing him, and if we break it we are imprisoned until the last coin is paid.
 
 **Which prison, and whose threat**: [Chrysostom](#c-dd4378fdddd2221a), as Aquinas quotes him, thinks Christ is speaking of present judges and "the prison of this world", since ruder hearers learn from what is visible and at hand. [Tertullian](#c-9c6241d8aa243a6d) answers opponents who used the judge who allows no release until the last mite is paid to disparage the Creator: Christ urges submission to that same Creator by fear, and so belongs to him.
 '''

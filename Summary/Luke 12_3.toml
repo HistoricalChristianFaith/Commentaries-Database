@@ -3,11 +3,11 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "1c398e0fc2e36db8"
-covering_hash = "1c398e0fc2e36db8"
-input_count = 6
+input_hash = "5312b32235dbcc9a"
+covering_hash = "5312b32235dbcc9a"
+input_count = 7
 text = '''
-These commentaries differ over whose hidden words are meant and when they come to light. [Bonaventure](#c-0f675f798f0239ac) places the disclosure at the judgment. [Bede](#c-f883ea6a1231f1e8) accepts that future sense but finds a present one too, in what the apostles spoke or suffered, now proclaimed throughout the world. [Theophylact](#c-4e5149c72650a413) hears a veiled warning to the Pharisees about their plots.
+These commentaries differ over whose hidden words are meant and when they come to light. [Bonaventure](#c-0f675f798f0239ac) places the disclosure at the judgment. [Bede](#c-f883ea6a1231f1e8) accepts that future sense but finds a present one too, in what the apostles spoke or suffered, now proclaimed throughout the world. [Theophylact](#c-4e5149c72650a413) hears a veiled warning to the Pharisees about their plots. [Jerome](#c-f4095dd62455aee9) hears a charge to preach openly what Christ taught in secret.
 
 **At the judgment.** For [Bonaventure](#c-0f675f798f0239ac), the light stands for disclosure to sight and the housetops for disclosure to hearing. This will happen at the judgment, and then "the whisperings of detraction will be made manifest." This he calls the noblest reason to avoid hypocrisy, since the full showing of what is within is most opposed to the hypocrite's pretense. Christ will accomplish it, because as the splendor of the Father he uncovers all things, and as the living Word he makes them manifest. [Ambrose](#c-822a51827620095a) draws a call to simplicity from the disclosure of our thoughts at the last time: we should not hold one thing in the heart and feign another with the voice, for "there can be no hiding place for fraud."
 
@@ -15,5 +15,5 @@ These commentaries differ over whose hidden words are meant and when they come t
 
 **The Pharisees' plots.** [Theophylact](#c-4e5149c72650a413) also says that all words and thoughts will be laid bare at the Last Judgment, and that much that is secret usually comes out even in this life. But he thinks Christ, while apparently addressing the disciples, is telling the Pharisees that he, the Light, already discerns what they devised in their dark hearts, and that their whispers are as well known to him as if proclaimed from the housetops. He offers another reading as well: the light is the Gospel, and the housetops are the lofty souls of the apostles, on which the Holy Spirit stood as preacher when the plots were made known. [Tertullian](#c-9fb308b194658e09) likewise connects the disclosure with the Gospel, but speaks of taunts: charges such as that Christ cast out devils through Beelzebub would come to light and be "in the mouths of men" through its promulgation.
 
-**Christ's own speech in the dark.** [Thomas Aquinas](#c-0c6a602c18c41b8b), replying to an objection, is concerned instead with Christ's teaching. He quotes Hilary: we do not read that Christ used to preach by night, but his speech "is darkness to the carnal-minded," and what he said we should openly profess among unbelievers. Or, he adds from Jerome, Christ speaks by comparison, since Judea, where he was instructing the apostles, was small beside the whole world where they were to preach his doctrine.
+**Christ's own speech in the dark.** [Jerome](#c-f4095dd62455aee9) explains the saying in the form of a command, "What I say to you in darkness, speak in the light." What Christ's hearers have heard "in mystery" and learned in secret they are to preach openly, and what he taught them "in a little place of Judea" they are to say boldly in all the cities and the whole world. [Thomas Aquinas](#c-0c6a602c18c41b8b), replying to an objection, is also concerned with Christ's teaching. He quotes Hilary: we do not read that Christ used to preach by night or teach in the dark; he speaks this way because his speech "is darkness to the carnal-minded," and he means that what he said we too should openly profess among unbelievers. Or, he adds from Jerome, Christ speaks by comparison, since Judea, where he was instructing the apostles, was small beside the whole world where they were to preach his doctrine.
 '''
