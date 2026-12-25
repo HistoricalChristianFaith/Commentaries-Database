@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "afecb32bd1dc86f9"
+covering_hash = "afecb32bd1dc86f9"
+input_count = 14
+text = '''
+Several of these commentaries ask what "nigh" means: for [Jerome](#c-7c29c88502dba469), [Tertullian](#c-ab33fc172c6ca80d) and [Titus of Bostra](#c-a852389089700ac2), the signs show that the end is approaching, not that it has already come. Others ask why the kingdom should be likened to summer, as [Gregory](#c-edff2a67b536debc) does, or what the verse should do for Christians living through wars and disasters, as [Cyprian](#c-ff22b417f61931ff) does.
+
+**"Nigh at hand"**: [Jerome](#c-7c29c88502dba469), commenting on the parable in Matthew, says that those who see these things should not think the end of the world already present, but that "certain preludes and forerunners" are showing it to be near. [Tertullian](#c-ab33fc172c6ca80d) uses the passage to show that the resurrection is still to come: the sprouting is our acknowledgment of the mystery now, but the flower and fruit come only "in the actual presence of the Lord". For [Titus of Bostra](#c-a852389089700ac2), things will not yet have reached their last end but will be tending towards it, and the Lord's coming, casting out every principality and power, is itself the preparation for the kingdom.
+
+**"These things"**: [Augustine](#c-778012388442dfc1) refers this saying to the Lord's last coming, unlike the warning about Jerusalem surrounded by an army, which concerns the city. In another passage [Augustine](#c-ce5b14f9182da4e0) sees a difficulty: the things mentioned include seeing the Son of man come, yet the kingdom is then only near. He considers leaving that sign out, but Matthew's "all these things" allows no exception. So he takes it of the coming by which Christ comes now, in his members as in clouds, or in the Church "as in a great cloud".
+
+**The kingdom as summer**: [Gregory](#c-edff2a67b536debc), followed by [Bede](#c-e8687cd7aa62b985), says the kingdom is known to be near by the ruin of the world, whose very fruit is ruin, since it grows only to fall. The kingdom is summer because then "the clouds of our sorrow pass away"; Gregory draws the lesson that the world is to be despised. [Bonaventure](#c-9425a03f87ed4c91), quoting a gloss to the same effect, adds that the rain of tears, the cloud of tribulations and the cold of desires will cease. [Theophylact](#c-aade7c174343f554) limits the image: it is summer for the righteous, but for sinners, who take the present age for their summer, winter and storm will then set in. [Eusebius](#c-b5aa2d455fd0efea) compares Christ's glorious coming to the spring sun, bringing the dead to light like hidden seeds, in more excellent bodies than before.
+
+**What the trees signify**: [Ambrose](#c-b022ae0b56f4caf8) offers two readings. Either fruit on all the trees and a blossoming fig tree mean every tongue confessing God, the Jewish people too, and we should hope for the Lord's coming; or the leaves are the fragile boasting of "the man of iniquity", and we should infer that judgment is near. The Lord hastens both to reward faith and to end sinning.
+
+**Courage amid disasters**: [Cyprian](#c-ff22b417f61931ff) reasons that since the foretold wars, famines and pestilences are occurring, what was promised will follow too, which leaves no room for anxiety: fear of death is for those unwilling to go to Christ. [Maximus of Turin](#c-3c753eba0fec763d) tells hearers who are perhaps anxious at the wars of their own day that the closer the world is to destruction, the closer we are to the Savior's kingdom: this nearness of wars "shows us that Christ is near".
+
+**Against Marcion**: [Tertullian](#c-426e82cc33364d25) argues that a sign belongs to the one who owns the thing it signifies. If the tribulations are the Creator's, so is the kingdom they announce.
+'''

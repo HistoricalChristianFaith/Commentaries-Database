@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "0c2ea6181fcf44cd"
+covering_hash = "0c2ea6181fcf44cd"
+input_count = 8
+text = '''
+What did the disciples think they were asking about? [Cyril of Alexandria](#c-0318c4845b22b236), followed by [Theophylact](#c-14e359528cc2d3e4), says they misunderstood: Jesus had spoken of the capture of Jerusalem, but they took him to mean the end of the world. He therefore answers the question as they meant it, leaving Jerusalem aside for the present and warning them first of the deceivers who will come before his return. Theophylact calls this condescension to them, and adds that Jesus intended to take up Jerusalem again in what follows. [Bede](#c-969a8ed1fa06af0e) instead takes the question at its word: having heard that the temple would be destroyed, they asked privately about "the time and the signs of the predicted destruction."
+
+**How many questions?** [Ambrose](#c-a3befa32f98a2bca) finds two in Luke, the time of the temple's destruction and the sign of Christ's coming. Matthew adds a third, about the consummation of the age; Luke, he explains, thought enough was known about that if one learned about the Lord's coming. [Jerome](#c-60fddf81634f76c1), commenting on Matthew's wording, counts the same three subjects but makes each a question of time: when Jerusalem will be destroyed, when Christ will come, when the age will end.
+
+**One discourse in three Gospels.** [Augustine](#c-ce186ff3492a6781) insists that Matthew, Mark and Luke report the same discourse, so an apparent contradiction cannot be explained away by supposing a different occasion; differences of order do no harm, provided the things reported are not inconsistent. In a letter, [Augustine](#c-c846558a02550495) says the accounts supplement each other. There he takes the Lord's answer to cover what would happen from that time on: the destruction of Jerusalem, and also "his coming in the church in which he does not cease to dwell until the end."
+
+**"When shall these things be?"** [Ambrose](#c-a3befa32f98a2bca) notes that the Lord teaches about the signs, but does not think the time should be made known. [Bonaventure](#c-1c810b2a748a92ff), in the 13th century, who says that only Peter, James, John and Andrew asked, distinguishes two ways of inquiring about the future. To seek the determined hour of the final day is "a curious question," since only the Father knows it. To ask in general, without fixing a time, is "studious," and ignorance here is dangerous. That is why the Lord does not rebuke them but satisfies them. Bonaventure cites Gregory for the benefit: evils known beforehand disturb us less, as "arrows strike less when they are foreseen."
+'''
