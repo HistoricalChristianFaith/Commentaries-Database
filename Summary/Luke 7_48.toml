@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "356bcb0c3daa49d6"
+covering_hash = "cc1aae460d3bf4ae"
+input_count = 13
+text = '''
+[Cyril of Alexandria](#c-173410af0b5032c9) and [Augustine](#c-061a5eda67e0ae1e) each find Christ's divinity in this scene. For Cyril the sentence is "a word joined with supreme authority": the law condemned sinners, so only the one who ordained the law could declare something above it. Augustine reasons from the woman. Everyone at the table, she included, knew that no man can forgive sins; since she believed that Christ could, she understood him to be God and not man only.
+
+**What was forgiven.** [Bonaventure](#c-5b5a19bdaab825a1) takes the absolution as complete, covering "not only as regards guilt, but also as regards punishment", and says that Christ accomplished it by his own power. [Cyril](#c-173410af0b5032c9) calls it "a pledge and plain example of His grace", since Christ came to forgive debtors both much and little. [Jerome](#c-f86990e39852acbd) hears the words spoken to the woman "as a type of the Church gathered from the nations". [Ambrose](#c-7d7368fea6cd3c2b), preaching on the whole scene, says Christ judged that kindness leads people to do right more readily than fear: he first forgives sin in baptism, then gives more abundantly to those who serve him faithfully.
+
+**Faith, love and repentance.** [Origen](#c-fe02b012a634d841) uses the verse to illustrate Paul's teaching that a person is justified by faith without the works of the law: Christ forgave her "from no work of the law, but for faith alone". He adds a limit: pardon is given for past offenses, not as license for future ones. [Jerome](#c-ae328aaebaef2354), commenting on Galatians, makes her an example of "faith working through love". [Tertullian](#c-6e3682e568e820e7) says that her repentance deserved forgiveness according to the mind of the Creator, who prefers mercy to sacrifice. Even if faith prompted that repentance, he adds, what she heard pronounced was her justification by faith through her repentance.
+
+**Hope for sinners.** From her case [Chrysostom](#c-ae0df616b56da1c5) urges that no sinner despair, since he may surpass even the foremost, and that no virtuous man be self-confident, for "often the harlot shall go before him". Writing to Theodore, [Chrysostom](#c-661475583ad89207) says that those who have sinned greatly and repent, conscious of their debts, pursue virtue with more vehement energy than those who never fell, if only they can make a beginning. In a homily [Chrysostom](#c-fc9b0bdb756a9756) notes that she turned her eyes, hair and ointment, once her means of seduction, into remedies of repentance, and he tells his hearers to do likewise with whatever they used to provoke God.
+
+**Forgiving in Christ's name.** The [Didascalia](#c-08cb735da39506aa) cites the words when addressing one who has authority to forgive offenders because he has "put on the person of Christ"; the "peace" that follows is the Church, into which the forgiven are restored. [Augustine](#c-061a5eda67e0ae1e) turns the scene against heretics who say, "It is I who forgive sins". Christ, even when thought to be only a man, credited the woman's faith, while they, who are mere men, claim the healing for themselves.
+'''
