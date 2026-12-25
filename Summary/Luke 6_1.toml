@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "8b928800451e25e7"
+covering_hash = "8b928800451e25e7"
+input_count = 14
+text = '''
+Two questions run through these commentaries: which day Luke means by "the second sabbath after the first", and how the disciples could pluck and rub grain on it. For [Ambrose](#c-4843a7ebdb4ed105) and [Bede](#c-dba187df46209fef), the odd name itself announces a new sabbath that surpasses the Law's.
+
+**A date in the calendar.** [Chrysostom](#c-8a0f560ff5911e8e) explains a "double Sabbath": the regular one with another feast falling on it, since every cessation from toil was called a sabbath. [Theophylact](#c-f6e8863c268bf985) also says that every feast was called a sabbath, but he has the feast come the day before, at the preparation, so that the principal sabbath was second to it. [Isidore](#c-9583015f117a877b) takes the day as the second of Passover but the first of unleavened bread, and finds support in the ripe ears. [Bonaventure](#c-3a65c2f34826445f) first offers a simpler sense, the sabbath right after the one on which Christ cured the demoniac, before giving other explanations.
+
+**An old sabbath and a new.** For [Ambrose](#c-4843a7ebdb4ed105) this sabbath is second in number, because the Law's came before it, but first in grace, because a sabbath that grants impunity is better than one that prescribes a penalty; so too the second Adam is preferred to the first. Or perhaps, he adds, it is first in being predestined and second in being decreed. [Ambrose](#c-fe6e24983660625c) elsewhere connects the name with the Lord's day, whose rise made the old sabbath second. [Bede](#c-dba187df46209fef) adds that the new sabbath is also the older one: the just kept it before Moses, resting from sinful action, not from useful work. For [Epiphanius](#c-b0dd672ff7b37516) it is the eating of the corn that shows the change: the bonds of the sabbath were loosened when the great Sabbath came in Christ, who made us rest from working iniquity.
+
+**Was it lawful?** [Irenaeus](#c-839a5e7b7f24b258) answers that the law forbade reaping and storing on the sabbath, not the hungry taking food at hand; besides, the apostles are priests. [Ambrosiaster](#c-ccb412f9b7637706) appeals to necessity: some commands were given "not for salvation but for reverence", and breaking them in need does no harm, whereas what is always unlawful is never excused. [Tertullian](#c-b40e487f57f0cbfa) speaks of a "fault" that Christ excuses rather than directly defends. By pleading human want and keeping the sabbath free from fasting, Christ follows the Creator's own indulgence, and so, against Marcion, is not alien to the Creator.
+
+**Hungry disciples.** [Jerome](#c-2521d906e2e2ae57), followed by [Bede](#c-dba187df46209fef), says that they were hungry, as men are, because they had been left no chance to eat, and that their meal of rubbed grain is a sign of an austere life content with simple food.
+
+**The field and the ears.** [Ambrose](#c-4843a7ebdb4ed105) sees the world in the field and the fruits of the Church in the ears: the disciples hungered for human salvation and drew minds, as if from husks, to the light of faith. [Bede](#c-dba187df46209fef) explains each act: plucking removes people from earthly aims, rubbing strips the mind of carnal desire, and eating incorporates the cleansed into the Church. [Bonaventure](#c-3a65c2f34826445f) turns to contemplation, where the ears are foretastes of inner sweetness, mingled with hardships and therefore needing to be rubbed.
+
+**When it happened.** [Augustine](#c-9aaa82bac55b0bf6) notes that only Matthew says "at that time". Perhaps, then, Matthew keeps the actual order of events while Mark and Luke follow their own recollections, unless the phrase is meant more broadly.
+'''

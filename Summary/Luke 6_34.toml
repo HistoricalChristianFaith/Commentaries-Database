@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "55fc995c41c0661f"
+covering_hash = "f59bdefdae226b75"
+input_count = 7
+text = '''
+[Ambrose](#c-33e6f75c76233d36) takes the verse as the Lord's counsel to lend rather to those from whom no return is expected. What looks like a loss is a gain: the lender gives up interest on earth and is paid in heaven. [Tertullian](#c-fe930eee86948ce7) sets the saying beside the Old Testament's laws on loans, and [Chrysostom](#c-60a8fa82b833b976) carries it over to almsgiving, where God himself becomes the debtor.
+
+**"Sinners also lend to sinners"**: [Ambrose](#c-33e6f75c76233d36) hears a judgment on both parties to usury: "Both are sinners, both the usurer and the debtor." [Bonaventure](#c-6c0df8486f5805ed) takes the words to mean lending at interest, with the return covering the service and not only the debt. Such lenders already receive their reward, so they have no merit before God. To the objection that Deuteronomy allowed interest from a stranger, he answers that usury is evil in itself, and that the Law permitted it, like the bill of divorce, to avoid a greater evil. Among his reasons against it is that the lender acts from love of the money, not of the neighbor.
+
+**The law as preparation**: For [Tertullian](#c-fe930eee86948ce7), the law led people to this teaching by stages. It first forbade interest, so that a man who had learned to lose that might more easily bear losing the money itself, should it happen. And by commanding that the debt of someone unable to pay be remitted, it already taught "that we should lend to those of whom we cannot receive again".
+
+**Expecting nothing back**: [Chrysostom](#c-60a8fa82b833b976) tells those who give to the poor not to look for thanks from him, a mere mortal, since they have lent to God, who is pleased to be asked for what he owes and repays some here, some in the other place. In another homily [Chrysostom](#c-ac183582039558cc) applies the saying to forgiving an enemy who does not know of it: good done unnoticed brings no praise or other return that might lessen the reward from God. [Lactantius](#c-65ba1d8d4c046c2a), speaking of gifts, rebukes Cicero for advising bounty to "suitable" persons in need, a word he takes to mean those able to repay. It should go as much as possible to the "unsuitable", for what is done "without the hope of any return" is done with justice, piety and humanity.
+'''

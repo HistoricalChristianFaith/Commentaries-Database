@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "3f53c51a8831d805"
+covering_hash = "e2fc557195198ee1"
+input_count = 14
+text = '''
+These commentaries draw a good deal from a bare list of names: why Luke puts Matthew before Thomas, who the second James and the second Simon were, and what the names mean. [Cyril of Alexandria](#c-95a53520a1734ee4) also asks why there is a list at all. Luke records the apostles by name, he says, so that "no one should venture to enrol himself in the company of those that were chosen"; Cyril will receive as apostles only those so named in the Gospels, and Paul, who was appointed after them.
+
+**"Matthew and Thomas"**: [Eusebius](#c-e8ea96899c0ac8bf) compares this order with Matthew's own Gospel, where Matthew calls himself "the publican" and puts Thomas first. That is Matthew's modesty; Luke leaves out the title and names Matthew first, "for he knows him to be the greater". [Jerome](#c-4a6d5f466d473009) gives another reason for the missing title: the other evangelists feared that by recalling his former life they would seem to disparage him. Matthew himself both takes the place after Thomas and calls himself a tax collector, "so that where sin abounded there might superabound grace". [Bede](#c-3885fd80b977e41f) notices that Luke, who reverently writes "Matthew" here, called him Levi when telling of his call from the tax office.
+
+**"James the son of Alphaeus"**: [Bede](#c-86e1eab47633a881) says the addition distinguishes him from James the son of Zebedee. He identifies him with the James called the Lord's brother, because his mother Mary, the wife of Alphaeus, was the sister of the Lord's mother. John calls her Mary of Cleophas, perhaps because Alphaeus had both names, or because she married Cleophas after Alphaeus died. This James, Bede adds, was made bishop of Jerusalem soon after the passion, and he cites Hegesippus on his abstinence and constant prayer for the people.
+
+**"Simon called Zelotes"**: [Jerome](#c-c12268c3b3a32314) explains that he is the same man as Simon the Cananaean, since Cana means "zeal". The [Glossa Ordinaria](#c-3c26106aee01a6a2), quoted by Aquinas, says that he came from Cana in Galilee and that the surname sets him apart from Simon Peter. [Bonaventure](#c-7964d0fdd83a925d) makes this a rule of the list: Luke gives surnames only to those whose names could be confused.
+
+**What the names mean**: [Cyril](#c-2bb3d395578156f7) explains Matthew as "given", Thomas as an "abyss" or "a twin", and Simon as "obedience". [Bede](#c-3885fd80b977e41f) ties such meanings to the men's lives: Matthew is "given" because by the Lord's great gift a tax collector became apostle and evangelist, and Thomas, by doubting longer than the others, learned more deeply the truth of the resurrection. [Bonaventure](#c-5953f84c086520de) turns them into a moral lesson. It belongs to a longer reading in which [Bonaventure](#c-7964d0fdd83a925d) finds in the apostles' names what prelates, and bishops especially, should be in life, teaching and example. Matthew, "gift", shows that teaching should build up into action; Thomas, "abyss", stands for depth of learning in the faith; James the wrestler, son of Alphaeus the "fugitive", for the poverty that flees temporal things; and Simon, obedient and zealous, for humility joined to well-ordered charity.
+'''

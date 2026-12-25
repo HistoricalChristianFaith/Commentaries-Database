@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "76cfc6dbe3120038"
+covering_hash = "76cfc6dbe3120038"
+input_count = 14
+text = '''
+Does this saying mean that some people are good and others evil by a nature that cannot change? [Jerome](#c-4a91c9bb65b2f2c2) reports that heretics read it so, and answers that it refers "to the choice of the mind": each person by his own will makes his soul a good or an evil tree. Other commentaries here ask what the trees stand for, and how the saying exposes a hypocrite.
+
+**Two gods?** [Tertullian](#c-dbc73c7cabd168d2) says Marcion got the first idea of his two gods from this passage. But it speaks of human beings, not divine ones: an honest mind and good faith cannot produce evil deeds, any more than an evil disposition can produce good ones. [Tertullian](#c-b72958a67ba62dff) also turns the image on the heretics themselves: truth cannot generate heresy, nor heresy produce truth.
+
+**An evil root?** In [Archelaus](#c-3f2c4a5ba29e5d14)'s disputation with Manes, Manes asserts an evil root that God did not plant, whose fruits are murders, adulteries and all evil deeds. Archelaus demands to see the fruit before granting the tree. If the fruits are the deeds of men, he argues, then men themselves are the root and the tree, and the tree would be barren if they stopped sinning.
+
+**Can a tree change?** [Tertullian](#c-41ff5877f4b5fc61) objects to heretics who use the verse to deny that nature can change: God could then no longer make a generation of vipers bear fruits of repentance. [Jerome](#c-d02cdea3af4a961e) argues from examples. Moses, David and Peter, good trees, sinned; Jethro, a bad tree, gave good counsel; Judas and Paul each changed. So a good tree bears no bad fruit as long as "its zeal for goodness persists", and a bad one stays in the fruits of sins as long as it is not converted to repentance. [Isidore of Pelusium](#c-0191952f6414e1ff), quoted by Aquinas, likewise says that Christ excludes not repentance but "a continuance in evil": as long as it is evil it cannot bring forth good fruit, but converted to virtue it "will yield abundance". [Titus of Bostra](#c-b676c789db95f9f2), also quoted by Aquinas, warns against making the words an excuse for idleness: a tree moves by its nature, but you have free will.
+
+**What the trees are.** For [Origen](#c-380ce7da1b7e1e55) the good tree is the Holy Spirit and the bad tree "the devil and his underlings"; whoever has the Spirit shows the Spirit's fruits, and whoever has the opposing power brings forth "the passions of dishonor". [Bede](#c-2b729a348786851c), in a homily, takes the trees as human beings and the fruits as their works, using Paul's lists of the works of the flesh and the fruit of the Spirit. [Bonaventure](#c-0b009633eabaafbb) takes the tree as the will, not insofar as it is from God, for as such it is good, but as it matches its work: it is not good when it does evil, nor evil when it does good. [Clement of Alexandria](#c-e3081e197e1e5a97) applies the saying to talk: speech is "the fruit of the mind", so ludicrous expressions come from ludicrous practices.
+
+**Unmasking the hypocrite.** [Cyril of Alexandria](#c-93d132164bc655e0) hears an answer to the question of how to recognize the man who has a beam in his own eye yet finds fault with others: by deeds, "not by outside shew". A teacher's character is to be judged the same way. [Bede](#c-9b42811639fb415f), commenting on Luke, also sees the hypocrite still in view, and draws two conclusions: his pretending does not make him good if he does bad deeds, and his censure does not make an innocent person evil who does good ones.
+'''
