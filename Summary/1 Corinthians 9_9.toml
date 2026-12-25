@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "99bcfdb801f1a572"
+covering_hash = "38538acfa1baf214"
+input_count = 24
+text = '''
+Paul calls the law as a witness that those who preach may live by their preaching. [Origen](#c-65f6907c792db5e0) says that God gave the command out of care "not for oxen, but for the apostles", and [Macarius Magnes](#c-fa9aa811dd9cad3f) sees in the unmuzzled ox the apostolic band, threshing the harvest Christ has sowed. Much of the discussion turns on Paul's question about the oxen, since other scriptures say that God does care for animals.
+
+**"Doth God take care for oxen?"** [Ambrosiaster](#c-d5822a16096dc61d) sets the question beside Jonah and the Psalm, where God spares cattle and saves beasts, and answers that he cares for them not for their own sake but for ours, "for whose sake they were made". [Theodoret](#c-fdf65e4ee4657ef6) likewise says that God does care for oxen, but for our sake. [Chrysostom](#c-24d0a170b23af3c7), followed by [Theophylact](#c-1270efd6ec00fa88), draws the line elsewhere: God cares for them, but not so as to make laws about them, so this law must hint at something more. [Augustine](#c-b13a194b874a9c9b) separates the commandment, which God gave to man alone, from his providence over all things: animals are God's care "to be fed, not to receive a law", and so the two Testaments do not disagree.
+
+**Did the law also mean the animals?** [Chrysostom](#c-24d0a170b23af3c7) thinks it trained the Jews to mercy toward brutes and, through these, spoke to them of teachers. He and [Theophylact](#c-1270efd6ec00fa88) both draw a wider rule: what the Old Testament says about the care of animals serves to instruct people. [Aquinas](#c-35e808f48b4f82e1), in the 13th century, takes Paul to mean that God "does not ask of man what he does with oxen", as far as reason is concerned, since all things are subject to man. But pity can be stirred by an animal's pain, and whoever pities animals is readier to pity people, so the law forbade muzzling to teach mercy. He allows another reason: hatred of idolatry, because the Egyptians held it wicked to let the threshing ox eat.
+
+**The law still speaks.** Against Marcion, [Tertullian](#c-46ca661b53658c07) argues that by appealing to this law Paul shows that preachers are sent by no other god than the one whose law provided for them. Against Faustus, [Augustine](#c-66b1081fdb0e9eb1) uses Paul's words to show why a prohibition no longer binding, such as that on ploughing with an ox and an ass together, must still be read: it was written for our sakes, and what was a shadow is now a witness to the truth unveiled.
+
+**What the preacher may take.** [Chrysostom](#c-24d0a170b23af3c7) finds here both that teachers' labor is and ought to be great and that they should have some return for it. The [Apostolic Constitutions](#c-25b354fa2232ecff) add a limit: the unmuzzled ox "eats indeed, but does not eat all up", so those who labour in the Church should eat of it with moderation and share with those in want. [Cyril of Alexandria](#c-c792d8bc033fdbfe) tells those who lodge with the brethren to sow spiritual things first; they may then receive bodily things, from those who have more than enough, as something owed to them, giving more than they get.
+
+**A right Paul did not use.** [Origen](#c-f06f2213d5505eb0) ties the law to the dispute over food offered to idols: as Paul forgoes his authority so as not to hinder the gospel, the Corinthians who claim to be wise should forgo theirs for their neighbors' good. [Augustine](#c-cca43a680d928426), preaching on a Psalm, warns hearers that they do not cease to owe others because one preacher gave up his due.
+
+**The ox as pastor.** [Gregory the Dialogist](#c-62160eb128123ea0) carries Paul's reading over to the twelve oxen that held up the temple laver: they are the order of pastors, who patiently support those coming to wash away their sins in confession.
+'''

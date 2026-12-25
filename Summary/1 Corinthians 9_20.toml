@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "fe3b71bfebd20873"
+covering_hash = "fe3b71bfebd20873"
+input_count = 30
+text = '''
+Paul circumcised Timothy, shaved his head and made an offering, though he taught that the law no longer bound him. Was that pretence? [Chrysostom](#c-5f6f638bfe66d10a), followed by [Theophylact](#c-6b001bacd3af7d93), notes that Paul says not "a Jew" but "as a Jew". For Chrysostom he "circumcised that he might abolish circumcision": his mind had not changed, but his love stooped to raise others up.
+
+**Was it pretence?** [Augustine](#c-811a808f2bf7b637) says no. Paul, a Jew by birth, kept the rites to show that they did no harm to Jewish believers used to them, provided they did not rest their hope of salvation on them. He became as a Jew by compassion, as one who nurses the sick asks what he would want in the sick man's place, "not, indeed, falsely pretending to be under the fever". [Jerome](#c-4d60a35a8aeca97c) quotes this argument back and rejects it: whether from fear or from pity, Paul pretended to be what he was not, and he no more actually became a Jew than he became a heathen. [Augustine](#c-ee9212715dd5dada) turns the parallel around: Paul was sincere in what he did as a Gentile to the Gentiles, so he was sincere with the Jews too.
+
+[Cassian](#c-b30373ebb6a40263), in a conference of Abbot Joseph, grants that Paul's conduct "was not free from dissimulation", but defends it because he sought the profit of the many and not his own. [Theodoret](#c-6013063c54612029) speaks of "an actor's mask" put on to do good, which God judges by its intention. [Ambrosiaster](#c-e5cb2e64b1520e19) distinguishes Paul from a flatterer, who agrees only so as not to offend someone whose favor he wants: Paul did something unnecessary but not dangerous, to avoid scandal and save them. [Ambrosiaster](#c-189c5e3fe1ef140b) elsewhere adds that Paul agreed with the Jews that the Law and the prophets are from God, and from these showed them Christ.
+
+**"Them that are under the law."** [Origen](#c-1f5da2c09094a0c1) takes these as people other than the Jews, such as the Samaritans; [Ambrosiaster](#c-c558d6b6539e6f74) also says Samaritans, since they accept only the five books of Moses. [Chrysostom](#c-5f6f638bfe66d10a) leaves it open: the phrase may simply explain "the Jews", or it may mean proselytes, or believers who still held to the law. [Theodoret](#c-70e36143c19d683f) thinks the Jews are those who had not yet believed, and those under the law are those who had accepted the Gospel but still kept the Law.
+
+**Christ the pattern.** For [Origen](#c-a3d7e09beef758e6), Paul was imitating Christ, who was born under the law to set people free from it, and who joined in the synagogues and kept the law's precepts so that those under it would come to him. [Ambrose](#c-332dd671ff4da65c) applies the words to Christ himself, circumcised though not under the law.
+
+**For those who teach and lead.** [Origen](#c-b78e0d210f79ff00) draws a parallel: as Paul could not help the Jews without being a Jew to them when need arose, so whoever is responsible for the good of many cannot work as he should by inward Christianity alone, the kind that is "in secret", for it will not help those who follow the external kind. [Gregory](#c-f956f4111c026ef8) asks the ruler to take the weaknesses of others on himself without giving up his aspiration after high things. So Paul put himself in the place of unbelievers, to learn from himself what compassion they should be shown, "not by losing hold of his faith, but by extending his loving-kindness". [Chrysostom](#c-6177963eefd1afd5) elsewhere sets a limit: only the strong should mingle with the spiritually sick as Paul did, while the weaker should keep away. [Macarius](#c-5f0f76f8b90d9e0a) compares Paul to a doctor who forbids a drug as harmful, yet in a bad case combines it with others: so he joined circumcision to the Gospel.
+'''
