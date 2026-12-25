@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "065141b1b3754043"
+covering_hash = "065141b1b3754043"
+input_count = 7
+text = '''
+Most of these commentaries ask why Jesus told the Twelve beforehand what he would suffer; some trace the insults he names here back to the Old Testament. [Bonaventure](#c-70ebf5d6d943375b) alone takes the verse phrase by phrase.
+
+**Why he foretold it.** [Cyril](#c-cb102803adc8504e) says that trouble which comes unexpectedly shakes even the courageous. The disciples had seen Jesus raise the dead, and were about to see him mocked and struck by servants. They might have wondered how he did not know what was coming, or whether his Father had disregarded him, and so have fallen into unbelief. [Jerome](#c-fa1fdb87155550f3), commenting on Matthew's account, notes that Jesus had often told them this, but that with so much discussed in between it could slip from their memory; so he prepares them again, that they may not be scandalized when persecution and the shame of the cross come. [Gregory](#c-cbb5879a63753af7), followed by [Bede](#c-676f07aa70c00bce), ties the warning to Easter: seeing him die as he had predicted, they would not doubt that he would also rise.
+
+**A willing passion.** For [Theophylact](#c-0e51ad6be48f2d5a), the prediction shows that Jesus was not crucified against his will or as "a mere man unaware of His death": had he not wished to suffer, he would have avoided what he foresaw. [Cyril](#c-cb102803adc8504e) argues similarly, adding that he submitted because he knew his passion would be for the salvation of the whole world. [Bede](#c-676f07aa70c00bce) turns the point against pagans who mock the cross: Jesus predicted his passion and approached the place of his death fearlessly.
+
+**"Mocked, and spitefully entreated, and spitted on."** [Chrysostom](#c-e878b7e1827551b7), as quoted by Aquinas, finds this foretold in Isaiah: "I hid not my face from shame and spitting." [Cyril](#c-cb102803adc8504e) cites the same prophecy, and hears the mockery at the cross in the psalm that says "All those that have seen Me, have derided Me." [Bonaventure](#c-70ebf5d6d943375b) gives each indignity its own meaning: Christ is delivered to the Gentiles "as a stranger," mocked "as a fool," scourged "as the lowest," and spat upon "as unclean." He sees the handing over prefigured in Joseph, delivered by his brothers to the Ishmaelites, and in Samson, delivered by his wife to the Philistines; the mocking he sees prefigured in Job, derided by those younger than himself.
+'''
