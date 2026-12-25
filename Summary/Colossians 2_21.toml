@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "8b28ccb10e5a4d35"
+covering_hash = "8b28ccb10e5a4d35"
+input_count = 16
+text = '''
+The main question here is whose words these are. [Augustine](#c-c15ad92af1623365) warns that they are not the apostle's command but "just the opposite", though he adds "if I am not deluded by the obscurity of the passage": Paul is mocking people who ranked foods "according to the worship of angels", when every creature of God is good. [Chrysostom](#c-903895b763907640) also hears ridicule: Paul "makes sport of them", as though they were cowards keeping clear of some great matter. [Ambrose](#c-824cf3375af48685), by contrast, uses the words as Paul's own warning against luxury and avarice.
+
+**Whose rules?** [Jerome](#c-c71e93f62c669ac1) fills in the prohibitions from Jewish observance: not touching a corpse or a bench where a menstruating woman has sat, not tasting pork, hare or fish without scales and fins. For [Aquinas](#c-5c4f32e868f4ff22) too they are observances of the law, which those who died with Christ are no longer obliged to keep. [Severian](#c-0f82fce6843915f5) instead traces them to Greeks who mistakenly held that nothing living should be eaten. [Augustine](#c-5a9bfccdf45b3740) elsewhere thinks Paul means the "pretended and useless abstinence" usual among heretics, which looks holy but is not practiced "in the fold of truth".
+
+**Is Moses' law under attack?** [Tertullian](#c-29923a3eff5a034e) says no: Moses received his food laws from God, and Paul is blaming people who claimed visions of angels as their authority for abstaining from meats. [Theodoret](#c-1f47d3f034fe9132) says that what is faulted is not the Law but the "untimely teaching" of these things to people who became dead to the Law in baptism. [Chrysostom](#c-903895b763907640), followed by [Theophylact](#c-727de438bc6413c4), leaves three possibilities open: the law has become a human doctrine now that its time is past, or it had been corrupted, or Paul alludes to Gentile teachings.
+
+**A true precept, misapplied.** [Origen](#c-84054a29858bd0f9) holds that "Touch not" was never given about fleshly things. The law meant spiritual realities, which, if unclean, really must not be touched or tasted, lest they make us share their sin; the error was to transfer this to foods. No food is unclean by nature, yet he still urges abstaining from whatever lust and luxury demand, and even from lawful food when it would grieve a brother.
+
+**A call to detachment.** [Ambrosiaster](#c-16d0ea2af116a912) takes Paul to be forbidding hope in worldly things: they are not to be worshipped, assented to or even thought of, because what they promise belongs to corruption. [Ambrose](#c-e4c4a8c0741bd902) applies the words to the soul's withdrawal from the body, whose indulgences tend to corruption. In Letter 29 [Ambrose](#c-aaa7ff7af9f661ec) hears in them a call to pass lightly through this world as our "place of sojourn, not of rest". In another letter [Ambrose](#c-6bdda5a52bc60c5c) quotes them to refute people who asserted that Paul was "a teacher of excess".
+'''
