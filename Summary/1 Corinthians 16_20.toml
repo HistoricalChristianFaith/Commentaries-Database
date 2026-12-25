@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "c4615f8626c0b1d7"
+covering_hash = "c4615f8626c0b1d7"
+input_count = 8
+text = '''
+[Chrysostom](#c-3d2e6f736f4bd25e), followed by [Theophylact](#c-a87bac75e668ad86), explains the "holy kiss" from the divisions at Corinth. Both say that Paul adds it only here: having urged a divided church toward unity, he finally joins its members by a kiss. Chrysostom names the troubles, from the parties of Paul, Apollos and Cephas to lawsuits and envy over gifts, and says the kiss "unites, and produces one body."
+
+**What makes it holy.** For [Chrysostom](#c-3d2e6f736f4bd25e) the kiss is holy "when free from deceit and hypocrisy." [Aquinas](#c-6e8f4cb31a653759) rules out two kinds of kiss: the sensual, like that of the woman in Proverbs who seizes a youth, and the fraudulent, like that of Judas. [Cyril of Jerusalem](#c-3478bf1be7108e07) gives another reason: it is holy because it is reconciliation.
+
+**The kiss in worship.** [Cyril](#c-3478bf1be7108e07) is explaining the kiss exchanged at the deacon's call. It is not like the kisses of friends in public, but a sign that souls are mingled and "banish all remembrance of wrongs." He ties it to Christ's command to be reconciled before offering a gift at the altar. [Chrysostom](#c-e638517f0d43c632), in his baptismal instructions, applies the same command to the kiss given before the sacred Table, and says there can be "another mystical meaning" of it: since the Spirit has made us temples of Christ, to kiss one another's mouths is to kiss "the entrance of the temple," so no one should do it with a wicked conscience.
+
+**Prayer and fasting.** [Tertullian](#c-b4489bbbfba95462) objects to withholding the kiss while fasting. He asks what prayer is complete without it, and warns that abstaining from it shows others that we are fasting, when we are bidden to conceal our fasts.
+
+**"All the brethren greet you."** [Ambrosiaster](#c-6b45e387f37ea7a6) says Paul lifts the Corinthians' spirits by showing that all these brothers are mindful of them. [Aquinas](#c-6e8f4cb31a653759) takes the brethren to be those who are with Paul.
+'''
