@@ -3,15 +3,17 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "88148dc99185231e"
-covering_hash = "88148dc99185231e"
-input_count = 12
+input_hash = "38e663f5ed05ebf8"
+covering_hash = "38e663f5ed05ebf8"
+input_count = 13
 text = '''
 The main questions raised here are what the heart's "treasure" is, how far speech discloses it, and in what sense a man can be called good at all. [Bede](#c-46237b93eb7f4eb7) ties the verse to the image just before it: the treasure of the heart is the root of the tree, and what comes out of the heart is its fruit.
 
 **The treasure.** In a homily [Bede](#c-e1a4adc98734f75e) defines it as "the intention of the thought", from which God judges the outcome. In his commentary [Bede](#c-46237b93eb7f4eb7) describes what it yields: whoever has a treasure of patience and perfect love loves his enemy and gives to all who ask, while whoever keeps an evil one hates even his friend. [Bonaventure](#c-47611a73ebec26a7) calls the good treasure a habit of interior perfection, whether in the affection or in the intellect, and the evil treasure an evil will and an evil conscience.
 
 **"A good man."** [Macarius Magnes](#c-e442c09698c4ca70) asks how Christ can say this and also say that none is good but God. His answer is that a man is good only relatively, by sharing in what is good, as a thing brought near the fire is called warm. God's goodness is absolute and received from no one; man's comes from another and can change.
+
+**Whom the saying is aimed at.** [Jerome](#c-60439615f8c0c21d), commenting on Matthew, leaves two possibilities open. Either Christ is showing from what kind of treasure the Jews who blaspheme him bring out their blasphemies, or the saying belongs to an earlier question and is an argument about Christ himself: as a good man cannot bring forth evil things, nor an evil man good ones, so Christ cannot do evil works, nor the devil good ones.
 
 **"Of the abundance of the heart."** For [Cyril of Alexandria](#c-6d325a9583179bc2), what is hidden in the mind boils over into speech, so that each man talks according to his character. [Chrysostom](#c-5d4a76b91fd5432d) warns that wicked words show only part of the wickedness within: "believe the fountain to be more copious than the stream." [Lewis](#c-95eed510a1a4cb06), in the 20th century, makes a related point about sudden provocation. It may partly excuse the act, but it does not make him ill-tempered; it shows him that he is, as going suddenly into a cellar shows the rats already there.
 

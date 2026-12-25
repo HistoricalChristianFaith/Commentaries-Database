@@ -3,15 +3,15 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "82372363ac9e7da8"
-covering_hash = "82372363ac9e7da8"
-input_count = 25
+input_hash = "42f12a8af26a04b5"
+covering_hash = "42f12a8af26a04b5"
+input_count = 27
 text = '''
 Which poor does Jesus call blessed? [Basil](#c-108bffd0ee859902) answers: not everyone oppressed by poverty, but whoever has preferred Christ's commandment to riches. Many own little and are still covetous, and "nothing involuntary deserves a blessing". [Ambrose](#c-6a410009876522a2) calls poverty in itself "a thing indifferent", since the poor can be good or bad; the blessed one is poor in vices and imitates him who, though rich, became poor for us. [Bede](#c-2911b6838d097b57) means those who count all the heights of this age as nothing, and warns that some of the destitute lack both the world's joys and, because of their wicked deeds, the kingdom.
 
-**"Poor" without "in spirit".** [Cyril](#c-02b58c6ba6eb5e5d) takes Matthew's "poor in spirit" as the humble, but thinks it likely that Luke means those who do not care for wealth, a freedom the preachers of the Gospel needed. He does not turn this against everyone with ample means, only against those whose desire is set on riches.
+**"Poor" without "in spirit".** [Cyril](#c-02b58c6ba6eb5e5d) takes Matthew's "poor in spirit" as the humble, but thinks it likely that Luke means those who do not care for wealth, a freedom the preachers of the Gospel needed. He does not turn this against everyone with ample means, only against those whose desire is set on riches. [Jerome](#c-2a931a2f388aed83), commenting on Matthew's wording, says that "in spirit" was added lest anyone think the Lord proclaims the poverty that is sometimes borne of necessity: humility is meant, not want. He also describes these poor as those who are poor by their own will for the sake of the Holy Spirit.
 
-**"Yours is the kingdom of God".** [Origen](#c-e9c4c5105605c99c) notes that Jesus says "yours", not "theirs", pointing to the poor who were present; not all the needy are God's, only those devoted to him. [Bonaventure](#c-508af96d5d8da375) asks why the verb is present: either because the promise is certain, or because the truly poor already "in a certain way begin to be kings". Against Marcion, [Tertullian](#c-f329ff2511bfff3c) argues that this promise belongs to the Creator, who always consoled and defended the poor, and whose earthly gifts make his heavenly promises easier to believe.
+**"Yours is the kingdom of God".** [Origen](#c-e9c4c5105605c99c) notes that Jesus says "yours", not "theirs", pointing to the poor who were present; not all the needy are God's, only those devoted to him. [Bonaventure](#c-508af96d5d8da375) asks why the verb is present: either because the promise is certain, or because the truly poor already "in a certain way begin to be kings". Against Marcion, [Tertullian](#c-f329ff2511bfff3c) argues that this promise belongs to the Creator, who always consoled and defended the poor, and whose earthly gifts make his heavenly promises easier to believe. [Ambrose](#c-f30bd27f432ab6fd) asks whether beginners and the perfect are rewarded equally, since the kingdom is both the first and the last reward in the beatitudes. Perhaps, he suggests, there is a mystical sense: the first kingdom is set before the saints at their release from the body, the second is to be with Christ after the resurrection. The kingdom is one, but the merits in it are diverse.
 
 **Why poverty comes first.** For [Ambrose](#c-6a410009876522a2) it is a kind of parent of the virtues, because no one held by desire for the world can rise out of it to the kingdom. [Ambrose](#c-86275dd25a098188) also matches Luke's four beatitudes to the four cardinal virtues, with poverty as temperance, as does [Bede](#c-8f63fb402761be5f).
 
