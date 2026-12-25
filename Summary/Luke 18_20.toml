@@ -3,13 +3,13 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "cfffb13ecd70c442"
-covering_hash = "44f377ee07ef28a4"
-input_count = 12
+input_hash = "831649166983ae6c"
+covering_hash = "2436c4ffedb956d1"
+input_count = 13
 text = '''
 Asked about eternal life, Jesus points to the commandments of the Law. [Tertullian](#c-163c8ae539e3b2bc) uses this against Marcion: it testifies that "it was by the Creator's precepts that eternal life is acquired", and Christ did not rescind those commandments but kept them and added what was wanting. In the [Clementine Homilies](#c-3e42f221fc1c49a6), Peter reasons that Jesus would not have sent the man to the commandments of "the Just One" if he had meant some other good being; the same God is both good and just.
 
-**"Thou knowest the commandments"**: [Cyril](#c-4d9b5728cc7fb21e) thinks the questioner was tempting Christ, expecting to be told to abandon Moses for the Gospel. Christ discerned this and sent him to Moses' commandments, as though he had no others of his own. For [Bonaventure](#c-b75a1146e23658ef), "know" means knowledge gained by keeping the commandments, since simple knowledge of them does not justify.
+**"Thou knowest the commandments"**: [Cyril](#c-4d9b5728cc7fb21e) thinks the questioner was tempting Christ, expecting to be told to abandon Moses for the Gospel. Christ discerned this and sent him to Moses' commandments, as though he had no others of his own. [Jerome](#c-a9a8d759514bb879), commenting on Matthew's account, also calls the man a tempter, and finds proof in his asking which commandments were meant: he asked deceitfully, "as if he had not read them himself, or as if the Lord could command things contrary to God". For [Bonaventure](#c-b75a1146e23658ef), "know" means knowledge gained by keeping the commandments, since simple knowledge of them does not justify.
 
 **What keeping them achieves**: [Bede](#c-521095320bccd4b2) sees here the "chastity of childlike innocence" we must imitate to enter the kingdom, and notes that the justice of the law, "kept at its proper time", confers eternal life as well as earthly goods. [Titus of Bostra](#c-c894b4ba7a5b93bd) observes that these commandments consist in not doing certain things, and that abstaining is easier than any actual work, so the Lawgiver's goodness has made virtue easy. [Ambrose](#c-c2f58bf3873bd7df) calls the Law a first step toward the summit of the Gospel, but says the man had not climbed even that: had he loved his neighbour, he could have kept from refusing the poor his help.
 
