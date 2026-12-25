@@ -1,0 +1,32 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "5ab4a0f745f00c90"
+covering_hash = "5b52f46307a5d1f6"
+input_count = 49
+text = '''
+Can the maker of all things be one of the things made? [Athanasius](#c-fa983d2800afdb21) answers the Arians from this verse, which gives the reason for the title "First-born" just before it: "if all the creatures were created in Him, He is other than the creatures". [Gregory of Nyssa](#c-65e63954cfb97287) argues in a similar way, starting from John's Gospel, that the Maker must have a nature different from theirs, since he produced "not Himself, but them". Other commentators here ask what "by him" and "for him" mean, who the thrones and powers are, and why the Holy Spirit is not in the list.
+
+**Before all things.** [Ambrose](#c-5a0dec5178e41763) reasons that if anything had existed before the Son, then not everything was created in him, and Paul was wrong. [Chrysostom](#c-70fcf4e409a66a6a) sees a worry about angels behind the words: people had once approached God through angels and now did so through Christ, so they might think him the more recent. Paul replies that the angels were created by him. [Severian](#c-a6368aaa28befe51) draws the lesson that our hope is to be put in Christ, not in angels.
+
+**"By him."** Many of these texts read "in him" here. [Chrysostom](#c-70fcf4e409a66a6a), followed by [Theophylact](#c-a240f35e7ca152d4), takes "in him" to mean "through him", and [Ambrose](#c-99aa4a10ceb08120) calls such expressions equivalent when used of Christ. Others give "in" a sense of its own:
+
+- [Aquinas](#c-63d5b277206c9b48) says that all things were made in the Word as in an exemplar, as a house is made after the form in the builder's mind, and through him as by an efficient cause.
+- [Ambrosiaster](#c-5ab10b7e971a39a1) explains "through him" by the one substance of Father and Son, and "in him" by the Father's having begotten the Son with the power to make all things.
+- [Hilary](#c-7126a12938eac106) concludes that the Father, whose image the Son is, also creates all things in him, so the Father's nature is present in the Son.
+- [Origen](#c-2f115fd3bb176575) reasons that since Christ is Righteousness as well as Word and Wisdom, what is created in him shows nothing "unrighteous or accidental".
+
+[Basil](#c-81f609c42d23746b) guards against taking creation through the Son as the work of a subordinate: the Son acts "not in the discharge of any slavish service, but in the fulfilment of the Father's will as Creator".
+
+**"Visible and invisible."** [Origen](#c-41cbb26f47de53d4) takes the visible things as corporeal and the invisible as "incorporeal and spiritual powers". [Theodoret](#c-b8472c50534d1eac) notes that heaven has visible things too, such as sun, moon and stars; Paul details only the invisible because Moses had already taught that God made the rest. The phrase also serves against rival accounts of creation. [Cyril of Jerusalem](#c-04fd8a0361c83607) uses it to silence those who bring in other creators, or say that angels made the world. [Aquinas](#c-63d5b277206c9b48) turns it against the Platonists, who said that God made bodily natures by the angels, and turns "in heaven and on earth" against the Manichean claim that an evil god made earthly bodies.
+
+**"Thrones, or dominions, or principalities, or powers."** Against Eunomius, [Gregory of Nyssa](#c-9d531eb0c50c5332) holds that these names mark ranks and operations, not different natures. [Gregory](#c-65e63954cfb97287) elsewhere finds the Cherubim under "thrones" and the Seraphim under "powers". [Theodoret](#c-b8472c50534d1eac) also thinks the thrones are the Cherubim, and takes the other three as those entrusted with the care of the nations. [Gregory the Dialogist](#c-3e9eeff0e144ac8d) instead counts thrones and cherubim separately among nine orders of angels. [Aquinas](#c-63d5b277206c9b48) says that thrones have God seated in them, dominions command, principalities are chief among those who carry out commands, and powers restrain evil spirits. [Jerome](#c-5a8b0d4da01569d8) imagines that these are the thrones Daniel saw set up.
+
+**Is the Holy Spirit among "all things"?** [Gregory of Nyssa](#c-65e63954cfb97287) answers no from Paul's silence: someone listing an army's lower officers would leave out the supreme command, since including it would be an insult. [Chrysostom](#c-d9374b26de4f849c) says Paul lists the heavenly ranks partly so that no one should confuse the Comforter with them. [Ambrose](#c-a860c5b7ff3b7985) adds that all things in the heavens have their strength in the Spirit, who is therefore above them.
+
+**"For him."** For [Chrysostom](#c-70fcf4e409a66a6a), followed by [Theophylact](#c-a240f35e7ca152d4), this means that all things depend on Christ to go on existing; without his providence they would perish. [Theodoret](#c-b8472c50534d1eac) hears two creations: "through him" is the first, and "for him" the renewal that came through the incarnation, whose change we have as yet "in hope". [Ambrose](#c-7b35365ff63dd475) explains that the Son is the Father's heir, and that the inheritance returns from the Son to the Father. [Lewis](#c-7db63e2ce49db492), in the 20th century, says God became man only to draw people into Christ, and finds it "doubtful" whether the universe was created for any other purpose.
+
+**The Creator who died.** [Cyril of Alexandria](#c-d28b4980022b01c8) reads on to "the firstborn from the dead": the Word through whom all things were made, impassible by nature, suffered in the flesh he had made his own. [Cassian](#c-01f94c61c2dc5b43) likewise finds one and the same Person before the world's foundation and on the cross, not a Son of God and a separate Son of man.
+'''
