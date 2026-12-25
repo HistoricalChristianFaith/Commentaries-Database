@@ -3,9 +3,9 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "8a9114fc03a3e9fc"
-covering_hash = "8a9114fc03a3e9fc"
-input_count = 31
+input_hash = "6a6a5b8a765e4812"
+covering_hash = "3ce65ca003014839"
+input_count = 19
 text = '''
 At Nathan, Luke's genealogy parts from Matthew's. Matthew comes down from David through Solomon, while Luke climbs to David through "another son of the same David", as [Augustine](#c-615a10db25b6e1db) puts it, and the two evangelists meet in David. Much of the comment on this verse asks why Luke took that line.
 
@@ -15,9 +15,11 @@ At Nathan, Luke's genealogy parts from Matthew's. Matthew comes down from David 
 
 **A priestly line.** For [Ambrose](#c-3acbdefc385e412a), the descent through Solomon seems to show Christ's royal family and the descent through Nathan his priestly one. Neither is truer than the other, and Christ's kingship and priesthood are heavenly as well as according to the flesh. [Augustine](#c-c95b2d0c1e5bc458) also thinks Luke appears more concerned with the Lord's priestly lineage, and notes that Nathan "was no king".
 
-**David's sin and its forgiveness.** [Origen](#c-9d11c01d3d469b36) says that Christ, coming down to take up human sins, is born of Solomon's line, but rising from baptism, and described as born a second time, he is born through Nathan, "who rebuked his father over the death of Uriah and the birth of Solomon". For [Augustine](#c-05315ae0c5fdca2f), Matthew's genealogy signifies Christ taking on our sins and Luke's their abolition. So Matthew descends through Solomon, with whose mother David sinned, and Luke ascends to David through Nathan, "by which prophet God took away his sin", that is, David's. Yet in his Retractations, as Aquinas quotes them, [Augustine](#c-3b6f36e1dc527750) grants that the prophet who reproved David only shared the name and was a different man. [Aquinas](#c-c753326c29a5a687), citing Augustine for the same contrast, says that God expiated David's sin through Nathan's "namesake, the prophet".
+**David's sin and its forgiveness.** [Origen](#c-9d11c01d3d469b36) says that Christ, coming down to take up human sins, is born of Solomon's line, but rising from baptism, and described as born a second time, he is born through Nathan, "who rebuked his father over the death of Uriah and the birth of Solomon". For [Augustine](#c-05315ae0c5fdca2f), Matthew's genealogy signifies Christ taking on our sins and Luke's their abolition. So Matthew descends through Solomon, with whose mother David sinned, and Luke ascends to David through Nathan, "by which prophet God took away his sin", that is, David's. Yet in his Retractations, as Aquinas quotes them, [Augustine](#c-3b6f36e1dc527750) grants that the prophet who reproved David only shared the name and was a different man. [Aquinas](#c-c753326c29a5a687) quotes Augustine's contrast in a form that keeps the two apart: Luke ascends through Nathan, through whose "namesake, the prophet", God expiated David's sin.
 
 **Why avoid the kings?** [Eusebius](#c-8300f104aefe4ae9) offers two reasons. Luke repeats a common opinion, not his own, held by Jews who shunned descent through Solomon because of the kings' crimes and Jeremiah's words against Jechonias, though he knows that Matthew gives the true descent. More deeply, Luke is writing of rebirth in baptism, and so gives Christ forebears who were fathers by likeness in virtue. [Ambrose](#c-01eba1b40a54b3c4) too says that Luke avoided naming sinners, to show the priestly line immaculate, but he defends Matthew for including them: the Lord was born of sinners so that the Church should not be ashamed to be gathered from them.
 
-**Nathan and David as figures.** [Ambrose](#c-f4f6730da2972885) sees "the dignity of prophecy" expressed through Nathan, one of the different virtues that went before in the forebears of Christ, who "is all things". [Ambrose](#c-01eba1b40a54b3c4) also says that the everlasting throne promised to David belongs to neither Solomon nor Nathan but to Christ alone, whose kingdom is not of this world.
+**Nathan and prophecy.** [Ambrose](#c-f4f6730da2972885) sees "the dignity of prophecy" expressed through Nathan. Since Christ, "being one, is all things", different kinds of virtue were to go before in his forebears too.
+
+**The promise to David.** [Ambrose](#c-b028f839898497d0) says that David is rightly declared a founder of the line because God swore to him that Christ would come from him according to the flesh. The promise cannot mean Solomon, whose kingdom ended and who began to reign while David was alive, whereas the promised son was to arise after David's death. Matthew's opening names David before the earlier Abraham "because it is more to have received a promise concerning Christ than concerning the Church", though Ambrose grants that, according to the Apostle, Christ was promised to Abraham as well. [Ambrose](#c-01eba1b40a54b3c4) also says that the everlasting throne promised to David belongs to neither Solomon nor Nathan but to Christ alone, whose kingdom is not of this world.
 '''
