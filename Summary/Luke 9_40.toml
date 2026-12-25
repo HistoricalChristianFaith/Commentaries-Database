@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "79ce3c1637a5a938"
+covering_hash = "79ce3c1637a5a938"
+input_count = 6
+text = '''
+The father's words, "and they could not", raise two questions here: whether he is wrongly blaming the disciples, and why the cure failed. [Titus of Bostra](#c-8f720828c1b3a3ba) excuses him, while [Cyril of Alexandria](#c-1cdd4942e50938b4) rebukes him sharply and lays the failure on his own lack of faith.
+
+**Excuse or accusation?** For [Titus](#c-8f720828c1b3a3ba), as Aquinas quotes him, the man only "seems to accuse the disciples"; he is really justifying his boldness in coming to Jesus. He did not intrude at once but went first to the disciples, and their failure now compels him to approach. So the Lord, Titus says, blames not him but the faithless generation. [Jerome](#c-48556238db19b9cb), followed by [Bede](#c-2cc4732bdc3dcbb0), does hear a veiled accusation of the apostles, but notes that when a cure proves impossible the cause is sometimes not the healers' weakness but the faith of those to be healed, since the Lord says, "according to your faith."
+
+**A complaint against grace.** [Cyril](#c-1cdd4942e50938b4) finds the man "rude and uncourteous": he should have honoured Jesus when asking his help, but spoke contemptuously of the disciples instead. "It was owing to thy own want of faith that the grace availed not," Cyril tells him. [Cyril](#c-215ce201771bade9) goes on to argue that, since the disciples had received by Christ's will the power to cast out spirits, calling them powerless finds fault with the grace itself rather than with those who received it, and so with Christ's own power. Against Titus's reading, he counts the man himself among the "faithless generation" and says he deserved to be sent away disappointed.
+
+**Why they could not.** [Bonaventure](#c-1e2cb40cf69db077) takes the difficulty of the cure as a sign of how long the boy had suffered. The disciples could not cast the spirit out by earthly power, he explains, and at that time the power of "divine efficacy was absent on account of human unbelief". For this he cites Jesus' answer in Matthew 17 when the disciples asked why they had failed, "Because of your unbelief", and sets against it the promise of Mark 9 that all things are possible to the one who believes.
+'''

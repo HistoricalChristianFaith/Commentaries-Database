@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "a2eb89ed00c9baad"
+covering_hash = "a2eb89ed00c9baad"
+input_count = 5
+text = '''
+Between them, these commentaries ask what led people to take Jesus for John, Elijah or an old prophet, whether that question is worth asking, and why the rumours are reported before Peter speaks. [Cyril of Alexandria](#c-98cd610a02e01288) sees skill in the order: Jesus first draws out the talk "of those that were without" so that, once it has been rejected and shown to be unsound, he may bring the disciples back to the true opinion. The "ye" of his next question then separates them from everyone else, so that they do not themselves imagine "that John had risen again, or one of the prophets."
+
+**Why these names?** [Ambrose](#c-861dc82d1cf79356) offers reasons with a "perhaps", and answers each with a contrast. Elijah was caught up to heaven, but Christ returns, and he chose to heal his persecutors where Elijah was avenged by fire. Jeremiah, whom Ambrose includes among the crowd's guesses, was sanctified in the womb, but Christ sanctifies. John perceived the Lord's presence from the womb, but he was the worshipper and Christ the one worshipped; John urged repentance, but Christ "forgave sins."
+
+[Bonaventure](#c-fc5b381ac3776d36), writing in the 13th century, traces the three opinions to three excellences people saw in Jesus: John's spirit of sanctification, Elijah's zeal, and a prophet's discernment. Elijah seemed probable also because of his power and because Malachi had promised his coming. Those who said "one of the old prophets" erred because they believed Jesus "to be a mere man", when he was the one for whose sake all the former prophets had come. The very variety of opinions, he adds, shows the crowds estranged from the truth and from a uniform faith.
+
+**Is it worth asking?** [Jerome](#c-8ba34828ca398641), commenting on Matthew's parallel, wonders at interpreters who discuss at length the causes of each error: people could have been mistaken about Elijah and Jeremiah just as Herod was about John, when he said that the man he had beheaded was risen. [Ambrose](#c-1e9a212cec5b756f) himself, in another passage, says the crowd's opinion is not "idle", since some thought that Elijah, whose coming they expected, had risen, and others John, whom they knew to have been beheaded. Yet there he leaves the inquiry to "another's wisdom", since for Paul it was enough to know Christ Jesus and him crucified.
+'''

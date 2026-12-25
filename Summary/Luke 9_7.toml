@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "32ed5fa6646f213c"
+covering_hash = "32ed5fa6646f213c"
+input_count = 7
+text = '''
+Why was Herod perplexed, and did he himself believe that John had risen? [Chrysostom](#c-1ba20f3b2095470e) sees a guilty conscience at work: sinners "are afraid of shadows", and sin, "when no one accuses it condemns". The cause of the fear, he says, is stated next in the verse: what some were saying about John. He also takes it as a sign of a tyrant's pride that Herod was so late in noticing what Jesus did. [Bonaventure](#c-daad548ea1151bfe) explains the perplexity by the variety of opinions: Herod leaned towards the one about John, but wavered because others said otherwise.
+
+**Luke beside Matthew and Mark.** In Luke others say that John is risen; in Matthew Herod says it himself. [Augustine](#c-98469b1306c06156) allows two solutions: either Herod, after his perplexity, was persuaded by what others said, or he spoke the words reported in Matthew while still in doubt. He notes that Mark too has others say it first, and Herod in the end. [Bede](#c-eabd380e4cd4f4cf) gives only the first solution: after being perplexed, Herod "confirmed in his mind what was being said by others".
+
+**"John was risen from the dead."** [Bonaventure](#c-daad548ea1151bfe) traces Herod's leaning to John's holiness, since Mark says Herod feared him as "a just and holy man". [Theophylact](#c-0a487c8919ea5a07) comments that the Jews expected the dead to rise to a bodily life of eating and drinking, whereas those who rise "will not be concerned with the deeds of the flesh". [Jerome](#c-651ca564941e8922), commenting on Matthew's account, sees no need to explain why Herod thought so, "as though we had to render an account of another's error". He also denies that the words support the transmigration of souls: that doctrine has souls enter different bodies after long cycles of years, but Jesus was already thirty when John was beheaded.
+
+**What the rumour shows.** [Bede](#c-eabd380e4cd4f4cf) finds in it the envy of the Jews who opposed Jesus: they could believe without any witness that John, who performed no sign, had risen, yet preferred to believe that Jesus, proven by signs and with many witnesses to his resurrection, had been stolen away. [Tertullian](#c-ed705741196d2fa8), arguing against Marcion, uses the opinions reported to Herod to show that Christ brought no new god: whichever of these figures he might have been, he was certainly not raised up to announce another god.
+'''
