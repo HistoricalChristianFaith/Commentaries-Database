@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "1c614fe9c75fc1be"
+covering_hash = "1c614fe9c75fc1be"
+input_count = 6
+text = '''
+[Ambrosiaster](#c-21a6c140b9f95aec), [Chrysostom](#c-9b01d734616aa810), [Theophylact](#c-9dd00c94603e98ab) and [Aquinas](#c-2ae7873c0717a0bf) each give a reason why Paul confirms his words in this way. Aquinas also looks at the title Paul gives God, as does [Theodoret](#c-bf9cb29055f52f80), while [Augustine](#c-0404e8b2310613ec) looks at the place of the verse in the flow of Paul's speech.
+
+**"Knoweth that I lie not."** [Ambrosiaster](#c-21a6c140b9f95aec) says Paul gives God as witness so that he may readily be believed, and does so only because of those who "did not honor him as a true apostle." [Chrysostom](#c-9b01d734616aa810) joins the words to the escape from Damascus that follows, and asks why Paul gives this assurance here when he gave none for the things he said before. Perhaps, he answers, because this event was older and not so well known, while the Corinthians knew of the rest themselves, such as his care for the churches. [Theophylact](#c-9dd00c94603e98ab) gives the same explanation, also with a "perhaps." [Aquinas](#c-2ae7873c0717a0bf) takes the assurance more widely: Paul calls on God to witness "after the manner of an oath," so that they will believe him, and this covers both what he has said and what he will say.
+
+**"The God and Father."** [Theodoret](#c-bf9cb29055f52f80) wants the two words taken separately: "he is our God, but the Father of the Lord." [Aquinas](#c-2ae7873c0717a0bf) finds in the titles three things that bear on the hearers: "God" induces fear, "Father" excites love, and "blessed for ever" inspires reverence and praise. It is he who is so feared, loved and revered who knows that Paul does not lie.
+
+**A pause for breath.** [Augustine](#c-0404e8b2310613ec) listens to the style. After the outburst of the preceding verses, which runs "as if panting for breath," Paul rests himself and his hearer "by interposing a slight narrative." This verse opens it, and the brief account of his danger and escape follows. Augustine says he cannot sufficiently express how beautiful and delightful this is.
+'''
