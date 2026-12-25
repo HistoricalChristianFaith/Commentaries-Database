@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "7e1ece2d99026aa4"
+covering_hash = "7e1ece2d99026aa4"
+input_count = 12
+text = '''
+The death Paul speaks of here is the soul's, and it can be suffered while the body lives: in [Victorinus](#c-9308f2444434d98b)'s words, the soul, still in the body, "pursues the desires of the flesh and lives in sin." [Chrysostom](#c-bc8c5a8af6d6d8f5) sets the two deaths side by side. Bodily death came from the first man's transgression, is now a matter of nature, carries no blame and will soon end; spiritual death is "a matter of deliberate choice," is culpable, and "has no termination."
+
+**Why sin is called death.** [Aquinas](#c-fc61ba1ec0e904a9) answers that sin separates man from God, who is life. [Ambrosiaster](#c-90b1f0b3463f275e) says that Paul calls them dead because they follow the errors of the world: whatever withdraws from the profession of the one God is held to be dead, because it "does not remain in the root from which it draws its origin."
+
+**"Trespasses and sins."** [Origen](#c-0bee834df753c01f) asks whether the two words differ: "sins" may be evils already accomplished, "trespasses" their beginnings, not yet falls but on the way to falling. Perhaps, he adds, that is why the psalm asks who understands trespasses, since whoever understands these roots could guard against the sins as well. [Jerome](#c-775804e974b136e9) reports the same distinction as what "they say": a trespass is a thought that creeps in silently and, though we partly connive at it, has not yet ruined us; a sin is completed in deed. [Aquinas](#c-fc61ba1ec0e904a9) divides them otherwise: offenses are omissions of what should have been done, sins the evil committed.
+
+**"Quickened."** [Theophylact](#c-3f8e3b0d399a57bd) ties the verse to what precedes it: the power that raised Christ from bodily death raised us from the death of sin, and this change in the soul is "far more important than the raising of the dead." On the wording, [Origen](#c-e92c8bf4c29c52c0), followed by [Jerome](#c-ffc3ad76999d164e), joins "you, being dead" directly to God's making alive together with Christ (2:5). Each thinks the "but" of "But God" (2:4) either crept in through the copies or is a superfluous word from Paul, "unskilled in speech"; Jerome adds, "but not in knowledge."
+
+**Rebuke or comfort?** For [Chrysostom](#c-d508a814c50989cb), "dead" means they had reached "the very last degree of wickedness," so Paul softens the blow by naming an accomplice, the devil (2:2). [Theophylact](#c-3f8e3b0d399a57bd) finds that comfort too, and another in "in which you once walked," that is, not now. [Aquinas](#c-fc61ba1ec0e904a9) hears those same words as heightening the charge: others stop sinning at times, but these went "from bad to worse."
+
+**Sin and free will.** [Augustine](#c-24f261afbfe10ef9), disputing with Fortunatus, who had recited the passage, turns it against him. Whoever is compelled by a contrary nature does not sin, so to speak of our sins, and of forgiveness granted to us, shows that "we have sinned voluntarily." We who were dead in sins, he says, may be made alive by keeping the precepts of Christ, through whom we are reconciled to God.
+'''

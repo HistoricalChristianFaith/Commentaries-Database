@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "c3339dc1a56018f2"
+covering_hash = "12643faa5891c3f0"
+input_count = 20
+text = '''
+Two reconciliations meet in this verse: of Jew with Gentile, and of both with God. [Ambrosiaster](#c-0a5c191ddf18f4c5) puts them in order: Christ by his death first reconciled the peoples among themselves, then made them at peace with the Father. [Aquinas](#c-74de7991cfdd823f) finds the same order in Paul's words and gives a reason: love of neighbor is the way to peace with God. He also distinguishes two hostilities. Christ killed the one that had arisen through the law between Jews and Gentiles by fulfilling the Old Testament symbols, and the one between God and men by blotting out sin through his death on the cross.
+
+**"Reconcile"**: [Chrysostom](#c-1529e79c59035569) notes that the Greek verb means to reconcile thoroughly, and takes it to imply that human nature had earlier been easily reconciled, as in the case of the saints and before the time of the Law. [Theophylact](#c-3e137f75e8bdfb22) hears "reconcile again": people were once being reconciled through the law, but its transgression intensified the enmity, so a final reconciliation was needed.
+
+**"In one body"**: For [Chrysostom](#c-1529e79c59035569) this is Christ's own body, in which he suffered the penalty due. [Theophylact](#c-3e137f75e8bdfb22) agrees, but reports that some take it of the reconciled, who had become as it were one body with Christ as head. [Theodoret](#c-e62062a25c982f56) joins the two senses: both peoples are reconciled in the one body offered for all, so that they should make up one body. [Aquinas](#c-74de7991cfdd823f) understands the Church, in Christ. Against Marcion, [Tertullian](#c-2d362854c3935e69) argues from the verse that Christ had a fleshly body "such as was able to endure the cross". [Augustine](#c-95ff0df1d23d6492), recalling the time when he supposed Christ a phantasm, asks how the crucifixion of such a figure could have abolished his own enmity with God.
+
+**"Having slain the enmity"**: [Chrysostom](#c-1529e79c59035569), followed by [Theophylact](#c-3e137f75e8bdfb22), stresses the strength of the word: the old enmity is killed so as never to rise, and any new one comes from our own sin. [Origen](#c-ae143d0fe48093ec) contrasts it with the enmity "dissolved" in Christ's flesh: dissolving seems to him to suit those still struggling against sin, slaying those who no longer admit it at all.
+
+**"Thereby"**: [Jerome](#c-421ae03787eb7931) rejects the "in himself" of the Latin manuscripts. The Greek pronoun could mean either, but he takes it of the cross. [Theophylact](#c-3e137f75e8bdfb22) accepts both, since Christ killed the enmity on the cross and in his own body.
+
+**Enmity of will, not nature**: [Origen](#c-ae143d0fe48093ec) argues, on Romans and against Marcion and Valentinus, that no substance is hostile to God by nature, for then it could not be reconciled. He doubts that anyone who remains in works God hates can rightly be called reconciled. [Augustine](#c-24f261afbfe10ef9), answering Fortunatus, likewise says that we were set against God by sinning, which is an act of free will, and are reconciled by holding to Christ's precepts.
+
+**Other pairs reconciled**: [Ambrose](#c-6fe5da17da58f7bf) in one work takes the two as the inner and the outer man, at peace when the flesh obeys the soul; [Ambrose](#c-d73de022f7935b6f) elsewhere says Christ came to make this peace because no one else was great enough to conquer the flesh. [Jerome](#c-34a9f23ae7cbde72) describes how a reader guided by Paul's words on peace "through the blood of his cross" will apply the passage to angels and human souls, so that the cross profits heaven as well as earth. [Cyril](#c-6bd320c2b673ee82) says that Christ, besides binding the two peoples into unity, joined those on earth to angels, and us to the Father by tearing down the sin that walled us off.
+'''
