@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "e7b86b642854b155"
+covering_hash = "e7b86b642854b155"
+input_count = 6
+text = '''
+Two questions come up in these commentaries: why Paul thanks God for something the Thessalonians did, which [Augustine](#c-132f499ee53328da) makes the point of his argument, and how anyone could tell that they had taken his preaching as God's own word, which [Chrysostom](#c-1ce4a96406531d90) asks outright.
+
+**"Thank we God":** [Augustine](#c-132f499ee53328da) argues from the thanksgiving itself. It would be "a vain and idle thing" to thank God for what he had not done; since Paul's thanks are not idle, God himself brought it about that the Thessalonians received the word as his. Augustine sees here the beginning of their faith, and concludes that God, by the calling according to his purpose, works in human hearts so that people do not hear the gospel in vain but are converted and believe. [Aquinas](#c-45e90e0169856960) also explains the thanks by God's working in them, citing Philippians 2:13, "God is at work in you, both to will and to work for his good pleasure". He adds that Paul gives thanks as a father does for his children's welfare, and that a preacher should do so when his preaching proves effective in his congregation's lives. [Ambrosiaster](#c-04bb56372dd0dca9) says the thanks go to God "who opened their understanding to receive his Gospel", and calls it the glory of preachers when their hearers readily believe.
+
+**"Not as the word of men":** For [Ambrosiaster](#c-04bb56372dd0dca9), the devotion with which they received the word proved that they understood it to be God's teaching. [Chrysostom](#c-1ce4a96406531d90), followed by [Theophylact](#c-8c21e595adcca56e), finds the evidence in their trials: they would not have endured them had they not listened as though God himself were speaking. Both set this beside Paul's own case, where his dangers or trials show that he was no flatterer. [Theodoret](#c-4492d9e7d575602d) points to experience of another kind as showing that the words were divine: the Thessalonians themselves prophesied, spoke in tongues and worked wonders. He thinks the verse hints also at the dangers their opponents brought on them, which the next words take up.
+
+**"Which ye heard of us":** [Theophylact](#c-8c21e595adcca56e) takes the word they heard to be the preaching that is believed by way of hearing, as in Romans 10:14. [Aquinas](#c-45e90e0169856960) reads "from us" as "through us", since it is God who speaks, and takes "accepted" to mean that they kept the word firmly in their hearts.
+'''

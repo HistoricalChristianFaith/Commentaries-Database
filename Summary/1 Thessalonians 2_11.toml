@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "6a1fdcd9a71655f3"
+covering_hash = "6a1fdcd9a71655f3"
+input_count = 7
+text = '''
+Paul has already compared himself to a nurse; here he compares himself to a father. [Theodoret](#c-b017bf631edde77a) says he uses several images to show the affection he has for the Thessalonians. [Chrysostom](#c-9006cd769b0897c5) hears in the verse a love that was "more than what belonged to his rule over them", and freedom from pride. For [Theophylact](#c-a5dbe3fbf8b6e88f) the image shows love, authority and simplicity together: "For what father conducts himself proudly before his children?"
+
+**"As ye know."** [Theophylact](#c-9f4a14b2a63bde27) notes that Paul again calls the Thessalonians themselves as witnesses, a sign that he speaks without arrogance. [Ambrosiaster](#c-a0f5d03aefab66d0) says Paul reminds them how they came to believe, what manner of man they found him and what precepts he gave them, in order to rouse their joy.
+
+**"Every one of you."** [Chrysostom](#c-9006cd769b0897c5) marvels that in so great a multitude Paul omitted no one, "neither small nor great, neither rich nor poor". [Theophylact](#c-a5dbe3fbf8b6e88f) adds that he said to each one what was needed.
+
+**Exhorted, comforted, charged.** [Theodoret](#c-b017bf631edde77a) finds the three verbs fitting because one must not only console the despondent, but also frighten those who live in ease by mentioning the evils that are threatened. [Chrysostom](#c-9006cd769b0897c5), followed by [Theophylact](#c-a5dbe3fbf8b6e88f), takes the exhorting as a call to endure, and as proof that Paul did not seek glory; the charging (in their texts, "testifying") proves that he did not flatter. Both add that the word "father" tempers the charge: it was given, Chrysostom says, "not violently, but like fathers".
+
+[Aquinas](#c-348ccdcf0deb732b) explains the fatherhood by 1 Corinthians 4:15, where Paul says he became their father in Christ through the gospel. He compares the exhorting to Paul's letter to Philemon, where Paul could command but prefers to appeal for love's sake. The comforting was done "through soft spoken words", in contrast to the rulers of Ezekiel 34:4, who ruled with "force and harshness".
+'''
