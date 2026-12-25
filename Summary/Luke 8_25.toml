@@ -3,9 +3,9 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "699e1c32e7817321"
-covering_hash = "699e1c32e7817321"
-input_count = 12
+input_hash = "0bd5c61106edf8b6"
+covering_hash = "0bd5c61106edf8b6"
+input_count = 13
 text = '''
 Two sayings draw the comment here: Christ's question about faith, and the astonished question about him. [Bonaventure](#c-20a6aeb093dad624) joins them as one progress of belief: the rebuke moves the disciples from doubt to certainty in the heart, and their wonder then becomes confession on the lips.
 
@@ -17,7 +17,7 @@ Two sayings draw the comment here: Christ's question about faith, and the astoni
 
 **The differing wording.** [Augustine](#c-42c6155bd7c97f50) suggests that each evangelist may have kept part of one longer saying, perhaps "Why are ye fearful? Where is your faith, O ye of little faith?" The evangelists' versions of the astonished question about Christ, he says, all have the same sense.
 
-**Who wondered, and why?** [Cyril](#c-405d91a747832395) takes the speakers to be the disciples, and denies that they asked from ignorance: they knew Jesus to be God, and marveled to see such power in one visible in the flesh. [Bede](#c-9130298682cd5491), noting that Matthew says "the men", assigns the words to the sailors and others aboard. If anyone insists on the disciples, he answers that they are called men as not yet knowing the Savior's power. [Bonaventure](#c-20a6aeb093dad624) hears in the question the sense that "no one is like him".
+**Who wondered, and why?** [Cyril](#c-405d91a747832395) takes the speakers to be the disciples, and denies that they asked from ignorance: they knew Jesus to be God, and marveled to see such power in one visible in the flesh. [Jerome](#c-8d760b05f11bed09), commenting on Matthew's wording, "the men marveled", says that it was not the disciples but the sailors and others aboard who did so, and [Bede](#c-9130298682cd5491) follows him. If anyone insists on the disciples, both answer that they are called men because they did not yet know the Savior's power. [Bonaventure](#c-20a6aeb093dad624) hears in the question the sense that "no one is like him".
 
 **"They obey him."** [Tertullian](#c-cae2bdf6459636e7) argues against Marcion that this is no new master displacing the Creator: "the elements own their own Maker", as they had obeyed his servants Moses and Joshua. He also finds words of a psalm, Habakkuk and Nahum fulfilled in this crossing. [Ephrem](#c-8b1b5224396d297c) says that Christ showed himself the Son of the Creator through the wind, and through the spirits and demons he silenced. [Cyril](#c-405d91a747832395) draws a duty from it: since creation obeys whatever Christ commands, we have no excuse for disobeying.
 '''

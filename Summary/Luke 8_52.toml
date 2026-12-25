@@ -3,9 +3,9 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "ee49db9b4ade228b"
-covering_hash = "4c6465a8ac9586fe"
-input_count = 11
+input_hash = "ffc88cdf1df6a254"
+covering_hash = "b5f6c1377053a7c1"
+input_count = 12
 text = '''
 How could Jesus say the girl was not dead, when she was? [Augustine](#c-4175899e07a39bd6) answers that Jesus "spake the truth": she was asleep "in respect of Him, by whom she could be awakened." [Bede](#c-40d2a33e4692d918) puts it as a contrast: she was dead to men, who could not raise her, but sleeping to God, in whose power her soul lived while her body rested, awaiting resurrection. [Bonaventure](#c-724c5e34c223c2a0), who quotes Bede, adds that Christ "does not remove the truth of death, but gives the assurance of rising again," since he could raise her as easily as someone awake rouses a sleeper. [Cyril](#c-fdbb8603e980fb33) looks to who Christ is: to him, "as being Life by nature, there is nothing dead."
 
@@ -13,5 +13,5 @@ How could Jesus say the girl was not dead, when she was? [Augustine](#c-4175899e
 
 **"Weep not."** [Bonaventure](#c-724c5e34c223c2a0) first explains the weeping by the counsel of Ecclesiasticus to shed tears over the dead and by Jewish custom, or else by loss of life and despair; Christ comforts the mourners because they were going beyond measure. [Ambrose](#c-0aa4064e8afc2942) leaves weeping to those who think their dead are dead: "where there is faith in the resurrection, there is the appearance not of death but of rest." [Chrysostom](#c-1f5f551e838bda7d), as quoted by Aquinas, says Christ shut the weepers out as unworthy of the sight, though it had not yet been revealed that death was turned into sleep; much more would he do so now. No one, then, should insult the victory by which he overcame death and turned it into sleep. [Theodoret](#c-e21ca9541cef2c01) applies the saying to a bereaved wife. He grants that separation is most distressing, but asks that her grief be "for a journey into a far country, not for a life ended."
 
-**An allegory.** [Bede](#c-5b18aa812fb940e9) also sees in the scene the synagogue, which has lost the joy of the bridegroom and lies as if dead among mourners, not even understanding why it is mourned. [Bede](#c-40d2a33e4692d918) elsewhere applies the sleep to the soul that has sinned: it dies, yet can be said to have slept, because "it merited to be raised by Christ."
+**An allegory.** [Bede](#c-5b18aa812fb940e9) also sees in the scene the synagogue, which has lost the joy of the bridegroom and lies as if dead among mourners, not even understanding why it is mourned. [Jerome](#c-eea6b2ef0eb0e7c3), commenting on Matthew's account, takes the scene as one that still goes on: "To this day the girl lies dead in the ruler's house," those who seem to be teachers are the flute players with their mournful song, and the crowd of the Jews is "not a crowd of believers but a crowd of people in an uproar." [Bede](#c-40d2a33e4692d918) elsewhere applies the sleep to the soul that has sinned: it dies, yet "it can be said to have slept to us, for it merited to be raised by Christ."
 '''
