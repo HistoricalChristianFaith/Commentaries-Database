@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1c0dcba0f16671c1"
+covering_hash = "1c0dcba0f16671c1"
+input_count = 8
+text = '''
+Much of the comment here is on how carefully Paul names his source. [Chrysostom](#c-46582b28627d461e), followed by [Theophylact](#c-c42a9ea5338898ba), says that he brings witnesses so that the Corinthians cannot deny the charge, and names the household so that they will not think he is inventing it. Yet he points to the whole household and to no one person, so as not to turn them against the informer. Chrysostom adds that Paul "was not a person to believe lightly": he made his charge first and mentioned the report afterwards, as one who trusted his informants.
+
+**"The house of Chloe."** In a later homily [Chrysostom](#c-914ee8b4be01c6cf) finds a further tact in the name. The men who had come to Paul and told him of the division were likely to meet with anger at home, so he conceals them and brings Chloe's household forward; it seems, Chrysostom says, that the household had sent its information through these men. Who or what Chloe was is answered in several ways. [Theophylact](#c-c42a9ea5338898ba) says there was a house in Corinth called Chloe's; [Theodoret](#c-3bfe1da1034ba4ed) says only that there was "perhaps" a household of that name. [Ambrosiaster](#c-8671f5c3e3622dc6) reports three opinions: people who remain and bear fruit in the faith, a place, or a woman devoted to God, with whom many worshipped and whose word would be believed. [Aquinas](#c-44dec62915b704c6) gives two: a villa under Corinthian jurisdiction, or a matron in whose home many believers assembled.
+
+**"My brethren."** [Ambrosiaster](#c-8671f5c3e3622dc6) notes that Paul calls them brothers although they "had been subverted", as God in Isaiah has his people say "You will be our brothers" to those who believed the false prophets; the name is meant to prevent separation. For [Theophylact](#c-c42a9ea5338898ba) too, their evident sin did not stop Paul from calling them brethren.
+
+**"Contentions among you."** [Ambrosiaster](#c-8671f5c3e3622dc6) takes the word to show how their minds differed about the Lord's teaching. [Theophylact](#c-c42a9ea5338898ba) hears a softer term, used when Paul passes on what others told him; speaking for himself in the verse before, he calls the same thing "divisions", which is much worse. [Augustine](#c-0e52f29e4f23b9a7), writing against the Donatists, uses the passage to show that birth in the Church is not enough: if the Corinthians persisted in their obstinacy, they were indeed born, but would not belong to the Church "by the bond of peace and unity". [Tertullian](#c-577aef6c41f68ed7) appeals to these dissensions to explain why Paul says he was sent not to baptize but to preach: he feared seeming to claim all gifts for himself, and was not doing away with baptism.
+'''

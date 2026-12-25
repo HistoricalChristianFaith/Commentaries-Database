@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "fb6f747fe0e19587"
+covering_hash = "fb6f747fe0e19587"
+input_count = 22
+text = '''
+Two questions run through much of the comment on this verse: which wisdom God destroys, and how he destroys it. [Jerome](#c-07896ecb6212f8dd) gives the first its sharpest limit: "not that God is an enemy of wisdom, of which he is the father". [Ambrosiaster](#c-afdd317fdcc80410) answers the second from the cross: God destroys the wisdom of the wise "when he does what it denies can be done", and rejects the understanding of the prudent by proving that he, whom they call unconcerned, has undertaken what they think foolish: that the Son of God, incarnate of the Virgin, should be crucified for human salvation.
+
+**Which wisdom?** For [Clement of Alexandria](#c-f958eba99ad70754) Scripture means the wise "in appearance", not the really wise; elsewhere [Clement](#c-5c832b26fe553c2a) names sophists, devoted to "empty words". [Origen](#c-938a442967e5356b) pictures a formidable heretic, a Marcion or a Basilides, whose arguments a competent minister of the new covenant shows to be foolishness: that wisdom is destroyed, not Isaiah's, Jeremiah's or Solomon's. [Jerome](#c-2af4c0cc3f168c3c) says it is the wisdom of those who "trust in their own learning"; [Jerome](#c-07896ecb6212f8dd) also notes that the Hebrew of Isaiah speaks of the wise "of the people", that is, of the Jews.
+
+**Wisdom and prudence.** [Aquinas](#c-06eeeb062bce220b) distinguishes wisdom, the knowledge of divine things, from prudence, properly the knowledge of human things. God's gifts are not destroyed even in evil men; what goes is the wisdom the worldly wise have invented against God's, and the prudence of those who cling to this world's goods. Lacking wisdom, they think it impossible for God to become man and suffer death in his human nature; lacking prudence, they think it unbecoming for a man to endure the cross.
+
+**How is it destroyed?** [Clement](#c-edd214a737583480) likens this wisdom to a lamp in sunlight, "said to be extinguished" because it does not then have the same power: God sent forth light by setting against it the despised "barbarian philosophy". For [Chrysostom](#c-bc12a09950929920) God showed wisdom to be unprofitable for receiving the gospel, which needs faith: the wise gain nothing by their wisdom there, and the unlearned lose nothing by their ignorance. [Hilary](#c-d536eaccbb5cc43f) sets unbelievers, who measure infinity by their own finite perception, against believers, who recognise their own foolishness and are granted salvation.
+
+**"For it is written."** [Chrysostom](#c-ad655a39bc685e05) sees tact here: Paul brings in Scripture first, and only then, emboldened by it, speaks more vehemently. [Theodoret](#c-67eb085036474603) says the testimony teaches that God foretold these things long ago. [Tertullian](#c-b48711ad39332326) turns it against Marcion: the words are the Creator's, so the cross and its Christ belong to the Creator too, who punished Israel and the human race with the loss of wisdom for some great offence against him.
+
+**Applied to error and to conduct.** [Hilary](#c-6da69395f5bc9194) finds the verse condemning those who argue by logic that the Son cannot be born, perfect from perfect, of One. [Augustine](#c-0fc53f2798482e41) aims it at the claim that free will and natural capacity suffice for knowing how to live and for living well, since then "Christ died in vain". Two others take the condemned wisdom morally. [Salvian](#c-eb7f671f1f9c03b6) turns it on Christians who "think wickedness is wisdom", for no one is truly wise unless truly good. [Bonaventure](#c-d4e55be2a3c4be1b) identifies it with being "wise to do evil", and says Christ died poor, afflicted and humble to scatter it.
+'''

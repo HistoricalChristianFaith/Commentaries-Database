@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d5260a9bfde0e5f2"
+covering_hash = "d5260a9bfde0e5f2"
+input_count = 26
+text = '''
+Paul has just quoted the prophecy that God will destroy the wisdom of the wise; here, says [Chrysostom](#c-58530e59a3338e14), followed by [Theophylact](#c-96245120183ed62c), he proves it from facts. No philosopher and no expert in Jewish matters saved us; fishermen did. The commentaries go on to ask whom Paul is calling out, how God "made foolish" their wisdom, and what was wrong with it.
+
+**The wise, the scribe, the disputer.** [Severian](#c-bb468691e1024002) puts it briefly: the wise man is the Greek, the scribe the Jew. The third figure is read in several ways. For [Clement](#c-f958eba99ad70754) the disputers are the Gentile philosophers, set over against the scribes; for [Theodoret](#c-ec5f5900c60ab111), anyone from either people trained in dialectic; for [Aquinas](#c-c7bf5205e4c500c5), one who examines what suits human life in this world's affairs. [Ambrosiaster](#c-7cfd1b0a7cb2880a) sees the astrologer, who thinks nothing happens without the motion of the stars, and [Tertullian](#c-ab515bec952697c2) turns the verse on astrologers who want to keep their profession as Christians.
+
+**"Hath not God made foolish."** [Chrysostom](#c-bc12a09950929920) takes this to mean that God showed wisdom to be foolish "in regard of receiving the faith": it had already failed to discover the highest good by reasoning, and now faith alone was needed. [Aquinas](#c-c7bf5205e4c500c5) likewise reads "proved it foolish", since the worldly wise did not find the road to salvation; or, on his second reading, since God did what they thought impossible, such as raising a dead man. [Bonaventure](#c-d4e55be2a3c4be1b) places the act on the cross, where Christ chose the opposite of what worldly wisdom values.
+
+[Tertullian](#c-6b3ae0178c577a1d), against Marcion, sees a judicial punishment of people who ought to have known God, which proves that the God Paul preaches is the Creator and a Judge. [Clement](#c-f958eba99ad70754) explains the words as "showed it to be foolish", but [Clement](#c-edd214a737583480) elsewhere prefers to read them as a denial, "God hath not made foolish the wisdom of the world", so that hardness of heart is not blamed on God: the choice of truth is voluntary.
+
+**Which wisdom is condemned.** Not eloquence, says [Theodoret](#c-ec5f5900c60ab111), for that is God's gift, but the falsehood hidden in it. Nor does the gospel turn away the wise, [Origen](#c-2b9b14ebee9fc607) argues: "the wisdom of this world" is the kind of opinion that holds everything real to be bodily, while teaching that lifts the soul to the unseen is God's wisdom. [Tertullian](#c-f4f9d3e63b4a30ed) allows that natural insight, even Plato's, may be used where it witnesses to the truth, but not to maintain error, such as denying the resurrection.
+
+**Why it fails.** [Hilary](#c-d536eaccbb5cc43f) finds the folly in a finite mind that measures infinity by itself and concludes that what it cannot understand is impossible. [Hilary](#c-6da69395f5bc9194) also applies the verse to those who argue by logic that God cannot be born of God. [Ambrosiaster](#c-7cfd1b0a7cb2880a) points to the belief that God made the world but does not care for it, which he answers with the coming judgment. [Augustine](#c-dac460473d201f23) suggests that Paul means those who admired created things, rested in them, and took sky or sun for God. [Leo](#c-aafbd6718d4eede5) warns against debate in which the most eloquent view passes for the truest; the gospel stands by its own light.
+'''

@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "328336d57e96d28a"
+covering_hash = "328336d57e96d28a"
+input_count = 9
+text = '''
+Paul's "I know not" is read here in two ways: as a blow to the Corinthians' pride ([Chrysostom](#c-0facaf2a8c9e65ec), [Theophylact](#c-8e5965bdac483003)), and simply as a lapse of memory, such as anyone may have ([Aquinas](#c-ddc2dd5356533025)). Others draw on the short list of people he baptized to argue about baptism itself.
+
+**"I know not whether I baptized any other."** For [Chrysostom](#c-0facaf2a8c9e65ec), these words again bring down the Corinthians' pride: Paul shows that he neither sought much the honor that baptizing brought from the multitude, nor undertook the work "for glory's sake." [Theophylact](#c-8e5965bdac483003) has Paul say that baptizing is so little a matter of pride to him that he does not even remember whether he baptized anyone else: "So how can you take pride in baptism?" [Aquinas](#c-ddc2dd5356533025) explains the words more simply. Paul adds Stephanas "lest anything less than the truth appear in his words," and says he does not recall any others because human memory is unreliable about particular facts.
+
+**The household of Stephanas.** [Ambrosiaster](#c-83defdb90e12a35c) looks to the end of the epistle, where Paul calls them the firstfruits of Achaia and testifies that they had appointed themselves to the ministry for the saints. [Theophylact](#c-8e5965bdac483003) takes the household to mean everyone in the house, and calls Stephanas a great and most illustrious man in Corinth. In his commentary on Acts, [Theophylact](#c-d22b141178228ac4) identifies him with the jailer of that book.
+
+**Whose baptism is it?** [Augustine](#c-b9883c0d8b9b13f2) argues that baptism is Christ's, whoever administers it. If its excellence depended on the minister's, Paul would have been wrong to give thanks that he had baptized so few at Corinth, since baptism from him would have been so much the better. [Optatus](#c-72aa0f7a0269d9a3), writing against the Donatists, contrasts Paul, who rejoices at having baptized "only two persons and one household," with opponents who "strive to rebaptise whole peoples."
+
+**Did Paul set baptism aside?** [Tertullian](#c-577aef6c41f68ed7) answers people who used Paul's next words, that Christ sent him "not to baptize," as if they did away with baptism. If so, he asks, why did Paul baptize Gaius, Crispus and the house of Stephanas? He holds that Paul wrote this because of the divisions at Corinth. Preaching comes first and baptizing after, but he thinks that the one allowed to preach was allowed to baptize too.
+'''
