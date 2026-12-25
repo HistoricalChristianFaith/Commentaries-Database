@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "790a2611dc668d62"
+covering_hash = "790a2611dc668d62"
+input_count = 15
+text = '''
+Two questions draw most of the comment here: whose faith Jesus saw, and who he must be if he can forgive sins. On the first, [Cyril of Jerusalem](#c-e7f255052e8c31a1) and [Chrysostom](#c-9d4d44f68a2d5a7f) disagree about the paralytic himself. On the second, [Irenaeus](#c-a415fb4ad35a47e6) reasons that only the one we sinned against can truly forgive, so the speaker is the Word whose command Adam broke.
+
+**"Their faith."** [Cyril of Jerusalem](#c-e7f255052e8c31a1) says the paralytic was not a believer, since the Gospel names "not his faith, but their faith"; some are saved by others believing. [Chrysostom](#c-9d4d44f68a2d5a7f) holds that the sufferer believed too, for he "would not have submitted to be let down, had he not believed." [Cyril of Alexandria](#c-8e1a63cb18870eb9) allows either: the faith was the bearers', or Jesus perceived that the paralytic also believed. For [Bonaventure](#c-6c81f5caccad79b1), forgiveness was begun by another's faith but is completed in one's own. [Ambrose](#c-fc104a2fc0d82933) draws the lesson that anyone who despairs of pardon for grave sins should "bring in the Church to pray for you."
+
+**"Man."** Matthew has "son" where Luke has "man." [Augustine](#c-ebacf044308aec5b), followed by [Bede](#c-5612807cfb873634), finds a point in Luke's word: being a man, he could not say "I have not sinned," and the one who forgives man is shown to be God. Augustine adds that Jesus may have used both words. [Cyril of Alexandria](#c-8e1a63cb18870eb9) thinks the address may be to mankind generally, promising forgiveness to those who believe. [Bonaventure](#c-6c81f5caccad79b1) hears in it a call to consider one's own misery, and in "are forgiven" a call to hope for grace.
+
+**Why forgiveness comes before healing.** [Bede](#c-5612807cfb873634) says the man's limbs were bound by his faults and could not be restored until these were loosed. [Cyril of Alexandria](#c-8e1a63cb18870eb9) likewise calls sin the root of this disease, and says God often purifies sinners through sickness; he also suggests that a man healed in body alone would use his strength to sin the more. [Gregory of Nyssa](#c-376d8672bcfb9c89) takes the forgiveness as the healing of the soul and "Arise and walk" as that of the body, so that the whole man is cured.
+
+**Who can say this?** Against Marcion, [Tertullian](#c-fe0fa1a455e873b9) argues that such pardon was nothing new: Isaiah foretold it of Christ, and the Creator had already forgiven the Ninevites and David. [Ambrose](#c-b682d0193b3fd046) argues against the Arians that only one with the right to exact a debt can remit it, so the Son forgives in unity with the Father, not by a different power. [Ephrem](#c-8d381bb7385e1f6b) sees the critics caught by their own words: they granted that whoever forgives sins is God, and the visible cure proved the invisible forgiveness. [Lewis](#c-732d5d06b452f42d), in the 20th century, says modern readers miss how startling the claim is, since Jesus forgives "not sins against Himself, just sins"; if Lewis himself "freely" forgave two men whose lies had cost someone else a professorship, the injured man would think it an impertinence bordering on insanity.
+
+**Spiritual readings.** For [Jerome](#c-589658fb9000df19), the paralytic can be a soul whose powers have failed, brought to the Lord by a perfect teacher. [Bonaventure](#c-6ca359886dc3500e) applies the scene to baptism: the palsy is original sin, the bearers are the godparents presenting a child, and Christ's word of forgiveness is the sacrament that remits guilt.
+'''

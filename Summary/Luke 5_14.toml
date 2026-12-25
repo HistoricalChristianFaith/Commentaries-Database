@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "1fd3f3b30480081e"
+covering_hash = "1fd3f3b30480081e"
+input_count = 19
+text = '''
+Two questions recur in these commentaries: why Jesus wanted silence about the cure, and why he sent the man to a priest with the offering of Moses. [Tertullian](#c-d95fd5acdf76e2d2) answers both briefly: the silence renounces human glory, and the offering honours the law, whose signs still had prophetic meaning.
+
+**"Tell no man."** [Ambrose](#c-c7446e54bd6c8fbf) finds a lesson against boasting: we should seek neither money nor favour for the good we do. Or perhaps, he adds, Christ thought those better who believed spontaneously than those who believed for hoped-for benefits. [Cyril](#c-cd3b2f71446905d5) applies the lesson to those given the gift of healing, who must not look for applause. Since the news spread anyway, [Bede](#c-9f78b73d3e709f58) asks whether Christ wanted something he could not achieve. No, he answers: Christ was showing that his followers should wish their great deeds hidden, though these will be revealed against their will for others' good. [Bonaventure](#c-39c76ace094a9348) therefore calls this a precept of instruction, so the man did not sin by speaking. He also reports Chrysostom's view that it was a temporary command, lest priests who hated Christ refuse to declare the man clean, but prefers the first reading.
+
+**"Shew thyself to the priest."** For [Chrysostom](#c-8e5e6d3542f8e0c4), the priest's inspection lets the man be counted as healed. [Jerome](#c-dce1cb1f6bfe2dfe) gives several reasons: humility toward the priests; the chance for them to believe and be saved, or else be without excuse; and avoiding the charge of breaking the law. [Ambrose](#c-66a618b1e5adfc2b), followed by [Bede](#c-7e3cddd1344f9dbf), says the priest was to understand that grace above the Law, not the Law's order, had healed him.
+
+**Why a sacrifice of the old law?** [Augustine](#c-00940ea6bb355eae) suggests it was commanded because the sacrifice of Christ's body had not yet begun, and the types should not be removed before what they signified was confirmed. [Ambrosiaster](#c-300842e6d8d55872), by contrast, says the rite "already ought to have ceased", but that unnecessary things are usually harmless, and this one could satisfy those who thought Christ an enemy of the Law; he compares Paul circumcising Timothy. In another treatment by [Ambrosiaster](#c-6e23e2973618a76c), the stress falls instead on the act as a witness against them in judgment, since they called Christ the Law's enemy.
+
+**"For a testimony unto them."** [Tertullian](#c-d95fd5acdf76e2d2) takes this as testimony that Christ was fulfilling the law, not destroying it, and that he was the one foretold as bearing our sicknesses. He reports Marcion's explanation that Christ gave the order out of goodness, knowing cured lepers would keep the law anyway, and replies that on any explanation Christ still upheld it. For [Cyril](#c-cd3b2f71446905d5), the cure testifies that Christ is greater than Moses, who had to beg God to heal Mariam, while Christ said "I will: be thou cleansed."
+
+**The offering as a figure.** [Ambrose](#c-c7446e54bd6c8fbf) has the man offer himself to God as a spiritual sacrifice. In his work on Psalm 118, [Ambrose](#c-95f44ca73c61a8d8) says the true priest is Christ, priest for ever, and that no one dares show himself to him without first having seen himself. [Theophylact](#c-9e6b8215367f76de) sees the gift as the Lord's body and blood, which a man is worthy to offer once cleansed. [Bonaventure](#c-d51fc116426b88ee) finds the sacrament of penance here: go, by abandoning sin; be silent about your good; show your evil; offer satisfaction. [Cyril](#c-cd3b2f71446905d5) turns to the two birds of the leper's rite in Leviticus, one slain and one dipped in its blood and set free. Both are the one Christ, who suffers in the flesh yet remains beyond suffering, and not two Sons.
+'''

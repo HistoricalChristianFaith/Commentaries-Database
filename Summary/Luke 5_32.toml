@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "4b584ff6b33c283f"
+covering_hash = "4b584ff6b33c283f"
+input_count = 14
+text = '''
+Two questions run through these commentaries: who are "the righteous" whom Christ did not come to call, and what does "to repentance" say about the sinners he did? [Chrysostom](#c-b36090e8841c9be4) answers both. Christ speaks of the righteous "ironically", since Paul shows that none on earth was righteous; and he came for sinners' sakes, "not that they should remain sinners, but be converted and become righteous."
+
+**"The righteous".** [Ambrose](#c-9e8f9d26d898ee1d) takes them as people who call themselves righteous, presuming on the Law and not seeking the grace of the gospel. They are not called to grace, for "if grace is from repentance, surely he who disdains repentance renounces grace." [Bede](#c-4e61db2c77b293eb) explains the word in much the same way. [Bonaventure](#c-cc14ba40c9979cad), who quotes him, goes further: the Lord came not to call such people "but rather to blind them by just judgment." Yet he also says that the Lord came to call all to penance, because none is just; those who think themselves just do not hear the call, while humble sinners do.
+
+**"But sinners".** The sinners who are called, says [Ambrose](#c-ef9e0bc4726868cc) in an excerpt quoted by Aquinas, are those who consider their guilt, feel that the law cannot justify them, and submit by repentance to Christ's grace. [Bede](#c-6fa56d3c0aa89ffa), in a homily, adds that such people, once converted, still sincerely testify that they must be regarded not as just but as sinners. For [Pseudo-Clement](#c-dd2ab83782444fb1) the saying means that "those who are perishing must be saved": the admirable thing is to establish what is falling, not what already stands. [Aphrahat](#c-100d430cc84f7b93) hears in it encouragement for penitents, beside the joy in heaven over one sinner who repents.
+
+**"To repentance".** [Augustine](#c-8bb58137fa723a90) observes that Luke adds these words to the saying as Matthew and Mark give it. They keep anyone from supposing that Christ loves sinners simply because they are sinners: he calls them as a physician does the sick, to be saved from iniquity, and repentance brings the healing. [Irenaeus](#c-e46084b38aa27ab3) likens the Lord to a doctor who does not prescribe by the patient's whims. Sinners come to repentance not by persevering in the same courses but by "a great change and reversal" of their former life, so Christ and the apostles taught revealed truth rather than what their hearers already thought. [Jerome](#c-7101ff7cc7625c78), on the saying in Matthew, says that with it Christ rebukes the scribes and Pharisees, who esteemed themselves just and shunned sinners, while he himself went to sinners' banquets to have an occasion for teaching them.
+
+**Are infants called?** [Augustine](#c-850e9f72dfb7bbc6) elsewhere argues from the verse for original sin. If Christ calls only sinners, infants with no sin would have no call to his baptism; since they have committed none of their own, what is healed in them must be original sin. To the objection that infants cannot repent, he replies that they cannot consciously believe either: if they are rightly called believers through their parents' words, they may be called penitents in the same way.
+
+**Hearers without a sense of sin.** [Lewis](#c-23bb05c5788694ad), in the 20th century, says that the early Christian message "promised healing to those who knew they were sick." Finding almost no sense of sin in his own audiences, he concludes that hearers must now be convinced of "the unwelcome diagnosis" before they can be expected to welcome the remedy.
+'''

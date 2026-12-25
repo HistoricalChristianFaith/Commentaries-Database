@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "99fda01555a20c7d"
+covering_hash = "99fda01555a20c7d"
+input_count = 10
+text = '''
+The question about fasting is read here as an accusation, as a clue to how Christ and John are related, and as a prompt to ask what fasting is for. [Cyril of Alexandria](#c-93e02fbf5deb04ec) hears malice in it: having been answered on their first charge, the questioners look for another chance to convict the disciples, and Jesus himself, of disregarding the law.
+
+**Who asked, and why?** Matthew gives the question to John's disciples. [Augustine](#c-ab247b5f8393839d) thinks Luke's wording, like Mark's, has one party speaking about others: guests who were moved by seeing John's disciples and the Pharisees fast. Matthew's version, he suggests, may be explained if John's disciples were present too and each party pressed the charge as it found opportunity. [Chrysostom](#c-796f72218f62a69a), who takes Luke to mean the Pharisees, finds it likely that both groups said it, the Pharisees in their perplexity bringing along John's disciples, who were jealous of Jesus. [Jerome](#c-349d27d4e732894f), commenting on Matthew's account, faults John's disciples for boasting of their fasting, for slandering the one their master had proclaimed, and for siding with Pharisees whom John had condemned. [Bonaventure](#c-af904a658c45e164) judges them more kindly: they "wished to learn the truth", while the Pharisees used the comparison to reproach Christ's disciples.
+
+**"The disciples of John"** [Tertullian](#c-ed4a8f458bc7e850) turns the comparison against Marcion. Nobody would have been surprised that the two groups lived differently if their masters served different gods, so the challenge itself shows that Christ and John both belonged to the Creator. Nor, he adds, does Christ's answer reject John's discipline; it excuses the disciples for now and promises that they will fast later.
+
+**What is fasting for?** [Cyril](#c-93e02fbf5deb04ec) replies with Isaiah that a fast joined to strife and oppression is not the one God chose. Those made wise by the new covenant do fast, to seek forgiveness, win a spiritual gift or subdue sin in the flesh; but Christ, being God, had no passions to quell and fasted his forty days to set an example, and his companions, strengthened by his grace, "wrought virtue" even without fasting. [Bede](#c-88fa9b808bf78a2a) contrasts John, whose abstinence increases merit where nature lacks the strength, with the Lord, who had by nature the power to forgive sins and so no reason to avoid sinners. Yet Christ also fasted, Bede says, "so that you might not avoid the commandment."
+
+**"But thine eat and drink"** Some take the eating and fasting spiritually. For [Ambrose](#c-16b7d2ab6f9dfa8b), those fast "from whom Christ is absent" and who lack good merits, while whoever receives Christ in his own house holds a "spiritual banquet of good works". [Bede](#c-921dc77e4fd79e3d), in another passage, sees a "fasting heart" in those who follow the works of the law or human traditions, and even in those who hear Christ's preaching only with the bodily ear. Whoever is joined in love to Christ's members cannot fast in this sense, "because he feasts on his flesh and blood."
+'''

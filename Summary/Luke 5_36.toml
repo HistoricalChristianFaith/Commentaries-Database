@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "08c61fc93e50dd5a"
+covering_hash = "08c61fc93e50dd5a"
+input_count = 14
+text = '''
+[Jerome](#c-75476790219cb1ca), [Bede](#c-cc82d54c34c04a74) and [Bonaventure](#c-366af2e60f4169ad) read the parable as Christ's reason for not imposing fasts too early: a demand that belongs to the new life does not suit people who have not been renewed. [Tertullian](#c-3857e086dd9194cc) and [Cyril](#c-f3b52971e101b828) find in it the relation of the gospel to the law, and [Ambrose](#c-62e901435fe1c71b) a warning to the baptized not to mix old deeds with new.
+
+**The old garment: people not yet renewed.** [Jerome](#c-75476790219cb1ca) explains that until someone has been reborn through Christ's passion he cannot bear the stricter fasts, and excessive severity might cost him even the belief he seems to have. [Bede](#c-cc82d54c34c04a74) says the same of the disciples, whom he takes to be the old garments. [Bonaventure](#c-366af2e60f4169ad), in the 13th century, applies it to the beginning of conversion: new observances are not to be imposed on a man still clothed in his former manner of life. [Chrysostom](#c-50be932cf21502e1) sees Paul acting on this saying when he excepted his bonds in addressing an unbeliever. The man's soul was an old garment, and hearing at once of chains he would have recoiled from the word.
+
+**What kind of fast?** [Augustine](#c-73c19aae436713ec) thinks the Lord may be understood to speak here of a different fast from that of tribulation: the fast of a mind rapt in spiritual things and so estranged in some measure from bodily food. It does not suit carnal people, who still remain in the old mind. In an excerpt given by Aquinas, [Augustine](#c-4518c2cd13665198), whom [Bede](#c-cc82d54c34c04a74) follows, says the new life's doctrine teaches a general fast, from all delight in temporal pleasures and not from food only. To give the part about food to people still devoted to old habits is in a measure to divide that doctrine itself. [Ambrose](#c-62e901435fe1c71b) differs: here fasting is itself called the old garment, to be put off. He does not mean the fasting that chastises the flesh, which "commends us to God".
+
+**"The new maketh a rent".** [Chrysostom](#c-3e0da354223254fd) notes that Luke adds this damage to the new garment, so that the mischief is increased. [Bonaventure](#c-366af2e60f4169ad) distinguishes two faults: tearing the new is harmful, and the mismatched patch is unseemly.
+
+**Law and gospel.** Against Marcion, [Tertullian](#c-3857e086dd9194cc) argues that only someone who has the old garment can decline to patch it, so old and new belong to one God. The gospel is separated from the law as fruit from seed, "a different thing from it, but not an alien one". [Cyril](#c-f3b52971e101b828) says that those who hold to the first covenant, their minds decayed, cannot receive Christ's institutions; they need the renewing of the Spirit. [Jerome](#c-75476790219cb1ca) also takes the old as the scribes and Pharisees and the patch as the precepts of the Gospel, and compares the Galatians, who were eager to mix law and Gospel.
+
+**Against a divided revelation.** [Irenaeus](#c-527649b5642bfa2b) turns the saying on opponents who held that prophets sent by a lower Demiurge spoke some things under a higher influence. The Lord, he answers, would not speak now from above and now from "degeneracy below", nor glorify first the world's Founder as Father and then another above him.
+
+**The garment of baptism.** For [Ambrose](#c-62e901435fe1c71b) the reborn should not wear "a many-coloured appearance of old and new deeds", but be of one colour with Christ. The garment received at the font is quickly torn "if deeds do not match it". [Bede](#c-63083ab7e8536cbe), as quoted by Aquinas, offers as one reading that garments, which cover us outwardly, are the good works by which we shine before men, while wine is the inner fervour of faith, hope and charity.
+'''
