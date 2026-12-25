@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "7ca5d3a914b37cee"
+covering_hash = "ad646807af1aa633"
+input_count = 24
+text = '''
+Luke's genealogy climbs past Abraham to Adam, and then to God. Two questions stand out in these commentaries: who is being called "the son of God" here, Adam, as [Augustine](#c-05315ae0c5fdca2f) takes it, or Christ, as [Ambrosiaster](#c-5428d21785f76915) argues; and why Luke carries the line so far.
+
+**"The son of God": Adam or Christ?** [Augustine](#c-05315ae0c5fdca2f) takes the words of Adam, who "strictly speaking, was made by God", but was also constituted a son in paradise by a grace he lost through sin. For him this shows that "son" in Luke's list need not mean "begotten", so Joseph can be Heli's son by adoption; [Bede](#c-d14053a584ac569f) follows him. [Jerome](#c-a865c1def57eaaab) also calls God Adam's Creator and Father, and concludes that fatherhood on earth first arose from God. [Ambrosiaster](#c-5428d21785f76915) instead refers the title to Christ: he is called son of Adam only in the way he was called son of Joseph, but beyond Adam he is joined to the Father as true Son, existing before all these ancestors. He grants that the words would describe Adam if Joseph were Heli's son through the law of raising up seed for a brother, but thinks that explanation unlikely and of no benefit.
+
+**Adam and Christ.** [Irenaeus](#c-170a5a5442247555) sees Luke "connecting the end with the beginning": Christ has summed up in himself all nations and generations, together with Adam. Elsewhere [Irenaeus](#c-e2c97f04dbbdfc3a) adds that the line runs back from Christ because he regenerated the ancient fathers into life, "and not they Him". [Ambrose](#c-95eaa4693d86e768) says the line fittingly begins from the Son of God and leads up to a son of God, the created one going before in figure and the one born following in truth. For [Prudentius](#c-231f4ff7fe1b6c43), it is through Christ that Adam becomes son of God. [Leo](#c-70a0dbb52ad6f854) says Luke goes back to the first man to show that the first and last Adam "were of the same nature". [Theophylact](#c-cc3a33a46d72ffb2) offers an answer to doubts about the virgin birth: the first Adam too was made by God without seed.
+
+**Why the line rises to God.** [Chrysostom](#c-bfc6302eb091a896), as Aquinas quotes him, says Luke went as far as Adam because he was speaking to all people, not only to Jews. [Theophylact](#c-cc3a33a46d72ffb2) says the ascent shows that the one born in the flesh is from God, and that he came to raise the intervening fathers to God and make them sons. Others look to the baptism that comes just before. [Ambrose](#c-c8b9b83432e2f00e) says Luke waited until then to show that God is the author of all things through baptism, and traced Christ's succession to God so as to show him Son of God "according to nature, according to grace and according to the flesh". For [Augustine](#c-615a10db25b6e1db), Christ's line comes up to God because we too must be brought back to God "when renewed in Baptism", our sins abolished.
+
+**The number of generations.** [Augustine](#c-07d9cdfa848d8185) counts seventy-seven, from Christ through Adam up to God, a number that signifies the abolition of all sins in baptism. He offers a probable reason: ten stands for righteousness and eleven for its transgression, and eleven is multiplied by seven, the number of the creature. [Bede](#c-4e4036251ea4f2c3), also including Christ and God in the count, finds the same full remission. [Irenaeus](#c-170a5a5442247555) has seventy-two generations, which he links with the nations and languages dispersed from Adam.
+
+**Seth, Adam and God as steps.** [Ambrose](#c-95eaa4693d86e768) notes that the son of Adam who murdered his brother is passed over, while Seth, the later-born, signifies that Christ was to be numbered in the later of two peoples. [Bonaventure](#c-1391bd222592a62d) reads the list spiritually as a progress in salvation: Adam, near the end, stands for God's image reformed in us through contemplation, and God, at the last, is "the rest and end of all labors".
+'''

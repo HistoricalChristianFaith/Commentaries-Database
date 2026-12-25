@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "2092a0a624288a8e"
+covering_hash = "2092a0a624288a8e"
+input_count = 24
+text = '''
+These five names stand above Abraham, where Matthew's genealogy does not go, and the comment here is mostly on why Luke carries the line through such men to Adam and to God. [Chrysostom](#c-bfc6302eb091a896) answers that Matthew wrote for Jews, who were most pleased to see Christ come from Abraham and David, while Luke was "speaking to all men in common". [Augustine](#c-615a10db25b6e1db) explains Matthew's side: Adam and Noah are ancestors of the whole human race, so descent from them could not mark the fulfilment of prophecy, as descent from Abraham did.
+
+**The names themselves.** [Chrysostom](#c-bfc6302eb091a896) warns against thinking a list of names worthless, since "names are indicative of many things". The [Glossa Ordinaria](#c-a25c2c6c900b2c0d) offers meanings for those in this verse: Saruch is "correction", "holding the reins" or "perfection"; Ragau "sick" or "feeding"; Phalec (printed there as Phares) "dividing" or "divided"; Heber "passing over"; Sala "taking away".
+
+**"The son of".** [Ambrosiaster](#c-5428d21785f76915) takes each "son of" as said of Christ himself. He is called son of all these men in the same way as he was called Joseph's son, but he is the true Son of God, who existed before them all.
+
+**Why the list climbs.** [Origen](#c-9d11c01d3d469b36) notes that Matthew's list descends and keeps repeating "begot", while Luke's rises from Christ's baptism, a second birth, and never uses the word. [Eusebius](#c-8300f104aefe4ae9), as Aquinas quotes him, adds that Luke therefore passes over the sinners Matthew names and lists people of virtuous life, because one born again in God is given "parents who are according to God", whom he resembles in character. For [Augustine](#c-05315ae0c5fdca2f), Matthew's descent shows Christ taking on our sins, and Luke's ascent, past Abraham to God, shows him abolishing them and reconciling us to God.
+
+**What Christ does for these ancestors.** [Irenaeus](#c-e2c97f04dbbdfc3a) says Luke begins with the Lord and goes back to Adam to show that "it was He who regenerated them into the Gospel of life, and not they Him". One reason [Theophylact](#c-cc3a33a46d72ffb2) gives for the order is that Christ became incarnate "to raise all the intervening fathers to God and make them sons".
+
+**A real human line.** For [Leo](#c-70a0dbb52ad6f854), Luke traces the line back to the first man to show that the first and last Adam "were of the same nature". [Prudentius](#c-231f4ff7fe1b6c43) turns the list against those who deny that Christ's flesh was real: they would have to call all his ancestors unreal too.
+
+**The number of generations.** [Irenaeus](#c-170a5a5442247555) counts seventy-two, implying that Christ sums up in himself all the nations and languages dispersed from Adam onward. [Augustine](#c-05315ae0c5fdca2f) counts seventy-seven, including Christ and God, and reads it as the remission of all sins: eleven oversteps the ten commandments, and seven, the measure of all time, makes that sin in its totality. In a sermon [Augustine](#c-6aa9c652039c86f8) draws the lesson for forgiving others: "if no generation was omitted, there is no exemption of any trespass which ought not to be forgiven". [Bonaventure](#c-1391bd222592a62d) and [Aquinas](#c-c753326c29a5a687) also take seventy-seven as a sign of all the sins that Christ takes away.
+'''

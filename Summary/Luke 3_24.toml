@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "f28cf8b3bcd7e262"
+covering_hash = "f28cf8b3bcd7e262"
+input_count = 29
+text = '''
+These names carry Joseph's line back beyond Heli, and the question pressed hardest is how they can stand beside Matthew's list, where Joseph's father is Jacob, son of Matthan. [Julius Africanus](#c-030704e067146dc9) answers that Matthew reckons by nature and Luke by law. Matthan, descended from Solomon, had Jacob by a woman whom tradition calls Estha; after his death Melchi, descended from Nathan, had Heli by her. When Heli died childless, Jacob raised up a son for him, so Joseph was Jacob's by nature and Heli's by law. Africanus says the Saviour's kinsmen handed the genealogy down, yet grants that his explanation lacks testimony; he knows none better, and the Gospel "in any case states the truth."
+
+**Matthat or Melchi?** Africanus makes Melchi the father of Heli, where the verse has Matthat. [Bede](#c-d14053a584ac569f) notices this and puts Matthat in the story instead, supposing that Africanus's copy read "Melchi" or that his source gave the same man two names. [Bonaventure](#c-1391bd222592a62d) also names Matthat as the second husband. [John Damascene](#c-90febe5324f08a47) keeps Melchi, making him Levi's son and the brother of Panther, from whom he traces Mary's descent.
+
+**Other answers.** [Ambrose](#c-997c1207e266c25b) reverses the brothers' parts: Jacob died childless and Heli fathered Joseph. He sees in this law a promise of Christ, a brother by grace rather than by kinship of flesh, who raises the seed of the dead. [Ambrosiaster](#c-5428d21785f76915) rejects the account in which Heli took Jacob's wife as "neither plausible nor useful for anything": Luke means that Jesus was called Heli's son in the same sense as he was called Joseph's, since both men came from David. [Augustine](#c-05315ae0c5fdca2f) holds that Joseph was Heli's son by adoption, not begetting.
+
+**No proof of priesthood from the names.** [Africanus](#c-3e71bf43c1ee44ba) also opposes some who said that priestly and royal names had been mixed to show Christ as Priest and King. Christ is both, he says, but the patriarchs and prophets announce it, not the registers; both lists are of David's line, and truth must not be served by a fiction.
+
+**What the names mean.** [Chrysostom](#c-bfc6302eb091a896) finds "an abundant treasure" even in bare names, since they recall God's mercy and mothers' thanks for their sons. The [Glossa Ordinaria](#c-18106e19851ebb2c) interprets Matthat as "forgiving sins" and Levi as "being added." For [Bonaventure](#c-1391bd222592a62d), Janna, in the seventh place when Jesus is counted as the first, means "right hand": once sin is forgiven, we are moved from the left to the right.
+
+**Why the list climbs.** [Origen](#c-9d11c01d3d469b36) observes that Luke gives the line as Jesus rises from baptism, as if born a second time, and so through Nathan rather than Solomon. [Eusebius](#c-8300f104aefe4ae9) offers two reasons for Luke's different ancestors: he repeats a common opinion, not his own; and, more deeply, he gives one reborn in God forefathers who resemble him in virtue. [Augustine](#c-07d9cdfa848d8185) counts seventy-seven generations up to God, a number signifying all the sins remitted in baptism. [Irenaeus](#c-e2c97f04dbbdfc3a) says that Luke begins with the Lord and goes back to Adam to show that it was the Lord who gave the ancient fathers new life, "and not they Him"; [Theophylact](#c-cc3a33a46d72ffb2), that he became incarnate to raise every ancestor in between to God and make them sons.
+'''

@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "33d1ebd59245d21d"
+covering_hash = "33d1ebd59245d21d"
+input_count = 16
+text = '''
+Luke's list of rulers is often read here as more than a date. [Origen](#c-53c085b700c1add8) contrasts it with the prophets: when the prophetic word was sent to the Jews alone, Jewish kings stood at the heading, but the Gospel was to go out to the whole world, so Tiberius, who ruled that world, is named. Had Israel been wholly excluded, he says, Tiberius and Pilate would have been enough; the other rulers are added because many from Judea and Galilee were also about to believe.
+
+**One emperor, many tetrarchs.** [Gregory](#c-9e96c164ee6937a6), followed by [Bede](#c-8b275fa719d4f527), also links the Gentile and Jewish rulers to the one who would redeem "some from Judea and many from the Gentiles", but finds a judgment in the numbers as well. One man rules Rome because the Gentiles were to be gathered; Judea is split among many because it was to be scattered for its unbelief, and a kingdom divided against itself is laid waste. [Bonaventure](#c-6cca2b64e355c7b0) adds prophecies he sees already verified: Isaiah's "Strangers devour your land before your face", and Daniel's fourth kingdom, partly solid and partly crushed, which he takes as Rome. It was therefore time for the kingdom that God would raise up never to be destroyed.
+
+**The end of Jewish rule.** [Eusebius](#c-329b1d14a451b559) says Luke is marking when Jewish rulers ceased. Prophecy had promised that a prince from Judah would not fail until the coming of what was laid up, the expectation of the Gentiles as well as the Jews; now the nation was subject to Rome and had been ruled by Herod, a foreigner. [Theophylact](#c-b204e11c9f8009ba) appeals to the same prophecy, which he names as Jacob's: with Pilate a man of another nation and the tetrarchs sons of Herod the Ascalonite, it could be accepted as certain that Christ had come.
+
+**Which Herod, which Philip?** Matthew says Jesus returned from Egypt after Herod's death, yet Luke has a Herod ruling in Galilee. [Augustine](#c-5925ff040c88598a) answers that these are two men: the king who sought the child's life, and his son, who was only a tetrarch, one set over a fourth part of a kingdom. Nor, [Augustine](#c-a5eaf2014a3c0882) says, should we wonder that Joseph, afraid of Archelaus in Judea, felt free to go to Galilee, where Luke places another of Herod's sons: the tetrarchy belongs to a later time, when Pilate had replaced Archelaus. [Bede](#c-6a6e8b605f6ad8af) explains that Archelaus was exiled for his cruelty and that Augustus divided the kingdom to make it less powerful. [Jerome](#c-75aa86ae8e698f05) uses the verse to identify the Philip whose wife Herodias, as an old history relates, was taken back by her father and given to Philip's brother Herod.
+
+**"The fifteenth year."** For [Augustine](#c-2cedb621a8b268f9), Luke dates John's preaching more precisely than Matthew, whose "In those days" covers all the time since Christ's birth. [Clement](#c-e18842fed505091f) builds a chronology on the date: holding that the Lord preached only a year, he counts fifteen years under Augustus and fifteen under Tiberius to make up the thirty until he suffered. [Eusebius](#c-20497632548ab301), who equates this year with the fourth of Pilate's governorship, instead reckons the ministry at not quite four years, from the high priests Luke goes on to name.
+'''

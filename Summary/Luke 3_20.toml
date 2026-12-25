@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "7a902cadf8e9efc9"
+covering_hash = "7a902cadf8e9efc9"
+input_count = 10
+text = '''
+Two questions come up more than once in these commentaries: why Herod imprisoned John, and why Luke tells of it here, before the baptism of Jesus. [Bonaventure](#c-c6ad2b17cc1a62fd) takes Luke's word "added" as a judgment on Herod: it verifies Sirach's saying that "the sinner shall add sin to sin", and this happens "by the just judgment of God". He sets Herod beside Ahab, who hated Micaiah, and others who hated the one who rebuked them.
+
+**Why Herod did it.** [Eusebius](#c-fb82abbff6c0f84d), as Aquinas quotes him, says Herod at first heard John attentively, knowing his words were weighty, but "the desire of Herodias compelled him to despise the words of John". [Jerome](#c-e3b17adec58daa29) looks at John's side: he reproved the unlawful marriage with the authority with which Elijah had rebuked Ahab and Jezebel, preferring danger with the king to forgetting God's commandments "for the sake of flattery". The Jewish historian [Josephus](#c-d8a22eacdbcbcad2) gives a different motive in his account: Herod feared that John's influence over the crowds might lead to a rebellion, and sent him as a prisoner to Macherus, where he was put to death.
+
+**Why Luke tells it here.** [Augustine](#c-53c15b1b5c66425f) holds that Luke wrote "by anticipation", recording an event that happened considerably later. Luke's own order proves it, since he tells of Jesus' baptism after mentioning the imprisonment. [Bede](#c-96c0558f8b8b4b3d) also dates the event later, after some of the Lord's signs, and says Luke mentions it here to stress Herod's wickedness: while the people thronged to John and were baptized, Herod despised him and even killed him. [Theophylact](#c-56f96db24da273ef) sees the same contrast between people and ruler, and hears Luke telling it "as if with deep sorrow and strong compassion".
+
+**A marker for the Gospel story.** For [Eusebius](#c-600f75fdcd25d0df), in his Church History, the verse shows where Luke's account of Jesus' deeds begins. Matthew, Mark and Luke record only the year after John was imprisoned, while John's Gospel tells what Christ did before it, so the Gospels are not at variance. The [Glossa Ordinaria](#c-7ea349e0e418eb95), quoted by Aquinas, likewise takes the notice as Luke's sign that he will chiefly describe the acts of Jesus from the year in which John "was taken or put to death".
+
+**John in prison.** [Origen](#c-bdd8a134a80350ba) turns to the prisoner himself, who was anxious not about death but was thinking about Christ. That he still had disciples to send to Jesus shows that he taught "even in prison", and the Lord's answer confirmed his belief, so that he died confidently. [Bede](#c-96c0558f8b8b4b3d) adds a mystical sense: John is a type of the old law, the forerunner of grace. So the three Gospels other than John's fittingly begin the Lord's preaching after his imprisonment, since their role was to reveal the heavenly teaching of the Lord in the flesh after the law had been corrupted and darkened as if by a prison's ignorance.
+'''

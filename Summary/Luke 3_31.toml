@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "8a9114fc03a3e9fc"
+covering_hash = "8a9114fc03a3e9fc"
+input_count = 31
+text = '''
+At Nathan, Luke's genealogy parts from Matthew's. Matthew comes down from David through Solomon, while Luke climbs to David through "another son of the same David", as [Augustine](#c-615a10db25b6e1db) puts it, and the two evangelists meet in David. Much of the comment on this verse asks why Luke took that line.
+
+**Two brothers, two lines.** [Gregory of Nazianzus](#c-68b0b417edb7fb61) calls it absurd to say, as some did, that both evangelists give one succession from David to Joseph under different names, since two brothers, Nathan and Solomon, stand at its beginning. [Bede](#c-728b7cd56c2a4789) is not surprised that Luke counts forty-three successions from David to Christ and Matthew twenty-eight: in one line men may have lived long, in the other died young.
+
+**How Joseph belongs to both.** [Bede](#c-d14053a584ac569f) passes on the explanation of Africanus. A man of Solomon's line and then one of Nathan's married the same woman, and their sons were Jacob and Heli. Heli died childless, and Jacob fathered Joseph by his widow, so Joseph was Jacob's son by nature and Heli's by law. [Bonaventure](#c-1391bd222592a62d) therefore takes the line through Solomon as the natural genealogy and the line through Nathan as the legal one. [Ambrosiaster](#c-5428d21785f76915) rejects a version in which Heli fathered Joseph for Jacob as "neither plausible nor useful for anything". For him, Luke joins the two branches to show that they are one stock, and it is Jesus, not Joseph, who is called Heli's son, in the same sense in which he was called Joseph's.
+
+**A priestly line.** For [Ambrose](#c-3acbdefc385e412a), the descent through Solomon seems to show Christ's royal family and the descent through Nathan his priestly one. Neither is truer than the other, and Christ's kingship and priesthood are heavenly as well as according to the flesh. [Augustine](#c-c95b2d0c1e5bc458) also thinks Luke appears more concerned with the Lord's priestly lineage, and notes that Nathan "was no king".
+
+**David's sin and its forgiveness.** [Origen](#c-9d11c01d3d469b36) says that Christ, coming down to take up human sins, is born of Solomon's line, but rising from baptism, and described as born a second time, he is born through Nathan, "who rebuked his father over the death of Uriah and the birth of Solomon". For [Augustine](#c-05315ae0c5fdca2f), Matthew's genealogy signifies Christ taking on our sins and Luke's their abolition. So Matthew descends through Solomon, with whose mother David sinned, and Luke ascends to David through Nathan, "by which prophet God took away his sin", that is, David's. Yet in his Retractations, as Aquinas quotes them, [Augustine](#c-3b6f36e1dc527750) grants that the prophet who reproved David only shared the name and was a different man. [Aquinas](#c-c753326c29a5a687), citing Augustine for the same contrast, says that God expiated David's sin through Nathan's "namesake, the prophet".
+
+**Why avoid the kings?** [Eusebius](#c-8300f104aefe4ae9) offers two reasons. Luke repeats a common opinion, not his own, held by Jews who shunned descent through Solomon because of the kings' crimes and Jeremiah's words against Jechonias, though he knows that Matthew gives the true descent. More deeply, Luke is writing of rebirth in baptism, and so gives Christ forebears who were fathers by likeness in virtue. [Ambrose](#c-01eba1b40a54b3c4) too says that Luke avoided naming sinners, to show the priestly line immaculate, but he defends Matthew for including them: the Lord was born of sinners so that the Church should not be ashamed to be gathered from them.
+
+**Nathan and David as figures.** [Ambrose](#c-f4f6730da2972885) sees "the dignity of prophecy" expressed through Nathan, one of the different virtues that went before in the forebears of Christ, who "is all things". [Ambrose](#c-01eba1b40a54b3c4) also says that the everlasting throne promised to David belongs to neither Solomon nor Nathan but to Christ alone, whose kingdom is not of this world.
+'''

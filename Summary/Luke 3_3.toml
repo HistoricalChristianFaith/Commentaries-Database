@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "2df16203e6f3df82"
+covering_hash = "2df16203e6f3df82"
+input_count = 12
+text = '''
+The question most discussed here is how John could preach a baptism "for the remission of sins" if his own baptism did not forgive them. [Tertullian](#c-9ed0e1d4102eb5b0) answers that the words looked ahead to a "future remission" in Christ: repentance comes first and remission after, and this is what "preparing the way" means.
+
+**"For the remission of sins."** [Chrysostom](#c-52c3f1d5f671e2be) says John's baptism "had not remission", because the sacrifice was not yet offered and the Spirit had not yet come down. Besides making Christ known to Israel, it served to bring people who justified themselves to a sense of their sins, not so that they might be punished, but so that, humbled, they would seek and more easily receive the remission to come. [Gregory the Dialogist](#c-c95bdb7af2c35482), followed by [Bede](#c-76b54e120a13f6c6), stresses the word "preaching": John gave his own baptism to some, but the baptism that looses sins he could only preach. Gregory adds that John's baptism, by going before, became "a shadow of the truth". [Bonaventure](#c-cc6038aa1e3f3ac7) takes the phrase to mean "unto the baptism of Christ, in which is remission". [Ambrose](#c-9713168558278303) reports that many see John as a type of the Law, which could denounce sin but not pardon it.
+
+**"The baptism of repentance."** For [Theophylact](#c-3688923d5bf6ada2) repentance here means confession, while [Bonaventure](#c-cc6038aa1e3f3ac7) says the baptism has this name because it "instructed unto repentance". [Gregory of Nazianzus](#c-3755d2b651afc377), as Aquinas quotes him, sets it among five baptisms. That of Moses was figurative; John's was not with water only but also for the remission of sins, "yet not altogether spiritually"; that of Jesus, with the Spirit, is perfect. Martyrdom and tears are the fourth and fifth.
+
+**A warning to those seeking baptism.** [Origen](#c-c3c9b921bf5f7f83) turns the verse to his catechumens: the one who receives baptism for remission is the one "who ceases to sin", and whoever comes to the washing still sinning is not forgiven. They should first spend time in good conduct.
+
+**"All the country about Jordan."** [Origen](#c-c3c9b921bf5f7f83) gives a practical reason, that those wishing to do penance would have water at hand, and then a figurative one: "Jordan" means "descending", and the river is the Saviour, into whom we are baptized. [Bonaventure](#c-cc6038aa1e3f3ac7) sees in the whole region a sign of true obedience, "which makes no exceptions". [Ambrose](#c-c02320cc73bfb8ca) notes the order of events: the Word first works inwardly, and then the voice takes up its office.
+
+**Why the wilderness?** [Eusebius](#c-c59da89c1da54cef), reading the verse with the prophecy of Isaiah that follows, says John's preaching there fulfilled it literally. The wilderness is also a symbol of the destruction of Jerusalem, its altar and the Mosaic worship, because forgiveness no longer came through the sacrifices of the Law, but through the washing given to the Gentile Church, which before was "thirsty and deserted".
+'''

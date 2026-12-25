@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "81c7fd3d69d906d2"
+covering_hash = "81c7fd3d69d906d2"
+input_count = 25
+text = '''
+Of the five names in this verse, only Amos is explained here. [Jerome](#c-8419e3279425f98d) translates it "burdening, or he burdened." [Bonaventure](#c-1391bd222592a62d), in the 13th century, builds a lesson on that meaning: Amos stands tenth in the list, because those already "transferred to grace" are invited to take up Christ's yoke and "bear the burdens of the law." The other comments treat Luke's genealogy as a whole. [Chrysostom](#c-bfc6302eb091a896), as Aquinas quotes him, warns against thinking a mere series of names worthless, since "from the mere name we may extract an abundant treasure."
+
+**"Which was the son of."** [Origen](#c-9d11c01d3d469b36) notes that Matthew keeps repeating "begot," while Luke never uses the word: Luke's list follows Christ's baptism, and so describes him as "born a second time." [Bonaventure](#c-1391bd222592a62d) takes Luke's wording as a sign of legal descent, where Matthew's shows natural descent. [Ambrosiaster](#c-5428d21785f76915) refers the phrase to Christ throughout: he is called son of each man listed in the same sense that he was called Joseph's son, and at the end is named the true Son of God, existing before them all. Otherwise, he argues, the closing words would call Adam, not Christ, the Son of God. [Augustine](#c-05315ae0c5fdca2f) does take those words of Adam, made by God and constituted a son by grace.
+
+**Why the list climbs.** For [Augustine](#c-05315ae0c5fdca2f), Matthew's descending list shows Christ taking on our sins, and Luke's ascending one shows him as priest abolishing them and reconciling us to God. [Bede](#c-d14053a584ac569f) follows him closely, and [Aquinas](#c-c753326c29a5a687) quotes him for it. [Theophylact](#c-cc3a33a46d72ffb2) says the upward order shows that the one born in the flesh is from God, and that he became incarnate to raise "all the intervening fathers to God and make them sons." He also offers another explanation: Luke answers disbelief in Christ's birth without seed by leading back to Adam, whom God also made without seed. For [Irenaeus](#c-e2c97f04dbbdfc3a), by beginning with the Lord and going back to Adam, Luke indicates that it was he who regenerated the ancient fathers, "and not they Him."
+
+**What kind of ancestors.** [Eusebius](#c-8300f104aefe4ae9), as Aquinas quotes him, gives two reasons for Luke's different names. Luke reports an opinion held by some Jews, who avoided the royal line because of its kings' crimes, though he knew Matthew gave the true descent. More deeply, one reborn in God is given forefathers who resemble him in virtue, so Luke leaves out the sinners Matthew mentions. For [Leo](#c-70a0dbb52ad6f854), tracing the line back to the first man shows that "the first Adam and the last Adam were of the same nature."
+
+**The number of names.** [Irenaeus](#c-170a5a5442247555) counts seventy-two generations, implying that Christ sums up in himself all the nations and languages descended from Adam. [Augustine](#c-07d9cdfa848d8185) counts seventy-seven, which signifies all the sins remitted in baptism. He offers a probable reason: it is eleven, which oversteps the ten of righteousness, times seven, the number of the human creature. In another sermon [Augustine](#c-6aa9c652039c86f8) adds that, if no generation is omitted, no trespass is exempt from forgiveness. [Ambrose](#c-5be160400824d514) counts fifty from Abraham and connects them with Pentecost. Elsewhere [Ambrose](#c-03bd7fb7c727d880) explains why Luke has more generations than Matthew: the lines run through different people, and the men of one may have lived long while those of the other died young.
+'''
