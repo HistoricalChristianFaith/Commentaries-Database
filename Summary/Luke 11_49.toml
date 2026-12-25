@@ -3,15 +3,17 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "08462346161f22a0"
-covering_hash = "08462346161f22a0"
-input_count = 5
+input_hash = "cc642d7df5aa4c3f"
+covering_hash = "cc642d7df5aa4c3f"
+input_count = 6
 text = '''
 Who is "the wisdom of God" that sends the prophets and apostles? [Ambrose](#c-36ee5102a275a228) answers with a question, "Who is Wisdom but Christ?", and points to Matthew, where the saying runs "behold, I send to you prophets and wise men." [Bede](#c-85939214ca1cbeec) says that Christ is here naming himself, since the Apostle calls him the power and wisdom of God. [Bonaventure](#c-7ed51a6bd3399b07) leaves more than one reading open: God's wisdom "disposed from eternity", or Christ himself disposed or foresaw it, or "said" means that it was foretold by prophetic voice.
 
 **One sender of prophets and apostles.** [Bede](#c-85939214ca1cbeec) draws a doctrinal conclusion. If the same Wisdom sent both, heretics should stop dating Christ's beginning from the Virgin, and stop proclaiming a God of the law and the prophets different from the God of the New Testament. He grants that apostolic Scripture often also gives the name of prophets to those who proclaimed the joys of the coming kingdom, but he would "by no means believe" that these should be placed ahead of the apostles in the list.
 
-**"Some of them they shall slay and persecute."** For [Bonaventure](#c-7ed51a6bd3399b07), the malice these men bore in their heart was, by God's permission, to be made manifest in deed. He hears Jeremiah's complaint about the servants God sent and the people would not hear, and finds the saying verified in men who "not only killed the Prophets, but also slew their own Lord." He then follows it through Acts: James killed, Peter seized, Paul and Barnabas persecuted, the disciples scourged. [Athanasius](#c-c9d9019c48a42a15), as quoted by Aquinas, considers what each act does to those who commit it: the death of the slain cries out the louder against them, while pursuit leaves "memorials of their iniquity", because the flight of the sufferers turns to the great disgrace of the pursuers: no one flees from the merciful and gentle, but from the cruel and evil-minded.
+**"Some of them they shall slay and persecute."** For [Bonaventure](#c-7ed51a6bd3399b07), the malice these men bore in their heart was, by God's permission, to be made manifest in deed. He hears Jeremiah's complaint about the servants God sent and the people would not hear, and finds the saying verified in men who "not only killed the Prophets, but also slew their own Lord." He then follows it through Acts: James killed, Peter seized, Paul and Barnabas persecuted, the disciples scourged. [Athanasius](#c-c9d9019c48a42a15), as quoted by Aquinas, considers what each act does to those who commit it: the death of the slain cries out the louder against them, while pursuit leaves "memorials of their iniquity", because the flight of the sufferers makes the pursuit redound to the great disgrace of the pursuers. No one, he reasons, flees from the merciful and gentle, but rather from the cruel and evil-minded.
+
+**The disciples as those sent.** [Jerome](#c-8fbd4104db442581) comments on the saying as Matthew has it, "prophets and wise men and scribes", and understands it of Christ's disciples. The preceding words in Matthew, "Fill up the measure of your fathers", he had applied to the Lord, who was to be killed by them, but he says they can also be referred to the disciples. The three names show him, following the Apostle's words to the Corinthians, that the disciples' gifts are various: prophets foretell what is to come, wise men know when they ought to speak, and scribes are "most learned in the law". He then names what they suffered: Stephen stoned, Paul killed, Peter crucified, the disciples scourged, and the persecution from city to city that drove them out of Judea, "so that they passed over to the people of the Gentiles."
 
 **The similar discourse in Matthew.** [Augustine](#c-3e098675cbb3ba34), writing of the whole speech and not of this verse in particular, concludes that Luke and Matthew report two similar discourses, not one. Luke's belongs to the time when the Lord was still journeying towards Jerusalem, while Matthew's is reasonably understood to have taken place in the city.
 '''
