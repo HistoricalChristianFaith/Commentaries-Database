@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "725afba56d77b420"
+covering_hash = "725afba56d77b420"
+input_count = 12
+text = '''
+These commentaries ask what the mystery is, from whom it was hidden, and why Paul here calls God the one who "created all things." For [Chrysostom](#c-fc52a7e6b5c7f18d) the surprise lies in how much the Gentiles were given. [Tertullian](#c-7007f8438b4a5e77) and [Jerome](#c-3d39c9171a5e2c46) use the verse against Marcion.
+
+**"All men."** [Victorinus](#c-7b7946b9b3ff2558) takes this as both Israel and the Gentiles: Paul received the gospel for the Gentiles, but the Jews too can see the plan "if they follow and obey." [Aquinas](#c-0e07c2ce8ea78fe5) also includes both, and says that Paul, by preaching and miracles and as far as he can, enlightens all of them "who want to believe."
+
+**The mystery.** [Ambrosiaster](#c-0dcf8e2ae5a0e6c1) finds two things in it: that Christ was always in God and with God, and that God planned to save the Gentiles without circumcision and the other commandments of the Law. [Chrysostom](#c-fc52a7e6b5c7f18d) says the angels knew that the Gentiles were called, but not that it was "to the same privileges as Israel, yea, even to sit upon the throne of God." [Theophylact](#c-c9bb7c7fa9a67e83) follows him on the unexpected greatness of the gift, but says only that "perhaps" the prophets, as well as the angels, knew of the call by the Spirit. In another homily [Chrysostom](#c-e719ebcce0655b1c) explains that the heavenly powers did not know the secret before, since "what a king plans, his shield-bearer does not know"; they learned it with us and through us.
+
+**"Hid in God."** [Jerome](#c-b2e888d9604802b4) asks how something hidden can be preached, and gives two answers. Either it was closed before and has been opened since the Lord's passion, or it is by nature beyond human searching and is known only because God reveals it. [Jerome](#c-3d39c9171a5e2c46) adds that "hidden from the ages" can also mean hidden from the spiritual and rational creatures living in them. [Aquinas](#c-0e07c2ce8ea78fe5) reasons from causes: what God makes through second causes is open to investigation, but what he produces immediately is hidden in him, and he accomplished redemption by himself.
+
+**Against Marcion.** [Tertullian](#c-7007f8438b4a5e77) reports that Marcion erased the word "in," so that the mystery was hidden *from* the God who created all things. He answers from the next verse: it is the principalities and powers who learn the wisdom, so it was hidden from them, in God, and not from God. [Jerome](#c-3d39c9171a5e2c46) argues against Marcion and Valentinus that the God in whom the mystery of Christ was hidden is here called Creator of all, so "the God of the New and of the Old Testament is the same."
+
+**"By Jesus Christ."** [Chrysostom](#c-fc52a7e6b5c7f18d), followed by [Theophylact](#c-c9bb7c7fa9a67e83), sees why creation through Christ is mentioned here: God, who created all things through Christ, also reveals this through him. [Victorinus](#c-14fa90d13267be4c) concludes that God is Creator through Christ, who was "eternally begotten" and made all the ages of time. [Theodoret](#c-1e212be0172261ec) speaks of God "having the Son as his fellow worker."
+'''

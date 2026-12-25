@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "7ee1dd6b7e86636c"
+covering_hash = "7ee1dd6b7e86636c"
+input_count = 12
+text = '''
+Between them, these commentaries ask what it means that Paul knew the mystery "by revelation", what that mystery is, where he had written of it before, and why so briefly. [Chrysostom](#c-6e9cd5cc481ced55) hears in the verse that "the whole is of God, that we have contributed nothing": even Paul, so versed in the law, was saved by grace.
+
+**"By revelation"**: [Victorinus](#c-0f300c0b8ab28350) also sees here that a Christian can be made solely by grace. Others, he says, come to faith through human teaching and are reborn through the Spirit and water, but Paul came by revelation. In his judgment Paul alone received this particular revelation, though God can reveal himself to others in this or other ways. For [Aquinas](#c-acdcf3433ef8afd6), revelation makes Paul's knowledge certain, since it did not come from human effort or thought, which can err.
+
+**"The mystery"**: [Chrysostom](#c-6e9cd5cc481ced55), followed by [Theophylact](#c-3e7af220622eedca), says it is rightly called a mystery that the Gentiles should be raised to a rank higher than the Jews. [Clement](#c-0229b8cb35128535) distinguishes the mysteries concealed in the Old Testament, which the apostles received from the Lord and handed on, from "the riches of the glory of the mystery in the Gentiles," which is faith and hope in Christ.
+
+**"As I wrote afore"**: [Theodoret](#c-df1786bd48e13d4d) rejects the view of some that Paul means another epistle: he means what he has said of the mystery from this letter's opening up to this point. [Theophylact](#c-3e7af220622eedca) points to what Paul said above about the Gentiles, once far off, being called. [Chrysostom](#c-6e9cd5cc481ced55) suggests that perhaps Paul had informed them through others, or had written to them not long before.
+
+**"In few words"**: [Ambrosiaster](#c-01062f057e0ec2c4) takes the brevity as measured to what the readers could grasp. [Jerome](#c-483b16dccc932688) says Paul touched on only a small part of what was revealed to him, "showing from the little what he kept silent," so that we may reread more attentively. [Aquinas](#c-acdcf3433ef8afd6) sees a teacher's skill in conveying many deep thoughts briefly.
+
+**The broken sentence**: [Origen](#c-d1b124432938be85) thinks the grammar fails here: after "For this reason I Paul, the prisoner", one expects "made known the mystery", not "the mystery was made known to me". Yet he would sooner heed anyone able to show that the phrasing succeeds. [Jerome](#c-d97cb27b22f39885) also finds the expression faulty, though the wording he expects is "came to know the mystery"; he makes the same reservation, and denies that noting such faults attacks Paul: without polished rhetoric, Paul could never have brought the world to faith had he not preached "in the power of God."
+'''
