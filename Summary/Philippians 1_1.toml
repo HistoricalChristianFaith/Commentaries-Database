@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "fce47f984966b06a"
+covering_hash = "545219d1655f967d"
+input_count = 8
+text = '''
+The question that most occupies these commentaries is who the "bishops" are, when one city would not have had several. [Chrysostom](#c-9f7ff8ecb3e61a7e), [Jerome](#c-e84bc15c71504898), [Theodoret](#c-c1979192b93be721), [Theophylact](#c-b0963736e1ab9050) and [Aquinas](#c-1e2b0a8e3f9b2786) answer that the word here takes in the presbyters, or priests; [Ambrosiaster](#c-a36057361be6be36) thinks it means Paul and Timothy themselves.
+
+**"Bishops and deacons."** For [Jerome](#c-e84bc15c71504898), bishop and presbyter are one, the first a name of office and the second of age; [Jerome](#c-8d5f8b3b7159931a) also cites the verse against someone who ranked deacons above presbyters. [Chrysostom](#c-9f7ff8ecb3e61a7e) says that the titles were then interchanged, though each now has its own name. [Aquinas](#c-1e2b0a8e3f9b2786) insists that the orders were distinct from the beginning, and only the names were not. [Theodoret](#c-c1979192b93be721) notes that Paul joins deacons to bishops without mentioning presbyters, and holds that Epaphroditus, whom the letter calls their "apostle", had the administration of a bishop. [Ambrosiaster](#c-a36057361be6be36) reads "with the bishops and deacons" of the senders' side: Paul and Timothy, and the deacons who ministered to Paul. The letter is to the people, he argues, since to address the clergy Paul would have written to the bishop of the place.
+
+**Why the clergy are named.** [Chrysostom](#c-73f0d99d5c516590), followed by [Theophylact](#c-b0963736e1ab9050), says that Paul writes to the clergy here as nowhere else because it was they who had sent Epaphroditus to him. [Aquinas](#c-1e2b0a8e3f9b2786) asks why the people come first, and answers that the people are prior to the prelate, since flocks are to be fed by the shepherds, "and not vice versa."
+
+**"Servants," not "apostle."** [Chrysostom](#c-9f7ff8ecb3e61a7e) sees Paul honouring the Philippians as equals and giving no injunctions "but such as they could perceive of themselves"; yet to be truly Christ's servant is itself a great rank, and freedom from sin. [Ambrosiaster](#c-a36057361be6be36) says that Paul leaves out his dignity because they already "thought rightly about him". [Aquinas](#c-1e2b0a8e3f9b2786) reconciles the title with "No longer do I call you servants" (John 15:15): that text means the servitude that comes from fear of punishment, while Paul means the reverent kind that comes from chaste fear.
+
+**"Saints in Christ Jesus."** [Chrysostom](#c-9f7ff8ecb3e61a7e), followed by [Theophylact](#c-b0963736e1ab9050), thinks "in Christ Jesus" was added to mark them off from the Jews, who might call themselves holy too. [Ambrosiaster](#c-a36057361be6be36) takes it to mean those who confess Christ as both God and man, against Photinus, who denied that he is God, and Mani, who denied that he is man. [Theodoret](#c-c1979192b93be721) and [Aquinas](#c-1e2b0a8e3f9b2786) explain "saints" by baptism.
+'''
