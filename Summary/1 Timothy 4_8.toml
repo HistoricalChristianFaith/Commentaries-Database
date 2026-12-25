@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a32d8cd6306c1e97"
+covering_hash = "a09b799fd8e27b11"
+input_count = 16
+text = '''
+The sharpest disagreement here is whether "bodily exercise" includes fasting. [Chrysostom](#c-8a35a9a57acb0c2f) rejects the idea, while [Ambrosiaster](#c-16f0ec7247db8834) and [Aquinas](#c-63fa7ce5db1b56f4) explain the words by fasting itself, useful within limits. They also differ over what "godliness" means and how it pays in "the life that now is".
+
+**"Bodily exercise".** Fasting, says [Chrysostom](#c-8a35a9a57acb0c2f), is "not a bodily but a spiritual exercise", since it wastes the body instead of nourishing it; [Theophylact](#c-cafaf9b9e18820c3) agrees that fasting is spiritual. [Theodoret](#c-286a852bc5abcb29) thinks of those who look after the body's good condition and enjoy it only briefly. For [Ambrosiaster](#c-16f0ec7247db8834), fasting and abstinence profit little "unless godliness be added". He also separates two bodily exercises: the carnal fatten the body and so speed to ruin, the spiritual temper it with fasts to slow its desires.
+
+**"Profiteth little".** In [Cassian](#c-5a1abcb14d30dd1f), Abbot Moses allows two senses: the profit is short, because such exercise cannot last into the world to come, or it is small, because austerities give beginnings of progress but not perfect love. They are still needed, for without them "we cannot climb the heights of love". [Aquinas](#c-63fa7ce5db1b56f4) calls fasting a medicine: it represses concupiscence, but does not cure spiritual sins, and sometimes leads to anger or vainglory. It merits eternal life only when directed to charity and godliness.
+
+**"Godliness".** [Athanasius](#c-aadbe37bfc70814e) says Paul calls constant meditation "exercise", and elsewhere [Athanasius](#c-44515747858da516) pairs godliness with faith, since both have the same hope, everlasting life. [Chrysostom](#c-1675635a99d3fb6b) takes godliness as pure faith and a moral life, Abbot Moses in [Cassian](#c-5a1abcb14d30dd1f) as love, and [Augustine](#c-7f818d8ac46b658f) as the true worship of God. [Ambrosiaster](#c-16f0ec7247db8834) stresses mercy, including the return owed to aged parents; [Aquinas](#c-63fa7ce5db1b56f4) includes both worship and mercy.
+
+**"The life that now is".** [Chrysostom](#c-9615848d621e2d50) finds the present reward in a clear conscience, which rejoices even here, while the wicked already live in fear. [Augustine](#c-7f818d8ac46b658f) says godliness "deflects or blunts the troubles of this life" and leads to the life where we suffer no evil. [Aquinas](#c-63fa7ce5db1b56f4) connects the promise with the commandment to honor parents, which promises long life. If a godly person dies early, God has not broken his promise: long life is good only as an aid to virtue, and God may withhold it to give something better.
+
+**Can mercy make up for sins of the flesh?** [Ambrosiaster](#c-16f0ec7247db8834) says that one who is merciful but gives way to the flesh "will be beaten", whereas one with bodily exercise alone will suffer everlasting punishment. [Aquinas](#c-63fa7ce5db1b56f4), discussing a similar gloss he credits to Ambrose, insists with Augustine that no one who dies in mortal sin enters the kingdom, whatever their works of mercy. Yet godliness may dispose a sinner toward good, and those who are helped may pray for the helper.
+
+**A misuse of the verse.** [Bonaventure](#c-f81678db029045dc) says spiritual exercise surpasses bodily more than gold surpasses mud. But in another talk [Bonaventure](#c-d6fa28addf3f9add) answers someone who quotes this verse to belittle entering a religious order, with its bare feet and its giving up of goods: to live in chastity and poverty, he replies, is no small thing, for these are "the greatest, highest, and noblest sacrifices".
+'''

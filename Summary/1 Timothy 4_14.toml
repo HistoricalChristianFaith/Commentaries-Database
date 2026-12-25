@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "11ea40ca2728d2d5"
+covering_hash = "e164a6681257da32"
+input_count = 10
+text = '''
+These commentaries ask what Timothy's gift was, how prophecy and the laying on of hands conveyed it, and who the "presbytery" were. For [Theodoret](#c-25ee8afa79ebba89) the gift is teaching; [Oecumenius](#c-687d194e925a59a1) says teaching or the office of a bishop; [Aquinas](#c-b3094b45bff18d60) allows the episcopal dignity, or the gift of knowledge, prophecy or miracles, none of which should be neglected.
+
+**"Neglect not"**: [Ambrosiaster](#c-4e3af1f41540506e) applies the warning to the leader of a church: he is appointed to advance his people's salvation by admonishing and teaching, and if negligent he "will be held a despiser of God." [Athanasius](#c-41c581128ec91b3b) presses the verse on Dracontius, whose advisers seem to despise what he has received: God who gave it will require it of him, as with the servant who hid his master's money. [Athanasius](#c-e715368b896abcde), in a festal letter, says that through Timothy the apostle enforces the command on us too: whoever despises the grace given him and falls into the cares of the world delivers himself over to his lusts, and in time of persecution becomes unfruitful. In [Cassian](#c-8a2e1c18f338e59e), a conference of Abbot Chaeremon takes the warning as evidence that the will stays free, able to "either neglect or delight in the grace of God," though divine aid is still needed.
+
+**"By prophecy"**: [Chrysostom](#c-bc9b0c169afd17e4) says that Paul here calls teaching prophecy. [Theophylact](#c-f166881afcf8d33d) explains it as the command of the Holy Spirit; [Oecumenius](#c-687d194e925a59a1) likewise says bishops were appointed by the Spirit's command, "and not randomly," and adds that there is a prophecy that speaks of the present, as in "Separate for me Barnabas and Saul." For [Ambrosiaster](#c-4e3af1f41540506e) it is the means by which someone is chosen as a fit future teacher. [Aquinas](#c-b3094b45bff18d60) understands divine inspiration, since in the early Church, where elections were honest, no one became bishop except by God's choice.
+
+**"The presbytery"**: [Chrysostom](#c-bc9b0c169afd17e4), followed by [Oecumenius](#c-687d194e925a59a1) and [Theophylact](#c-f166881afcf8d33d), takes these to be bishops, because presbyters would not have ordained a bishop. [Theodore of Mopsuestia](#c-8a4a7ec51627a27f) thinks of the apostles gathered with Paul when he laid hands on Timothy, honored with the title "council of presbyters"; hence, he says, the custom that many bishops together ordain a bishop. [Theodoret](#c-25ee8afa79ebba89) understands those deemed worthy of the apostolic grace, comparing Israel's honored men, whom Scripture calls a council of elders. [Aquinas](#c-b3094b45bff18d60) says that the names priest and bishop were interchangeable. His text has the singular "priest," though a bishop ought to be ordained by three; either one is chief and the others assist, he suggests, or the rule was not yet in force.
+
+**The laying on of hands**: [Ambrosiaster](#c-4e3af1f41540506e) calls it "mystic words" that confirm the one chosen and give him authority to offer sacrifice in the Lord's stead. [Theophylact](#c-f166881afcf8d33d) marvels at the power that the laying on of priestly hands has. [Aquinas](#c-b3094b45bff18d60) specifies that the ministers do not give grace, but "signify the grace given by Christ."
+'''

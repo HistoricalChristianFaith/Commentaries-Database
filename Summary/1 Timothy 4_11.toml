@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "5417c48cbe1a3d3c"
+covering_hash = "f57666c5911956fa"
+input_count = 5
+text = '''
+Why does Paul say both "command" and "teach"? [Chrysostom](#c-599eff336a06d3fc) answers that some cases need the one and some the other, and that whoever confuses them "will become ridiculous." Not to be wicked, or not to profess Judaism, is a matter for command. Teaching is needed to lead people to part with their possessions or to profess virginity, and when speaking of faith. [Theophylact](#c-dfb269d349122423) follows him closely, with theft as his example of what must be forbidden "with particular force" rather than gently taught.
+
+**Knowing or not knowing.** The same wrong may call for either, depending on the person. [Chrysostom](#c-599eff336a06d3fc) says that someone who uses amulets knowing it to be wrong needs only a command, while someone who does it in ignorance "is to be taught his error." [Theophylact](#c-dfb269d349122423) gives this as a second sense of the words. [Oecumenius](#c-3e17fd7d9d025f17) begins from it, and adds a distinction in what the speaker is doing: "The one who encourages toward good, teaches; but the one who hinders evil, commands."
+
+**Doing and believing.** [Aquinas](#c-bcf8549db3d4bc58), in the 13th century, divides the two verbs differently. He takes the verse as Paul's instruction to Timothy to teach godliness, whose doctrine has two parts: what is to be done and what is to be believed. Things to be done are "not merely to be proposed, but commanded by those in authority"; things to be believed are taught. Like [Chrysostom](#c-599eff336a06d3fc), he makes faith a matter for teaching, but he puts things to be done under command and does not mention giving up possessions or virginity, which Chrysostom leaves to teaching.
+
+**"These things."** [Theodoret](#c-073863f7b49913e0) explains instead what Timothy is to charge and teach: "to train oneself in piety, to wait for the recompenses, to look to the judge of the contest."
+'''
