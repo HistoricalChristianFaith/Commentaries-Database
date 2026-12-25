@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "212cdb89ed3e59ff"
+covering_hash = "212cdb89ed3e59ff"
+input_count = 12
+text = '''
+Two questions divide these commentaries: whether Paul means a slave in the ordinary sense or a married person, and what "use it rather" tells that person to do. [Chrysostom](#c-77059b6eabd52900) and [Theodoret](#c-0f19a7f54bd84667) read the verse of actual slaves and take it as advice to stay in slavery even when freedom is possible. [Origen](#c-ae4341e1b139633b) and [Jerome](#c-478b979156f634b6) take the slave to be someone bound in marriage.
+
+**"Use it rather": slavery or freedom?** [Chrysostom](#c-77059b6eabd52900) knows that some interpret the words as "if thou canst become free, become free." He rejects this: Paul is consoling the slave by showing that slavery does no injury, and telling him to get free might make one who could not do so feel "injured and degraded." [Theodoret](#c-0f19a7f54bd84667) says that grace knows no difference between slavery and mastery, so the slave should remain and "await the recompense." He calls Paul's words an exaggeration, but one with a purpose: to keep slaves from fleeing "on the pretext of the worship of God." For [Theophylact](#c-48a7b8f563793d80), slavery does the believer no harm, so that even one who could become free should "make better use of it," which he explains as "sacrifice yourself for the benefit of others."
+
+**Serving well.** [Ambrosiaster](#c-982c80d706be025f) hears an exhortation to become worthy of freedom by serving one's earthly master well out of the fear of God. Otherwise a slave told not to care might grow negligent, the teaching of Christ would be blasphemed, and he would not win God's favor.
+
+**The married as slaves.** [Origen](#c-ae4341e1b139633b) notes that to some a mention of slavery seems out of place among precepts on marriage and chastity; he understands the servant to be the spouse, who has no power over his or her own body. He warns there that one spouse's continence can endanger the other's chastity. In one fragment [Origen](#c-baf4d2d05cd10907) introduces this reading with a "perhaps," then affirms it: Paul "names a slave the one called after marriage, and free the unmarried." In another [Origen](#c-d3d68ab7dc8355b6) explains that such a person, if he does not transgress the law, can be free "by agreement," so that the couple may devote themselves to prayer.
+
+[Jerome](#c-478b979156f634b6) also reads slavery here as a metaphor for marriage. The husband should not grieve for his lost virginity, nor seek the liberty of chastity "by destroying another"; he should wait until his wife follows, and if he is patient she "will become a sister." Jerome adds that Paul might seem here to have "flouted continence," and to have given us up to the slavery of marriage, and so goes on to say, "Ye were bought with a price, become not servants of men."
+'''

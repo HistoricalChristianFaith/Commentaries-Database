@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "196451555e955528"
+covering_hash = "e35be69b7246cf13"
+input_count = 21
+text = '''
+Paul forbids a wife to leave her husband and gives the command as the Lord's own. These commentaries ask why he says "not I, but the Lord", which marriages he means, and what may justify a separation. They differ most sharply over whether the rule binds husband and wife alike: [Augustine](#c-54fd923b0148d97b) argues that it does, [Ambrosiaster](#c-73d973a733439ad1) that it does not.
+
+**"Yet not I, but the Lord"**: [Chrysostom](#c-28aa4fbb040fd5fd), followed by [Theophylact](#c-e81940c0de10f7c5), explains that Christ gave this law in express words, the law against divorce except for fornication. What Paul said before was not so stated, yet it too is the Lord's, since Paul has the Spirit of God. [Aquinas](#c-fe8c39a8a9726406) finds the Lord's command in "What God has joined together, let no man put asunder". [Augustine](#c-3e633c08d1904ec3) notes that Paul does not add, as he does when he speaks of marrying, that a man who puts away his wife has not sinned; for this is a command of the Lord, "not to obey which is sin", and not a counsel, which one may decline and only obtain less good.
+
+**"Unto the married"**: [Origen](#c-0952b44c8cc5e4f4) takes this to mean couples who are both believers. Paul turns next to "the rest", whom he does not count as married, because in their case the wife is not joined to her husband by God. [Ambrose](#c-c548a2a5d65ab31c) says that Paul denied that divine law dissolves a marriage "of whatever kind". Where an unbeliever departs, Paul gives the deserter no authority, but frees the one deserted from blame.
+
+**Leaving for the sake of religion**: [Severian](#c-bfadeaa7cfe98f63) holds that Paul did not mean those who leave a spouse for the service of Christ. [Chrysostom](#c-e50f1b10c3cfd0a3), who joins to this verse the rule that spouses not defraud one another except by consent, blames wives who withdrew from their husbands out of love of continence, as if it were devout, and so drove them to adultery.
+
+**What may justify separation**: [Tertullian](#c-e69d3cc52226c44c), arguing against Marcion, says that Christ here both permitted divorce, which he "never absolutely prohibited", and confirmed marriage, by first forbidding its dissolution and then wishing the separated to be reconciled. [Aquinas](#c-fe8c39a8a9726406) says that Paul leaves out the exception for fornication because it is well known; all other troubles are to be patiently endured. [Augustine](#c-54fd923b0148d97b) adds that the Lord permits a man to put away his wife for that cause but does not force him to. The [Shepherd of Hermas](#c-3e58502007f8983d) is stricter: a husband who knows of his wife's adultery and stays with her while she persists unrepentant shares her guilt, though he must take her back if she repents, but "not frequently".
+
+**One rule for both?** [Augustine](#c-54fd923b0148d97b) argues that it is the same for each: a wife may leave only for fornication, as a husband may, and a man who puts away his wife must likewise stay unmarried or be reconciled. The [Shepherd of Hermas](#c-3e58502007f8983d) also treats man and woman alike and forbids the husband to marry another. [Ambrosiaster](#c-73d973a733439ad1) disagrees: a wife may not remarry even if she has put away her husband for fornication or apostasy, but a husband who has put away "a sinning wife" may, since "the man is the head of the woman".
+
+**A modern defence**: [Chesterton](#c-c04b7e97ca7b75f2), in the 20th century, doubts that separation is often truly mutual: commonly one party wishes to end the marriage and the other does not. That is a tragedy with or without divorce, he says, but the doctrine of marriage makes it "a noble and a fruitful tragedy". [Chesterton](#c-71c782b85f980ce3) also likens the separated spouse to a patriot in exile, who may live in another country but "will not be a patriot of another country".
+'''

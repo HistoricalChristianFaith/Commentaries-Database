@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "db1188c10da8a95d"
+covering_hash = "db1188c10da8a95d"
+input_count = 18
+text = '''
+Two questions run through these commentaries: what weight a ruling has that Paul gives as his own, "not the Lord", and which marriages it covers. [Augustine](#c-9a5e87283bdd6ab9) asks whether "the rest" might be the unmarried, and answers from the next words that they are married couples who "are not both believers". [Origen](#c-0952b44c8cc5e4f4) also takes them as the unequally yoked, but says Paul does not count them as married, since in their case the wife is not joined to the husband by God.
+
+**"Speak I, not the Lord."** [Origen](#c-736c45450337046e) compares Paul with Moses: Moses, serving God, and Paul, serving the gospel, each gave secondary laws beside God's own; and Paul's, even if he is holy, are "far inferior to the laws of the Lord". [Irenaeus](#c-35d2a9eb342ef927) sets the phrase beside Moses' permission of divorce, as a precept granted out of regard for human weakness; so no one should wonder that the same God made such allowances in the Old Testament. [Ambrosiaster](#c-a9a938df4e7ac181) says Paul is separating what the Lord commanded with his own mouth from what he granted to Paul's authority, for the Lord speaks through him too. For [Theodoret](#c-569b9d57cd3390aa) the words mean only that Paul did not find this law written in the Gospels; the apostle's laws are still Christ's.
+
+**Command or advice?** [Augustine](#c-9a5e87283bdd6ab9) concludes that this is advice: it is better to keep the unbelieving wife, who may perhaps come to believe, but a husband who puts her away breaks no command. Since the Lord allowed dismissal only for fornication, he reasons that unbelief is itself a kind of fornication; the Lord permitted dismissal for it without commanding it, which left Paul room to advise against it. [Aquinas](#c-1288877ef41c2159), too, calls it "a counsel not a precept", so that, according to a Gloss he cites, one who does the contrary is no transgressor; yet he has Paul say it "from the Lord", though the Lord does not say it with his own lips.
+
+**"Hath a wife."** [Chrysostom](#c-7a2565233bedc4ba), followed by [Theophylact](#c-5d06af42f42f6ea5), notes that Paul speaks of a man who has an unbelieving wife, not of one who wishes to take one: the case is a couple already married when one of them was converted. [Theodoret](#c-f0fa6bc9f6639879) adds that Paul prescribes the very opposite of marrying an unbeliever when he soon afterward tells widows to marry "only in the Lord", that is, to a believer. [Tertullian](#c-c3bba5af948b5d92), writing of a Christian woman who had married a Gentile, wonders whether such people misread this passage as a licence. [Jerome](#c-54a2cd48399dc74f) likewise denies that Paul's indulgence reaches Christian women who marry heathens.
+
+**"Pleased to dwell with him."** [Chrysostom](#c-7a2565233bedc4ba) stresses that the unbeliever must be willing, and sees no harm in staying together when "the duties of piety remain unimpaired" and there is good hope of the unbeliever. [Aquinas](#c-1288877ef41c2159) adds the condition that she live with him "without insulting the Creator".
+
+**Why keep an unbeliever, but not an adulteress?** [Chrysostom](#c-cbd1d0c557526473) finds here God's custom of often letting pass sins against himself while avenging those against our neighbors. [Chrysostom](#c-7a2565233bedc4ba) elsewhere answers that adultery has already dissolved the marriage, whereas here the husband's rights stand and the lost spouse may be saved through the marriage. Preaching against the Jews, [Chrysostom](#c-f6ef04d889cca4f7) turns the point on husbands: if God shows us such honor, we should not let our wives outrage him or neglect their salvation. [Theophylact](#c-5d06af42f42f6ea5) repeats the first reason and reports another that some give: unbelief comes from ignorance, which may perhaps end, but fornication from "manifest depravity".
+'''

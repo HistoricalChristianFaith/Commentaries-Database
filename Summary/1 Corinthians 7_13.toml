@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "9c9366dff43d6302"
+covering_hash = "9c9366dff43d6302"
+input_count = 16
+text = '''
+Much of the comment here guards the verse against misuse: it tells a wife who already has an unbelieving husband to stay, and does not permit a believer to marry one. [Ambrosiaster](#c-bb7bc1da797e43f1) describes the situation behind it: of two Gentiles one came to believe, and each side might shrink from the other's worship, so Paul directs that if the unbeliever is content to stay, the believer should be too.
+
+**"Hath an husband."** [Tertullian](#c-c3bba5af948b5d92), troubled by a Christian woman who had married a Gentile, wonders whether such women take this advice to the already married as a licence. Women converted within such a marriage, [Tertullian](#c-24142b8a888098aa) says, are "bidden to persevere" and have hope of gaining the husband. [Chrysostom](#c-7a2565233bedc4ba), followed by [Theophylact](#c-5d06af42f42f6ea5), points to Paul's parallel wording about the believing husband: he says "hath," not "wishes to take," an unbelieving wife. [Theodoret](#c-f0fa6bc9f6639879) adds that Paul prescribes the opposite for new marriages, telling widows to marry "only in the Lord."
+
+**"If he be pleased to dwell with her."** [Chrysostom](#c-7a2565233bedc4ba) stresses that the advice holds only if the unbeliever wills it; then, with piety unimpaired and good hopes for him, there is no harm in staying. [Aquinas](#c-a3446288d39bee03) takes the consent to mean living with her "without insulting the Creator"; if the husband will not, she should divorce him and may marry again. [Jerome](#c-54a2cd48399dc74f) says that if the unbeliever rejects the believer because of faith in Christ, the believer ought to depart, lest a spouse be preferred to Christ.
+
+**Command or counsel?** [Basil](#c-00ad62d4339777e9) says the wife "is commanded not to depart," because the outcome is uncertain and she may save her husband; if she leaves and goes to another, she is an adulteress. [Augustine](#c-9a5e87283bdd6ab9), arguing mainly from the husband's case, hears the apostle's advice: keeping the unbeliever is better, but putting her away breaks no command, since the Lord allowed it for fornication and idolatry is a kind of fornication. [Aquinas](#c-a3446288d39bee03) also calls the verse "a counsel, not a precept."
+
+**Why stay with an unbeliever, but not a fornicator?** [Chrysostom](#c-31aa9b54a87fc737) grants that unbelief is the greater sin, but says God spares our weakness; [Chrysostom](#c-cbd1d0c557526473) elsewhere explains that God often lets pass sins against himself while avenging those against a neighbor. [Theophylact](#c-5d06af42f42f6ea5) follows him, and reports another explanation: unbelief comes from ignorance, which may end, but fornication from manifest depravity. In his homily on John, [Chrysostom](#c-81b4062787b01dfc) says that sanctification remains in a marriage with an unbeliever but departs in one with a fornicator, and that a wife who leaves a fornicator is not punished. [Basil](#c-00ad62d4339777e9), by contrast, does not find in the church's custom that a husband's fornication is a ground for leaving.
+
+**The fruit of staying.** [Jerome](#c-c9d6f6f54c3cd478), writing to a woman born of a mixed marriage, answers anyone who thinks Paul too indulgent by pointing to her family: her heathen father has a Christian granddaughter singing Alleluia, and, surrounded by believers, "he is as good as a candidate for the faith."
+'''

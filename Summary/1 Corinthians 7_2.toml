@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d7165b263f53e0e8"
+covering_hash = "40b6ee55377fb7db"
+input_count = 21
+text = '''
+Paul has just said that it is good not to touch a woman; the question here is what he grants when he adds "to avoid fornication". [Severian](#c-dc1e32d4bb7f6976) says he allowed marriage "as being holy and an antidote to fornication", while praising chastity as more perfect still. [Tertullian](#c-f9785dc6af7b6da4) hears reluctance: Paul relaxed the "good" of abstaining against his will, and would defeat his own remedy if he ever granted indulgence to fornication itself.
+
+**A concession, not a command.** [Methodius](#c-980958354144852c) stresses that Paul gives his reason first, so the permission is not unconditional but for those unable to restrain themselves. [Gregory](#c-52b8df7cf5b4e405) says Paul gave no precept to those standing, but "pointed out the bed to such as were falling". [Bonaventure](#c-772c498985f50f49) answers an objection that the verse is a precept, which a vow of continence would break: Paul himself goes on to call it a concession, so whoever practices continence does not sin; there is rather some fault, though a light one, in using the concession.
+
+**How good is what is conceded?** [Jerome](#c-d34cbcd1a9bb1f46) argues that if it is good not to touch a woman, it is bad to touch one, and that a thing allowed only because something else is worse "has only a slight degree of goodness", like barley given to keep a starving person from eating dung. Defending this in a letter, [Jerome](#c-a70498e296d1dbcc) says that he was comparing, not condemning: wheat (virginity) and barley (marriage) are both "creatures of God".
+
+**For whose sake?** [Origen](#c-174edf921913170f) explains that some husbands and wives at Corinth were attempting self-control against their spouses. The stronger should therefore keep to the marriage not because of their own fornication, but "lest somehow the wife commit fornication through the self-control of the husband", or the reverse; abstinence must be agreed by both. [Ambrosiaster](#c-a842106e9c6a5b03) fears for the abstainers themselves: giving up what is lawful, they might presume on what is not, as he says the Manichaeans do.
+
+**"Have his own wife."** [Jerome](#c-a77d455fcee46baf) notes that Paul does not say "marry", which would oblige a widower to take another wife: he means the wife a man had before he believed, whom it would be good to know now only as a sister, unless fornication makes it excusable to touch her. [Aquinas](#c-269c28f4f549fee3), by contrast, takes the verse to be about contracting marriage. Its first purpose was children, but Paul passes over this, since God's people now grow by water and the Spirit, and gives the second, a remedy for sin. "His own" means a definite wife, as against promiscuous unions. [Theodoret](#c-88c7948eab255bfc) observes that men and women receive the same law, "since their nature is one".
+
+**Restraint within marriage.** For [Chrysostom](#c-8b6e1519270bb471), the very reason given for the concession guides men to continence, and the advice is for everyone, not only for priests, as some said. [Theophylact](#c-3d0378d1c4775459) draws the consequence: if marriage is permitted to avoid fornication, the married should not have relations "without any moderation".
+
+**The verse put to use.** [Salvian](#c-0d8c7b1000c7206e) praises the Vandals in Africa for fulfilling the apostle's command by compelling prostitutes to marry, which gave desire a legitimate outlet and the women a husband's protection. [Gregory](#c-bd65c534e19c123b) makes Paul a model for pastors: caught up into Paradise, he still stoops in compassion to the marriage bed of the weak. Elsewhere [Gregory](#c-fe18197d3addca9a) compares him to Saul sending the rest of the people back to their tents, so that the weak do not perish in a battle beyond their strength.
+'''
