@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "dc48e14a38296406"
+covering_hash = "dc48e14a38296406"
+input_count = 16
+text = '''
+[Chrysostom](#c-a57afc76183849d5) reads the verse as the first step of a larger argument. Paul will later say that Christians ought not to go to law at all, but because that would have been intolerable to hear at once, here he "only changed the judges", bringing the dispute from outside into the Church. [Aquinas](#c-70b06702ba3d1fc8) asks how far the ban reaches, and [Clement](#c-4a2a804f2ed965f8) turns the whole verse toward forgiveness and prayer.
+
+**"Dare any of you":** [Chrysostom](#c-a57afc76183849d5), followed by [Theophylact](#c-30dfd9c0293821fc), hears indignation from the first word, as at something daring and lawless, and thinks the subject came up because Paul had just mentioned the covetous. [Augustine](#c-e3a9d1dab267441f) asks why Paul speaks in so exalted a tone about mere money matters. His answer is that it is done "for the sake of justice, charity, and piety", which are great even when applied to the smallest things.
+
+**"Before the unjust":** [Chrysostom](#c-a57afc76183849d5), again followed by [Theophylact](#c-30dfd9c0293821fc), notes that Paul does not say "unbelievers". People go to law to get justice, and by calling the judges unjust he shows that they will not find it there. [Ambrosiaster](#c-9bfa6c8235e154dc) finds two senses in the word: those who do not believe, and those who often interpret with flattery the laws God entrusted to the world, ascribing their authority to idols. [Pelagius](#c-1a4348ddb2df809d), whom a council condemned, infers from it that there were no Christian judges at the time.
+
+**Why "before the saints":** [Ambrosiaster](#c-9bfa6c8235e154dc) says God's ministers more readily give a true sentence because they fear him. [Chrysostom](#c-a57afc76183849d5) finds it absurd that someone at odds with a friend should take an enemy as reconciler. [Theodore](#c-32c2c5a028040fce) says Paul did not want the shortcomings of people taught righteousness to become a scandal to outsiders. [Aquinas](#c-70b06702ba3d1fc8) adds that outside courts detract from believers' power and dignity, and give judges who hate their faith occasion to oppress them.
+
+**How far the ban goes:** [Aquinas](#c-70b06702ba3d1fc8) weighs it against the command to be subject to rulers (1 Peter 2:13). Believers under unbelieving princes may accept their judgment if summoned; what Paul forbids is "voluntarily to prefer being judged by unbelievers". [Basil](#c-5fa51ca79e70605a), writing of men guilty of sacrilege, likewise forbids starting a suit in secular courts. They should be called before the saints, with more care for the brother's salvation than for possessions. If the wrongdoer brings the challenge, one may plead, but to reveal the truth, not out of anger. The [Didascalia](#c-a3bda2c1b28735d4) tells a Christian with a lawsuit to strive to be quit of it even at some loss, and also refuses heathen testimony against believers.
+
+**A lesson in forgiveness:** For [Clement](#c-4a2a804f2ed965f8), to go to law "before the unrighteous" is to wish to retaliate, which is itself to do wrong. Those who go "before the saints" are people who ask in prayer that wrongdoers be repaid. They are better than the first, but not yet obedient unless, free of resentment, they pray even for their enemies.
+'''
