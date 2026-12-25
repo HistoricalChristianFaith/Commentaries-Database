@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "5d1f70eb59796d61"
+covering_hash = "5d1f70eb59796d61"
+input_count = 8
+text = '''
+Paul has just told the Philippians to think about these things; now he says "do". [Victorinus](#c-9ace37536aa2cfc9) takes the added word to show that these things are "not only good to think about but to bring into action." Two further questions are why Paul points to himself, and what it means that "the God of peace shall be with you".
+
+**"Seen in me":** [Chrysostom](#c-33f362a461cf7e44), followed by [Theophylact](#c-fed813bc3f08afc0), explains that Paul could not list every detail of conduct, such as comings and goings and speech, so he gave a summary: his own example. Chrysostom has him say, "I have led you forward both by deeds and by words." They divide the verbs differently. Chrysostom takes "learned, and received" together as teaching by word of mouth, while Theophylact refers "received" to what Paul had written.
+
+**From learning to doing:** [Aquinas](#c-0767aa1493251546) finds in Paul's words the way a discipline is acquired: one must think about it, assent to it ("learned and received"), and gain it by hearing and sight. He also distinguishes two kinds of good act, the internal one of thinking and the external one of doing.
+
+**"The God of peace":** [Victorinus](#c-1e9567c91b5ef964) hears a promise fitted to what the Philippians needed most, "that there should be no discord", so that there will be peace in their church. [Ambrosiaster](#c-beb917faee1d24ed) looks to God's own character: he exhorts to peace unasked, out of strength and not fear, even forgiving sins committed against him. His power could compel the unwilling, but only "to subjection", and peace of that kind belongs to the world, not to God, "whose very nature is peace."
+
+**"Shall be with you":** For [Chrysostom](#c-33f362a461cf7e44) this means calm and great safety. We are at peace with God through virtue, and if he showed us favor even against our will, he will show much more love when he sees us hastening toward him. Elsewhere in the homily [Chrysostom](#c-f413b9b3a20e0bfa) makes peace with each other the condition: if we "raise up war", the God of peace will not be with us. Since vice is the soul's worst enemy, and peace and virtue keep it safe, "we must make a beginning on our part", and then we shall draw God toward us. [Theodoret](#c-f4c31a30ee5677f8) puts the promise as having God "as your fellow worker", and [Aquinas](#c-0767aa1493251546) says that the fruit of doing all this is God himself.
+'''

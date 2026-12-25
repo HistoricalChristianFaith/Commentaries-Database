@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "cf645ff34980c5fa"
+covering_hash = "cf645ff34980c5fa"
+input_count = 5
+text = '''
+Why does Paul give glory to the Father here, when he has just spoken of glory in connection with Christ? [Chrysostom](#c-699418ddb5084a23), followed by [Theophylact](#c-ccf72b2fe56367c6), answers that the glory of Christ is the Father's glory too. Paul adds these words, Chrysostom explains, so that no one should suppose the glory is Christ's alone: "when the Son is glorified, then is the Father also." [Theodoret](#c-c3e12086796f8761) starts from the wording of the hymn. Here Paul sings to the Father alone, and elsewhere to the Son alone, as the one "who is God over all"; but in neither place does he separate the one from the other, for he offers the hymn "as common to the divine nature."
+
+**"God and our Father."** [Ambrosiaster](#c-d90b76c535e79ff3) gives each title its own reason: he is called God "because of fear", and Father "for the sake of honor", and also because every origin is from him. For the fear and the honor he cites Malachi, where God asks where his fear is if he is God, and where his honor is if he is Father. [Aquinas](#c-bbba49225b29e839) takes "our God" to mean the Trinity, so that glory is given to the Trinity and to our Father, and he cites 1 Timothy 1:17: "To the only God, be honor and glory for ever and ever".
+'''
