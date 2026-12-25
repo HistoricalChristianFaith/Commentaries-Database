@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "2527b4dce9b1b923"
+covering_hash = "0db3c53ccde0206e"
+input_count = 30
+text = '''
+Why would Christ fast, hunger and be tempted at all? [Cyril of Alexandria](#c-c054158b568d1e69) answers that he had no sinful desire to subdue and needed no fast for himself; he was setting a pattern for us, above all for monks. For [Ambrose](#c-332dd671ff4da65c), he took hunger on himself so that his fast might undo the food Adam had tasted by transgression.
+
+**"Forty days tempted."** [Origen](#c-9220f6f3bf5ab0d7) takes the temptation to have lasted the forty days: what it was we do not know, and it was perhaps passed over as too great to be written down. [Basil](#c-5bbe9ba2e52c25be), as quoted by Aquinas, says instead that the Lord remained untempted for those days, because the devil knew that he fasted without hungering and dared not approach.
+
+**How he was tempted.** [Gregory the Dialogist](#c-50231bb2e500f66d) distinguishes suggestion, delight and consent. Christ, who came without sin, could be tempted by suggestion, but "the delight of sin did not bite his mind", so the temptation was wholly external. [Macarius](#c-4e6eed448535cf85) says that Satan did Christ no harm by approaching his body outwardly, since inwardly he was God; so Christians, tempted outwardly but filled inwardly with the Godhead, are not injured.
+
+**Why he was tempted.** [Aquinas](#c-8fc33c651283f491) gives four reasons: to strengthen us, to warn that no one is too holy to be tempted, to teach us how to overcome, and to give us confidence in his mercy. [Cyril of Jerusalem](#c-9509d308d49f9b87) notes that it came after his baptism, not because he could not have won before, but for the sake of due order; the baptized likewise receive strength to fight. [Jerome](#c-557772c4487db6ff) draws a warning: the devil dared to tempt even the Son of God, and baptism does not keep us for the future unless we guard our hearts.
+
+**The number forty.** [Ambrose](#c-ed9ee638c6e6dc86) recalls the days of the flood, Moses' fast and Israel's years in the wilderness. [Bede](#c-a5a724c2998a53cd) sees the Gospel agreeing with the law and the prophets, since Moses and Elijah fasted as long; he also sets these forty days, which show our labour, beside the forty in which Christ ate after the resurrection, which show his consolation. [Augustine](#c-770f7d5b1f3ea48d), as quoted by Aquinas, takes the number as a sign of our temporal life, in which we contend against the devil. For [Gregory the Dialogist](#c-46e15ec52220a9c7), explaining Lent, it is the ten commandments fulfilled through the four Gospels. [Chrysostom](#c-550d996f5af7f3bd), also in Aquinas, says Christ went no longer than those before him, lest his flesh be thought unreal or beyond human nature.
+
+**"He did eat nothing."** [Basil](#c-5bbe9ba2e52c25be) learns from this that whoever prepares to face temptation must be temperate, but warns against fasting until strength wastes and the mind grows dull: the Lord did this only once. [Gregory of Nazianzus](#c-151dd31d45a544f7) says that Christ fasted absolutely "for He was God", while we measure our fasting by our power.
+
+**"He afterward hungered."** [Cyril of Alexandria](#c-a41ac77e848fb738) finds both natures here: by divine power he kept his flesh unwasted, then permitted it to feel hunger, so that he might be recognized as God and man in one person. [Ambrose](#c-ed9ee638c6e6dc86) calls the hunger "a holy deceit": the devil, already afraid, was lured into tempting him as a man. He also says that Christ hungered not for bodily food but for salvation. [Bonaventure](#c-d8db93972becb172), who cites Ambrose on the ruse, says that so long a fast had made the devil suspect he was God; yet the hunger also shows his true humanity and invites us to poverty and penance.
+'''
