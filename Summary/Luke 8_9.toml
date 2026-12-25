@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "c812e0ebf46a95fd"
+covering_hash = "e5f7ba01a33d9d7f"
+input_count = 3
+text = '''
+The verse raises two questions: why the disciples asked, and when. For [Cyril of Alexandria](#c-31fc0ccc39682e6e), they asked because they too "found these things hard to understand", and so they "drew near unto the Revealer of mysteries". We in turn, he says, learn the parable's deeper teaching from the one who framed it. [Bonaventure](#c-4fb34d5094bd123e) says they asked in order to be directed by Christ. Their question, "What might this parable be?", means "what it might signify", since it concerns "hidden and mystical things". He sets beside it the man of understanding in Proverbs, who "will discern the parable and its interpretation", and the wise man in Sirach, who seeks out the hidden things of proverbs.
+
+Luke's wording could suggest that they asked as soon as the parable ended. [Bede](#c-c997666ed3582c01) warns against reading it so: Mark says that it was when Jesus was alone that those with him, along with the twelve, asked about the parables. [Bonaventure](#c-4fb34d5094bd123e) cites Mark to the same effect, and adds a reason for Luke's way of putting it: "at the word of Christ they conceived the will to ask", though they did not ask immediately.
+'''

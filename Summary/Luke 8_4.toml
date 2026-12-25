@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "4bec5c11f9cc06a2"
+covering_hash = "4bec5c11f9cc06a2"
+input_count = 5
+text = '''
+Why did Jesus speak to this crowd in a parable? [Theophylact](#c-81a367e58a4ba237) gives two reasons: to make his hearers more attentive, since people were used to exercising their minds on "dark sayings" and despised what was plain; and next, "that the unworthy might not receive what was spoken mystically." [Cyril of Alexandria](#c-77d7e9b44a1df3dc) dwells on the hiding, [Bonaventure](#c-dcd8f5ce2be5f074) on the attraction.
+
+**"Much people"**: [Origen](#c-a114de463491cf98), as Aquinas quotes him, finds the size of the crowd significant, because few "walk the strait road"; so, he notes from Matthew, Jesus taught in parables outside the house but explained the parable to his disciples within. [Cyril](#c-77d7e9b44a1df3dc) says the word was "wrapt for them in darkness" because they were not worthy to learn the mysteries of the kingdom: they had killed the prophets, and they resisted Christ's own teaching and refused him faith. The mysteries are given instead to "us, who are more ready to embrace the faith." [Bonaventure](#c-dcd8f5ce2be5f074) looks at the crowd's eagerness to hear, and sees in it Isaiah's prophecy fulfilled that all nations would flow to him. The parables drew on familiar things, he says, and so people hurried to listen; he quotes Chrysostom that Jesus in this way "attracted hearers with greater gentleness."
+
+**"He spake by a parable"**: [Cyril](#c-77d7e9b44a1df3dc) and [Theophylact](#c-81a367e58a4ba237) both see here the fulfilment of the Psalm's words, "I will open my mouth in parables." [Bonaventure](#c-dcd8f5ce2be5f074) cites the same words after the Psalm's call, "Hear these things, all nations," to show that everyone is invited to this teaching.
+
+**What a parable is**: [Origen](#c-a114de463491cf98) defines it as a story told as if it had happened, which did not literally happen but could have, and which represents some things by means of others. An enigma, by contrast, tells of what could not happen, like the trees in Judges going to anoint a king. For [Cyril](#c-77d7e9b44a1df3dc), parables are images of spiritual realities, showing "the eyes of the mind" through things of sense what bodily eyes cannot see. [Bede](#c-5310af1089f2d04a) adds that the Lord explained this parable himself to make it evident that he was speaking figuratively, and to teach us to seek the meaning even of things he did not wish to explain.
+'''

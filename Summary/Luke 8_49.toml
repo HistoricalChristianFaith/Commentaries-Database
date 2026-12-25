@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "c62863b11883c6b4"
+covering_hash = "2afb7954e7fa5ef6"
+input_count = 9
+text = '''
+The news that the girl has died raises several questions here: why Christ let it come to this, what the messenger's words reveal, and what they did to the father's faith. [Bede](#c-1b30b2857c73b856) also reads the death as a figure of the synagogue.
+
+**Why the news comes now.** [Chrysostom](#c-4b48071a79b25dbd) says the delay was deliberate: Christ walked slowly and talked longer with the woman to give the girl time to die and the messengers time to arrive. He wanted her death believed, "that her resurrection might not be suspected", just as he waited in the case of Lazarus. [Ambrose](#c-6857ce6bde7de18c) looks at the order of the miracles: Christ healed the woman with the flow of blood first, to produce faith before he raised the dead girl.
+
+**"Trouble not the Master."** [Bonaventure](#c-23ffee764494e29d) hears in this "the word of one not believing that Christ could raise the dead". The centurion who told the Lord not to be troubled spoke from reverence; this messenger speaks from distrust, and his attempt to dissuade the ruler tests a faith that Christ's reply will strengthen. [Ambrose](#c-5088f3ca50692dd6) calls those who brought the message "still unbelieving toward the resurrection", which, he says, Jesus foretold in the Law and fulfilled in the Gospel.
+
+**The father's faith.** [Augustine](#c-e65003f2b61dc32c) asks how this late report fits with Matthew, where the father speaks of his daughter as already dead. His answer is that Matthew, for brevity, gives the father's real thought rather than his literal words: he despaired of finding her still alive, and wished rather that she might be brought back to life. Had the father himself told Jesus not to come, Matthew's words would not fit his thoughts; but the Gospel does not say that he agreed with the messengers. [Cyril](#c-9ce1d162d3c0710b) dwells on the blow itself: the man is stupefied with sorrow and "all but despairing", since misfortune can shake even a steady mind from its convictions, and so Christ gives him a word to sustain him.
+
+**The synagogue and the Church.** For [Bede](#c-1b30b2857c73b856), the girl's death is announced just as the woman is healed because, while the Church is cleansed and for her faith called a daughter, the synagogue perishes through unbelief in Christ and envy at the Church's believing. [Bede](#c-1f4b17ab9fc6090d) adds that "Do not trouble the Teacher" is still said by those who think the synagogue too destitute to be restored, and who therefore see no call to pray for its resurrection. He answers that what is impossible with men is possible with God.
+'''

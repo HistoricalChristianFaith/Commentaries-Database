@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "939d9b448d33aedf"
+covering_hash = "939d9b448d33aedf"
+input_count = 8
+text = '''
+Two questions draw most of the comment here: what the "seven devils" of Mary Magdalene were, and why these women went about with Christ. [Gregory](#c-1d56cd41116a9646) takes the devils to mean "all vices", and [Bede](#c-042522a1970cd889) and [Bonaventure](#c-43d6e85704369c2c) read them the same way.
+
+**"Seven devils"**: [Gregory](#c-1d56cd41116a9646) reasons from the number: seven days comprehend all time, so seven stands for universality, and Mary "was full of every kind of vice." [Bede](#c-042522a1970cd889) argues likewise, adding that the prophet also describes the grace of the Holy Spirit by seven virtues. [Bonaventure](#c-43d6e85704369c2c), after quoting Gregory, adds that the demons went out when her sins were forgiven.
+
+**"Mary called Magdalene"**: [Bede](#c-042522a1970cd889) identifies her with the repentant sinner whom the evangelist generally calls just "woman". Luke names her when she travels with the Lord and ministers to him, but withholds the name when telling of her sin, so that a name now venerated in all the Churches should not be "stained by the mark of ancient error." [Bonaventure](#c-43d6e85704369c2c), citing Bede, makes the same identification, and derives "Magdalene" from the town of Magdala. In another text [Bede](#c-adffc84b14e204fa) interprets the names: Mary is "bitter sea," for the loud wailing of her penitence, and Magdalene "a tower, or rather belonging to a tower," the tower being the one in the psalm that calls God a strong tower.
+
+**Why the women followed**: [Theophylact](#c-aa6ebf9cd0d30de6) says they are mentioned lest it seem that women were hindered from following Christ. For [Bonaventure](#c-43d6e85704369c2c) they went with him because of the benefit received, accompanying him as "their savior and physician." Christ healed both sexes, he notes, but Luke says more of the women, either because theirs is the weaker sex, or because a woman is more merciful to another's infirmity, or because they were the more notable among the healed.
+
+**Their service**: Reading this verse with the next, [Tertullian](#c-a59fbbfc7fda6362) finds the wealthy women foretold in Isaiah's call to "women that are at ease", proved first as disciples and then as helpers. [Tertullian](#c-89683d4711438f7b) elsewhere brings in such women as a comparison: those whom the apostles had power to lead about, he argues from Paul's words, were not wives, but simply women who ministered to them in the same way as when accompanying the Lord. [Aquinas](#c-ab86cdf195f234e7) uses their support to show that Christ could live in conformity with others without possessing riches, by receiving necessaries from the rich. He cites Jerome that this was a Jewish custom and not thought wrong, though Paul gave it up because it might scandalize the heathens.
+'''
