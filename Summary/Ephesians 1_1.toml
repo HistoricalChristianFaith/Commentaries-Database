@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "c6d07ebde6e518ca"
+covering_hash = "c6d07ebde6e518ca"
+input_count = 19
+text = '''
+Paul's greeting raises several questions here: what it means to be an apostle "by" (literally "through") the will of God, what makes people "saints" and "faithful", and why Ephesus received so deep a letter. [Aquinas](#c-0c47dcc7411f4b5a) hears humility in the name Paul and dignity in the title apostle, an office held not by his own merits but by God's will. [Cassiodorus](#c-2f67985cf9b3426e) thinks Paul often says this to check those who sought the honor by human presumption.
+
+**"By the will of God."** [Chrysostom](#c-87183b9786539863) notes that "through" is here applied to the Father, who is surely not inferior. [Theodoret](#c-6bf0cbd45cbfbcb4) draws the conclusion that the word is no evidence against the Son's divinity, and [Theophylact](#c-47744766db5ccc3c) turns it against the Arians. [Jerome](#c-d97818c143b18a95) reasons that, if "through" marks the one by whose ministry a thing is done, "All things were made through him" (John 1:3) no more makes the Son less than this verse makes the Father less. [Origen](#c-bb53de9118bb1b5d) asks whether God's will might be Christ himself, as God's power and wisdom are. [Victorinus](#c-37410a25ade3a1ec) says so outright: God's Word, which was in Christ, is the will of God.
+
+**"The saints which are."** [Origen](#c-666630b2e3badc71), who found this wording only in this letter, suggests that those who partake of "the one who is" (Exodus 3:14) are called from not being into being; whoever forgets this and credits himself with his being is brought to nothing. [Jerome](#c-d97818c143b18a95) reports such a reading as more curious than necessary, beside the simpler view that Paul means those who are saints and faithful at Ephesus.
+
+**Saints and faithful.** [Chrysostom](#c-87183b9786539863), followed by [Theophylact](#c-47744766db5ccc3c), points out that Paul gives these names to lay people with wives and children, and laments how rare such virtue has become. Elsewhere [Chrysostom](#c-dda76d7656051cdc) explains to those he is instructing for baptism that Christians are called faithful because they believe what bodily eyes cannot see. For [Jerome](#c-d97818c143b18a95), faith comes from one's own choice, while sanctification is sometimes given without our will. [Aquinas](#c-0c47dcc7411f4b5a) offers two readings: the virtuous and those who believe with true knowledge, or the mature and the less experienced.
+
+**"In Christ Jesus."** [Jerome](#c-d97818c143b18a95) observes that someone who returns a deposit, or would die rather than betray a trust, is faithful, but not thereby faithful in Christ Jesus. [Ambrosiaster](#c-5293d36377e966d2) says a good life profits only if lived under Christ's name. [Victorinus](#c-d9c6f89b55453bf1) thinks Paul uses the phrase to keep his readers loyal to that Name, so that they will not add anything superficial to it.
+
+**Why Ephesus?** [Chrysostom](#c-6f8fe6d7273af6fb) describes a city devoted to Diana and full of philosophers, to whom Paul had to write with great care; he is said to have entrusted them with his profoundest thoughts because they were already well instructed. [Jerome](#c-d6ab95671d7004b4) connects the letter's mysteries, and its teaching on hostile spiritual powers, with the city's past in idolatry and magic. [Jerome](#c-3380664c7eee92d7) also interprets the city's name as "will", "my counsel in her" or "my soul in her", fitting for people who left magic to pursue truth.
+
+**Who first brought them the faith?** [Ambrosiaster](#c-176af345b5dac079) says Paul did not found the Ephesians in the faith but confirmed them, and [Aquinas](#c-0c47dcc7411f4b5a) appeals to the disciples Paul found there in Acts 19:1. [Theodoret](#c-cefd24fb68b4b299) argues from Acts that Paul himself first preached the gospel to them, rejecting the claims that John the evangelist did so or that Paul wrote before he had seen them. The twelve men Paul found there, he says, had been instructed but knew only "the baptism of John".
+'''

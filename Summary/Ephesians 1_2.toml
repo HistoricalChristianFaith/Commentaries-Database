@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "4bb8046fdf1b8b27"
+covering_hash = "4bb8046fdf1b8b27"
+input_count = 7
+text = '''
+Paul's greeting is read here for what grace and peace are, how each is related to the Father and to Christ, and why God is called "our Father." [Jerome](#c-a01e096510121d97) leaves two readings open. Either both gifts come from both Father and Son, or grace is referred to the Father, who "deigned to send the Son for our salvation," and peace to Christ, through whom we are reconciled to the Father and who made both one by destroying the middle wall.
+
+**"Grace be to you, and peace."** [Victorinus](#c-19c1f1fa7287676a) says that both remove contention. Grace is sought first because the Ephesians had been in the grip of error, so that they should know God and fully obey God and Christ, "putting all trust in Christ and nothing else." [Aquinas](#c-79679aecb0a00438) takes grace as justification from sin, and peace as calmness of mind, or else as reconciliation to God with regard to freedom from the punishment due to sin. [John Damascene](#c-0168c30d1fe8df64), on the opening of the letter, traces grace to God's goodness as its cause and calls Christ's redeeming blood the path to it.
+
+**"From God our Father."** For [Chrysostom](#c-eb6b25a7ed8396bb), the name "Father" is itself "a sure token of that gift of grace," since it is as sons that we receive the Spirit who cries "Abba, Father." [Theophylact](#c-44d4b70230939e11) says that Paul adds these words to show what grace has done for us: it has made the Master and God our Father. [Ambrosiaster](#c-9f2f507839dc4abb) gives a different reason for the name: all things are "both founded and restored" from him.
+
+**"And from the Lord Jesus Christ."** [Ambrosiaster](#c-9f2f507839dc4abb) says Christ is called our Lord because he redeemed us by offering himself. [Theophylact](#c-44d4b70230939e11) finds grace in the names too: the Son became "both Jesus and Christ" for our sake, when he became incarnate and "sanctified humanity by His divinity."
+
+**The Spirit unnamed.** [Aquinas](#c-79679aecb0a00438) explains that the Holy Spirit is not mentioned because, as the bond uniting Father and Son, he is understood when they are named; or else he is understood in grace and peace, the gifts appropriated to him.
+'''
