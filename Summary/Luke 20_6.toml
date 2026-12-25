@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "661ac58e22b4e841"
+covering_hash = "661ac58e22b4e841"
+input_count = 11
+text = '''
+What the leaders leave out of their private reasoning is telling for [Ephrem](#c-5e0fca1199a31d78): weighing the answer "from heaven," they never add, "We are afraid of God." He concludes that they feared human beings but not God. [Eusebius](#c-55af56cd9e121627), as Aquinas quotes him, and [Cyril of Alexandria](#c-01c897fdf89f82cd) likewise say that it was the people, not God, that kept them from speaking against John. [Bede](#c-578b0755aa2d20b8) compares two fears, of the people's stones and of admitting the truth: they feared stoning, "but fearing the confession of the truth even more."
+
+**"All the people will stone us."** [Bonaventure](#c-5eae0c8500bf0d0f) explains the threat from Leviticus 24, where the people are to stone a blasphemer: they would do it "abhorring the falsehood" of saying that John's baptism was from men. [Jerome](#c-e652cb2314bc3732) speaks of a feared riot, since the crowds had themselves received that baptism. In his view Christ, who could have answered openly, prudently asked a question that would condemn his tempters by their silence or by their own words.
+
+**"Persuaded that John was a prophet."** [Bonaventure](#c-5eae0c8500bf0d0f) traces the people's certainty to John's "most evident holiness." [Theophylact](#c-4b206686ab946a92) draws a lesson from the esteem John enjoyed: if they did not believe even him when he testified to Christ, they would not have believed Christ's own answer about his authority, but would have twisted and mocked it.
+
+**Did they know the answer?** [Augustine](#c-3ceff292f928593e) says they knew well that John's baptism was from heaven, but would not accept the one to whom John bore witness. Caught in their own snares, they said "We do not know," and whoever says that when he does know "is a witness against himself." He sees John here as the lamp that God in the psalm prepares for his Anointed, by which Christ's enemies are confounded. [Tertullian](#c-18fc3dd655526688), in his work on baptism, instead says they could give no consistent answer because "they understood not, because they believed not."
+
+**An argument against Marcion.** [Tertullian](#c-98fdde9235186475) elsewhere supposes that they had answered "of men" and been stoned at once. Some new Marcion could then have complained that Christ knowingly set men on the edge of a precipice, just as people complain of the Creator over his law of the tree.
+'''

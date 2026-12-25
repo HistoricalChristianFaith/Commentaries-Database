@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "a3ef8d6601cb4d3e"
+covering_hash = "cf4ceb44d312a720"
+input_count = 13
+text = '''
+How do words about the living God prove that the dead will rise? [Jerome](#c-e8e529d0d959ffab), whom [Bede](#c-d24cc677dfc4f2cd) follows closely, finds two steps. God could not be the God of those who do not exist at all, so souls endure after death; and once that is shown, the resurrection of the bodies, which did good or evil together with the souls, follows.
+
+**"Not a God of the dead."** [Cyril of Alexandria](#c-5b603ba26a7f61d3) goes straight to the rising: God is the God of the living, so the patriarchs will certainly rise when his hand brings them to it, "and not them only, but also all who are upon the earth." [Theophylact](#c-7a551aa3bb88a0dd) argues from the tense: had they been utterly destroyed, God "would not have said 'I am,' but 'I was.'" They have died, yet are alive by the hope of the resurrection, just as Adam, while still alive, was mortal and is said to have died the moment he tasted the fruit. [Bonaventure](#c-343a3f3cc32f5750) reasons that the dead live to God either in act or in potency; since they were actually dead, they lived to him "as to power and disposition," and so a future resurrection must be posited.
+
+**Why this text?** Clearer proofs were available, [Jerome](#c-e8e529d0d959ffab) notes, but the Sadducees accepted only the five books of Moses. [Bonaventure](#c-343a3f3cc32f5750) gives that reason and two alternatives: that it proves the life of souls after death, whose denial was the root of their error, or that God's words at the bush enclose, as it were, the whole mystery of the Christian faith.
+
+**"All live unto him."** [Bede](#c-df4a59211558c871) takes "all" as those whose Lord is God: the just live to him even when they die in the body, while whoever does not believe is dead even when alive. [Aphrahat](#c-d2b755c0a2343818) similarly says that a sinner, while living, is dead to God, and a righteous man, though dead, is alive to him. [Philoxenus](#c-8b987e6dc87363e2) applies the words to a baptized sinner who does not perceive his sin: though dead toward his soul, "he is alive to God because of the grace of baptism that he possesses."
+
+**Death and the body.** [Aphrahat](#c-2db07b88c967359f) elsewhere pictures Death trembling at God's words from the bush, learning that God is King of the dead and the living and that Adam's children will rise with their bodies. [Methodius](#c-889364d4d97d2361) concludes that dead bodies are not unclean, since they are alive "in that they have the hope of resurrection" and God takes care of them. The [Apostolic Constitutions](#c-384a8b4f0e61071b) infer that even the relics of those who live with God deserve honour, pointing to the dead man raised by touching Elisha's bones.
+
+**Christ's own death.** [Novatian](#c-d4bf6df7bcd26138), whom a council condemned, argues from the lesser to the greater: if death dissolved the patriarchs' bodies but could not destroy their souls, though they were only men, much more could it touch only Christ's body and not "the divinity of the Word."
+'''

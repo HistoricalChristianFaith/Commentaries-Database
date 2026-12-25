@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "29fd6b81c4cfda04"
+covering_hash = "25edd9178e42be33"
+input_count = 16
+text = '''
+Jesus' question about the coin raises a further one: if Caesar's image marks what belongs to Caesar, what bears God's? [Tertullian](#c-9aab75c8fd71b1d8) answers that the image of Caesar is on the coin and the image of God is on man, so that one is "to render to Caesar indeed money, to God yourself." [Origen](#c-8846153386a69291) looks instead for a hidden sense, in which Caesar's image is one that man himself has taken on and must cast off.
+
+**Why Jesus asks.** [Jerome](#c-54888ac6fdc3b59c), followed by [Bede](#c-87d4cf05e5c39752), says the question is no sign of ignorance: Jesus could certainly have known whose image was on the coin, but asks so that he may answer their words fittingly. [Bonaventure](#c-ffe59b4f013076c8) agrees that he does not ask from doubt, and offers three reasons: to confute them from their own response; or to show from the very form of the thing that a fair judgment should follow; or to show that each person is judged by the inscription he has written on the image of his mind.
+
+**"Caesar's."** [Jerome](#c-98cbc299b0c7a27f), whom [Bede](#c-c2407cc5947f0e06) follows, identifies this Caesar as Tiberius, not Augustus, and explains that all the Roman kings from Gaius Caesar on were called Caesars.
+
+**God's image in man.** [Augustine](#c-acff4561c62a656b) puts the point as a question: "If Caesar seeks his image on the coin, does not God seek His image in man?" [Bede](#c-c2407cc5947f0e06), in a second reading, says the soul is owed to God as the coin is to Caesar. Man was made in God's image but corrupted it by sinning, and so "his true and eternal good is to be imprinted anew through rebirth."
+
+**Caesar's image in man.** For [Origen](#c-8846153386a69291), man received God's image at his making and took on the earthy one after his disobedience; whoever does the works of "the ruler of these darknesses" bears that ruler's image. [Clement](#c-b5e2970c78144541) calls each passion a stamp upon us, which the Lord replaces with another, such as faith instead of unbelief. [Ambrose](#c-a5fa1446c9825069) says Christ does not have Caesar's image, "because he is the image of God", nor does Peter, who left everything to follow him; but whoever has riches is liable to Caesar. [Bonaventure](#c-ffe59b4f013076c8) takes the denarius as man, its image as the Trinity, and its inscription as his morals: divine through grace and justice, or Caesar's through cupidity and avarice.
+
+**The denarius as ten.** Because the denarius was worth ten coins, [Bede](#c-3dd285f6772bd7fa) elsewhere sees in it the ten commandments, which we are to offer to God our King by keeping the love of God and neighbor with an entire heart.
+
+**Tribute and its limit.** [Justin](#c-7197a69250231bf1) cites the exchange to show rulers that Christians readily pay their taxes, while rendering worship to God alone. [Ambrose](#c-6e56893bd4b7822c) turns it on the Arians who want a basilica given to the Emperor. He does not refuse tribute, but asks, "Can they in seizing the basilicas of the church offer Cæsar's penny?" In the church he knows only one Image, Christ, the Image of the unseen God.
+'''

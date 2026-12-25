@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "fa2cd9728a81dee3"
+covering_hash = "fa2cd9728a81dee3"
+input_count = 8
+text = '''
+[Jerome](#c-590276d7e8bec956) weighs the exact wording of Christ's reply. The questioners lied in saying they did not know, and to match their answer he should have said, "Neither do I know"; "but the truth cannot lie," so he said instead, "Neither do I tell you." The reply thus shows both that they knew and would not answer, and that he knew and would not tell, because they kept silent about what they knew.
+
+**Why he would not tell them.** [Augustine](#c-16f9deb0d8a6d9a8), in one sermon, has the Lord explain himself: he knows with what heart they said "We do not know," "not wanting to be taught, but fearing to confess." [Theophylact](#c-4b206686ab946a92) adds that an answer would have been useless: if they did not believe John, whom they thought greater than Jesus, when he testified to him, they would not have believed Jesus' own word, and could have twisted and mocked whatever he said. For [Cyril](#c-2f007783935c0d68) they were not then worthy to learn the truth, but to those who have believed in him Christ himself reveals it.
+
+**The enemies clothed with confusion.** In another sermon [Augustine](#c-3ceff292f928593e) sees a psalm fulfilled when this answer left them confounded: "I have prepared a lamp for Mine Anointed, His enemies will I clothe with confusion." The lamp is John, whose baptism they knew to be from heaven, though they would not accept the one to whom he bore witness. [Bede](#c-16d4de78f33d8733) reads the psalm the same way.
+
+**When truth should be withheld.** [Bede](#c-16d4de78f33d8733) draws a general rule: truth is concealed from a seeker mainly either because he is less able to understand it ("you cannot bear them now") or because his hatred or contempt for it makes him unworthy ("Do not give what is holy to dogs"). [Bonaventure](#c-a3431175474a1435), in the 13th century, cites the same two reasons from the Gloss, and says that those who deny the truth deserve to have knowledge of it denied them by the Truth. He takes two lessons for his readers: to conceal sacred mysteries from the malevolent, and to hide their own excellence.
+
+**Against Marcion.** [Tertullian](#c-98fdde9235186475) uses the scene to argue that Christ belongs to the God whose sacrament John administered, since he meant to censure them for not believing John. His closing remark on this verse is a retort, not a complaint against Christ. Had they called John's baptism merely human and been stoned, he says, another Marcion, a rival to Marcion, would have stood up to exclaim how different Christ's ways are from the Creator's, when he had knowingly set men on the very precipice: the way men speak of the Creator over his law of the tree. As it was, Christ met their refusal to say what they thought with "reprisals": "He returned evil for evil!"
+'''
