@@ -1,0 +1,25 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "c99364a326f076f1"
+covering_hash = "c99364a326f076f1"
+input_count = 30
+text = '''
+[Cyril of Jerusalem](#c-f6f709990e2f2efd) hears a covenant in the first petition: we ask God to forgive us as we forgive others, though the offences against us are "slight and trivial" and ours against God are great. On the second he raises a question that others here answer differently: are we asking never to be tempted at all?
+
+**"Forgive us our sins"**: [Ambrose](#c-53880d64cda10ef6) explains sin as a needless debt taken on from the devil, whose bond Christ destroyed with his blood. [Theodore](#c-aff80dce7f08e163) sees a remedy for those who strive after good yet fall involuntarily through weakness. [Cyril of Alexandria](#c-8f4025cb802a5fab) says the words teach humility and confession, but do not suit people who mean to go on in wickedness.
+
+**"For we also forgive"**: The one who composed this prayer will also judge it, says [Gregory the Dialogist](#c-39ea407df75e56ae): to say the condition without doing it binds us all the more, and to leave it out makes the prayer one he does not recognize. [Augustine](#c-6171cd3ff0b67dd7) compares a petition to an emperor: an emperor can be deceived, but God knows the lie and does not grant the request. For [Lewis](#c-5a67ef49b10ea9f9), in the 20th century, the hard part is forgiving the same offence each time it comes back to memory; he looks for something he has done that is open to the same charge.
+
+**Whom, and what, we forgive**: [Origen](#c-a0069c2706dd83ad) notes that Luke's "everyone in debt to us" does not seem to support forgiving only the penitent. [Theodore](#c-aff80dce7f08e163) speaks of forgiving those who repent and ask, though he also wants us to receive affectionately those who have injured us in any way. [Cyril of Alexandria](#c-8f4025cb802a5fab) sets a limit: we can forgive wrongs done to ourselves, not those against God's glory.
+
+**"Lead us not into temptation"**: [Tertullian](#c-971ced6f7094d16a) denies that God tempts: the devil does, while God proved Abraham's faith. [Titus of Bostra](#c-0e1f34041d01f85f) explains that God is said to do what he permits, when he does not hinder a temptation beyond our strength.
+
+**Asking not to be tempted?** [Cyril of Jerusalem](#c-f6f709990e2f2efd) suggests that "entering" temptation means being overwhelmed by it, as Judas was, while Peter swam through. [Bonaventure](#c-f52aae4bfcee15d1) likewise says we ask not to escape temptation, which proves a man, but to conquer it. [Ambrose](#c-53880d64cda10ef6) takes the words to mean temptation we cannot endure: like an athlete, one wishes for such as human nature can bear. [Cyril of Alexandria](#c-f1ef77c2aaf52d90) does tell us to pray not to be tempted, since even the bravest mind may give way; but if the contest must come, we should fight with all our strength. [Maximus](#c-adb5c9d4184ec060) takes the petition of lustful, self-induced temptations, not the involuntary troubles James tells us to count as joy. [Lewis](#c-5a67ef49b10ea9f9) says the Greek word means trying circumstances of every sort, so that the petition is essentially a request to God: "Spare us, where possible, from all crises, whether of temptation or affliction."
+
+**"Deliver us from evil"**: Several of these texts know Luke's prayer without this clause. [Augustine](#c-3451d4dc8e68e30c), followed by [Bede](#c-37b9f76fd9a52ef1), says Luke left it out to show that it belongs to the petition about temptation. [Origen](#c-81327c3160129c90) thinks Luke virtually taught it, the shorter form being given to a disciple who had already been helped. As for the evil itself, [Cyril of Jerusalem](#c-f6f709990e2f2efd) names the devil, [Ambrose](#c-53880d64cda10ef6) sin. [Macarius](#c-d3a3dc4b42f55d9c) says we must pray this because human nature cannot withstand the devil without the Holy Spirit.
+
+**Turned to other questions**: Against Marcion, [Tertullian](#c-5ddb8368aa7f1768) argues that the prayer can only address the Creator, who can retain sins as well as forgive them and who condemned the tempter from the beginning. [Theodoret](#c-455950c54cbf8d1b) cites the petition about temptation in arguing that one may escape violent enemies, and all the more refuse their order to kill oneself.
+'''
