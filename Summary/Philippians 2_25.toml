@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "57f4511821318c8d"
+covering_hash = "57f4511821318c8d"
+input_count = 10
+text = '''
+Paul has promised to send Timothy soon, but because he still speaks of some delay, [Victorinus](#c-2946b52cb7903a35) explains, he sends Epaphroditus now. The commentators weigh the titles Paul gives him, above all "your messenger", where several of them read the word as apostle: does it mean a man sent, a teacher, or a bishop?
+
+**"Your messenger."** For [Victorinus](#c-6c4c704795336cfd) the title is a broad one: "Everyone who is sent on account of the gospel can rightly be called an apostle." [Ambrosiaster](#c-ab8a534fdffa864e) says that Paul himself made Epaphroditus their apostle, by sending him to exhort them. [Chrysostom](#c-cc6ce931f2410e4c) takes Paul to mean "I give you your own", or perhaps that he is sending them their teacher. [Theophylact](#c-c9180d53c06c3323) also gives two readings: Paul is returning the man they had sent to him, or "apostle" means their teacher. [Aquinas](#c-f7cccd6ea4063c4b) explains the word as "teacher", and says that Epaphroditus was the Philippians' bishop, sent by them to serve Paul.
+
+**An apostle as bishop.** [Theodoret](#c-6095d5b69836d058) takes "apostle" to mean that the Philippians were entrusted to the care of Epaphroditus, so that the "bishops" of the letter's opening were presbyters under him. Commenting on that opening, [Theodoret](#c-c1979192b93be721) argues that one city could not have had many bishops and that presbyters then bore both names, whereas Epaphroditus, having the title of apostle, held a bishop's charge. [Pacian](#c-41c58413e8389ae6) cites the verse to show that bishops too are named apostles. He argues that if the power to baptize and anoint came down to them from the apostles, so did the right of binding and loosing. Although "for our sins it be presumptuous in us to claim" it, he adds, God, who has granted bishops even the name of his only Beloved, will not deny it to them.
+
+**"My brother, and companion in labour, and fellowsoldier."** [Chrysostom](#c-cc6ce931f2410e4c), followed by [Theophylact](#c-c9180d53c06c3323), notes that Epaphroditus is praised as Timothy was, and that "fellow-soldier" says more than "fellow-worker": a man might help in quiet times, but this one shared the dangers. [Aquinas](#c-f7cccd6ea4063c4b) explains each title: brother on account of the one Father, fellow worker in preaching, fellow soldier because they suffered tribulation together. [Ignatius](#c-e8a90db7961522fa) takes up the last title for himself, writing as a "fellow-soldier" who only admonishes and does not ordain things as an apostle.
+
+**"He that ministered to my wants."** [Theodoret](#c-6095d5b69836d058) explains that Epaphroditus had brought the money the Philippians sent. He also finds a hint in the wording that they owed this service, as those who minister to the public owe their contributions.
+'''

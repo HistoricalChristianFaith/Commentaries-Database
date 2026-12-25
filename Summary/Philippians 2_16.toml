@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "4c98b8417065052d"
+covering_hash = "4c98b8417065052d"
+input_count = 11
+text = '''
+Two main questions come up in these commentaries. One is what the "word of life" is that the Philippians hold: Christ himself, as [Victorinus](#c-bfa02a7514b51601) says, or the preaching, as [Theodoret](#c-c76e15505cb875ae) says. The other is why their holding it should be Paul's glory when Christ comes, which [Archelaus](#c-adcbc3e69c243bc5) explains by the picture of a governor awaiting his king.
+
+**"The word of life."** For [Victorinus](#c-bfa02a7514b51601) it is Christ himself: to possess the word of life is to know him, since "what was made in Christ was life." [Theodoret](#c-c76e15505cb875ae) takes it as the preaching, so called "since it procures eternal life," and reads "holding" as paying heed to it. [Aquinas](#c-bc31915cc61744d7) explains it as the word of Christ, and says believers are light inasmuch as they have some of the light of the Word of God. [Chrysostom](#c-4535de967a3b8a4b), followed by [Theophylact](#c-32ca8b16f41f7f7f), understands it as having the seed of life within oneself, already a pledge of what is to come; Chrysostom infers that all the rest are dead, or they too would be said to hold it.
+
+**Giving life to others.** [Gregory of Nazianzus](#c-88ef2126d9ba3e4d) turns the phrase outward: to hold forth the word of life is to become "a quickening power to others." [Theophylact](#c-32ca8b16f41f7f7f) offers a similar sense as an alternative to his first: as the luminaries enliven bodies by warming them, so believers should strive to be a life-giving force for the rest of mankind. [Bonaventure](#c-c2bea8c13772737f) applies the words to subdeacons, who enlighten by word and example and "hold fast the words of the Epistles."
+
+**"That I may rejoice in the day of Christ."** [Archelaus](#c-adcbc3e69c243bc5) compares Paul to a governor who wants to present his province obedient and blameless when the king arrives, and so be honoured himself: when Christ comes and sees that the apostle's teaching has proved profitable in us, and that he has not run or laboured in vain, he will give him "the crown of recompense." [Chrysostom](#c-4535de967a3b8a4b) has Paul share in his hearers' good deeds, their virtue being great enough to save them and make him illustrious as well. He calls it a strange boasting for a man scourged and reviled for our sakes, and says that this is why Paul adds "in the day of Christ." [Aquinas](#c-bc31915cc61744d7) draws a rule from it: subjects should act well so that it redounds to the glory of their prelates.
+
+**"Not run in vain, neither laboured in vain."** [Aquinas](#c-bc31915cc61744d7) distinguishes the two: preaching is a "running" because of Paul's agility in travelling from Jerusalem to Spain, and a "labor" because of the contradictions and punishments he suffered. [Ambrose](#c-fe6a8a5220520d69) sets Paul's words beside Christ's own, "I have laboured in vain": it was through Christ, who was disgraced and set at nought, that Paul could say the opposite, for Christ did this to confer on his servants the fruit of good works and the glory of preaching the Gospel.
+'''
