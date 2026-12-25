@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "982887e05b4e3b5d"
+covering_hash = "982887e05b4e3b5d"
+input_count = 8
+text = '''
+Paul takes himself as the example: even he would bring the Corinthians no profit by speaking in tongues they do not understand. Some of the commentators here explain why he argues in his own person; some, what he means by revelation, knowledge, prophecy and doctrine. [Ambrosiaster](#c-bee0787331d6fcf0) does not separate the four: all "signify one thing; for no one will be able to teach unless he is understood."
+
+**"If I come unto you."** [Chrysostom](#c-2530d9bb5ad738f8) says it is Paul's constant way to work out disagreeable topics in his own person. Here it shows that he seeks his hearers' profit and bears no grudge against those who have the gift. [Theodoret](#c-ae315b6b08f1a2fb) sees in it a comfort to those being accused. [Aquinas](#c-91ac431853f85f20) draws out the argument: Paul has the gift no less than they do, so if they would gain nothing from him when he spoke only in tongues and did not interpret, neither would they from one another. He adds that "tongues" here can mean an unknown language or any sign that is not understood.
+
+**The four terms.** [Origen](#c-d5af4ac28719ac28) calls revelation the state of a mind that has come to be outside earthly things and put away every fleshly activity by God's power, though perhaps knowledge of things to come can be called revelation too. Prophecy makes unseen things known through speech, and teaching is instruction given to the many. Whoever has grasped the strict meanings, he allows, may use the names more loosely.
+
+[Theophylact](#c-efa0d98bf74f5385) makes prophecy the broader term, covering past, present and future. Revelation is one form of it, as when the thoughts of each are disclosed before many; [Theophylact](#c-c5b70c7d3a4fa391) later points to Daniel's revealing the meaning of Nebuchadnezzar's dream. Knowledge explains God's mysteries, and teaching concerns now virtue, now dogmas. He also reports that others took "revelation" as saying something clear and easily understood.
+
+[Aquinas](#c-91ac431853f85f20) distinguishes the four in two ways. By subject, revelation concerns divine things; knowledge, those earthly things that build up faith; prophecy, taken here in a special sense, future events only; and teaching, moral acts. By source, revelation is divine light infused suddenly, and prophecy the same light infused successively; knowledge comes naturally through one's own study, and teaching from someone else.
+
+**Four senses of Scripture.** [Cassian](#c-8451e1779859ae92), in a conference of Abbot Nesteros, finds four kinds of interpretation in the verse. Revelation is allegory, which uncovers what is hidden under the historical narrative, as when the rock is Christ. Knowledge is the moral sense, which discerns what is useful and good in practice. Prophecy is the anagogical sense, which applies the words to things future and invisible. Doctrine is the plain historical exposition, with no more secret sense than the words declare.
+'''

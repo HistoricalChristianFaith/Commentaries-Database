@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8f1be3c880f10220"
+covering_hash = "8f1be3c880f10220"
+input_count = 6
+text = '''
+[Chrysostom](#c-b04a47f718a1b1d5) hears Paul shaming the Corinthians by the example of the other churches, which hold the same law: "neither first, nor alone are ye believers, but the whole world." [Theodoret](#c-6507ada11aff52c7) draws the practical conclusion: they should not be content with what is their own, "but follow the laws of the churches." [Ambrosiaster](#c-ae26280a74274f9e) takes the rebuke differently, as aimed at the Corinthians' pride about the faith itself.
+
+**The rule they resist.** [Theophylact](#c-f6e2d3e7fddcf578) reads the verse as a reply to an imagined objector who will not accept that wives should be silent in the churches. Paul asks whether they resist because they are the teachers from whom the preaching passed to the rest, or because the faith was established among them alone. [Origen](#c-a20d61eaa33d9900) says that God sent his word into the world, and has Paul ask whether "the truth and the ecclesiastical rule" reached the Corinthians only.
+
+**Two questions, two excuses.** For [Chrysostom](#c-b04a47f718a1b1d5), each question removes a plea. They cannot say that, as teachers of the rest, it would not be right for them to learn from others; nor that the faith stayed in their city, so that no precedent from elsewhere need be received. He notes that Paul can also use the spread of the faith to encourage, as when he tells the Thessalonians that the word of God sounded forth from them. [Aquinas](#c-bce5357e4519d4e6) traces such contradiction to "singularity", which can come from being first in some good or from excellence. The first question denies that the Corinthians were first: the church of the Jews could have objected to rules made against its own, since it had the word of God before them. The second denies that they excel, since others have believed too; so they ought to do as the others do.
+
+**Conferring a favor.** [Ambrosiaster](#c-ae26280a74274f9e) says the Corinthians were puffed up, as though salvation had been promised to them and the other nations were being called by their example, or as though no one else could receive God's grace. They boasted as if, in believing, "they were conferring a favor rather than receiving one", like a buyer who knows that no one else wants the goods and so approaches the purchase with disdain. Against the notion that no one would believe if they did not obey, he cites what the Apostle says to the Jews in Acts 13:46: since they rejected the word, "behold, we turn to the Gentiles".
+'''

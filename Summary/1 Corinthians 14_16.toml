@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "52ceb6b5be8f9883"
+covering_hash = "52ceb6b5be8f9883"
+input_count = 11
+text = '''
+To "bless with the spirit" here is, for [Ambrosiaster](#c-87a66a02e70f0ee3), to speak God's praise in a tongue the hearers do not know. The unskilled man, not understanding, does not know where the prayer ends and does not answer "Amen", that is, "true"; yet it is through those who answer that the prayer is confirmed, so that what is said may be confirmed in the minds of the hearers.
+
+**"The room of the unlearned":** [Chrysostom](#c-520bde83733bfaff) takes the "unlearned" to be the layman, who suffers "no little loss" when he cannot say the Amen. [Theodoret](#c-f4ebfc67bc52bbcd) explains the word by a common usage: people also call those outside the army laymen. [Aquinas](#c-12ab6e163f9717a5) describes the ignorant man as one who knows only the tongue in which he was born, and he sets the verse in public prayer, where a priest sometimes says things he does not himself understand and sometimes things he does.
+
+**Why the Amen fails:** [Chrysostom](#c-520bde83733bfaff), followed by [Theophylact](#c-7ea82a5a8bc334b8), points to the closing words "forever and ever": when these come in a foreign tongue, the layman misses his cue. Chrysostom has in mind a speaker who neither knows what he is saying nor can interpret it.
+
+**What "Amen" means:** [Jerome](#c-5f0dfe4ffa63ef44) calls it the hearer's assent and "a seal of truth", so the unlearned man cannot answer that a thing is true unless he has understood it. In a letter [Jerome](#c-aae023c6256f68ca) applies this to preaching: no one can confirm what has been preached without understanding it. [Aquinas](#c-12ab6e163f9717a5), who renders the word "let it be done" or "it is so", allows that a hearer who does not understand could still conform himself to the blessing, "but only in a general way", knowing that a blessing is being given but not what good is being said.
+
+**In the liturgy:** [Theodore](#c-a7a4706f44bd14d0) uses the verse to show that the congregation must say "Amen" to signify its agreement with the priest's prayers and thanksgivings. Speaking of baptism, [Theodore](#c-279294a5ceae579e) says that the candidate, who must keep silent, gives the same assent by bowing the head. [Aquinas](#c-12ab6e163f9717a5) asks why blessings are then not given in the vernacular. He answers that this probably happened in the early Church, but that the faithful were later instructed and know what they hear in the common office, where blessings are in Latin.
+'''

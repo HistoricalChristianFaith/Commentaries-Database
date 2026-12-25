@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c349a8b3bfbb63c8"
+covering_hash = "c349a8b3bfbb63c8"
+input_count = 19
+text = '''
+[Chrysostom](#c-0af7c3357ff43421), followed by [Theophylact](#c-f1ecfe6e062418aa), reads the command as the next step in Paul's ordering of worship: after the disorder in the use of tongues and prophecy, he turns to the disorder that came from women. Chrysostom reasons that if those moved by the Spirit may not speak whenever they will, "much less" may "those women who prate idly and to no purpose." [Theodoret](#c-1719e44286a6e2b6) starts from the women's gifts instead: since they too enjoyed the spiritual grace, as Joel foretold, a law was needed for them also.
+
+**What of women who prophesied?** [Tertullian](#c-6a6f0c7a603eb2d7) takes the silence to mean that women should not speak "for the mere sake of learning"; that they have the right of prophesying, he says, Paul has already shown by veiling the woman who prophesies. [Origen](#c-f091c96ac288908f) answers the disciples of Priscilla and Maximilla, who appealed to Philip's four prophesying daughters. He asks for the signs of prophecy in their own women, and argues that Philip's daughters, Deborah, Huldah and Anna did not address the people or speak in the church. Even a woman granted to be a prophetess "is not permitted to speak in the church." Women may be "teachers of what is good," but not so that men sit and listen to them. [Aquinas](#c-22ec122066e04f3a) distinguishes revelation, which women receive as men do, from its manifestation: they are excluded from the public kind but permitted the private, "because it is not preaching but manifesting."
+
+**"As also saith the law"** [Origen](#c-816a2f0881ad2c2f), [Theodoret](#c-b95129a87b6c9a3d) and [Chrysostom](#c-0af7c3357ff43421) each find this law in the sentence of Genesis on the woman and her husband. Chrysostom adds that Paul wrote "being in subjection" where one expects "to be silent" because it says more: silence with fear, owed to husbands and still more to teachers and the assembly. [Ambrosiaster](#c-f85d71dcabc86760) cites the same sentence and gives two reasons for the subjection: woman is from the man, and through her sin entered. [Aquinas](#c-22ec122066e04f3a) argues that teaching implies presiding, which does not suit those who are subject, and grounds that subjection in his claim that women are "deficient in reasoning."
+
+**Teaching and priestly office** [Tertullian](#c-07cb7a9b6bb52d1e) elsewhere extends the ban to teaching, baptizing, offering and any "manly function," let alone priestly office. The [Apostolic Constitutions](#c-c7a781985ce97689) forbid women to teach in the church, but let them pray and hear, arguing that Jesus sent out no women to preach although his mother, Mary Magdalene and others were there. [Aquinas](#c-a6386697496b444c), in another work, still allows a woman to give "familiar instruction to some privately."
+
+**Silence as a practice** [Cyril of Jerusalem](#c-d11c9e9c3c7e8b15) has the young women sing or read so quietly that others do not hear, and the married woman pray with moving lips and unheard voice, that "a Samuel may come" and her barren soul give birth to salvation. [Ambrose](#c-7fb8ce438726bbc3) argues from the greater to the less: if women keep silence in churches "even about divine things," virgins should be all the more sparing in conversation. [Ephrem](#c-d42a5064872d7ab3) calls the silence that seals Eve's mouth "beneficial," but says she "will also serve again as a harp to sing the praises of the Creator."
+'''

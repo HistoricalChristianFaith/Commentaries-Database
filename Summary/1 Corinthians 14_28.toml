@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "650821096682752f"
+covering_hash = "650821096682752f"
+input_count = 6
+text = '''
+[Ambrosiaster](#c-b1b86efeb4a1d545) explains the silence by what is useful to the congregation: "in the church that man ought to speak who profits all." The second half of the verse is read in two ways: he and [Aquinas](#c-38ae76e36e80de6e) take "let him speak to himself, and to God" as directing the speaker to silent prayer, while [Chrysostom](#c-bdd5543257f55e73) and [Theophylact](#c-b640518cdb1021f9) hear in it a permission that is really a rebuke.
+
+**"Let him keep silence in the church."** [Chrysostom](#c-bdd5543257f55e73) explains that one who speaks in a tongue "is not sufficient of himself": if he has both gifts he may speak, and if not, only with an interpreter's help. Paul sets no such condition for the prophet, who is himself an interpreter, but of God. [Aquinas](#c-38ae76e36e80de6e) takes the silence to mean not speaking or preaching to the multitude in a strange tongue, because they do not understand him. [Theophylact](#c-b640518cdb1021f9) adds that he would appear to them as a foreigner. [Theodoret](#c-cd77806c651d22fd) looks to the motive: it is "most absurd to use the divine gift out of rivalry and not for benefit."
+
+**"Let him speak to himself, and to God."** [Ambrosiaster](#c-b1b86efeb4a1d545) hears an instruction to pray silently within oneself, or to speak to God, "who hears all things that are mute." [Aquinas](#c-38ae76e36e80de6e) also thinks of silent prayer, or of meditation, which is fitting because the speaker does understand himself; he cites Job 10:1 as an example.
+
+**A permission that rebukes.** For [Chrysostom](#c-bdd5543257f55e73), followed by [Theophylact](#c-b640518cdb1021f9), these words are a concession to someone too vainglorious to stay silent: if he must speak, let it be without noise. Chrysostom explains this as speaking mentally or quietly, Theophylact as speaking secretly, so that God alone hears. Chrysostom says Paul here neither commands nor forbids speaking in tongues, but shames such people "more even by his permission," as when he says, "if any hunger, let him eat at home." Theophylact puts it more strongly: Paul "seems to permit, yet at the same time forbids."
+
+**Able to be silent.** [Severian](#c-cf4c826541fe54ea) draws a contrast between spirits. One who speaks in the Holy Spirit speaks when he chooses and can then be silent, like the prophets; those possessed by an unclean spirit speak even against their will, and say things they do not understand.
+'''

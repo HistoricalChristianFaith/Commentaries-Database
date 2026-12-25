@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d344197e54fcf50a"
+covering_hash = "1e24692d853db6e4"
+input_count = 11
+text = '''
+Paul has just told a prophet to fall silent when something is revealed to another. [Thomas Aquinas](#c-18cebea5562dc4c5) hears this verse answering an excuse: I cannot be silent, because I cannot hold back the Spirit who speaks in me. The excuse is worthless, he says, because the Spirit does not compel a prophet in such a way that he cannot keep silence. The commentators differ over what "subject" means, and to whom the spirits are subject.
+
+**Subject to the prophet's own will.** [Aquinas](#c-18cebea5562dc4c5) sets a limit here. Prophets do not command the spirit as to knowledge, for he cites Gregory that "The spirit of prophecy is not always present to the prophets" and that they know only when God touches their hearts. The spirits are subject to them as to declaring, "because it is in their power to declare when they wish or not to declare the things revealed." [Theophylact](#c-88b326b770482e6d) reports a similar reading from "some": the pagan oracles, once a demon seized them, could not be silent even if they wished, but for the holy prophets speech and silence depend on their own will.
+
+**Subject to another prophet.** [Theophylact](#c-88b326b770482e6d) first explains the words differently, as consolation for the one told to be silent: the gift in you is subject to the gift of another who has been stirred to prophecy, so you ought all the more not to object. [Theodoret](#c-bb4c0efc8456b641), who takes "spirit" to mean the gifts, gives examples of such order: Joshua was subject to Moses, Elisha to Elijah, the multitude of the prophets to Elisha, and Timothy and Titus to Paul.
+
+**A rebuke to rivalry.** [Chrysostom](#c-fba569791d2f9ed0) takes "spirit" as the gift's actual working. If even that is under subjection, all the more can its possessor not justly be contentious.
+
+**Against prophecy in a trance.** [Bede](#c-ad1b41be06142ff6) uses the verse to refute those who, like the Cataphrygians, claim that the prophets spoke in a trance, unaware of the wise words they uttered: the prophets "knew by reason when to speak and when to be silent." [Jerome](#c-d57a326f363e91d0) argues against Montanus from the verses around this one: whoever falls silent by his own will to give place to another can both speak and be silent when he wishes, while one who speaks in ecstasy, "that is, unwillingly," controls neither.
+
+**The Spirit as helper.** [Ambrosiaster](#c-1bb6af28fb6b0100) understands the one Spirit who is poured into both those who foretell and those who disclose the Scriptures. He is called subject because he helps good endeavors, "for he seems subject who completes what another has begun."
+
+**Whose spirit?** [Origen](#c-f63d05a3bf670200), discussing how John the Baptist could be called Elijah, sets out an argument that uses this verse to show that the spirits given to the prophets by God are spoken of as in a manner their own. So John could come in Elijah's spirit, and the Holy Spirit might even be called the spirit of Elijah or of Isaiah. In a fragment on this verse, [Origen](#c-5e97c0aeb61091f0) adds that, though the spirits are subject to the prophets, "it is the souls of the prophets that prophesy."
+'''
