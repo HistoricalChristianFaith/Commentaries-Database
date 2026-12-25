@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "7af8652082b91c4e"
+covering_hash = "7af8652082b91c4e"
+input_count = 10
+text = '''
+These commentaries take up what kind of necessity lies in Christ's "I must walk" ([Cyril](#c-bbcf16c99de3137f), [Bonaventure](#c-9f851478556be2c0)), how the three days are to be counted ([Theophylact](#c-4972b0276ae996aa)), and why a prophet cannot perish outside Jerusalem ([Ephrem](#c-61165a6fad4a5c02), [Origen](#c-e895c2eb928325f5)).
+
+**"I must."** [Cyril](#c-bbcf16c99de3137f) hears no fear of Herod here and no necessity laid on Christ: he would go wherever he chose, "by the power of His own will", until of his own accord he met his end on the cross. His killers therefore have no victory to boast of. [Bonaventure](#c-9f851478556be2c0) also denies compulsion, but he does speak of a necessity, that of the divine disposition: God had preordained the time and place of the passion, and the prophets had foretold it.
+
+**The three days.** [Theophylact](#c-4972b0276ae996aa) would have the reader pause after "today" and "tomorrow": Christ will stay for some time working miracles, and then go to Jerusalem. The first two days are counted off only to point to the third, and the three stand not for exactly three days but for a larger number, though still for no very long time. [Augustine](#c-bee1b7ce08c44c01) uses this verse to show that the preceding saying about being "perfected" on the third day is figurative, since Christ did not suffer on the literal third day after it. He refers that saying to the Church, to be perfected in the resurrection.
+
+[Bonaventure](#c-9f851478556be2c0) also reports several mystical readings of the three days, among them passion, burial and resurrection; compunction, confession and satisfaction; and purgation, illumination and perfection. He draws the lesson that one must always make progress in the good, nearing the heavenly Jerusalem by the affections of heart and mind, not by bodily steps.
+
+**Why Jerusalem.** [Ephrem](#c-61165a6fad4a5c02) sees the place prefigured in Moses' command to sacrifice in one single place. Because Christ could not die outside Jerusalem, neither Herod at Bethlehem nor the Nazarenes killed him, though both will answer for his death. For [Bonaventure](#c-9f851478556be2c0) it was fitting that the supreme king, teacher and priest should die in the royal, teaching and priestly city; he notes that Christ was condemned there but suffered outside the gate. [Theophylact](#c-4972b0276ae996aa) warns that "impossible" does not mean the Jews were forced to kill him. It describes their murderous intent, as one might say a road cannot be free from blood while a robber lies in wait on it. [Cyril](#c-ee15de1235d6c37d) takes the words as showing Jerusalem guilty of the blood of many saints, and so about to be cast out of God's spiritual family.
+
+**The Jerusalem above.** [Origen](#c-e895c2eb928325f5) asks whether a prophet killed elsewhere, after the city's destruction, would prove Christ's word false. He suggests that perhaps every righteous person is in Jerusalem, since no one outside it can suffer for the sake of the word. He adds that the Jerusalem above, free from servitude to sin, does not itself kill the prophets. In another passage [Origen](#c-ec6c88dce373d01f) links this perishing with losing one's life for Christ's sake and finding it: Christ had to suffer in the earthly Jerusalem so as to make "the first-fruits" of the resurrection in the Jerusalem above, doing away with the earthly city and its worship.
+'''

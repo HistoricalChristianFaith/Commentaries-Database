@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "481c13d00ea28e41"
+covering_hash = "13c59fb376ed5a46"
+input_count = 7
+text = '''
+Christ's question does not make the slain Galileans innocent. [Cyril of Alexandria](#c-cf39b785fdc32655) says He admits that they were sinners, but does not judge that they suffered because they were worse than those who did not suffer; [Theophylact](#c-b1de782d04e4ca14) reads the answer the same way.
+
+**Why the question arose.** [Cyril](#c-cf39b785fdc32655) identifies these Galileans as followers of Judas of Galilee, who refused to call Caesar master and forbade the sacrifices appointed for the safety of the Emperor and the Roman people. It was generally believed that they were most justly punished, he says, and the rulers told Christ of them to learn what He thought, eager to stir up the people's hatred against Him. [Theophylact](#c-b1de782d04e4ca14) draws a warning against sedition: one must not seek glory for oneself "under the pretext of piety" and meanwhile stir up internal strife.
+
+**Judging by what people suffer.** [Bonaventure](#c-12b6fe550453f020) says that those who judge by outward appearances often take great suffering as proof of great sin. This is rash, because "the judgments of God are secret": he cites Ecclesiastes, where evils befall just men as though they had done the works of the wicked, while some wicked men are secure. The right response is fear, not rash judgment.
+
+**Why these and not others.** [Titus of Bostra](#c-26f58b7bff511819) holds that punishments of the guilty happen by God's will as well as the judge's authority, even if the judge has some other object than strict conscience. [Chrysostom](#c-f82c04e59d02510d) says God permitted these deaths so that the living heirs of the kingdom might be dismayed by others' dangers. Asked whether a man is then punished so that another may become better, he answers no: "he is punished for his own crimes", and those who see it gain an opportunity of salvation. [Chrysostom](#c-69393c929e600951) elsewhere explains that God punishes some sinners now, appointing them a lighter punishment hereafter or perhaps releasing them entirely. Others He leaves unpunished so that by repentance they may escape both present and future penalties; if they continue in sin, they suffer greater torment.
+
+**What their fate signifies.** [Bede](#c-3a2905c3cfe1f052) also reads the event symbolically: Pilate is the devil, the blood is sin, and the sacrifices are good actions. The two are mingled when the devil taints the alms, prayers or fasting of the faithful with such things as lust, hatred, envy or desire for praise, so that these deeds benefit nothing to those who offer them.
+'''

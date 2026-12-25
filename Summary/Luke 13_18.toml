@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "9358cbf2ab1f4971"
+covering_hash = "9358cbf2ab1f4971"
+input_count = 10
+text = '''
+Jesus asks what the kingdom of God is like, and answers with the mustard seed. Several commentators explain what "the kingdom" means here. [Jerome](#c-fac293c30c0f378b), followed by [Bede](#c-a04615dc482a9f99), says it is the preaching of the Gospel and the knowledge of the Scriptures that leads to life; [Ambrose](#c-0e97145a9d40ec3b) says it is faith; [Maximus of Turin](#c-3e97d4ee78147ac5) looks instead at the seed that became a tree, and thinks it is more properly compared to Christ himself than to the martyrs.
+
+**The kingdom as preaching and knowledge.** [Cyril of Alexandria](#c-90aa8c26bea293b2) explains that the preaching of the Gospel is called the kingdom because through it we gain the right to share Christ's kingdom. Like the seed, it began small, addressed to a few in Judaea, and then spread to all nations. [Bonaventure](#c-af674f5b9dbd4e86), citing Bede, takes the kingdom here as the knowledge or doctrine of truth. It is rightly called a kingdom, he says, because the kingdom of heaven is nothing other than the perfect knowledge of divine truth, as John 17 says that eternal life is to know God and Jesus Christ. For him the parable teaches continual progress in that knowledge.
+
+**The kingdom as faith.** [Ambrose](#c-0e97145a9d40ec3b) says to look at the nature of a comparison, not its appearance. Since the Lord elsewhere likens faith to a grain of mustard, "faith surely is the kingdom of heaven and the kingdom of heaven is faith". Mustard seems cheap and simple until it is ground; so faith, ground by adversities, pours out its power and fills others too, as happened with the martyrs. [Bede](#c-a04615dc482a9f99) finds the likeness in the fervor of faith, or in mustard's reputation for expelling poison, since perfect faith conquers perverse doctrines by its simplicity and humility.
+
+**Christ as seed and tree.** [Maximus](#c-3e97d4ee78147ac5) had earlier likened mustard to the martyrs, but thinks these words fit Christ more properly: a seed when he suffers, a tree when he rises.
+
+**Whose kingdom?** Arguing against Marcion, [Tertullian](#c-104114d44e6ab9e7) says the man who sows is Christ and the seed is the word of the gospel. The garden, whether the world or man, is called "his", yet it belongs to the Creator, so the sower is shown to be the Creator. Even if the sower were anyone who receives the seed in his own heart, he adds, the parable would still suit only the Creator, because the severe judgment that closely follows the kingdom does not fit Marcion's "most lenient god".
+
+**A living Church.** In the 20th century [Tolkien](#c-a1ba102c4dc97a5d) uses the image against what he calls the Protestant "search backwards" for simplicity, which he thinks mistaken and vain, though he grants it some good or at least intelligible motives. The Church was not meant "to be static or remain in perpetual childhood", so it is vain to dig for the seed, whose powers now reside in the Tree. Its keepers must still prune and tend it, but will do harm if obsessed with going back.
+'''
