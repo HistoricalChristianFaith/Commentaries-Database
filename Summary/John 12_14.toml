@@ -1,11 +1,11 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-24"
+generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "9bae54f79723a87f"
-covering_hash = "9bae54f79723a87f"
-input_count = 10
+input_hash = "2a3b2169b33c062a"
+covering_hash = "2a3b2169b33c062a"
+input_count = 12
 text = '''
 Why did Jesus ride at all? [Cyril of Alexandria](#c-d90cd1dadf153610) notes that he did so on this occasion only. The distance does not explain it, being no more than fifteen furlongs, nor does the crowd, since he had been among crowds before without riding. He did it to indicate that he was about to make the unclean among the Gentiles his new people, and to lead them up to righteousness and to the Jerusalem above.
 
@@ -13,9 +13,9 @@ Why did Jesus ride at all? [Cyril of Alexandria](#c-d90cd1dadf153610) notes that
 
 **"When he had found."** The other Gospels say that disciples were sent for the animal. [Chrysostom](#c-f4a0067ea465c6d0) thinks it likely that both things happened: while the disciples were bringing the loosed ass, Jesus found the colt and sat on it. [Theophylact](#c-6019d5341831e9f0) sees no disagreement, only brevity: Jesus "found" it when the disciples had untied and brought it. [Aquinas](#c-6b4f0ed47856ff9a) explains the brevity by John's having written last, summarizing what the others had told. [Origen](#c-9b27387c9db0d718) instead finds meaning in Jesus' finding it himself: the small animal gave a benefit that came not from men or through men, but through Jesus Christ.
 
-**One animal or two?** [Bonaventure](#c-8a5855509a27cec4) holds that Jesus rode both, first the she-donkey, before the crowds met him, and then the colt, for the sake of the figure: the old synagogue, then "the untamed gentile world." He rejects the explanation some gave, that Jesus changed mounts because the colt was bucking; he does not believe it would ever buck under the Lord.
+**One animal or two?** Matthew speaks of an ass and a colt. [Origen](#c-aa245f7f3eeea1a8), who takes Matthew to say that Jesus sat on both, presses those who find only history there: why were two beasts needed for a journey of fifteen stades, and how did the ride deserve to be recorded? Nor does he think it worthy of the Son's divinity to say, on the surface sense, that he had need of an ass and a foal. [Jerome](#c-d98d3e2c486e281e) says that, according to the letter, Jesus did not sit on both in so short a stretch, but either on the ass or, more fittingly, on the colt. Since he finds in the history "either impossibility or unseemliness," he turns to a higher sense: the ass that had drawn the yoke of the law is the synagogue, the "frisky and free" foal is the Gentiles, and of the two disciples one was sent to the circumcision, the other to the Gentiles. [Bonaventure](#c-8a5855509a27cec4) holds that Jesus did ride both, first the she-donkey, before the crowds met him, and then the colt, for the sake of the figure: the old synagogue, then "the untamed gentile world." He rejects the explanation some gave, that Jesus changed mounts because the colt was bucking; he does not believe it would ever buck under the Lord.
 
 **A humble king.** [Cyril](#c-d90cd1dadf153610) also sees a lesson in self-restraint: amid the shouting, Jesus teaches us "not to be lifted up by praises." [Bonaventure](#c-8a5855509a27cec4) says that the true King, though he allowed royal honor, came without a multitude of horses, and cites Augustine that he was a king "who rules minds," not one who exacts tribute or arms an army. [Tertullian](#c-e8b1405ae5876992) turns the scene against the crowns of Roman state honors: Christians belong to Christ, and need not mind the crowned state horses, for their Lord entered Jerusalem with "not even a donkey of his own."
 
-**"As it is written."** [Bonaventure](#c-8a5855509a27cec4) says John adds this lest anyone think the ride happened by chance. [Augustine](#c-8de7a1b9cf92ff06), comparing the forms in which the evangelists quote the prophet, says that they differ in wording but express an identical sense.
+**"As it is written."** [Bonaventure](#c-8a5855509a27cec4) says John adds this lest anyone think the ride happened by chance. [Augustine](#c-8de7a1b9cf92ff06), comparing the forms in which the evangelists quote the prophet, says that they differ in wording but express an identical sense. [Origen](#c-aa245f7f3eeea1a8) asks how those who stand on the letter, if the prophecy predicts simply the ride itself, can explain what follows in Zechariah, where the king destroys chariots from Ephraim and the warrior's bow.
 '''
