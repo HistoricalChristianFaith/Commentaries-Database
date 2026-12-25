@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "295d7b0ac116a25d"
+covering_hash = "295d7b0ac116a25d"
+input_count = 20
+text = '''
+[Chrysostom](#c-f99d83faf70e1ef0), followed by [Theophylact](#c-8d661469f8ec404a), hears indignation in this verse: Paul answers people who mock him as weak and want to test whether Christ is in him, and warns that they will find out if they give him cause. Other writers take up the words "Christ speaking in me" to ask whose authority stands behind an apostle's words, and what they show about Christ himself.
+
+**"Ye seek a proof."** For [Ambrosiaster](#c-1f4047389282053a), they seek it by disobeying Paul's precepts, to see whether he would dare to punish. [Chrysostom](#c-a890b304a9b66a23) denies that Paul punishes because they ask for proof: had he wanted that, he would have punished them when they first sinned, not put it off. [Theophylact](#c-8d661469f8ec404a) says that Paul, if compelled to punish, would do so because they "sin incurably", not in order to give them experience of Christ's power, though they would then learn what they wanted to know.
+
+**"Christ speaking in me."** [Chrysostom](#c-1b9f2444244bfc68) notes that Paul does not say "a proof of me", which shows that "it was against Him they sinned"; and "speaking", not merely "dwelling", shows that his words are spiritual. [Aquinas](#c-001b23fe05e803e8) finds here an authority from Christ to punish and forgive: whether he passes sentence, forgives or preaches, Paul speaks from Christ, the "principal cause" of his words.
+
+**"Mighty in you."** [Ambrosiaster](#c-1f4047389282053a) points to the miracles they had seen in Christ's name, which drew them to the faith; [Aquinas](#c-001b23fe05e803e8) to the gifts of grace and their deliverance from sin. Christ is mighty everywhere, so why "to you-ward"? [Chrysostom](#c-77534b53619ab1f3) offers two answers: it shames them with the proofs they have already received, or it means that Christ meanwhile shows his power in those who ought to be corrected. On the second, [Chrysostom](#c-0d4baf3ae9e89eea) adds that those outside are called to account on the day of judgment, but the Corinthians now, to rescue them from that punishment. If Christ does not punish, [Chrysostom](#c-6e030b66ce609387) says, that is long-suffering, not weakness.
+
+**One voice in Gospel and apostle.** [Origen](#c-4c1ec140386bd1e4) cites the verse to show that Christ's words are not only those he spoke in the flesh: he was in Moses and the prophets before, and spoke in his apostles after his ascension. [Augustine](#c-da37ca6f207391fd) uses it where Christ says to rebuke a brother alone and Paul says to rebuke sinners before all: they cannot contradict each other, since Christ spoke both, once by his own mouth and once by his herald's. [Archelaus](#c-cc550ddf90f059fb), disputing with Manes, takes it as evidence that the Paraclete had already come in Paul, so that no other is to be awaited.
+
+**Christ in his saints.** [Origen](#c-c08ff62b33fb1b23) suggests that "perhaps" the key to the passage is that Christ is found in every saint. [Origen](#c-16d0a8d9bfaa6167) elsewhere argues from it that the Son's divinity is confined to no place, though Christ is in each only as far as his deserts allow. For [Augustine](#c-67fbe147bf62f740), when martyrs such as Paul bear witness, Christ dwelling in them bears witness to himself. [Cassian](#c-d5dbc95fb22ea219), arguing against a heretic, draws out Christ's divinity: only God could speak in Paul's heart, so the Christ who spoke there is God.
+'''

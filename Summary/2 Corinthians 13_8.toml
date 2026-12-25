@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "2cce25e11a4f9047"
+covering_hash = "2cce25e11a4f9047"
+input_count = 6
+text = '''
+Paul's "we can do nothing" is read here as a statement about his power to punish: if the Corinthians are living rightly, he cannot use it against them. [Chrysostom](#c-ffa3cb097800ac13), followed by [Theophylact](#c-77434d754fce9b77), explains that even if Paul attempted it, God would not work with him, because the power was given for judgments that accord with the truth.
+
+**Why Paul says it.** [Chrysostom](#c-ffa3cb097800ac13) thinks Paul adds these words so that he may not seem merely to be gratifying the Corinthians, but to be doing "what the nature of the thing demanded." If he finds that they have driven away their sins by repentance, he will be unable to punish them, however willing he might be. [Chrysostom](#c-500db080931c7b01) also sees Paul softening "the harshness of his menace."
+
+**"Against the truth."** [Theophylact](#c-77434d754fce9b77) spells out what this means: to punish someone who deserves it is a true judgment, while to try to punish someone who has not sinned is to act against the truth. [Aquinas](#c-7faf5e1046ed2ba4) argues from Paul's own commitment: he labors for nothing but the truth, and punishing the innocent would mean standing against both truth and justice.
+
+**Power left idle.** [Ambrosiaster](#c-43354086159b118f) links the verse to Romans 13:3, where whoever does good need not fear the power. If the Corinthians do good, Paul's power "will lie idle." This is how he explains Paul's being "as a reprobate": what would prove his power ceases in the case of the person who does good.
+'''
