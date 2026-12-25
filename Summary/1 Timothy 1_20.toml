@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a7a6ad6754fb2291"
+covering_hash = "a7a6ad6754fb2291"
+input_count = 16
+text = '''
+[Theodore of Mopsuestia](#c-f0fe70b5bce64bfa) puts one reading in a sentence: to be handed over to Satan is to be separated from the church, "so that penitence may follow." Elsewhere the questions are what the two men suffered, how the devil could teach anyone not to blaspheme, and whether the sentence left them hope. On that last point [Tertullian](#c-b47dd527d86b329f), in *On Modesty*, stands against the reading of it as a remedy.
+
+**"Delivered unto Satan."** [Ambrosiaster](#c-d2509a769a140a9d) describes a sentence: Paul pronounces it, and the devil, hearing it, seizes those turned away from God, so that they understand they are punished for blaspheming. [Chrysostom](#c-5fd7e54cf38e2ac4) explains it by the offender at Corinth, who was put out of the assembly and so "delivered to the wolf." [Theodoret](#c-e135f5cd453ccb05) says that, cut off from the Church and stripped of grace, the men fell into diseases, losses and other misfortunes. [Aquinas](#c-599332a35e5b93df) holds that those Paul excommunicated were at once seized and harassed in body; even now the excommunicated are afflicted spiritually, because they lose the help of the Church's prayers.
+
+**How can Satan teach?** [Chrysostom](#c-5fd7e54cf38e2ac4), followed by [Theophylact](#c-dd626d0a5e9b50b2), notes that Paul does not say Satan should teach them, only that they should be taught: executioners, though criminals themselves, correct others. [Chrysostom](#c-a0028414c3db3567) elsewhere credits the good result to God's loving-kindness, not to the devil. [Augustine](#c-f00e24d0a4b471fe) uses the verse to show that intentions must be weighed: Paul was not returning evil for evil, but correcting evil men "by means of the evil one."
+
+**Why did Paul not punish them himself?** [Chrysostom](#c-5fd7e54cf38e2ac4) offers several answers. The disgrace was greater this way; or rather, the apostles themselves punished those who did not yet believe, as Peter did Ananias, but handed over those who had turned aside; or they kept their own punishments for the incorrigible, not for those they wished to amend.
+
+**Punishment or cure?** [Jerome](#c-526b19446f3109b3) asks where God's clemency would be if such people were to perish forever; they are tormented so that they may be converted. [Tertullian](#c-b47dd527d86b329f) answers those who point to the "angel of Satan" that buffeted Paul himself, to show that people were handed over for amendment, "not to perdition." The cases are not alike, he says: Paul was innocent and only being kept from pride, whereas blasphemy, like incest, deserved to have the whole person given to Satan himself "for a possession." If their blasphemy cannot be forgiven in this age or the next, [Tertullian](#c-9f979e541148ab5a) adds, Paul would not have handed them over "under a hope of pardon." Yet in *On Flight in Persecution* [Tertullian](#c-a873976eb550ae54), naming Phygellus and Hermogenes instead, says they were delivered so that "by chastening they might be taught not to blaspheme."
+
+**"Not to blaspheme."** [Theodoret](#c-e135f5cd453ccb05) observes that Paul does not specify the blasphemy, since Timothy knew it. For [Chrysostom](#c-5fd7e54cf38e2ac4) it is blasphemy to search into divine things by our own reasonings; [Theophylact](#c-dd626d0a5e9b50b2) explains that it insults them to think human reasoning can comprehend them. [Oecumenius](#c-ce4163fa38b068ac) sees the same fault in the Nestorians and other heresies.
+
+**In the monastery.** [Cassian](#c-e676a73be132e47c) reports that monks apply the phrase to a brother suspended from prayer. Whoever prays with him before he is reconciled delivers himself to Satan too, and hardens the offender by "a consolation that is only hurtful."
+'''
