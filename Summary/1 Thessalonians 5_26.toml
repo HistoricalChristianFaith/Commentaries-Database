@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "af537d6338c8fc91"
+covering_hash = "af537d6338c8fc91"
+input_count = 5
+text = '''
+[Chrysostom](#c-5df97a11b5467411), followed by [Theophylact](#c-f99b9d6441a18fe0), explains the verse by Paul's absence: he could not kiss the Thessalonians himself, so he greets them through others, as we do when we ask someone to give a friend a kiss for us. Chrysostom marvels at the fervor of it and turns it into an exhortation: "retain the fire of love," which is not stopped by distance but "is everywhere present."
+
+**"Holy."** The word marks this kiss off from other kinds. [Theophylact](#c-f99b9d6441a18fe0) says Paul adds it because there is also a treacherous kiss, like that of Judas. [Thomas Aquinas](#c-8d145b1543528780) excludes the kiss of Judas too, and also the passionate kiss, like that of the lustful woman in Proverbs 7. [Ambrosiaster](#c-38034461d0c24795) draws the line at Christ: holy kisses are those given in the Christian greeting, and the rest are carnal, "because whatever is done without Christ is carnal," and so also mortal.
+
+**The kiss and prayer.** [Tertullian](#c-b4489bbbfba95462) takes up the "holy kiss" as it was practiced in prayer with fellow Christians, and argues against withholding it while fasting. Peace with the brethren belongs above all to the time of a religious observance, he says, and he asks, "What prayer is complete if divorced from the 'holy kiss?'" Leaving it out also works against the command to conceal our fasts, since "by abstinence from the kiss, we are known to be fasting."
+'''
