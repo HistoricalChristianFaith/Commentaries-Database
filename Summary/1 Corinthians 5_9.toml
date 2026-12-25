@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "55537660fff45a3d"
+covering_hash = "55537660fff45a3d"
+input_count = 9
+text = '''
+Two questions arise here: which letter Paul means by "in an epistle", on which [Origen](#c-24afb242b338c6aa) already knew of two opinions, and whose company he is telling the Corinthians to avoid, since to avoid all fornicators, as [Chrysostom](#c-d99d787930c0486b) says, would be impossible.
+
+**"In an epistle"**: [Origen](#c-24afb242b338c6aa) reports two answers and does not choose between them here. Some suppose an earlier letter, now lost, whose wording had troubled the Corinthians and which Paul now clarifies; those who do not want there to have been another letter say he means this very one. [Ambrosiaster](#c-003c3713883d96a0) takes it that Paul had written earlier and now interprets what he wrote, because they had perhaps not understood it. [Aquinas](#c-d49757303f56f3d8) also speaks of a previous letter, one "not in the canon", and says that the Corinthians' misreading of it was why they put off removing the sinner from their midst. [Theodoret](#c-f95fdef4b5d95b56) holds instead that Paul means this same letter, pointing to the leaven that "leavens the whole lump" just before. [Theophylact](#c-e6c229e1d4790c4c) agrees that it is this letter: "purge out the old leaven" was a hint at the fornicator, and already made it evident that one must not mingle with such people.
+
+**Which fornicators**: [Chrysostom](#c-d99d787930c0486b) explains that, after hearing "Purge out the old leaven", the Corinthians would probably have thought they must avoid all fornicators, including those among the Greeks. Paul corrects this by showing that it could not be done, however much they wished it, since most people were Greeks; he is "no hard master", and regards not only what can be done but also what can easily be done. The rule is for a brother who lives in this way: with him they are not even to eat.
+
+**"Not to company"**: [Origen](#c-02d3fc5c85c66eb5), preaching on Leviticus, uses Paul's words to explain what it means to touch the "carcass" of a man: it is to offer oneself as a companion, even at food, to someone who was made a man in Christ and "has again died in his sins". [Ambrose](#c-5e82b9f4b653f0ac) turns the passage against the excuse that a baptized person should no longer be counted a fornicator, whatever his life. He adds Paul's warning to the Ephesians that the unclean and covetous have no inheritance in the kingdom. This, he argues, is clearly said of the baptized, since it is they who receive the inheritance, and they should take the greater care because they have something to lose.
+
+[Cyril of Alexandria](#c-98db98e2d20bc492) answers an objection drawn from this command, that Christ ought to have set the example of such separation. Christ was God, he replies, but we are weak and easily led into sin. Someone confident of living blamelessly and of being able to admonish others is not hindered from being with sinners, who have often profited from such admonition; anyone "scarcely saved" even at a distance from the wicked should keep away.
+'''

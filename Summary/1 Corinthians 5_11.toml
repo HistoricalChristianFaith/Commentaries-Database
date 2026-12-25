@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "adb5da5c0f605fbe"
+covering_hash = "adb5da5c0f605fbe"
+input_count = 29
+text = '''
+Paul's ban falls on the sinner inside the Church, not the one outside. [Ambrosiaster](#c-dfdf73b85ffd7e6e) notes that he forbids eating with such a brother but allows a meal with an unbeliever, and [Chrysostom](#c-a9af6c240043051d) draws the same contrast. [Ambrose](#c-5e82b9f4b653f0ac) thinks Paul is answering anyone who might say that the baptized are accepted by God whatever their life.
+
+**"Called a brother."** For [Origen](#c-d790aa851f681647) such a man is "a brother only as far as the name", and [Theophylact](#c-dfb67cb7c7c56ac9) says the same. [Aquinas](#c-9f28925d94e9e84b) explains why: he keeps the name because of the true faith, but mortal sin has cost him charity, the cause of spiritual brotherhood. [Chrysostom](#c-a9af6c240043051d) insists that "brother" means every baptized believer, not only monks.
+
+**The sins listed.** How can a brother be an idolater? [Origen](#c-d790aa851f681647) points to Christian soldiers who sacrifice because the army demands it. [Chrysostom](#c-d99d787930c0486b), followed by [Theophylact](#c-dfb67cb7c7c56ac9), compares the half-pious Samaritans, and adds that Paul is preparing for his discussion of food offered to idols. [Origen](#c-67b1669a30b35711) fears even for himself when he reaches the reviler, the drunkard and the robber, and is struck that the reviler is numbered with fornicators and idolaters. [Aquinas](#c-9f28925d94e9e84b) infers that only mortal sin warrants excommunication, and asks how drunkenness belongs here. It might not be mortal when the strength of the wine or one's own weakness was unknown, but that excuse fails when it is frequent; hence Paul says "a drunkard", not "a drinker". [Augustine](#c-90f8e37f7d406e13) protests that the Church punishes sexual sin strictly while drunkenness, though on Paul's list, is tolerated even in services honouring the martyrs.
+
+**"No not to eat."** [Theodoret](#c-5a20be04694cfced) reasons that if common food may not be shared, still less may "the mystic and divine food"; [Tertullian](#c-f7191d83d60cf53e) also extends the ban to the Eucharist. [Ambrosiaster](#c-5d0f29c7b38c3204) gives its purpose as the offender's cure: "that he may blush when he is shunned, and correct himself." [Origen](#c-67b1669a30b35711) looks to the danger for the others, whom a little leaven may corrupt, and [Origen](#c-02d3fc5c85c66eb5) elsewhere likens such company to touching a carcass, since the man has "again died in his sins".
+
+**The penitent, and Christ's meals with sinners.** Against the Novatians, [Pacian](#c-7e6e9ddfd227000e) stresses the words "if he be": they mean one "who is not yet penitent". [Theophylact](#c-dfb67cb7c7c56ac9) allows two readings of a Greek word before "fornicator": as a conjunction, like those that follow it, or as a verb, so that Paul means one who remains a fornicator. Christ's eating with publicans raises a further question. [Chrysostom](#c-d78a9b763d56b57c) replies that it is not clear whether Paul's charge extends to teachers, that the publicans were not yet brethren, and that Paul has in view those who continue in sin, whereas these had been converted. [Bonaventure](#c-41972b8b7962c252) offers two answers: Paul speaks to the weak, who might be corrupted, or else, according to the Gloss he cites, of the publicly obstinate and convicted. [Cyril of Alexandria](#c-98db98e2d20bc492) warns against claiming the freedom of Christ, who is God; yet someone confident of living blamelessly and of admonishing others may keep company with sinners, while the weak should stay away.
+
+**Other uses.** [Tertullian](#c-74409dc064be4877) applies the sentence to Christians who marry pagans, whom he counts guilty of fornication. [Optatus](#c-ae9bbdab1c89c52f) says some Donatists misread it as a reason to refuse Catholics even a greeting; he holds that it was said of heretics such as Marcion, and may have been said of the Donatists too.
+'''

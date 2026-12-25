@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "c53542a5a446f9af"
+covering_hash = "c53542a5a446f9af"
+input_count = 13
+text = '''
+Paul passes sentence on a man he is not there to see. The comments ask how he could be "present in spirit", which [Origen](#c-19ea056f82ae4703) calls a prophet's gift; why he judged at once, which [Chrysostom](#c-88308af1d3cc0def) puts down to haste to stop a contagion; and whether the sentence was later lifted, which [Tertullian](#c-7c7670e7139a59c0) denies and [Pacian](#c-5de4f1842e3da36d) affirms.
+
+**"Present in spirit."** [Origen](#c-19ea056f82ae4703) takes this as a prophet's gift, belonging to Paul and those like him: "none of us is able to say, I am present and I behold the excellences of the Church." He compares Elisha, whose heart went with Gehazi, and adds that the power of Jesus was present along with Paul's spirit. [Chrysostom](#c-88308af1d3cc0def) also cites Elisha, and marvels at a gift that brings all together and lets them know "the things which are far off". [Aquinas](#c-6641d35db9130719) offers two readings: Paul is present by "love and concern", or because by the spirit he knew what was happening among them. For [Ambrosiaster](#c-4e8ae8a18dbde72a), Paul is absent in face but present "by the authority of the spirit, which is nowhere absent."
+
+**"Have judged already."** [Chrysostom](#c-88308af1d3cc0def), followed by [Theophylact](#c-bff4aa899bc4e850), sees Paul hurrying to stop a contagion before it spreads through the body. He will not have them wait for his arrival, and his words both press them to give sentence and frighten them, since he knows what is done there. [Theodoret](#c-1637e69bbfddc964) likewise hears a sentence given at once, leaving them nothing else to wish for; "so done this", he adds, shows how extreme the sin was.
+
+**Judging the absent, and judging at all.** [Aquinas](#c-6641d35db9130719) raises an objection: condemning an absent man seems contrary to proper judicial procedure. Paul's answer, he says, is that he is present in spirit. [Augustine](#c-5cef4baea419565b) sets this judgment beside Paul's "Who are you to judge another's servant?" Where a deed could be done with a good or a bad intention, judgment is left to God; this one plainly could not be done with a good intention, and such deeds are ours to judge.
+
+**Was the sentence lifted?** [Tertullian](#c-7c7670e7139a59c0) argues that the man pardoned later is better taken to be someone else. To absolve this one would make Paul rash either in condemning or in absolving, and would trifle with his own spirit and "the power of the Lord". [Pacian](#c-5de4f1842e3da36d), writing against the Novatians, holds that 2 Corinthians absolves "this same wicked man", and notes that Paul condemns only the one who did the deed, not those in communion with him. [Theodoret](#c-1bbafab3ec43b69a), in a letter, also says that Paul cut him off in the first Epistle and readmitted him in the second, a model for healing those who fall.
+
+**Present by letter, and from afar.** [Ambrose](#c-001ad31f81bb5a57) applies the words to Paul's letters, by which he both condemned and absolved while absent: a letter was "a certain image of his presence". [Dionysius](#c-a8a51f36b0dc5ab8) borrows them for himself: while away at Cephro, he tried all the more zealously to gather those in the city, "as if I were present with them".
+'''
