@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "dac84330fb3d74a1"
+covering_hash = "dac84330fb3d74a1"
+input_count = 8
+text = '''
+[Chrysostom](#c-149d65e759363496) takes the command to mean that a woman is not to speak at all in the church, not even about spiritual things. Others explain what the silence signifies, why Paul needed a law about women teaching, or why subjection is required, and [Ambrose](#c-1f7cd1757128b61b) holds up Mary as its example.
+
+**"In silence."** [Chrysostom](#c-149d65e759363496), followed by [Theophylact](#c-617c34425b8dd8ba), sees Paul moving from women's dress to their speech. Chrysostom gives as the reason that "the law has made them subject to men", and he turns the verse on the women of his own congregation, who talk in church "more than in the market, or at the bath": unless they are quiet, they cannot learn anything useful. Such silence, he says, will adorn a woman "more than any garments". For [Oecumenius](#c-51e3f23897b1cfc4), women signify submission through silence. He reads the ban on teaching that follows as closing off a reasonable excuse for speaking, but limits it to the assembly: Paul "did not entirely remove teaching from them", since he allows them to teach their own children for a time. [Theodoret](#c-cf0bf7c5632f6b2d) explains why a law was needed at all: women too had received prophetic grace, so Paul had to rule that they not be set as teachers in church over the men who need teaching.
+
+**Learning, as Mary did.** [Ambrose](#c-1f7cd1757128b61b), commenting on Mary pondering the shepherds' words in her heart, asks why anyone should refuse to learn from priests when she learned from shepherds, and why anyone should desire to teach rather than to learn now that the apostle's precepts have been given, when she kept silent even before they were. Mary, he says, did not receive the precept but set the example. The fault, he insists, "belongs to the person, not to the sex; for the sex is holy".
+
+**"With all subjection."** [Ambrosiaster](#c-a7403ebfe6776bb7) says that a woman is to be denied authority and made subject to the man, so that in obedience as well as in attire she may be under the power of the one from whom she draws her origin. [Aquinas](#c-5a272168548f65e5), in the 13th century, traces silence, learning and subjection alike to a "lack of reason" in women. He calls their words "inflammatory", citing Sirach, says that learning is proper to one "weak in intellect", and argues, citing the Philosopher, that the one with more reason naturally rules, as the soul rules the body.
+'''

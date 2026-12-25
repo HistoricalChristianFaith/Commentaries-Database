@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "16bc247e799765ab"
+covering_hash = "16bc247e799765ab"
+input_count = 22
+text = '''
+Two questions run through much of this commentary: whether Paul's four words name four different things, and why prayer should reach "all men". On the first there is open disagreement. [Theophylact](#c-8ca633f074a3af85) takes "Prayers, supplications, intercessions" as words of one meaning, heaped up to rouse us to pray, and reports the distinctions only as what "some have been curious to find". In the conference of Abbot Isaac recorded by [John Cassian](#c-15a862606dada7b5), by contrast, the division was "not idly made", and even its order is not arbitrary, since the Holy Spirit says nothing casually through the Apostle.
+
+**Four kinds of prayer.** For [Origen](#c-1c2d30680d12e963), request pleads for something needed; prayer seeks higher things while giving God glory; intercession is made by someone with fuller confidence, so that Paul uses the word of the Spirit, "whereas we pray", though Origen thinks that Joshua and Samson interceded too; thanksgiving acknowledges blessings received. Isaac, in [John Cassian](#c-15a862606dada7b5), makes supplication a plea for pardon of sins, prayer a vow to God, intercession a fervent request for others, and thanksgiving a response to past, present and future benefits. [Theodoret](#c-df596cc5056a8b8f), followed by [Oecumenius](#c-2dce84153d3f44dd), defines the first as a plea for deliverance from troubles, the second as a request for good things, and the third as an accusation against wrongdoers. Theodoret alone adds that our struggle is with spiritual powers, against whom we ask the just Judge for aid.
+
+**The shape of worship.** [Ambrose](#c-ae876128776e2d50) finds here the order of a single prayer: praise first, then supplication, intercession and thanksgiving, as a pleader first wins the judge's favor. [Augustine](#c-dd33f45c60909870) prefers to see the Eucharist: supplications before the consecration, prayers at the blessing and breaking, intercessions when the bishop blesses the people, thanksgiving after communion. [Aquinas](#c-6b05ba624d9823c7) also gives a reading by the parts of the Mass, among others. In one of these, supplication pleads God's mercy rather than our merits, and prayer lifts our heart to God without bending his will. [Ambrosiaster](#c-f5524e58a5725a90) finds the Church's rule, which its priests use: supplication for kings, that we may serve God in peace; prayer for those entrusted with power, that they may govern justly; petition for people in need, that they may be set free; and thanksgiving for God's daily gifts.
+
+**To whom?** [Origen](#c-2eda6d41bab92058) allows request, intercession and thanksgiving to be addressed to Christ, and in some cases to men. But prayer "in its full meaning", he argues, may be offered to no begotten being, "not even to Christ himself", but only to the Father, to whom Christ himself prayed.
+
+**"First of all".** [Chrysostom](#c-edf529878411ddad), followed by [Theophylact](#c-8ca633f074a3af85), refers this to the daily service, where the priest, as common father, cares for all. [Aquinas](#c-6b05ba624d9823c7) takes it to show that prayer is the most important of the things necessary for a Christian life.
+
+**"For all men".** [Chrysostom](#c-edf529878411ddad), again followed by [Theophylact](#c-8ca633f074a3af85), sees two gains: we cannot hate those we pray for, and they grow less fierce towards us. [Tertullian](#c-717ecba17d3ea2a7) includes personal enemies. [Theodoret](#c-df596cc5056a8b8f) gives as the reason that Christ came to save sinners; [Aquinas](#c-a5fe7c3474822992), that charity desires good for all to whom it extends. [Chrysostom](#c-801173d569788c64) adds that thanking God for a neighbor's good binds us to love that neighbor, and that we should give thanks even for what seems grievous to us.
+
+**The command put to use.** Answering Celsus's call to fight for the king, [Origen](#c-23524a6a73897858) cites this verse and the next: Christians help rulers more than soldiers do, as "an army of piety" offering prayers. [Salvian](#c-f70f5dd805f9ff03) argues that Paul would not order prayer for present needs unless he were sure that God hears it now, not only at a future judgment.
+'''
