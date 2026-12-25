@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "bfdf5e62aea71579"
+covering_hash = "02395593cef43ea0"
+input_count = 14
+text = '''
+The main questions raised here are who this James was, why Christ appeared to him individually, and who "all the apostles" are, since Paul has already named the twelve. Some, such as [Theodoret](#c-0b4acc80a6d4afc3), answer that the title reached beyond the twelve; others, such as [Ambrosiaster](#c-448feb9d8614cb27), look for the occasion on which the apostles saw him.
+
+**"Seen of James."** [Chrysostom](#c-1adbcf661bae62d9) supposes that this is the Lord's brother, whom the Lord "is said to have Himself ordained" and made the first bishop in Jerusalem; [Theophylact](#c-84062332d13f95b0) follows him. [Theodoret](#c-0b4acc80a6d4afc3) says that James was distinguished not by kinship alone but by his own virtue, "for he was named the Just." [Aquinas](#c-87176102aeaeaa4b) identifies him as James "of Alphaeus."
+
+**Why he saw him alone.** [Ambrosiaster](#c-448feb9d8614cb27) thinks that Christ appeared to James individually, as to Peter, so that by appearing in many ways he might make faith in the resurrection firm. [Aquinas](#c-87176102aeaeaa4b) reports the story that James vowed not to eat until he saw the Lord, but finds it difficult: if James came after all the others listed, he would have gone too long without food. He explains the special appearance instead by James's special devotion to Christ. [Augustine](#c-717f45b47551ad37), comparing Paul with the Gospels, warns that this need not be the first time James saw him; it may refer to "some special appearance to that apostle by himself."
+
+**"All the apostles": a wider circle.** [Origen](#c-e64143060d2a75f2) takes these as others besides the twelve, "perhaps" the seventy also. [Chrysostom](#c-1adbcf661bae62d9), again followed by [Theophylact](#c-84062332d13f95b0), gives the seventy as an example of such other apostles. [Eusebius](#c-33378ca1060fbcec) says that many were called apostles "in imitation of the Twelve, as was Paul himself," and [Theodoret](#c-0b4acc80a6d4afc3) includes all who had received such an appointment.
+
+**"All the apostles": which occasion.** [Ambrosiaster](#c-448feb9d8614cb27) places it on the mountain where Jesus had appointed them to meet him, as Matthew relates; [Aquinas](#c-87176102aeaeaa4b) places it at the ascension. [Augustine](#c-717f45b47551ad37) says that the words do not make this Christ's first appearance to them, but mean that from then on he lived "in more familiar intercourse with them" until he ascended.
+
+**James as a witness.** [Cyril of Jerusalem](#c-a64630c31f21e1e8), arguing against the Manichees' claim that the resurrection was a phantom, tells his hearers that James was the first bishop of their own diocese, so that they, as his disciples, should not disbelieve him. If someone objects that a brother is a partial witness, Cyril points to Paul, who had been an enemy and a persecutor, and who also saw him afterwards. [Aquinas](#c-e1fabddc8f96c789) says that Paul names Peter and James because they were "as pillars."
+
+**Why not to everyone.** [Origen](#c-b2fbd15042de025a) reports the objection of Celsus that Jesus, if he wished to show that his power was divine, ought to have appeared to those who had ill-treated and condemned him, and to all people. [Origen](#c-e64143060d2a75f2) replies that Christ's deity shone more brightly after his saving work was finished, and that he appeared only to those he knew "to have received eyes capable of seeing His resurrection." [Aquinas](#c-e1fabddc8f96c789) gives a different reason, order in the Church: belief was to reach others through certain chosen persons.
+'''

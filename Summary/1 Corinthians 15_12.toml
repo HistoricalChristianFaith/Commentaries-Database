@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "3966a8be184e6fc9"
+covering_hash = "3966a8be184e6fc9"
+input_count = 22
+text = '''
+Paul argues here from Christ's resurrection to ours. [Chrysostom](#c-16b79e60ac397120) says that he first established Christ's rising by many witnesses, and so can question the deniers as about "an admitted fact". Someone might still grant that Christ rose and say that ours does not follow, so Paul also argues from the other side: if the dead do not rise, Christ's own rising is overthrown.
+
+**Why ours follows from his.** [Origen](#c-7cdbfaaf491ac38c) reasons that Christ is "the firstborn from the dead", and a firstborn is of the same kind as his brothers. He rose with a body, so they must too. And if the dead are not raised, then Jesus, who was among the dead, was not raised either. [Theodoret](#c-722a426cf92a30ef) says that Christ was preached as man as well as God. Since the divinity cannot suffer, it was his body that was crucified and raised, so those who believe this have no ground to doubt the resurrection of bodies. [Cosmas](#c-40948290087b6316) appeals to God's power: "he that can raise one can also raise all." [Theophylact](#c-b81784bb19c10f94) says that the other parts of the body follow the head.
+
+**Is the argument valid?** [Aquinas](#c-21a4b88bc705b166) raises the question, since Christ rose by his divinity. Some answer that it argues from a similar case, his human nature. He prefers to say that it argues from a cause: Christ's resurrection causes ours, his humanity acting as the instrument of his divinity. Ours does not follow at once, because God, the principal cause, arranged its time.
+
+**"Resurrection of the dead".** [Tertullian](#c-4601c99fc37c966b) notes that many who deny the resurrection of the flesh still hold that the soul survives, so what Paul defends must be the body's rising. Only the body loses life and falls to the ground, and only what has fallen can rise again. [Pelagius](#c-5d43b5568bd5bf69), whom a council condemned, uses a similar argument against heretics who allow a resurrection of the soul alone. [Chrysostom](#c-5e4da105c360320a) rejects the Manichaean view that resurrection here means liberation from sin: the Corinthians doubted "of the resurrection of bodies", not of forgiveness. [Origen](#c-9544309532902df2) tells those who allegorize our resurrection that they would have to allegorize the Savior's also.
+
+**"Some among you".** [Tertullian](#c-a1d2287a59260e23) links the denial with the Sadducees. [Ambrosiaster](#c-4e560bc8f2709757) traces it to false apostles who denied that Christ was born, suffered in the flesh or rose. [Epiphanius](#c-779a9599aab5e10c), writing against the Cerinthians, sees Paul answering two errors: that Christ has not risen yet but will rise with everyone, and that the dead will not rise at all. For [Chrysostom](#c-16b79e60ac397120), followed by [Theophylact](#c-b81784bb19c10f94), Paul says only "some" so as not to make the offenders more reckless; Chrysostom adds that he still mentions them, so that he may correct them. [Augustine](#c-18d0e53a3411e46b) observes that they were not all the Corinthians, yet were within their communion. Against the Donatists [Augustine](#c-1d980448e3a181fb) infers that, as these people had the one baptism without the one hope, others may have the one baptism without the one Church.
+
+**Christ and the believer.** [Irenaeus](#c-9349704d2c1a296e) uses the verse to show that Paul knew no other Christ than the one who was born, suffered and rose, not an impassible Christ who descended upon Jesus. [Archelaus](#c-755804f9f1836590) cites it against Manes: if Christ was not born he did not suffer or rise, and then no one else will rise or be judged. [Theodore](#c-e121b37c7a3f1c1e) finds in it the duty to believe that we will share in Christ's resurrection, and connects this belief with the sacrament, whose signs point to what will happen to us.
+'''

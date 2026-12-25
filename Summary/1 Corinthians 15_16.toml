@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "ba288d957a6a3d2a"
+covering_hash = "ba288d957a6a3d2a"
+input_count = 16
+text = '''
+Paul argues here from what the Corinthians accepted to what some of them denied. [Theodoret](#c-bc386afde8345861) says that Paul is answering people who believed in the Saviour's resurrection but took the general resurrection for a fable, and restates his argument: "If the one seems impossible to you, then the other will be false"; if the one is real, let the other seem true as well. [Cosmas](#c-8fc0973021a7ac14) adds an argument from power: "he, who is able to raise one of the dead, is able also to raise all the others that are dead."
+
+**Why denying ours denies His.** [Theodore of Mopsuestia](#c-5e68efbc3543e79f) finds the link in Christ's human nature: "in His body He was of the same nature and received death according to the law of nature." If the dead cannot rise, neither could He; since He did rise, resurrection is shown to be possible. [Chrysostom](#c-3554d3ad3a7b6322) finds it in Christ's purpose: had He not intended to raise the dead, "He would not have come into the world." [Theophylact](#c-4ab75e29f07563a3) says similarly that He rose in order to bring about the universal resurrection, so that if there is none, He has not risen either. [Origen](#c-8acf8ba32de484c9) argues from Christ as "the firstfruits of those who have fallen asleep": if He has risen as that, the dead too are raised.
+
+**A resurrection of the body.** [Chrysostom](#c-5e4da105c360320a) rejects the Manichees' claim that "resurrection" here means liberation from sin. The Corinthians, he says, doubted the resurrection of bodies, not the forgiveness of sins. Nor would Paul's argument work in the Manichees' sense: whether or not men sin, God cannot sin, so our state in that respect implies nothing about Christ's. [Irenaeus](#c-cbeb6845d24b60c2) quotes the passage to show that the life to be manifested belongs to the same mortal flesh that is put to death for confessing God.
+
+**The argument turned on other denials.** [Tertullian](#c-ce94e405a450a253) runs it in the other direction against those who deny that Christ had real flesh: without flesh He did not die, without death He did not rise, and if His resurrection falls, "the resurrection of the dead is also swept away." [Archelaus](#c-755804f9f1836590), disputing with Manes, begins the chain at Christ's birth: if He was not born, He did not suffer or rise, no one else will rise, and there will be no judgment. [Epiphanius](#c-779a9599aab5e10c) reports that some preached that Christ had not yet risen but would rise with everyone, and others that the dead will not rise at all. He cites this verse against the disbelief in a coming resurrection, and says that Paul's teaching on the subject refutes both groups.
+
+**What hangs on it for life now.** [Pseudo-Ignatius](#c-55ad08451b669ec4) uses the verse to urge sober and righteous living: if we thought only of eating and drinking because the dead do not rise, "wherein shall we differ from asses and dogs, who have no care about the future"? [Theodore](#c-7ebd3e97fadc2396) elsewhere reads it together with the next verse as showing that the complete abolition of sin is expected in the future resurrection, when we shall be immortal and immutable.
+'''

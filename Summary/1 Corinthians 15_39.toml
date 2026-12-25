@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6517b0063da6fcb2"
+covering_hash = "b95eb1942cd48e7a"
+input_count = 12
+text = '''
+[Ambrosiaster](#c-129fc9c88219359a) and [Theodoret](#c-2fb93ee17ae714dc) take the kinds of flesh as a picture of a resurrection with unequal outcomes. For Ambrosiaster, all flesh comes from one material and yet is diverse; so people of one flesh will differ in dignity when they rise, each appearing "such as his merit has been". Theodoret says that flesh is one in nature, being composed of the four elements, and differs only in kind. In the same way the resurrection and the change to incorruption are one for all, but differences of character bring different recompenses.
+
+**Degrees among sinners.** [Origen](#c-5fb0bf107f50897f) applies the comparison more narrowly. The heavenly bodies stand for the differences among the saints, while the kinds of earthly flesh stand for the differences among those who come to the resurrection "without having purged themselves in this life". [Chrysostom](#c-6ea14a183e6e7b26), followed by [Theophylact](#c-ff2ae26217c0512e), also refers the earthly examples to sinners, who will not all be punished alike. Chrysostom explains that all these creatures are bodies, but "some are in more, and some in lesser vileness". He thinks Paul is correcting the idea that everyone receives the same reward, which makes people indolent.
+
+**Proof that the body rises.** Against Marcion, who promised salvation only to the soul, [Tertullian](#c-5bebebcba7b2f764) argues from the kind of examples Paul chose: by illustrating the resurrection with "fleshly and corporeal samples", he implies that flesh, or body, is what rises.
+
+**The creatures as kinds of people.** Elsewhere [Tertullian](#c-27f08476f231f5c6) reads the list figuratively: men are the servants of God, beasts the heathen, birds the martyrs who try to mount up to heaven, and fishes those submerged in the water of baptism. Taken otherwise, [Tertullian](#c-dcae12599968339f) says, it would be absurd to contrast the flesh of mules and kites, and the heavenly bodies, with human bodies, since they are not comparable in condition or in attaining a resurrection. [Aquinas](#c-10155a42ccebbbc9) offers a different key, for anyone who wishes to refer the words to the different states of those who rise: men are the good who live by reason, animals the lustful, birds the proud and fish the greedy.
+
+**The same flesh with new qualities.** In his main explanation, [Aquinas](#c-10155a42ccebbbc9) has Paul answering a doubt: how can the dead take up their own flesh again if its qualities will not be the same? The examples show that flesh can have diverse qualities. But he warns that they "fall short", because these creatures differ in species as well as in qualities, whereas a risen man's flesh remains the same in species and differs only in its qualities.
+'''

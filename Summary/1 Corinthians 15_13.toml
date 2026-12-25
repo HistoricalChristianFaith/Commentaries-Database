@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "8d7791a097e8370c"
+covering_hash = "8d7791a097e8370c"
+input_count = 19
+text = '''
+Paul argues here from a denial he rejects to a result his hearers could not accept. [Augustine](#c-b40c905e09c1a044) uses the verse to show that sound reasoning can lead to a false conclusion: "Then is Christ not risen" is false, but it follows necessarily from the opinion that the dead do not rise. Since Christ has risen, that opinion must be false too. [Origen](#c-7cdbfaaf491ac38c) explains why the result follows: Jesus too was among the dead, so whoever says that the dead are not raised, even only in his heart, in effect rejects Christ's resurrection as well.
+
+**Why should Christ's rising depend on ours?** [Chrysostom](#c-c617c69f0259699b) admits that this direction of the argument does not at first seem reasonable, and finds the reasons in what Paul says elsewhere in the chapter. Christ is the firstfruits, and there can be no firstfruits if those whose firstfruits He is do not rise. Nor did He need to take flesh and raise it for Himself, but for our sakes. [Theophylact](#c-b0190fa48d96e5fc) likewise asks, "For why did He rise, if not to be our firstfruits?" [Ambrose](#c-78be5266ba572250) puts it most sharply: "if He rose not for us, He certainly rose not at all", for He had no need to rise for Himself, since the claims of death did not hold Him.
+
+**Is it possible at all?** [Theodoret](#c-637742a5416cc61c) takes the argument to be about possibility: if resurrection cannot happen, Christ's did not happen either, "for Christ the Lord too had a body." [Cosmas](#c-40948290087b6316) argues the other way, from the one to the many: "he that can raise one can also raise all."
+
+**A resurrection of the body.** For [Origen](#c-7cdbfaaf491ac38c), "firstborn from the dead" means that Christ's resurrection is of the same kind as that of those who rise, as Reuben was of one nature with his brothers; since Christ rose with a body, so must they. Those who allegorize the human resurrection, [Origen of Alexandria](#c-9544309532902df2) says in another fragment, should then allegorize the Savior's too. [Chrysostom](#c-5e4da105c360320a) turns the verse against Manichees who took resurrection here to mean liberation from sin. Paul's argument also holds in reverse, he says, and that works only for bodies: human sin would not imply that Christ sinned.
+
+**Whom Paul is answering.** [Ambrosiaster](#c-4e560bc8f2709757) blames false apostles who denied that Christ was born, suffered in the flesh or rose again, and who undermined the faith of some so as not to be judged unwise by the wise of the world. [Epiphanius](#c-779a9599aab5e10c) connects the denial with the school of Cerinthus, some of whom preached that Christ had not yet risen but would rise with everyone, others that the dead will not rise at all; he says Paul refutes both.
+
+**Used against those who denied Christ's flesh or birth.** [Tertullian](#c-ce94e405a450a253), writing against Marcion, runs the argument from Christ to us: without real flesh Christ did not die, without death He did not rise, and if His resurrection falls, "the resurrection of the dead is also swept away." [Archelaus](#c-755804f9f1836590) argues similarly against Manes, starting from the birth: if Christ was not born of Mary, He did not suffer or rise, no one else will rise, and there will be no judgment.
+'''

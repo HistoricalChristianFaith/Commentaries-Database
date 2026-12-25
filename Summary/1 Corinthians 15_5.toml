@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "6b14ad399dfeb5f2"
+covering_hash = "6b14ad399dfeb5f2"
+input_count = 15
+text = '''
+Paul has appealed to the Scriptures; now, says [Chrysostom](#c-4359cdd2f97c9106), he adds proof from events, calling eyewitnesses. Naming one person after another would be idle if he meant only a deliverance from sins, so the resurrection he is establishing is that of the body. Two other questions recur in these commentaries: why Peter comes first, and how there could be twelve after Judas was gone.
+
+**One witness, then twelve.** [Theodoret](#c-8193d18bf2858bf8) says that Cephas is trustworthy as a witness, "but alone", and that Paul therefore adds the twelve. [Cyril of Jerusalem](#c-a64630c31f21e1e8) turns the list against the Manichees, who called the resurrection a phantom: "if thou believe not the one witness, thou hast twelve witnesses".
+
+**"Seen of Cephas."** [Chrysostom](#c-4359cdd2f97c9106), followed by [Theophylact](#c-1abd33aa54848302), notes that the Gospel has Mary see Christ first, but holds that among men Peter was first. It was fitting for the one who first confessed Him as the Christ, and it showed Peter, who had denied Him, that he was not cast off. [Augustine](#c-afae7d8c2e696c0e) is more guarded: Peter is first among the men whom the evangelists and Paul mention, but no one could boldly affirm or deny an earlier, unrecorded appearance to another man. [Augustine](#c-717f45b47551ad37) also points out that Paul does not say "first", which would conflict with the Gospel's account of the women. [Aquinas](#c-e1fabddc8f96c789) explains that Paul is silent about the women because he wants to refute unbelievers by reason, and so presents only "authentic testimonies"; Peter and James are named as "pillars".
+
+**"Then of the twelve."** [Origen](#c-4d2392c92f4c1603) thinks it likely that Matthias, appointed in place of Judas, was present. [Chrysostom](#c-4359cdd2f97c9106) observes that Matthias was chosen only after the Ascension, but thinks it likely that Christ appeared after it too, as He did to Paul, who for this reason gives no time. [Theophylact](#c-1abd33aa54848302) also prefers this answer. He reports that some suspect a copyist's error, and gives another explanation: Christ, foreseeing Matthias's place, appeared to him as well. [Oecumenius](#c-536f68d8064595a0) suggests that Paul either includes Matthias by anticipation or still has Judas in mind; Theophylact finds counting Judas, after his betrayal and suicide, the less likely.
+
+[Ambrosiaster](#c-56192772a64a2e2f) has "the eleven" in his text. [Augustine](#c-afae7d8c2e696c0e) knows copies with that reading and takes it for a correction by perplexed readers, though he allows that it may be right. Otherwise Paul may mean twelve other, unknown disciples, or may keep the "consecrated number" for its symbolic importance although only eleven were left. None of these, he says, sets the witnesses at odds.
+
+**Why only to some?** [Origen](#c-b2fbd15042de025a) reports Celsus's objection that, if Jesus wanted to show that His power was divine, He should have appeared to those who had ill-treated and condemned Him, and to everyone. [Origen](#c-e64143060d2a75f2) replies that His deity shone more brightly after His saving work was finished; Peter and the twelve were able to behold it, and He appeared only to those He knew had "eyes capable of seeing His resurrection". For [Aquinas](#c-e1fabddc8f96c789) the reason is order in the Church: belief was to reach others through certain chosen persons.
+'''

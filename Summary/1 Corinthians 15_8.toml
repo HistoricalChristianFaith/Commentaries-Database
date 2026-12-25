@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "74bc491082845d5b"
+covering_hash = "74bc491082845d5b"
+input_count = 14
+text = '''
+Two questions draw most of the comment here: what Paul means by calling himself "one born out of due time", and what his sight of Christ, last of all, proves. [Chrysostom](#c-500a4c1b90f046a0) hears in the verse "rather an expression of modesty than any thing else", though he adds that Paul's reason for the phrase is his seeing Jesus last. [Ambrosiaster](#c-a995513944dbb18c) explains it by timing: Paul was born in Christ outside the due time, and received the apostleship when Christ had already been taken up into heaven.
+
+**"One born out of due time"**: [Theodoret](#c-14ac204995abb4e2) takes the image at its starkest: wishing to call himself lowlier than all human beings, Paul compares himself to "an aborted embryo, which is not entered in the list of human beings". For [Theophylact](#c-3321d2402e5766c1) the word properly means a miscarried child, and Paul uses it as one "not yet mature with respect to apostolic dignity"; he reports that some understood it instead as a late birth, since Paul is the last of the apostles. [Aquinas](#c-b19ca07ddb22d426) finds three likenesses: Paul was reborn after the coming of the Holy Spirit, the other apostles before it; he was converted by coercion, they spontaneously (which Aquinas turns against those who say no one should be forced to the faith); and he regards himself as less than they. [Origen](#c-e64143060d2a75f2) thinks the phrase probably means the same as "least of all" where Paul calls himself "less than the least of all saints".
+
+**Why speak humbly here?** [Chrysostom](#c-500a4c1b90f046a0), followed by [Theophylact](#c-3321d2402e5766c1), says that Paul lowers himself first so that his later claim, to have laboured more than all, will be better received. Both add that being last to see Christ does not make him inferior, any more than James was inferior to the five hundred who saw Christ before him. [Ignatius](#c-80cdcb351d0a1563) borrows the words for himself, ashamed to be counted among the Church in Syria "as being the very last of them, and one born out of due time".
+
+**"He was seen of me also"**: [Augustine](#c-717f45b47551ad37) distinguishes this appearance from the earlier ones as a revelation from heaven some considerable time after the ascension. [Aquinas](#c-f4809846d354a2a0) elsewhere insists that Christ was nonetheless bodily present, since Paul cites the vision to confirm the Resurrection, and it would not do so "except he had beheld Christ's very body". [Bonaventure](#c-8f23938620a50f76) also says that Paul saw Christ bodily. [Tertullian](#c-229d75e53caa444c) uses the verse to show that the Son, in contrast to the "King eternal, immortal, invisible", is accessible: Paul saw Him by means of a light that could be reached, though at some peril to his sight.
+
+**The last witness**: Against those who deny a real resurrection, [Cyril of Jerusalem](#c-a64630c31f21e1e8) argues that if James is thought a partial witness because he was Christ's brother, Paul was His enemy: "what testimony is doubted, when an enemy proclaims it?" [Origen](#c-b2fbd15042de025a) takes up Celsus's complaint that the risen Jesus should have appeared to everyone, and thinks that Paul's list holds mysteries, beyond even advanced believers, that would explain why He did not. [Origen](#c-e64143060d2a75f2) goes on to defend the apostles' account that He appeared only to those "whom He knew to have received eyes capable of seeing His resurrection", with Paul the last of them.
+'''

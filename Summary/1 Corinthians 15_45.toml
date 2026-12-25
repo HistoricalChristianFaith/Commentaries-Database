@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "d2e6763e3d7f0804"
+covering_hash = "3d7ee7f0d4632d56"
+input_count = 29
+text = '''
+[Augustine](#c-c8d766acabad4da9) reads the verse as Paul's account of two kinds of body: the "living soul" is the animal body that Adam had and we now have, though sin has brought ours under the necessity of death, and the "quickening spirit" points to the spiritual body, already worn by the risen Christ, who cannot die again, and to be worn by his members at the resurrection. [Aquinas](#c-46f2d808e99c02ab) finds in it two sources of human life: Adam for natural life, Christ for the life of grace.
+
+**"It is written."** Only the first half stands in Genesis. [Chrysostom](#c-b912f64554facc86), followed by [Theophylact](#c-23ea8bfa25cdbcaf), says Paul calls the second half written because events brought it about, as prophets give names that only the facts bear out. Chrysostom adds that since the root of the life to come has already appeared in Christ, its fruits should not be doubted.
+
+**"A living soul."** Adam's body, says [Augustine](#c-025a644b1bcb602d), needed food and was kept from death by the tree of life; it would not have died had he not sinned, and to become a quickening spirit was "reserved for him as the reward of obedience." [Ambrosiaster](#c-13374b3812c15351) argues from the verse that Adam did not have the Holy Spirit, so that Christ's gift not only restores what Adam had but improves on it. [Aquinas](#c-46f2d808e99c02ab) denies that the breath in Genesis was the Holy Spirit: Paul means the life the soul gives in caring for the body.
+
+**"The last Adam."** [Tertullian](#c-704b80e571b0cc30) accuses Marcion of altering the phrase to "last Lord" for fear of its consequence: that Christ, as the second Adam, must belong to the God who made the first. Tertullian himself argues that a first and a last Adam must be alike in nature and have one author. The name also shows, [Tertullian](#c-1c4d4b6ded042592) says elsewhere, that Paul is defending the resurrection of the flesh, not of the soul. For [Cyril](#c-c98b193867fcc4a3) the Word bears it as made from Adam according to the flesh, a second beginning in whom human nature is renewed. [Aquinas](#c-46f2d808e99c02ab) explains "last" by there being no further state after the glory and life Christ brings.
+
+**"A quickening spirit."** [Theodoret](#c-88fea3249a6f4b41) notes that Paul says not "living" but "life-giving", because Christ gives everlasting life to all. [Cyril](#c-c98b193867fcc4a3) takes giving life as a work of God, not of man. [Theophylact](#c-23ea8bfa25cdbcaf) says the Lord had the Holy Spirit "essentially co-present with Him", and by him gave life to his own flesh and incorruption to us. [Theodore](#c-5c499f22ea7cc435) hears in the words the change of Christ's body to immortality at his resurrection, by the Spirit's power.
+
+**The believer's new life.** [Irenaeus](#c-036c045faad66304) applies the order to one and the same person, who lost life by turning to evil and finds it by returning to good and receiving the Spirit. [Pacian](#c-2ef8164acb14b011) uses the verse to explain how we are born of Christ as of a parent: through the Spirit, in the Church, at the font. [Chrysostom](#c-8d327c4fac07f082), also on baptism, says that soul gives life only to the one it is in, while Spirit gives life to others too, as when the apostles raised the dead. [Philoxenus](#c-a6c0b88f1a0fe8ad) sets the soul led in its own manner under the law, and the soul moved by the Spirit above it, avoiding sin not from fear but because it is dead to sin.
+'''

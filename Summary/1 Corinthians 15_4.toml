@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "0282cb249ff26041"
+covering_hash = "0282cb249ff26041"
+input_count = 19
+text = '''
+Two questions run through much of the comment on this verse: why Paul stops to mention the burial, and where the Scriptures had foretold a rising on the third day. [Chrysostom](#c-6887b75ff9f266a6) answers the first by saying that what is buried "is doubtless a body", and the second by sending the reader to the types and words of the prophets.
+
+**"He was buried."** For [Theodore of Mopsuestia](#c-57f15f3475bda090), Paul adds these words to show that Christ truly died, "according to the law of human nature", and the creed says "And was buried" for the same reason. [Aquinas](#c-4ab04a41744cbd29) gives three reasons: burial is the evident sign of death; without it there would have been no guards at the grave, whose presence supports the truth of the resurrection; and it is harder to believe that a buried man should rise, which is what Paul wants them to believe.
+
+**Real flesh, one Christ.** [Tertullian](#c-272b115c575346a4) argues against Marcion that to deny Christ's flesh is to deny his death, and with it any certainty of his resurrection. [Severian](#c-2d6bb2742af8d78c) turns the verse on those who allow a resurrection of the soul but not of the flesh: if the flesh was not real, what do "died", "was buried" and "rose again" mean? [Irenaeus](#c-09598696ffc9c855) finds here a single Christ who suffered, was buried and rose, not an impassible Christ who descended upon Jesus. In [Theodoret](#c-3e2518373181ac1f)'s dialogue, the orthodox speaker holds that Paul names the person but means the body, since a resurrection of God would not prove that men will rise.
+
+**"According to the scriptures."** [Chrysostom](#c-6887b75ff9f266a6), followed by [Theophylact](#c-efc19a1252210084), offers two explanations of why the phrase is missing after the burial: either the burial was known to all, or the phrase covers everything in common. Chrysostom adds that Paul repeats it for the resurrection because that was obscure to most. [Hilary](#c-aa7e1177b28c8e47) hears in it a safeguard for weak believers: they are to confess a death and resurrection that are real, not nominal, and in the exact sense Scripture gives them. [Cyril of Jerusalem](#c-028f0fc62b9936c5) takes it as an invitation to search the prophets for the season and place of the rising, so that the Gospel accounts may not be thought fables.
+
+**Which Scriptures?** [Ambrosiaster](#c-d9b0921dc244121a) cites Hosea, "on the third day we shall rise": the Lord's resurrection was described in the person of the people, because in Christ all have risen. [Chrysostom](#c-6887b75ff9f266a6), [Theodoret](#c-d492d04ee6e3e357) and [Theophylact](#c-efc19a1252210084) point to Jonah and to David's words about the soul not left in Hades. Chrysostom adds the bush that burned without being consumed, and Daniel's dragon, which burst as Hades did after swallowing Christ's body. Theophylact adds Isaac, who "in three days was preserved alive for his mother and was not slain".
+
+**"The third day."** [Bonaventure](#c-6c1b0ef59a1d7b29) says that an earlier rising might have made the death look feigned, while remaining forever in death would have made Christ seem powerless to restore others to life. [Bonaventure](#c-a01db5c714138f1d) elsewhere sees the death, burial and resurrection after three days expressed in baptism's triple immersion. [Aquinas](#c-4ab04a41744cbd29) counts not three full days but two nights and one day, and cites Augustine for the meaning: the one day is Christ's punishment, which destroyed our two evils, punishment and guilt.
+'''
