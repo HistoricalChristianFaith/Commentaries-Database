@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "6b8ee5780e606c5f"
+covering_hash = "6b8ee5780e606c5f"
+input_count = 5
+text = '''
+Paul's questions meet a suspicion that [Theodoret](#c-d437417e85c4cf30) puts into words: perhaps someone might say that Paul craftily took nothing while present, but received the Corinthians' goods through those he sent. [Chrysostom](#c-676ac0457bec635b) notes that Paul does not simply assert the contrary. He "cites the Corinthians themselves as witnesses that they had received nothing", as people do in matters fully admitted.
+
+**"I desired Titus."** [Chrysostom](#c-676ac0457bec635b), followed by [Theophylact](#c-6807b9db6a23dbbb), hears a rebuke in the wording. Paul says that he urged Titus, not that he sent him, to show that even if Titus had taken something he would have had a right to it; yet he remained blameless. [Aquinas](#c-4ad32dc36d380ceb) identifies the unnamed brother as Barnabas or Luke, the one "famous among all the churches" in 2 Corinthians 8:18.
+
+**"Make a gain of you."** For [Chrysostom](#c-676ac0457bec635b), Paul shames his hearers by calling it "unfair gain" rather than receiving, showing that this is what taking from an unwilling giver amounts to. [Theodoret](#c-d437417e85c4cf30) looks at the giver's side: one who gives against his will is inclined to think himself overreached, "even if he is paying a debt."
+
+**"In the same spirit."** [Chrysostom](#c-676ac0457bec635b) takes this of the Spirit's gift: that men in want and hunger would accept nothing, for the disciples' edification, Paul credits to grace and not to their labors. [Theophylact](#c-6807b9db6a23dbbb) likewise says that Paul ascribes this to God, though it was his own doing. [Aquinas](#c-4ad32dc36d380ceb) offers two senses: they had the same will, or they were inspired by the same spirit to act well.
+
+**"In the same steps."** [Chrysostom](#c-676ac0457bec635b) explains that Paul's envoys kept his strictness entire. He ranks this above the Patriarch's refusal of the spoil, since the Patriarch accepted what his men had eaten, while Paul did not let his partners take even necessary food. [Theophylact](#c-6807b9db6a23dbbb) adds that Paul had taught his co-workers "not to stain themselves even with rightful collection." [Aquinas](#c-4ad32dc36d380ceb) reads the steps as Christ's, in which Paul walks and Titus follows him. He finds a proof here: if Titus agrees with Paul in will and in work, and Paul has not overreached them, then neither has Titus.
+'''
