@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "cfbf4622b7870d52"
+covering_hash = "ab7d2932f890d8bf"
+input_count = 13
+text = '''
+Who were the "many" who wrote before Luke, and is he blaming them? [Origen](#c-03a433c62d5aafe0) hears in the word "attempted" a "hidden accusation of those who, without the grace of the Holy Spirit, leapt forward to write gospels"; Matthew, Mark, John and Luke did not "attempt", but wrote filled with the Spirit. A [Greek expositor](#c-3f790bed2c994037), quoted by Aquinas under the name of Photius, instead gives Matthew and Mark as examples of those earlier writers, and [Bonaventure](#c-cf41fe9cf739aeff) finds both good and bad among the many.
+
+**"Many have taken in hand."** [Ambrose](#c-ce48e84128f698c6) develops Origen's point: whoever attempts by his own labor does not complete the work, whereas grace pours itself in without strain. [Theophylact](#c-84b5ed541f16bb68) calls the many false apostles, who began without God's grace and so did not finish. [Jerome](#c-31ad4de4bece4025) applies to such writers the prophet's woe on those who prophesy from their own heart: they came, but were not sent. [Augustine](#c-b199a6f96b95bdcb) says Luke "seems to refer" to people who had not been able to complete their task; we ought to understand by them, he adds, the writers who gained no authority in the Church because they were utterly incompetent to carry it out rightly.
+
+**Or a word that needs defining?** For the [Greek expositor](#c-3f790bed2c994037), "attempted" can describe presumptuous or reverent writers, and Luke settles the doubt by adding that the things were fully accomplished among us and were handed down by eyewitnesses. Those who received that tradition rightly put it in writing, against falsehood and forgetfulness. [Bonaventure](#c-cf41fe9cf739aeff) divides the many: Matthew and Mark undertook and finished, while the bad, such as Basilides and Apelles, undertook and fell short.
+
+**Why another Gospel?** [Eusebius](#c-e877ea4035660ecf) says Luke wrote to free us from the uncertain opinions of those who had undertaken the task "more rashly". [Bonaventure](#c-2ac4df981adf5c7e) adds that, with two evangelists already written, Luke's book might seem superfluous; his answer is that it cuts away what pseudo-evangelists had written.
+
+**Many gospels, or one?** [Origen](#c-03a433c62d5aafe0) compares the Church's reception of only four gospels to Israel's discerning of true prophets from false. He has read others, so as not to seem ignorant, but approves only the four. [Ambrose](#c-ce48e84128f698c6) counts the four books as one Gospel, and says that those who set one God of the Old Testament against another of the New have made from many gospels many gods. [Bede](#c-546fc4786546bdc3), who also counts the four as one, takes "many" to mean less their number than the diversity of their heresies. He exempts the Gospel according to the Hebrews, which he places among ecclesiastical histories, not apocrypha.
+
+**"Most surely believed among us."** [Origen](#c-03a433c62d5aafe0) takes the Greek word to mean fully assured: Luke knew these things by sure faith and reason, without wavering, and such firmness does not come from bodily eyes. [Ambrose](#c-ce48e84128f698c6), reading "fulfilled in us" or "abound in us", likewise rests faith on "word and reason, not on signs". [Bonaventure](#c-cf41fe9cf739aeff) explains "among us" as in our midst and for our sake, as in the incarnation, passion and resurrection. [Titus of Bostra](#c-4ade90aab6d14816) presses the word "things": against heretics who spoke of shadows, Christ came in the flesh and did his work in very truth.
+'''

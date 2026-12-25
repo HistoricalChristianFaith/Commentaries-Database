@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "1bab8698d09eb831"
+covering_hash = "10f085d79f74f8a0"
+input_count = 33
+text = '''
+Two questions run through these commentaries: whether Mary doubted the angel, and why a woman already betrothed should ask this at all. On the first, [Ambrose](#c-dd668905a040bef8) answers that "she did not doubt the outcome, but asked about the manner of the outcome itself." On the second, [Augustine](#c-2933497f620fc2b7) answers that her wonder "is witness of her vow" of virginity.
+
+**"How shall this be?"** [Ambrose](#c-dd668905a040bef8) sets her words beside those of Zechariah, who asked how he should *know*, and so denied that he believed. Mary had read in Isaiah that a virgin would conceive, but not how. [Bede](#c-42eeb2a68e366de0) argues likewise from Isaiah, and says she was asking about "the order of obedience to which she should submit." [Theophylact](#c-cde1e0e604300aaf) adds that Zechariah had many examples of barren women giving birth, while she had none. [Augustine](#c-bdbefb5848a4313c) compares Abram, who asked for a sign to know the manner of what he already believed.
+
+**Was there any doubt?** [Ambrosiaster](#c-939fc5119e0cfa49) does call her "uncertain about the conception": the angel tells her that knowing no man is no ground for doubt, since the Holy Spirit will bring it about that she conceives without one. [Aquinas](#c-ddc2b31d8459a42d), who quotes this remark as Augustine's, explains such a doubt as "one of wonder rather than of unbelief." [Chrysostom](#c-ac02d91cd53a1e07) enlarges on the angel's answer, turning her objection into the reason, "the very thing for which you disbelieve, for that very thing believe": it will happen precisely because she knows no man, for otherwise she would not have been worthy of this ministry, "Not because marriage is evil, but because virginity is better." In the dialogue of [Theophanes](#c-8576ba97fe1a1a92), she is wary because Eve fell by accepting the serpent's suggestion.
+
+**"I know not a man."** [Basil](#c-bbc641ece55fc41f) notes that "know" here means marital union, and uses this against those who reduce all knowledge to knowing an essence. [Gregory of Nyssa](#c-45b4ab9537d35f43) reasons that if Joseph had taken her for marriage, the promise of a child would not have astonished her; her flesh was consecrated to God and had to be kept inviolate. [Augustine](#c-a2465261e0922c81) holds that she had already vowed virginity, freely and not by command, and was betrothed, because Israelite custom did not yet accept this, to a just man who would guard it. In [Augustine](#c-d0c8be943505f7d4)'s Sermon 215 the reason is simpler: the only way of giving birth she had learned of was from man and woman.
+
+**The vow and her consent.** [Aquinas](#c-56c3e94cb1cd892c) accepts a vow but qualifies it: because the Law bound men and women to beget children, she is not believed to have vowed absolutely before her betrothal, though she desired to, leaving it to God's judgment; afterwards she and Joseph vowed together. [Bernard](#c-b769240053f377b1) imagines her ready even to break the vow if God willed, rejoicing for the Son but grieving for the vow. For [Bonaventure](#c-b47c6ec2910da46a), "I know not" means "I propose not to know one," and she asks how she is to conceive so that she may consent, if virginity and fruitfulness can go together.
+
+**Uses of the question.** [Gregory of Neocaesarea](#c-0ad74b8db232cf04) cites it against anyone who says Christ was born of a man's seed. [Cyril of Jerusalem](#c-4c8c4705f0c9cdba) tells the hearer who wonders at the virgin birth that Mary wondered too. [Ambrose](#c-debf4ac86c0e532e) elsewhere finds modesty in it: she gave the angel no answer except to ask this. [John Damascene](#c-bcf7f6ece1519f9c) applies the exchange to the Eucharist: whoever asks how bread becomes Christ's body gets the same kind of answer, that the Holy Spirit does what surpasses reason.
+'''

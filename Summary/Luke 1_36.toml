@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "e3f32bfb6422a5f2"
+covering_hash = "e667df10472cda77"
+input_count = 18
+text = '''
+Two questions run through these commentaries: why the angel tells Mary about Elizabeth, and how a woman descended from Aaron can be kin to the mother of David's heir. On the first, [Chrysostom](#c-669b75d29ee575c5) says the angel's first proof was too high for Mary's understanding, so Gabriel led her to belief by facts the senses could grasp. Elizabeth's childbearing lay between ordinary births and Christ's, and by it, "just as by some bridge", he lifted Mary's mind from childbirth according to nature to the one above nature.
+
+**"She hath also conceived"**: [Leo](#c-b8b01927376c295e) says the miracle confirmed Mary's faith, so that there might be no doubt that God, who had given conception to the barren, "would give it even to a virgin". [Ambrose](#c-6857ce6bde7de18c) adds that she heard of Elizabeth and did not doubt her own childbearing. For [Bonaventure](#c-7ae3f72e850b0268), God sent many conceptions of barren women beforehand to prefigure this one and make it credible. [Aquinas](#c-3473a15a67bdf9c2) sets a limit: Elizabeth is brought in "not as a sufficient argument, but as a kind of figurative example", and the convincing argument is God's omnipotence, which the angel adds next.
+
+**"The sixth month"**: [Chrysostom](#c-2cc37fcf6841dde3) says the angel waited until the swelling of the belly could give clear proof, and passed over Sarah, Rebekah and Rachel because their stories were old. [Agapius](#c-4cff3d4e08ccb755) uses the interval for dating, placing the Annunciation on 25 Adar, six months after Elizabeth conceived.
+
+**"Thy cousin"**: [Gregory of Nazianzus](#c-66ffbb696fef3da5), as Aquinas quotes him, sees God's design to unite the royal and priestly lines, so that Christ, King and Priest, might descend from both. He points out that Aaron himself took a wife from Judah, also named Elisabeth. [Bede](#c-e647e407703ad55b) uses that marriage to answer anyone who objects that the law forbade such unions: the lines were joined before the law's decree. [Theophylact](#c-bb96330cdbb7de5e) allows that the families became mixed from the captivity on, but prefers to trace the kinship to Aaron's wife. [Aquinas](#c-1e396502aedc4bc3) thinks it possible that Elizabeth's mother was of David's family, but more likely that Mary's father, of David's family, married a wife of Aaron's.
+
+**Was Mary of David's line?** [Augustine](#c-24425bec25104a80) holds from Paul that Mary was descended "in some way" by blood from David, and from her kinship with Elizabeth that Christ's flesh came from both kings and priests. [Ephrem](#c-c13a0a98d1845321) resists concluding from the word "kinswoman" that Mary was of Levi: Scripture reckons descent through men, and the Evangelist says that she and Joseph "were both of the house of David". [Origen](#c-bfa8f60b4c0dcb61) reports the answer that all Israelites can be called kin, but leaves readers to judge its strength. He prefers a spiritual understanding, in which Christ can be called David's seed as he is called Joseph's son, though not begotten by him.
+'''

@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "0536275a3f5839b2"
+covering_hash = "be9b9f1237b95d94"
+input_count = 15
+text = '''
+Luke names his sources here, and [Chrysostom](#c-66f4c6cec59bf8c3) hears in it a claim to be believed: not content with his own testimony, Luke "refers the whole matter to the Apostles". Other commentaries ask what it means to have been "eyewitnesses, and ministers of the word". [Ambrose](#c-2db68614c7536e95) and [Cyril of Alexandria](#c-2017ab3c4e789c10) both take "the word" as the Word made flesh.
+
+**Why "eyewitnesses"?** [Chrysostom](#c-66f4c6cec59bf8c3) asks why Luke did not write "they who were counted worthy of the Holy Spirit". His answer is that having learned from eyewitnesses is what gives one a right to be believed, while the other claim looks to foolish persons like "mere parade and pretension". He does not rank sight above the Spirit, whose witness is "more certain than the evidence of sight, but not so with unbelievers". [Bonaventure](#c-2ac4df981adf5c7e) says the appeal to the Apostles and others who saw answers the objection that a book by one who was not an Apostle might seem less authoritative.
+
+**Seeing the Word.** For [Origen](#c-3b647b6b02028adc) the apostles saw the Word "not because they had looked upon the body of the Lord"; otherwise Pilate, Judas and the crowd that cried "crucify" would have seen the Word of God too. [Ambrose](#c-2db68614c7536e95) develops the same argument: the apostles saw the Lord "not only according to the body but also according to the Word", and Jesus is seen with spiritual eyes. [Cyril](#c-2017ab3c4e789c10) looks instead to the Incarnation: the Word, invisible in himself, could be seen "by reason of the flesh". Against Nestorius, [Cyril](#c-c7827a5a4c10c8f4) asks how the disciples could have been eyewitnesses of the Word had he not had a visible and tangible body as his own. In a letter, [Cyril](#c-14190fa893ed9d38) adds that these witnesses did not hand on "one Son and another", but one and the same, God and man at once.
+
+**Eyewitnesses and ministers.** [Origen](#c-3b647b6b02028adc) finds knowledge in the seeing and works in the ministry; like medicine, such knowledge is empty if not put into practice. [Ambrose](#c-2db68614c7536e95) speaks of intention and action. One may exceed the other, as in Mary and Martha, though each of them had both; the fullness of both, which the apostles attained, is to be sought. [Bonaventure](#c-26280445826ff6d8) links the two terms differently: because the Apostles had seen, they bore witness.
+
+**"Delivered them unto us".** [Irenaeus](#c-29f2aa8b16d8934d) stresses that the apostles delivered to all, "without respect of persons", what they had learned from the Lord, and that Luke does the same with what he learned from them. [Athanasius](#c-654b2ce01d66ae29) sets this handing down against "the inventions of men": the saints impart what they received "without alteration", and so should be our teachers. The [Greek expositor](#c-3f790bed2c994037) quoted by Aquinas says the expression "handed down" "seems to show" that the eyewitnesses had a commission to transmit the truth, which those who received it were to publish in turn. Because difficulties arose over time from its not being written down, those who had received it from the eyewitnesses rightly put it in writing.
+
+**Who had to be told?** [Theophylact](#c-c96031ebc3e75e39) infers that Luke became a disciple only later, and was told what he had not seen or heard by earlier disciples such as Peter and the sons of Zebedee. [Bede](#c-bc50ecbc6a600779) extends the sentence beyond Luke and Mark to the apostles Matthew and John, who in many things also needed to hear from those who could know Christ's infancy, childhood and genealogy.
+'''

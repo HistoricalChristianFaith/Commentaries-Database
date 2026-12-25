@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "23c7f2ff9ec74393"
+covering_hash = "1a02de014b205696"
+input_count = 9
+text = '''
+How did Elizabeth know the name, when her husband could not speak? [Origen](#c-f490ef2796d2c49c) says she spoke at the prompting of the Holy Spirit. [Ambrose](#c-e09a5aecee56862c), followed by [Bede](#c-0ba53f8d4240f03c), explains that Zechariah, being mute, could not tell her what the angel had foretold, so she learned by prophecy what she had not learned from him. Luke mentions the plan to call the child Zechariah first, they say, so that we see she was not acting from dislike of another name. [Theophylact](#c-bb1986d6bb2a64ac) says she spoke as a prophetess, or perhaps John himself assigned his own name, since he had imparted the gift of prophecy to his mother.
+
+**"He shall be called John."** For [Ambrose](#c-e09a5aecee56862c), her words mean that "we do not give a name to him who has already received a name from God": the name is recognized, not chosen. [Bede](#c-f026842361b85cb4) repeats this. Ambrose also counts it among the merits of the saints to receive their name from God, as Jacob was called Israel, and says that Jesus was named before his birth, not by an angel but by the Father.
+
+**Why not Zechariah?** [Origen](#c-b84d2f97544be437), preaching on a Psalm, takes the name Zechariah to mean remembrance of God. We remember someone who is absent, not one who is present and seen. Since John was going to point out the Son of God, he is not named, like those before him, as one who remembers God, but as "one who points out". In his commentary on John's Gospel, [Origen](#c-a106a00c5a40def7) instead connects the name John with the grace of God. [Bonaventure](#c-11ef1d163a7ff4af) also appeals to grace, but for a different point: John was conceived by the power of grace, not of nature, so he ought not to bear his father's name, but one from the gift of grace, that "one born in a new manner might be called by a new name".
+
+**An allegory of law and grace.** [Bede](#c-1bcc908abd7cc2f5) also reads the scene allegorically, taking John to mean "the grace of God". The relatives who prefer the father's name are the Jews who desired the justice that comes from the law rather than the grace of faith. The mother makes the name known by words, because the law, the psalms and the prophets proclaim Christ's grace openly; the father does so by writing, because the old priesthood testifies to him through the shadows of ceremonies and sacrifices.
+'''
