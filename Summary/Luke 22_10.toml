@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "13ed34e1b36be0cd"
+covering_hash = "13ed34e1b36be0cd"
+input_count = 15
+text = '''
+Two questions recur here: why Jesus gives a sign instead of a name, and what the water means. [Ambrose](#c-35ddda6bfca4a6e5), followed by [Bede](#c-12919765c1a6f2a8), first sees divine foreknowledge here: while speaking with his disciples, Jesus knows what will happen elsewhere.
+
+**A sign instead of a name.** [Chrysostom](#c-1daa16aab3dd44ce) gives the plain reason: the disciples did not know the man they were sent to, so they needed a sign, such as Samuel gave Saul. For [Cyril of Alexandria](#c-4207848bc0992814) the sign kept the man's identity from Judas, who would have run to tell those who had hired him. [Theophylact](#c-6a7b000fc788ecbf) reports a similar explanation, that the house was hidden so that Jesus would not be seized before he had given the supper and its mysteries, and leaves readers free to accept it. He himself says that Jesus sent the disciples to an unknown man to show that he suffered willingly: he who could incline a stranger to receive him could also have done as he pleased with his enemies.
+
+**What the missing name teaches.** [Jerome](#c-b6ac10e9e81570bd) thinks the names were passed over so that the feast would lie open to all who are going to keep the Passover. [Ambrose](#c-35ddda6bfca4a6e5) thinks the man is left nameless to mark him as obscure, a poor man whose lodging is preferred to the houses of nobles. [Bonaventure](#c-c6e041223121180c) cites glosses for both kinds of reading.
+
+**The water as baptism and grace.** [Tertullian](#c-4838ea2059c5a5a4), in his work on baptism, finds it fitting to read the detail figuratively: the place for the Passover is pointed out "by the sign of water." [Cyril](#c-fcf020cb2cf2f928) suggests that Jesus was perhaps also hinting at a mystery: where the waters of baptism enter, Christ lodges, because they wash away sin and make us God's temple. For [Bede](#c-12919765c1a6f2a8) the water is the washing of grace and the jar its perfect measure, since this Passover is for the cleansing of the whole world. [Bonaventure](#c-c6e041223121180c) sees baptism, sacred teaching and heavenly grace in the water, and adds that whoever has defiled their baptism must come to the Sacrament with tears.
+
+**The man to follow.** [Origen](#c-e1e0c59aa84c27d1) thinks he is Moses, "carrying spiritual doctrine in corporal histories." Those who accept the law and the prophets as God's words, yet do not follow him spiritually, do not keep the Passover with Jesus. For [Theophylact](#c-63b6e4e31a126056), in a moral reading, he is the truly human being, made in God's image, whom we meet when a good life and true teaching prepare the supper. He carries the grace of the Spirit in a humble, easily broken heart, and that disposition leads us into the house of the mind.
+
+**Agreement with the other Gospels.** Matthew has the disciples sent "to such a man." [Augustine](#c-9eb042489241e5df) takes this as most likely Matthew's own brief explanation, not the Lord's wording, since nobody could act on so vague an order; the water carrier was the sign that led them to a definite person. He allows that a Hebrew idiom might also explain it. Where Mark and Luke use different words for the vessel, he says, one names its kind and the other its capacity.
+'''
