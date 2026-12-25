@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "3b6e4d9204c9f6c1"
+covering_hash = "3b6e4d9204c9f6c1"
+input_count = 25
+text = '''
+Two questions run through these commentaries: what the "earthly house" is, and whether the "building of God" is the risen body, a glory the soul has at death, or something already possessed. [Ambrosiaster](#c-b2d059ab05a014f9) takes the first as our mortal flesh and the second as the immortal body in which we shall rise, its form already shown in heaven in the body of the Lord. [Thomas Aquinas](#c-c2fbc8c1416774e8) sets out a similar reading from a Gloss, then rejects it: Paul means heavenly glory, "not a glorified body", and the holy soul has that glory "at once, not in hope but in reality" when the body dies.
+
+**"Our earthly house of this tabernacle"**: [Chrysostom](#c-92bcc46320d91e2b) knows that some take the house as this world, but prefers the body, called a tabernacle because it is temporary. [Tertullian](#c-5e0632974b84977f) also reads it as the flesh, though he allows that this world may possibly be meant. [Methodius](#c-1277e1dab5d87a6d) separates the terms: we are souls, the body is the tabernacle, and its house is our short-lived existence here. He is answering followers of Origen who used the verse to disprove the resurrection of the body. [Theodoret](#c-43cac96ba89c62d4) likewise takes the house as our present way of living and the tent as the body. [Origen](#c-fefc9cbcb1f790ad) himself, replying to Celsus, distinguishes the two as well: the earthly house is dissolved, but the tabernacle is clothed with the heavenly one.
+
+**"Not made with hands"**: For [Chrysostom](#c-92bcc46320d91e2b) the body is not made with hands either, so Paul is either alluding to the houses we build or simply heightening his praise of what is to come. [Methodius](#c-1277e1dab5d87a6d) refers the contrast to this life, which is sustained by human labour. [Theodore of Mopsuestia](#c-8c2b20f7907d4f41) explains that at the resurrection we shall no longer need food won by our hands, since immortality will maintain us by grace. [Origen](#c-92491166d423ddf2) counts even the visible heavenly bodies as made with hands, and infers how far the spiritual body must excel them; our present body, he adds, may by God's will be raised to such splendour, as the condition of things requires and the deserts of our rational nature demand.
+
+**Between death and resurrection**: [Methodius](#c-1277e1dab5d87a6d) says that when this life is dissolved our souls will be with God until we receive the new house. [Gregory of Nazianzus](#c-ce0c659f176f6583) cites Paul's words in support of a similar hope: the God-beloved soul enjoys its blessings at once, and a little later receives its kindred flesh to share its glory.
+
+**A house gained now**: [Macarius](#c-cfc30a61f0b5a35e) urges Christians to strive by every virtue, and to believe that they will gain this house "even here", since the soul has no other to turn to once the body is dissolved. For true Christians it is "the power of the Spirit dwelling in them", and the incorruptible glory they have with it will also glorify the body on the day of resurrection.
+
+**Courage in the face of loss**: [Tertullian](#c-b7ebb0e0f10f9d9f), writing against Marcion, says Paul is consoling those who fear death, not implying that a body built by the Creator must perish for ever. [Chrysostom](#c-92bcc46320d91e2b) concludes that we should not grieve at the body's partial decay but even seek its completion, since it leads to immortality. [Augustine](#c-0279cbeada2af83a) finds here the home where we shall be sojourners no more, and [Augustine](#c-bf33c76f1c0cec68) elsewhere, in The City of God, insists that the burden is the body's corruption, not its nature.
+'''

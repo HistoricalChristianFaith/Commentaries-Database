@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "65f4b9f23fe7b651"
+covering_hash = "df8e655c1b309cf6"
+input_count = 18
+text = '''
+A main question here is what "in Christ" means. [Chrysostom](#c-86a0feb3d571e109), followed by [Theophylact](#c-5e0cf82a439f2ed4), takes it as "by" or "through" Christ: the Father sent the Son, yet the Father too calls and reconciles. [Theodoret](#c-2c4416c7f9f2f3d4) puts a stop after "God was", so that the rest says how God "through Christ brought about the reconciliation with men". [Aquinas](#c-ff6840ac69a1c37b) offers two readings: God is in Christ "by oneness of essence", or God was reconciling the world through Christ, by his death.
+
+**The Father in the Son.** For [Athanasius](#c-f337be9145f3c41a), the Son is the Form of the Father's Godhead, so "what things the Son then wrought are the Father's works". [Hilary](#c-33fb8ba757e36068) argues that the Father, abiding in the Son "through a like nature", himself reconciles in the Son's reconciling. [Ambrosiaster](#c-461f02bfb473c6a8) asks whether God was in Christ as in an ambassador, as he was in the prophets, or otherwise; he calls the Son the Father's ambassador "by nature", and says the Father is understood to be in him because "their substance is one". An oration doubtfully ascribed to [Methodius](#c-5f62138c80e4956d) says Paul shows the Father in the Son "because that one and the same will worked in them".
+
+**God and man in Christ.** [Cyril of Alexandria](#c-e3caa71bce214f74) warns against taking the words to mean a man "clothed with God" like one of the prophets, since Christ is God by nature. [Cassian](#c-3d816f793f7b731f) reads the verse with a prophet's words, "in thee is God", as distinguishing the one who indwells from the one in whom he dwells: two natures, without denying their unity. For [Leo](#c-38f01680548dc846), it shows the Son taking our flesh and soul while remaining the same Son, raising what is ours and not what is his own. [Leo](#c-70a16929b5048ecc) elsewhere asks how God could be propitiated for the human race unless the mediator, equal to the Father, also shared our nature.
+
+**"Not imputing their trespasses".** [Chrysostom](#c-86a0feb3d571e109) marvels that God, the one wronged, first sought peace, and did so by forgiving sins, "for in no other way was it possible"; had he called us to account, all would have perished. So we too should forgive our enemies. [Aquinas](#c-ff6840ac69a1c37b) explains that God does not keep sins, actual or original, in memory to punish them, and that for these "Christ fully satisfies".
+
+**Which "world"?** [Augustine](#c-bc17de3e5895d749) distinguishes two: the condemned world, which is all outside the Church and persecutes, and the reconciled world, which is the Church and suffers persecution. [Augustine](#c-748917c028b2f512) elsewhere says that the woe pronounced on the world because of offences falls on the evil world, not on the one God was reconciling; the evil and the good are each called "world", as one field is said to be full of wheat and also full of chaff.
+
+**"The word of reconciliation".** [Chrysostom](#c-86a0feb3d571e109) has the apostles act not on their own authority but as ministers, told by God to go on beseeching until they persuade. [Aquinas](#c-ff6840ac69a1c37b) says God gave them the power, and inspired their hearts, to announce that Christ made this reconciliation, and so to lead people to be conformed to him by baptism. Writing to the fallen Theodore, [Chrysostom](#c-721007d2cde9c60f) applies the appeal to "us": an unclean life, and not only want of faith, is enough to make enmity with God. [Ambrose](#c-a9862075ebe4462e) turns it to consolation: why bewail the dead, now that through Jesus the world has been reconciled to the Father?
+'''
