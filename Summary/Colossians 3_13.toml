@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "5510dc2a2ae1f0dd"
+covering_hash = "dfc149f3cfca31aa"
+input_count = 8
+text = '''
+Much of the comment here turns on the words "even as Christ forgave you", and on how far they stretch the duty to forgive. [Chrysostom](#c-018c3612fce94462), followed by [Theophylact](#c-a57da07706150634), sees two steps in the verse. By speaking only of a "complaint", Paul shows that the faults between us are petty; by then setting Christ before us, he persuades us to forgive even serious offenses.
+
+**"Forbearing one another".** [Chrysostom](#c-fad120896abb21b9) says that Paul here shows what is just, a forbearance that goes both ways: "Thou forbearest him, and he thee". He compares "Bear ye one another's burdens" in Galatians. [Aquinas](#c-6e2aca512c6aa894) separates forbearance from patience and from pardon, as three kinds of armor for times of adversity. Patience keeps hardships from driving the soul from the love of God and from what is right; forbearance is for the person who does right when alone but finds other people's traits insufferable.
+
+**"Even as Christ forgave you".** For [Chrysostom](#c-018c3612fce94462), "even as" asks for forgiveness from the heart, and for love as well: we ought to lay down our lives for those who wrong us, even if we are great and they of small account, and even if they are sure to insult us afterwards. [Augustine](#c-e7e20b8496ba66f0) finds here a rule with "no measure or number fixed". If Christ had pardoned only seventy-seven times, we might stop there too; but he found "thousands of sins upon sins" and forgave them all. [Theodoret](#c-8002e0f0a538eac4) likewise points to how many sins the Lord has forgiven, and tells each to pardon a brother's wrongs in imitation of him.
+
+**What forgiving involves.** [Chrysostom](#c-f445bc32fa03809d), preaching on John, says that not even a remnant of the offense should be left, since Christ neither published our sins nor reminded us of them, but blotted them out. If the offender has ever done us any good, we should reckon only that. [Aquinas](#c-6e2aca512c6aa894) defines forgiving as holding no grudge and doing no injury in return, but adds a limit: "when punishment is necessary, the person committing the injury must be punished."
+
+**Merit.** [Ambrosiaster](#c-3cdc34efb158ae8f), taking this verse together with the virtues listed before it, says that Paul is urging things that "lay up merit with God". Fear of punishment makes people abstain from sins, but these things are "of the will, not of necessity".
+'''
