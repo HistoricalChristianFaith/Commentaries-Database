@@ -3,9 +3,9 @@
 [summary]
 generated = "2026-12-25"
 model = "claude-opus-5-6"
-input_hash = "07adfb1cdde38452"
-covering_hash = "07adfb1cdde38452"
-input_count = 20
+input_hash = "0987c0cd53190cbe"
+covering_hash = "0987c0cd53190cbe"
+input_count = 21
 text = '''
 Why five yoke of oxen? [Augustine](#c-34cdbf11bfd3e0b4) and [Gregory the Dialogist](#c-16e8336d78f9578b) answer that they are the five bodily senses, though they draw different warnings from them. [Ambrose](#c-4b726f4bd1b489a3) accepts another reading, in which they are the yoke of the Law, while [Cyril of Alexandria](#c-ea8e1ccf05990d98) takes them simply as the work of the farm, preferred to the things of God.
 
@@ -15,7 +15,7 @@ Why five yoke of oxen? [Augustine](#c-34cdbf11bfd3e0b4) and [Gregory the Dialogi
 
 **The yoke of the Law.** [Ambrose](#c-4b726f4bd1b489a3) first says that one who buys oxen cannot obtain the kingdom of heaven, since Elisha killed his own and divided them among the people. He then accepts an opinion many follow, that the three excuses stand for Gentiles, Jews and heretics. The oxen then belong to the Jews, and the five yokes are the ten commandments or the five books of the Law, in contrast to Christ's "gentle yoke".
 
-**Lesser goods preferred.** [Cyril](#c-ea8e1ccf05990d98) says it would have been far better, instead of "transitory tillage", to gather the fruits of righteousness; [Cyril](#c-ac92aca3e202de01) elsewhere identifies those who refused as the wealthy heads of the synagogue. [Gregory of Nazianzus](#c-172c2951b33b86ef) says of the guests who missed the feast for a wife, a field or a yoke of oxen that they acquired these to their misfortune, since "for the sake of the little" they lose the great. [Theophylact](#c-48b19417bdebdfc3) also allows the literal sense: oxen draw us from God when we become attached to them, spend our whole life on them and give no thought to anything divine.
+**Lesser goods preferred.** [Cyril](#c-ea8e1ccf05990d98) says it would have been far better, instead of "transitory tillage", to gather the fruits of righteousness; [Cyril](#c-ac92aca3e202de01) elsewhere identifies those who refused as the wealthy heads of the synagogue. [Gregory of Nazianzus](#c-172c2951b33b86ef) says of the guests who missed the feast for a wife, a field or a yoke of oxen that they acquired these to their misfortune, since "for the sake of the little" they lose the great. [Theophylact](#c-48b19417bdebdfc3) also allows the literal sense: oxen draw us from God when we become attached to them, spend our whole life on them and give no thought to anything divine. [Jerome](#c-1345ab2e65b987ce), commenting on Matthew's parable of the wedding feast, where one guest goes off to his farm and another to his business, weighs the guilt: those who would not come because they were occupied with other things are less guilty than those who insulted or killed the king's servants.
 
 **"I pray thee have me excused."** [Gregory the Dialogist](#c-2175a4893dd55b47), again followed by [Bede](#c-95f3dd62ba2d8765), hears humility in the voice and pride in the action. It is like the person who, urged to be converted, answers: "Pray for me, because I am a sinner, I cannot do this". [Bonaventure](#c-6bd06a6654746418) hears covetousness cloaking itself "under the appearance of providence".
 '''
