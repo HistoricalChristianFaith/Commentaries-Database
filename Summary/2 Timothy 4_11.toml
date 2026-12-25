@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "64e7d342ab2bf0f8"
+covering_hash = "64e7d342ab2bf0f8"
+input_count = 8
+text = '''
+Paul's brief word about Luke is read as a testimony to Luke's loyalty, and it also serves as evidence in two arguments: [Irenaeus](#c-4707eda4129db1e5) uses it to defend the truth of Luke's writings, and [Eusebius](#c-d7d1f2befc8cd80b) to show that Paul was not martyred during the Roman stay that Acts records. On the request for Mark, [Chrysostom](#c-eabc854aefdc8d81) stresses that Paul wants him for the Gospel's sake, not his own.
+
+**"Only Luke is with me"**: [Irenaeus](#c-4707eda4129db1e5) takes the words to show that Luke was "always attached to and inseparable from" Paul, a fellow-labourer and not merely a follower. If so close a companion, entrusted with handing down a Gospel, "learned nothing different from him", how can men who were never attached to Paul boast of having learned "hidden and unspeakable mysteries"? [Chrysostom](#c-eabc854aefdc8d81) also calls Luke inseparable from Paul, and describes him as devoted to labors and learning, "a man of fortitude". [Aquinas](#c-e917e3eb1a532219) says that Paul kept Luke for preaching the Gospel, and applies to him the words "whose praise is in the Gospel through all the churches" (2 Cor 8:18), as [Theophylact](#c-d72430d4bd7b65ad) had done.
+
+**Which imprisonment?** [Eusebius](#c-d7d1f2befc8cd80b) notes that Luke was with Paul when he wrote this letter, but that at Paul's first defense "not even he" was there. From this he thinks it probable that Luke, in writing Acts, carried the history down to the period when he was with Paul. He offers this to show that Paul was not martyred during the Roman stay with which Acts ends, but, as "it is said", after further preaching and a second coming to Rome.
+
+**"Take Mark"**: [Chrysostom](#c-eabc854aefdc8d81) explains that Paul wanted Mark "not for his own relief, but for the ministry of the Gospel", since even in prison he did not stop preaching. [Theophylact](#c-d72430d4bd7b65ad) follows him, and adds that Timothy too was summoned for the Gospel's sake: with many disciples present at Paul's death, they could restrain any disturbance among the believers and comfort those who would find his passing hard to bear. [Oecumenius](#c-1baa876c4047e9d9) likewise says that Timothy was called so that the brothers might be comforted after Paul's death.
+
+**"He is profitable to me"**: [Aquinas](#c-e917e3eb1a532219) sees Mark as a companion assigned to Timothy for the journey, and identifies him as the John Mark whom Paul had once refused to take along, which led to the quarrel between Paul and Barnabas (Acts 15:37). The reason for bringing him now is his usefulness for the ministry. For [Theodoret](#c-905cb2d3f7aae4d7), such testimony from Paul "is the greatest praise".
+'''

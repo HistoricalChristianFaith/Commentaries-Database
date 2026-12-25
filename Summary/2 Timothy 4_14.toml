@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "d2fb83d7ffad02f4"
+covering_hash = "d2fb83d7ffad02f4"
+input_count = 10
+text = '''
+Much of the comment on this verse asks whether Paul is cursing Alexander. [Augustine](#c-745f18c637b8fcbd) answers from the wording: Paul says not "may" the Lord reward but "will", "which is the word of one who foretells, not of one uttering an imprecation." Against Faustus, [Augustine](#c-65cd5f33359a0ed9) distinguishes hostile imprecations, forbidden by "Bless, and curse not," from prophetic announcements of coming judgment, which are often found in the writings of the saints, and gives this verse as an example of the latter. [Theodoret](#c-b46a0de1ab54d01d) too calls it "a prediction, not a curse." [Aquinas](#c-69672fb7a98daf96) also argues from "will reward": the punishment is already prepared, and Paul foresaw it from Alexander's obstinacy. Yet, he adds, the Church should even now punish him by excommunication.
+
+**Why Paul says it.** [Chrysostom](#c-978f37f5f39e22d3), followed by [Theophylact](#c-8d94aaebae88f09d), denies that the saints rejoice in their persecutors' punishment; Paul speaks because the Gospel's cause required it and the weaker would be consoled. [Oecumenius](#c-c1951356e27f6217) explains that those who opposed excessively had to suffer, so that weaker believers would not despise "the weakness of the preaching." Chrysostom and Theophylact also call the words a prophecy, which Oecumenius offers as another reading.
+
+**Why he does not pray for him.** Paul prays for those who deserted him (4:16), but not for Alexander. [Augustine](#c-b1ead3252469aa43) believes this is because Alexander was already a brother and had "sinned unto death" by attacking the brotherhood through envy, while the others had given way through fear without breaking off their love. [Bede](#c-6883a84b47fb57cd) takes over this explanation when asking how Christ's command to pray even for persecutors fits with there being some brothers for whom we are not commanded to pray, and contrasts Stephen, who prayed for those stoning him because they had not yet believed.
+
+**"Did me much evil."** For [Chrysostom](#c-978f37f5f39e22d3), Paul mentions this trial not merely to accuse the man but to prepare Timothy to bear such conflicts firmly, even from contemptible people, whose injuries are the more galling because there is no distinction in suffering them. [Theophylact](#c-8d94aaebae88f09d) adds that such people, when they begin to do evil, usually show no mercy, since they care nothing for society's opinion. [Aquinas](#c-69672fb7a98daf96), whose text reads "shown me much evil", notes that the wicked can show ill will toward the just but cannot always accomplish it.
+
+**Who Alexander was.** [Ambrosiaster](#c-8e3a77c8a5fb1623) makes him a colleague of Demas: both had feigned friendship with Paul and then withdrew, but Alexander, the bolder in evil, openly opposed his words. [Aquinas](#c-69672fb7a98daf96) thinks he was probably one of those who held that the law must be observed for salvation, citing the Alexander of 1 Timothy 1. He reports that some identify him with the man who incited the people in Acts 19, but objects that the names and places differ. [Theodoret](#c-b46a0de1ab54d01d) cites that man, Demetrius the silversmith, only as a parallel, saying that manual workers characteristically "rouse the crowds."
+'''
