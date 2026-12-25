@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "3cb867e4988a3b9c"
+covering_hash = "3cb867e4988a3b9c"
+input_count = 23
+text = '''
+Paul fears that a punished man's grief may turn into despair. [Chrysostom](#c-919c591aecfbd186) states the danger: "the sorrow for sins, which brings salvation, becomes deadly through its excess." Different commentaries take up who this man was, whether his repentance earned the pardon, and how far punishment should go.
+
+**Who is forgiven?** [Ambrosiaster](#c-8864229719b074ed) identifies him as the man who had his father's wife, now called back because he grieves. [Tertullian](#c-65de9aada6e5be1a) rejects that identification: Paul would not so lightly absolve a man he had so solemnly condemned, so the pardon more likely went to someone else, whose fault was moderate. Even if Paul did pardon fornication here, [Tertullian](#c-8f69136f4916bb82) adds, it was a single exception, like his circumcising Timothy. [Pacian](#c-5de4f1842e3da36d), writing against the Novatians, draws the opposite lesson: Paul absolves the very man he had condemned, "tempering even his own sentences."
+
+**"Forgive him, and comfort him."** [Chrysostom](#c-4eb59e1bc5c71fdb), followed by [Theophylact](#c-264c4f321a150cd9), says that lifting the penalty is not enough; the man must also be healed, as one tends someone who has been punished. [Aquinas](#c-257da7b8b636c2aa) suggests how to comfort him: by recalling restored sinners such as David and Peter, and through the word of God.
+
+**Repentance or gift?** [Ambrosiaster](#c-8864229719b074ed) stresses that heartfelt repentance bears fruit at once, as it did for Ahab and David, and that it is proved by ceasing from sin. [Chrysostom](#c-4eb59e1bc5c71fdb) grants that the man had confessed and repented, but says he is pardoned "not so much by his penitence as by this free gift", so that forgiveness will not make him worse. [Theodoret](#c-6feecc982bd34c95) hears deep repentance in the "excessive grief", yet notes that Paul calls the forgiveness grace, "showing that the sin was greater than the repentance."
+
+**"Swallowed up."** For [Chrysostom](#c-4eb59e1bc5c71fdb) this means either suicide, as with Judas, or living on and becoming worse. [Theodoret](#c-6feecc982bd34c95) takes it as despairing and falling away from the faith altogether. [Ambrosiaster](#c-8864229719b074ed) fears that a man long spurned in his grief may despair of himself, give his mind to the world as having no place with God, and turn to sins whose weight brings him to "the second death." [Aquinas](#c-257da7b8b636c2aa) says sorrow overcomes some when they have no one to comfort them, so that instead of reforming they despair and give themselves over to all sins, like Cain. In another work [Chrysostom](#c-919c591aecfbd186) sees the devil at work: he drove the repentant Judas to the noose through excessive discouragement, and Paul wants this man snatched from the same throat.
+
+**A warning to those who punish.** [Chrysostom](#c-a2d37c1009b7614e) applies the verse to bishops: if a man is punished beyond what he deserves, the one who treated him so unskillfully shares the blame for the sins that follow. [Theophylact](#c-264c4f321a150cd9) concludes that penalties should fit the sinner's disposition as well as the sin. [Augustine](#c-659b4b43730c1965) confesses that he errs daily over this, since punishing one person may destroy him while sparing him may destroy another. Elsewhere [Augustine](#c-3a9038656ebc1b2c) argues that if Paul was so concerned for one man, far more care is needed not to cause such grief to a whole flock.
+'''
