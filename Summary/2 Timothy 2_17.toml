@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "9d103b4f7f344bf0"
+covering_hash = "9d103b4f7f344bf0"
+input_count = 24
+text = '''
+Paul compares false teaching to a disease that spreads through a body. [Theodoret](#c-e1c31e3067231f28) explains the image: gangrene "creeps, and ravages the healthy part of the body", and in the same way those who teach against the truth often corrupt even people who were free from the disease. The commentaries ask how such speech spreads, whether it can be cured, whom it describes, and what Hymenaeus and Philetus got wrong.
+
+**How it spreads.** For [Aquinas](#c-fe351b4faa2cf2c7), heretics "say true and useful things in the beginning" and bring out their deadly doctrines only later. [Leo](#c-90bd43e395204d47) stresses the gentleness of deceitful words: "They creep in humbly, they arrest softly, they bind gently, they slay secretly." [Ambrosiaster](#c-e5a6d67e09529132) looks to the bystanders: some who hear profane things conceive an evil thought from them, so a believer should avoid contention and not let impious words be brought out in his presence.
+
+**Is there a cure?** [Chrysostom](#c-c692a38410c35c60), followed by [Theophylact](#c-0a7c46974968a96f), takes the canker as an evil no remedy can cure, and sees in it a sign that the people themselves are incorrigible. Chrysostom adds that Paul implies they "erred not weakly but willfully". [Pelagius](#c-4aafb4d4a36a32de), whom a council condemned, applies the image to the hearer: there is no remedy once the poison permeates the heart, so the discussions of heretics must be avoided, lest they pass through the ears and wound the mind beyond healing.
+
+**Whose word?** [Tertullian](#c-a67073ceacc27328) traces such words to philosophy, and to the dialectics Aristotle devised. [Cyprian](#c-77cc2343ad89ea76) applies the phrase to men who call themselves bishops though no one has given them the office. [Optatus](#c-ae9bbdab1c89c52f) answers Donatists who cited the text to refuse other Christians a greeting. It was said of heretics such as Marcion and Arius, he argues, though it "may have been said of you as well", since their own word has unsettled the faithful.
+
+**"Hymenaeus and Philetus."** [Augustine](#c-303a4189b9620a64) notes that Paul goes on to speak of a "great house" holding vessels of honour and dishonour. He supposes these men are placed in it because they had not yet gone out; if they had, it must be by virtue of the sacraments, which remain unchanged even among heretics. [Augustine](#c-d057b3fefde15d50) later argues from Cyprian's reading of the house as the Church that their canker could not pollute Christ's baptism. Someone baptized by a misguided man, who does not take on his error and is bound to the Church's unity in faith, hope and charity, receives remission of sins "not by the words which do eat as doth a canker, but by the sacraments of the gospel". If the recipient is misguided too, the sacrament stays holy but does not avail for his salvation. [Alexander of Alexandria](#c-981c30bfaa71f56d) sets the two beside Judas, as a reason not to wonder, though he grieves, when people who have learned the Church's doctrine turn back.
+
+**Their error.** The next verse says they taught that the resurrection was already past. [Augustine](#c-34627a4f5f1da8cf) says they were not wrong to speak of a resurrection of the mind through faith, but wrong to expect no other. [Augustine](#c-56357ce81800c454) elsewhere explains that some fell into this view by misunderstanding Paul's own words about being raised with Christ, which leave the redemption of the body still to come. [Ambrosiaster](#c-1773873c328d6bd9) reports, from "another Scripture", a different version: they said the resurrection takes place in one's children. [Athanasius](#c-17f7eeca4d87e5b6) uses the pair to show that faith and godliness are allied: whoever falls from godliness falls from the true faith.
+'''

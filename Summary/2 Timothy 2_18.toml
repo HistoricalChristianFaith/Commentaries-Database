@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "f44b0d655faeae60"
+covering_hash = "f44b0d655faeae60"
+input_count = 19
+text = '''
+Paul does not explain in what sense Hymenaeus and Philetus held the resurrection to be past, and these commentaries give different answers: a rising of the soul through faith, the succession of children to their parents, or an event already recorded in Scripture. Several also ask what else falls if the claim is granted. For [Ambrosiaster](#c-1773873c328d6bd9), these men denied "the chief point of Christians", that they will rise in the future.
+
+**A resurrection of souls only.** [Augustine](#c-34627a4f5f1da8cf) says they held the promised resurrection to be already accomplished in the mind, by believing, and blamed those who still looked for a resurrection of the flesh. Their error was not in affirming a rising of souls, which Christ himself teaches in saying "the hour cometh, and now is", but in expecting no other. In a letter [Augustine](#c-56357ce81800c454) traces the mistake to a misunderstanding of Paul's words about being raised with Christ: this is accomplished in us now "by faith and hope and love", while the redemption of the body is still to come. [Aquinas](#c-57a9a907867bb116) also prefers this explanation, after first offering another: that they pointed to the saints who rose from their graves in Matthew 27:52 and said no further resurrection could be expected.
+
+**A resurrection in one's children.** [Theodore of Mopsuestia](#c-072c570baea54ab3) and [Theodoret](#c-d334d881e3e2ae9f) explain that they gave the name of resurrection to the succession of children. [Ambrosiaster](#c-1773873c328d6bd9) says the same, citing "another Scripture" that he does not name. [Pelagius](#c-9bdb11498279f6d2), whom a council condemned, gives this as one possibility; the other is that they meant Ezekiel's vision of the bones of captive Israel brought back to life.
+
+**What the error brings with it.** [Chrysostom](#c-94ed3bd6240dfee9), followed by [Theophylact](#c-06321c49e062479f), argues that if the resurrection is past, so are judgment and recompense: the good have had only their afflictions, and the wicked their pleasures. Chrysostom thinks it would be better to say that there is no resurrection at all than that it is already past. [Oecumenius](#c-c4f519d4c6b1e394) adds that we would be deprived of Christ's presence, and that Christ, who promised these things, would be a liar.
+
+**"The faith of some".** Some, not all, notes [John Chrysostom](#c-94ed3bd6240dfee9); [Oecumenius](#c-c4f519d4c6b1e394) takes them to be the "simpler and weaker".
+
+**Later heresies.** [Tertullian](#c-293fd5f58add642c) finds the same opinion among the Valentinians, who claimed it of themselves. Elsewhere [Tertullian](#c-1d2b60570330e37b) mocks heretics who seize in this life what is promised after it: to rise they must first have died, so how are they alive? [Irenaeus](#c-0b0d1d5a3a157aa7) says that the followers of Simon and Carpocrates call resurrection simply an acquaintance with the truth which they themselves proclaim. [Augustine](#c-e60d690b47ad1eed) tells the Manichaean Faustus that this is the source of his denial of the body's resurrection.
+
+**Were these men in the Church?** Against the Donatists, [Augustine](#c-303a4189b9620a64) reads them as "vessels to dishonor" within the "great house" of verse 20, supposing that they had not yet gone out; if they had, they could belong to it only by virtue of the sacraments. In a later book of that work [Augustine](#c-d057b3fefde15d50) says he would be willing to place them outside the Church, but that Cyprian, who took the house to be the Church, does not allow it; on that reading, Augustine concludes, their canker cannot have polluted the baptism of Christ.
+'''
