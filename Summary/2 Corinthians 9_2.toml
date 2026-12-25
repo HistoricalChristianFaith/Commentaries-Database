@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "2d41152dca809048"
+covering_hash = "2d41152dca809048"
+input_count = 5
+text = '''
+Paul rouses the Corinthians and the Macedonians each by the other, as [Chrysostom](#c-f3631070c7863781) and [Theophylact](#c-8ef48fc5163d5e6e) observe, and [Theodoret](#c-9676992e45864cf7) admires his "spiritual wisdom" in doing so. [Chrysostom](#c-f3631070c7863781) explains why Paul returns to the conduct of others: the Lord's example ought to have had most power, but because the Corinthians "were somewhat weak," emulation draws them most. Having boasted of them so widely, Paul also knows they would not like to be disgraced before so many.
+
+**"Achaia was ready"**: [Ambrosiaster](#c-a846ced81a7ab570) takes this of the other churches of the province, not of the Corinthians, who were still to become ready as they had promised; Paul mentions those churches to exhort them the more. [Theophylact](#c-8ef48fc5163d5e6e) understands the boast to be that all Achaia is ready, "and not Corinth alone," with nothing lacking but the arrival of the collectors. For [Aquinas](#c-b6c408eae1971882), the boast is itself a proof of the Corinthians' readiness, since Paul would not have made it without knowing of it; the effect of their example on others is a second proof.
+
+**"Your zeal hath provoked very many"**: How does this fit Paul's earlier statement that the Macedonians gave of their own accord? [Chrysostom](#c-f3631070c7863781) answers that Paul neither advised nor exhorted them; he only praised the Corinthians, and that was enough. [Theophylact](#c-8ef48fc5163d5e6e) gives this answer too, but first offers another: Paul said "many," not all, so some were willing of themselves while others needed the encouragement. Both draw the same challenge from it: the Corinthians have become teachers, and must not prove worse than their disciples.
+
+**Why their example had such force**: [Ambrosiaster](#c-a846ced81a7ab570) points to the Corinthians' past. Other churches were incited on hearing that people once entangled in many errors had corrected themselves and come to good will; if those who had behaved badly after receiving the faith now had this will, how much more should those without such faults. [Aquinas](#c-b6c408eae1971882), who takes "your zeal" to mean the desire to imitate the Corinthians, also mentions their past, though without that comparison: many were provoked to make progress when they heard of the Corinthians' progress "after your amendment."
+'''
