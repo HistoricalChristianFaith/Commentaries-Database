@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "d048de6fb2b94ff7"
+covering_hash = "dbcb53ab7ab2b907"
+input_count = 19
+text = '''
+The priest who sees the wounded man and passes by is read in two main ways: as a man who fails in mercy, and as a figure of the Law, or of the old priesthood, which could not heal fallen humanity. [Bonaventure](#c-df4ff85a19f51de5) blames the priest's hard heart, and in a second comment [Bonaventure](#c-897b76bd69e96773) takes him as "legal justice, which bestowed neither mercy nor medicine."
+
+**The priest as the Law.** [Origen](#c-6ddb12642a8cb5ff) reports an elder's interpretation in which the wounded man is Adam and the priest is the law, and [Origen](#c-06e700e84f5df6ff) himself, in the same homily, gives the same sense to the priest with an "I think", adding that he had perhaps done good to others, "yet not to this one." [Augustine](#c-1bd9c6d686de4303), as Aquinas quotes him, explains that the Law instituted the priesthood and sacrifices, but brought "the knowledge not the doing away of sin." [Bede](#c-b01556a3c59fd943) sees in the priest and Levite the priesthood and ministry of the Old Testament, under which the world's wounds could be shown but not healed, since the blood of bulls and goats cannot take away sins. [Chrysostom](#c-e9ebaa15ec02dcb6), also as quoted by Aquinas, names the priest as Aaron, whose sacrifice could not help Adam.
+
+**"Passed by."** [Theophylact](#c-12f39def0f57f20c), who suggests that the priest and Levite are "perhaps" the Law and the prophets, does not make their passing by heartless: they pitied man and considered how to heal him, but withdrew, "overcome by the severity of the wounds." Of the priest and Levite in the story itself, [Cyril of Alexandria](#c-db1d935ea1cbbbee) says that their mind was "unsympathizing and cruel." [Ambrose](#c-7691a95bd0eb50cf) says they poured in no oil or wine because they had none; otherwise they would have used it on their own wounds.
+
+**"By chance."** [Theophylact](#c-a7404b6cffef2d07) finds a meaning in the phrase: the Law was given not for some particular reason but because of human weakness, which could not at first receive the mystery of Christ, and so it is said to have come to heal man "not deliberately," but by what is commonly called coincidence.
+
+**What the priest owed.** [Bonaventure](#c-df4ff85a19f51de5) says that priests above all were bound to teach and keep God's law, especially on mercy. This one ignored the command to help even a brother's fallen donkey or ox, and despised the man out of avarice. [Augustine](#c-1bd9c6d686de4303), in another passage quoted by Aquinas, notes that the wounded man is believed to have been an Israelite, so that the priest who passed him was "certainly his neighbour by birth."
+
+**Not passing by.** [Chrysostom](#c-d72994789210a3ea), in a sermon against the Jews urging care for those who had kept their fast, forbids his hearers to hurry past or to plead that such work belongs to priests and monks. He observes that many pass by the wounded from fear of being accused of murder. [Pacian](#c-9a9e93bcfc8efcf2) tells the Novatians, who turn their faces from the miserable, that the man passed by by Levite and priest "can be healed by Christ," and that the Church's prayers are not to be refused to the humble. [Jerome](#c-16f1d21c6256d702) takes comfort for himself: though priest and Levite may disregard him, "there is still the good Samaritan."
+'''
