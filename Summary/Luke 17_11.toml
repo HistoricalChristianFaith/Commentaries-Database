@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "1fff659b845f700d"
+covering_hash = "c3397f7994b0c581"
+input_count = 3
+text = '''
+Why does Luke mention the route? [Titus of Bostra](#c-da9eaa643c49906b), as Aquinas quotes him, finds a purpose in it: there was enmity between Jews and Samaritans, and to allay it Christ "passed into the midst of both nations, that he might cement both into one new man."
+
+[Tertullian](#c-6815ffdd42f16457) finds in the Samaritan setting a deeper reason why Christ sent the ten lepers, whose healing follows, to the priests. He is answering Marcion, who took the cure as a sign that Christ was the law's enemy. Samaria, Tertullian says, had broken away from Israel, and its people clung to their ancestors' mountains and wells. Christ, "vouchsafing now to restore that very region," deliberately sent the men to the priests, who were to be found only where the temple was. He was thus "submitting the Samaritan to the Jew," since salvation was of the Jews, for Israelite and Samaritan alike.
+
+[Bonaventure](#c-585f38b6ca72c2ff), in the 13th century, reads the journey spiritually, from the meanings he gives the place names. Jerusalem, "vision of peace," signifies a state of rest, and the passage through Samaria and Galilee is "the course of the present journey." Samaria means "custody," the guard to be kept over deed, affection and word in the active life; Galilee means "transmigration," the passing over that belongs to contemplation. Samaria is named first because one must go through the active life before the contemplative, as Jacob would not have had Rachel without first having Leah. Passing "through the midst" teaches the mean: in action, avoiding excess and deficiency; in prelacy, avoiding respect of persons; and in contemplation too, as figured by the two middle wings with which Isaiah's Seraphim flew.
+'''
