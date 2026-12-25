@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "6cf0828a37b7cd90"
+covering_hash = "6cf0828a37b7cd90"
+input_count = 21
+text = '''
+[Chrysostom](#c-aa4dbbb05ff7c184), followed by [Theophylact](#c-d0e99c56df26b9ff), notices that Paul does not contrast Christ's followers with the devil's, but sets Christ himself against Belial, which makes the dissuasion stronger. Only then does he mention persons, believer and unbeliever, so as not to seem merely to be blaming vice and praising virtue. [Ambrosiaster](#c-6723e8c176dffd11) says the things listed are contraries, and the second of each pair must be fled because no one can serve two masters: Christ is proclaimed so that people may leave the devil, who falsely wishes to pass himself off as God. [Theodoret](#c-9078be5d493839b2) takes the words as aimed at the opposing teachers, whom Paul shows to be "helpers of the devil".
+
+**"Belial."** [Jerome](#c-d7ed6e0261949c1c) explains this name for the devil as "without a yoke", because he threw off the service of God; he adds that Aquila translated it "apostate", and that the common reading "Beliar" is a corruption. [Aquinas](#c-2b9480997859826f), in the 13th century, gives the same sense of "without a yoke". He finds the lack of concord stated by both sides: Christ says that the ruler of this world "has no power over me", and the devil asks, "What have you to do with us, O Son of God?"
+
+**"What part."** [Chrysostom](#c-aa4dbbb05ff7c184) hears in the word "portion" a reference to rewards. [Aquinas](#c-2b9480997859826f) spells out the difference: the believer's part is God, "whom he has as a reward and as the end of his happiness", while the unbeliever's is earthly goods.
+
+**False teaching.** [Ignatius](#c-c4fdc9c95f45f58a) uses the verse to warn those who can discern yet follow an unskilful shepherd and take a false opinion for the truth. The [Apostolic Constitutions](#c-790f9697a6207629) cite it for depriving clergy who accept the baptism or sacrifice of heretics. [Alexander](#c-6a9e460244adfdd9), writing against the Arians, turns it to Christ's own nature: the Word cannot change or improve, nor can wisdom be mixed with folly or the true light with darkness.
+
+**Marriage and church discipline.** [Jerome](#c-8d0359593820e919) applies it severely to Christian women who marry heathen husbands, saying that they belong "to Belial"; he distinguishes them from those who came to believe only after marrying. [Tertullian](#c-af44601d840f5e73) argues from it that Paul cannot have restored the incestuous man to communion, for then "Belial is consonant with Christ".
+
+**Pagan ways.** [Jerome](#c-04033c0bc74ed5f4), warning against a show of eloquence, trifling with verse and affected speech, asks, "How can Horace go with the psalter, Virgil with the gospels, Cicero with the apostle?" He grants that to the pure all things are pure, but says that we still ought not to drink the cup of Christ and the cup of devils at the same time. [Augustine](#c-68bc1252d57b69cd) answers those who want an express ban on amulets: Paul's general words are enough, or else, he says with irony, Christians would be free to sacrifice to Neptune because Paul named only Belial.
+
+**The indwelling Spirit.** For [Philoxenus](#c-a2793d3aaeab8f5b), the verse explains why the Holy Spirit, who otherwise remains always in the baptized, departs when someone denies God and consorts with demons: he cannot stay where Satan dwells.
+'''
