@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "81e76dedb4e47067"
+covering_hash = "4cc9749e98578cf4"
+input_count = 15
+text = '''
+The main question these commentaries put to the verse is who the two sons are. [Augustine](#c-f92eafababe6a980), followed by [Bede](#c-b30934b91106d773), sees two branches of the human race: the elder son is those who remained in the worship of the one God, the younger those who deserted him for idols. [Theophylact](#c-783476d20c9851f4) sees simply the righteous and sinners. [Cyril of Alexandria](#c-9543ca22a8849211) looks instead to the occasion, the Pharisees' complaint that Christ received sinners: the parable teaches that even someone steadfast in holiness must rejoice, not be vexed, when the most blameworthy are called to repentance.
+
+**"A certain man"**: [Jerome](#c-0d077e949bd1ac98) says many testimonies support God's being called man. [Bonaventure](#c-f888138f36e27f10) gives a reason: his supreme mercy makes him compassionate toward man. [Ambrose](#c-11125ad51f74f076) reads the father with the shepherd and the woman of the two parables before, as God the Father, Christ and the Church. [Irenaeus](#c-5bf5842919af7be5) finds here the teaching of "one and the same Father", who refused the elder son even a kid and had the fatted calf killed for the younger.
+
+**Jews and Gentiles?** [Peter Chrysologus](#c-f8c12fedb2b9c9d0) says yes: understanding of the law, not years, made the Jews the older son, and the folly of paganism made the Gentiles the younger: "Morals and not age made the Gentiles the younger son." [Jerome](#c-9d4770a213026c64), writing against Jovinian, allows either Jews and Christians or saints and penitents, and [Bonaventure](#c-f888138f36e27f10) takes the sons both as Gentiles and Jews and, more generally, as the innocent and the penitent. [Cyril](#c-9543ca22a8849211) rejects the reading of the elder son as Israel, since Scripture throughout accuses Israel of disobedience, while this son claims never to have transgressed.
+
+**Angels and mankind?** [Chrysostom](#c-1e6b98dce60afdd6), as Aquinas quotes him, reports that some take the elder son as the angels and the younger as fallen man, but he doubts it. The younger son came back of his own accord, whereas mankind had never thought of returning until the Lord called; and the elder is vexed, whereas heaven rejoices over a repentant sinner. [Cyril](#c-9543ca22a8849211) also rejects this view because of the elder son's anger.
+
+**What makes them sons**: For [Tertullian](#c-8cce9e16f7002fc8) the two are "brothers" by birth, those who know the Lord and those who do not; even the heathen have their origin, wisdom and natural power of recognizing God from him as Father. [Chrysostom](#c-fb74846ffd3fc832), in a homily on repentance, argues the opposite: "no one could be called a son without baptism", so the younger son is the Christian who has fallen after it. He says this to keep such people from despair, not to make them careless. [Pacian](#c-ab494c12343d594b) answers an opponent who confined the younger son to publicans and sinners: that lowly people was an image of the Church, so what was said to them also holds for penitents within it. [Bonaventure](#c-f888138f36e27f10) says they are called sons because they were created with freedom of choice and for an eternal inheritance.
+'''

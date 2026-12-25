@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "f8757e59d36914ed"
+covering_hash = "f8757e59d36914ed"
+input_count = 5
+text = '''
+Christ's parables here answer the murmuring over his welcome of sinners. [Theophylact](#c-9c1f5cabe202821c) sees mercy in the answer itself: Christ does not turn away from the murmurers as incurable, "but with gentleness He heals them", using a vivid example to restrain their vexation at such goodness. [Jerome](#c-65b353a51132c197) takes the parables of the sheep and the coin as a lesson in joy: as the angels rejoice at what is recovered, so those who need no repentance ought to rejoice when tax collectors and sinners repent.
+
+**Why three parables.** [Bede](#c-af1e192ba3606e31), as quoted by Aquinas, says the first two hint at the joy Christ has with the angels in the salvation of penitents, while the third also blames the envious murmurers, in the figure of the elder son. [Bonaventure](#c-4b859033ee65d482) ties the three to what humanity needs in order to be restored: a reconciling sacrifice (the sheep), a redeeming price (the coin) and an adopting spirit (the son mercifully received).
+
+**Why a parable at all.** [Bonaventure](#c-4b859033ee65d482) offers several reasons: it befits Christ's wisdom; the mysteries had to be veiled from the Jews because of their faithlessness; or it befits Scripture, in which things as well as words are signs that lead "little ones and the simple" to grasp divine meanings.
+
+**Whom the parables concern.** [Jerome](#c-65b353a51132c197) rejects Tertullian's claim that the tax collectors and sinners who dined with the Lord were Gentiles, a claim he links to Tertullian's refusal to receive repentant Christians. Matthew, he answers, was a Jewish tax collector, and Christ went first to the lost sheep of Israel; sinners from both Jews and Gentiles can be accepted. In a letter against the Novatians, [Pacian](#c-ab494c12343d594b) disputes with an opponent who held that the sheep, the coin and the younger son refer to publicans and sinners, not to the Christian people. That lowly people, Pacian replies, was itself the Church, and believers now form one body with it, so "whatever was declared to a part of the body, was announced to the whole body." The mercy shown in the parables therefore still extends to penitents.
+'''
