@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "a39a5e282498b052"
+covering_hash = "a39a5e282498b052"
+input_count = 6
+text = '''
+Paul has just spoken sharply, and several of these commentaries ask what he is doing when he says it was not to shame the Corinthians. [Ambrosiaster](#c-0c34af59a10d738f) takes him to mean that he writes not to make them blush but so that they may correct themselves. Paul speaks as a suppliant, lest they be provoked to anger and spurn his admonitions, like a physician who cuts away what is rotten and then soothes the pain "with hope and gentle words," so that the sick man lets himself be cured.
+
+**"I write not these things to shame you."** [Chrysostom](#c-51c3c12ef0d95dd3) notices that Paul says he has not done the very thing his words had done; or rather, he allows that he did it, but not "with an evil and spiteful mind." Silence would have left them uncorrected, and to leave the wound untended after speaking would have been hard. So he adds his motive, which does not blunt the knife but makes it "sink deeper in" while easing the pain, since a man more readily accepts correction when told that it comes from love. [Aquinas](#c-8153f9860544ead9) distinguishes two kinds of shame: Paul does not want the evil kind, "which leads to despair," though he would like them to feel the confusion that avoids sin.
+
+**"As my beloved sons I warn you."** Chrysostom, followed by [Theophylact](#c-dae33713867e8a0d), weighs the wording: they are not simply children but beloved, and Paul admonishes rather than rebukes. It is as if he asked forgiveness for anything offensive, since it came from love; who would not bear with a father's admonition? Yet [Chrysostom](#c-51c3c12ef0d95dd3) also hears "great severity" here, and a strong appeal to their sense of shame, because Paul does not say that he speaks as a master, as an apostle, or as having them for his disciples, which would have suited his claims on them, but calls them his beloved children.
+
+**In what sense a father?** [Theodoret](#c-7eb52499968a3b2a) reads the verse with the next one: Paul points to their birth, and calls himself father, and the other teachers tutors, because he was the first to bring them the teaching of the Gospel. [Augustine](#c-66e7625668740be2) cites Paul's words while explaining how men such as Moses and Aaron can be called fathers, though the Lord said to call no man on earth father. The name is given for honour, because of their age and "kindly carefulness," not as it belongs to God, who regenerates by his Spirit. The Lord's saying was not meant to erase this ordinary usage, but to keep the grace of rebirth from being ascribed to any man's power or sanctity; hence Paul says "in Christ" and "through the Gospel" when he says he has begotten them.
+'''
