@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "a32b60b7b7f69235"
+covering_hash = "a32b60b7b7f69235"
+input_count = 11
+text = '''
+[Jerome](#c-77e89204759069e9) reads the verse as an argument from the greater gift to the smaller: "He who has granted the greater will surely grant the lesser too." [Bede](#c-bfaedd31aa86aa11) spells it out: God, who gave the soul, will much more easily give food, and he who gave the body will much more easily give clothing. [Cyril of Alexandria](#c-8d07903be22dd98b), as Aquinas quotes him, gives the same argument and draws a duty from it: not to let our attention rest on trifling things, but to think on whatever saves the soul and raises it to the kingdom of heaven.
+
+**Soul, body and garment.** [Ambrose](#c-effd11f873c7d933) argues from life itself. Soul and body are kept in their living partnership without our labor, and nourishment does not fail until the day of death; so it is "absurd" for those who continuously receive life to think that sustenance will fail them. He also calls the body the soul's garment. [Bonaventure](#c-1cd0cebb8e0b6019), who quotes him, uses the same image: if God provides the soul with the garment of the body, much more will he provide the body's outer clothing. He adds that the other creatures were made on account of man, who is made up of soul and body.
+
+**What "life" means.** [Bede](#c-bfaedd31aa86aa11) takes up a question usually asked here: does bodily food reach the soul, which has no body? He answers that "soul" here stands for this present life, which such food supports.
+
+**Where our care belongs.** [Cyril](#c-0372ace7ad71580c), in his own commentary on Luke, says that life and body are themselves at risk, since punishment is decreed for those who will not live uprightly; anxiety about food and raiment should therefore be laid aside for things of far higher importance. [Clement of Alexandria](#c-ff50b061a3ed26d2) finds an order in Christ's precepts: external things are provided on account of the body, the body is managed by the soul, and the soul is disciplined.
+
+**Applied to giving and losing.** [Gregory](#c-ddfc2b45c2ec2153) uses the verse to warn almsgivers not to suppose that paying for their sins lets them sin with impunity. Whoever gives food or clothing to the poor while polluted by iniquity of soul or body "has offered the lesser thing to righteousness, and the greater thing to sin". [Tertullian](#c-072ed50004a63c1f), writing on patience, does not quote the verse, but reasons that those who patiently bear injury to soul and body should not be hurt at the loss of less important things.
+
+**Against Marcion.** [Tertullian](#c-2d88b41836895b3d) elsewhere argues that the one who forbids this anxiety must be the Creator, who made life better than meat and the body more than raiment. Having already provided for man, he forbids such worry as "an outrage against his liberality"; it makes no sense, Tertullian says, for one God to distribute the bounty and another to tell us to take no thought about it.
+'''

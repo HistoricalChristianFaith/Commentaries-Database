@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "5651aee6d9bda741"
+covering_hash = "f51ebec461808a3e"
+input_count = 13
+text = '''
+Some of these commentaries, like that of [Cyril](#c-ab4f3439d108b9d0), ask how a household can rightly be divided over Christ. Others, like that of [Bede](#c-f4277b65046271f8), puzzle over the numbers, since five people are announced but six are listed, or, like that of [Ambrose](#c-d987c939aa2aafe0), look for the divided house within a single person.
+
+**Families divided over faith.** [Eusebius](#c-71122b35b027e3e2) reads the verse as a prophecy that has visibly come true: such divisions did not yet exist when Christ spoke, and no philosopher or prophet ever had the power to divide every household on earth. [Augustine](#c-9aaffbd497cced50) says the sword that divides is Christ's word, and sees it at work daily, as when a young man wants to give himself to God's service and his father opposes it. The father "should not think himself wronged: God alone is preferred to him."
+
+**Does this break the duty to parents?** [Ambrose](#c-20871b27aeae97cb) answers that Christ does not tell us to renounce our dear ones, but to put God before them: "You are forbidden not to love your parents, but to prefer them to God." [Cyril](#c-ab4f3439d108b9d0) says that not every peace is blameless. A believing son may contradict an unbelieving father, and a believing father may disown a son who opposes Christ's glory. [Cyril](#c-20f703bb456a9328) elsewhere distinguishes those who impiously attack their parents from those who go against family affection to please God.
+
+**Five people or six?** [Ambrose](#c-8da040dd04b37ddd), followed by [Bede](#c-f4277b65046271f8) and [Bonaventure](#c-2dbe059477cab9e0), notes that one woman can be both mother and mother-in-law; Ambrose and Bede explain that she is the mother of the son and the mother-in-law of his wife. [Theophylact](#c-dd11790f776aa8ca) instead counts the daughter and daughter-in-law as one, so that father, mother and mother-in-law stand against son and daughter.
+
+**Three against two.** [Bede](#c-f4277b65046271f8) also offers an allegory of the good and the evil opposing each other: three suits those who keep faith in the Trinity, and two those who dissent from the unity of faith. For [Theophylact](#c-dd11790f776aa8ca), the three are "perhaps" everything old in us, the sinful customs and teaching that Christ wants his new commandments to overcome.
+
+**The house within.** [Ambrose](#c-d987c939aa2aafe0) proposes that the one house is one man. The two are soul and body, and the three are the soul's rational, desiring and irascible affections. Or the five are the senses, with sight and hearing set apart from the pleasures of taste, touch and smell. In another passage [Ambrose](#c-fb00e78ab0e4bd86) makes flesh and soul the parents, who lived undivided while the vices conspired together, until Christ's fire or sword led them, renewed by regeneration, to disown their sinful offspring. [Theophylact](#c-dd11790f776aa8ca) also pictures a struggle inside a person, between a mind that accepts the faith without proofs and a pagan reason that demands them. For [Bonaventure](#c-2dbe059477cab9e0), insofar as a person has the evil peace of sin, the devil is the father and the flesh the mother, and the son is divided from them through baptism, when he renounces the devil and abandons the desires of the flesh.
+
+**In controversy.** [Tertullian](#c-6807292d3a64e041) argues against Marcion that Micah had already foretold this battle among relatives, so the Christ who announces it belongs to the Creator. In the Recognitions of [Pseudo-Clement](#c-106697b87fcbc1a2), a challenger objects that if everything divided falls, one who causes divisions must be wicked; the excerpt ends with a demand for an answer.
+'''
