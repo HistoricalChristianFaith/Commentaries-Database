@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "81d3b956ed526500"
+covering_hash = "b6119fe55c370303"
+input_count = 23
+text = '''
+Much of the comment on this verse turns on which wisdom Paul condemns. [Origen](#c-4776b6b52a666c4d), answering Celsus, insists that Paul does not call wisdom as such foolishness, only "the wisdom of this world", which he takes to be "every false system of philosophy". The second half of the verse raises another question: how God catches the wise.
+
+**"The wisdom of this world"**: [Theodoret](#c-1a168be04c342f9b) defines it as wisdom without the grace of the Spirit, using "human thoughts alone". For [Aquinas](#c-a26807ce0ea021e7) it is a wisdom that considers the things of this world without reaching divine truth; a wisdom that attains to God through those same things is not the world's but God's. [Origen](#c-e2e43b0c2601d306), commenting on the letter, gives examples: denying providence, composing everything of atoms and void, making pleasure the highest good. Any philosophy, he says, is foolishness in whatever points it disagrees with Christ's teaching.
+
+**Useless, harmful or a training?** [Chrysostom](#c-787abc20ebef0953) says this wisdom not only contributes nothing but hinders, so we must withdraw from it. [Theophylact](#c-e3bec51d544ec273) says the same of its hindering and explains why: thinking highly of itself, it rejects divine teaching. [Origen](#c-53607a6865117a7c) elsewhere is milder: human wisdom, which he identifies with the world's, is still "an exercise for the soul", though divine wisdom is the end.
+
+**"Foolishness with God"**: [Ambrosiaster](#c-24a6cfa6ef672cb5) says God proves the world's wisdom foolish by doing what it denies can be done.
+
+**"He taketh the wise in their own craftiness"**: [Chrysostom](#c-787abc20ebef0953), followed by [Theophylact](#c-1831ee9a556e7518), explains that God defeats the wise with their own weapons: they used their wisdom to do without God, and were shown to need him especially, coming off worse than fishermen. [Aquinas](#c-90fcae02fcc2686b) thinks instead of crafty plans against God, which he frustrates while fulfilling his own, as when the malice of Joseph's brothers led to his rule in Egypt. [Origen](#c-9dbc2a2d504b63e2) finds it no great matter that God, as God, should do this; the greater thing is that he does it in Paul, who at Athens, by the grace of Christ, exposed the philosophers' sophisms. He thinks "the wise" here are the sophists, and [Clement of Alexandria](#c-4f64c8931470e543) too says Scripture means sophists, those "skilled in words and arts".
+
+**Uses in argument**: [Tertullian](#c-ad21f0ff0cf25189), writing against Marcion, asks "With what God?" and answers from the ancient Scriptures Paul goes on to quote: Paul could not have cited the authority of their God if his task had been to destroy him. [Tertullian](#c-eda787c5c284d3bb) elsewhere sets the verse against the saying that death ends everything. [Arnobius](#c-4c0b68a82f66f8b6) turns it on those who suppose that skill in grammar and pleading lets them judge what is true. [Cyprian](#c-e4eade0ca4f6284d) argues that if the philosophers' wisdom is not true, their patience cannot be either. [Ambrose](#c-ee46b31f815f237f) urges having nothing to do with philosophy, since the Arians fell into unbelief by inferring Christ's generation from "the usage of this world".
+'''

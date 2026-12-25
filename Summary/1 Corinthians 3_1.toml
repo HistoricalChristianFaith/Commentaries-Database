@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "b56c3089054e2d3a"
+covering_hash = "b56c3089054e2d3a"
+input_count = 36
+text = '''
+Two questions run through these commentaries: how Paul can call baptized believers "carnal", and whether he kept something back from them. [Ambrosiaster](#c-285598f4a379d1e9) answers the first by their relapse: after baptism they went straight back to the "old man" they had renounced. [Augustine](#c-46629f24f316b9b2) answers the second by saying that all heard the same Christ crucified, but not all could receive him spiritually.
+
+**"Carnal."** For [Irenaeus](#c-250e057a4cae78f9) the carnal are those who reject the Spirit's counsel and live as slaves of their lusts; the spiritual are not bodiless, but flesh and spirit together receiving the Spirit of God. [Clement of Alexandria](#c-633c06623d0fc6bb) takes the word of the newly instructed, "not yet purified" and still minding the things of the flesh. [Theodoret](#c-a63a0df1247ec4f0) points to their gaping after things that seem splendid and setting their minds on the wealth and eloquence of their teachers. [Augustine](#c-ae1477c9214a8fd2) argues that "flesh", a part, stands for the whole: the carnal man is man living according to man, not according to God.
+
+**Do they have the Spirit?** [Ambrosiaster](#c-285598f4a379d1e9) says the Spirit stays only with one who holds to the purpose of regeneration; otherwise he departs, but returns if the man reforms. [Theodore of Mopsuestia](#c-abe7d8e067534855) says that believers who live as though carnal insult the Spirit who dwells in them. [Augustine](#c-4159a29ec44b0786) holds that "babes in Christ" have the Spirit without perceiving it, since they could not be babes in Christ unless born anew of him. They are called babes, [Augustine](#c-bb4853af035d2d2e) says in the same sermon, because for all their contentions they are not separated from the Church.
+
+**"Could not speak."** [Chrysostom](#c-2707ba8081ebb00d), followed by [Theophylact](#c-e72e7bca0c9f200b), notes that Paul says "could not" so as not to seem to be grudging them something, and that he is humbling their pride in spiritual things. Their first inability, Chrysostom allows, perhaps arose from the nature of the case, yet Paul does not leave them even this excuse: they did not receive high doctrines because they were carnal. That was less blameworthy at the beginning than after so long a time without advancing. [Aquinas](#c-3912f7eb65889992) reads the verse as the loss their strife over ministers had cost them: spiritual teaching could not fittingly be given to them.
+
+**Was anything withheld?** [Augustine](#c-46629f24f316b9b2), wary of doctrines taught in secret, paraphrases Paul: "What I did speak, ye could not receive as spiritual, but as carnal." The same preaching was milk to some and solid food to others. [Augustine](#c-1fb3c7e77a63c67c) elsewhere cites the verse to show that it is useful to keep some truth back from those who cannot grasp it, though not when silence would leave those who can to be taken captive by falsehood.
+
+**Gifted, yet carnal.** [Chrysostom](#c-360ea8b50f468df6) asks how people who lacked no gift can be called carnal. Either they grew remiss later, or the praise and the blame are meant for different people, or Paul speaks of the greater part as the whole. [Theophylact](#c-e72e7bca0c9f200b) adds that the carnal can work signs, since signs are for the benefit of others.
+
+**"Babes in Christ" and their milk.** [Origen](#c-f1fb7b682d481bbb) joins "in Christ" to both words: these are believers, babes and fleshly in Christ, who need elementary teaching, while solid food includes teaching on virginity, martyrdom, and the Father and the Son. [Jerome](#c-65d92d0a892f17ee) applies the contrast to marriage, the "coarse milk", and perfect chastity. For [Augustine](#c-42f96d721bc51ad1) in On the Trinity, babes are given Christ in the human weakness by which he was crucified, not in the divine power by which he equals the Father. [Augustine](#c-977278ec982b1ef0) also hears hope in the verse: Paul speaks to them not as people to be despaired of, but as those who still need nourishing and should grow.
+'''
