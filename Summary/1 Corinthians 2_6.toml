@@ -1,0 +1,21 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-24"
+model = "claude-opus-5-6"
+input_hash = "f00681ed8e45bc54"
+covering_hash = "8b89cf256796e730"
+input_count = 23
+text = '''
+Paul has just called his preaching foolishness; now he claims to speak wisdom. For [Chrysostom](#c-c47e92eba57a11c6) this wisdom is the Gospel itself, salvation by the cross: Paul first used his opponents' name for it, and gives it "its right name" once its victory is proved. [Jerome](#c-506839379c2bf86b) says that God's wisdom is Christ, foreordained and prefigured in the Law and the Prophets. [Origen](#c-0aac9d5d7da6e42c) instead distinguishes leading people to faith from revealing God's wisdom to those ready for it. The commentators differ most over who "the perfect" and "the princes of this world" are.
+
+**"Them that are perfect".** [Chrysostom](#c-c47e92eba57a11c6), followed by [Theophylact](#c-93550cd894ae7fcf), takes them to be the believers, perfect because they look past earthly things. [Origen](#c-0aac9d5d7da6e42c) means something narrower: not beginners, nor those who have not yet shown a sound life, but those trained to discern good and evil. [Aquinas](#c-18f9da244fe67e6c) also has Paul keep "profound doctrine" for the mature, whose minds rise above the things of sense and whose wills cling to God alone. [Augustine](#c-c04f94bbbf76fadd) limits the word: they are "perfect pupils", and a man may be perfect as a learner without yet being perfect as a teacher of wisdom or a doer of righteousness. For [Irenaeus](#c-59e030108a41420b) they are those who have received the Spirit of God, and he insists that this perfection does not strip away the flesh: the perfect man is flesh and soul united with the Spirit.
+
+**"The princes of this world".** [Origen](#c-2dffa940c17b321a) sees spiritual powers set over nations, like the prince of Persia in Daniel, and [Jerome](#c-272f1272e798888a) likewise identifies Paul's princes with the angels of the nations. Origen assigns to them occult philosophy, astrology and the Greeks' varied opinions about the divine, and is inclined to think that they teach what they themselves believe true, not meaning to harm. [Chrysostom](#c-c47e92eba57a11c6), again followed by [Theophylact](#c-93550cd894ae7fcf), rejects the view that demons are meant: these are influential men, such as philosophers and rhetoricians. [Aquinas](#c-18f9da244fe67e6c) allows three senses: earthly potentates, from whom human laws come; devils, from whom magic comes; and philosophers.
+
+**"The wisdom of this world".** [Origen](#c-2dffa940c17b321a) separates this from the princes' wisdom: it covers arts such as poetry, grammar and geometry, and is unfit to form any opinion about divine things or about the training for a good life. [Clement of Alexandria](#c-855926bec666fb8d) applies the phrase to a pleasure-seeking, selfish philosophy that teaches "the things of this world and about it alone". Yet [Clement](#c-acfbc8121c512c9c) elsewhere concludes that Paul is attacking the opinion of the wise among the Jews, since the philosophers did not trouble themselves to despise the Lord's appearing.
+
+**"That come to nought".** [Chrysostom](#c-c47e92eba57a11c6) hears that their dominion reaches no further than the present world. [Ambrosiaster](#c-3c0360b0a7173e5b) says the princes are destroyed by God's wisdom itself, since Christianity has cut away the errors they planted, idolatry and avarice among them.
+
+**A disputed text.** [Irenaeus](#c-8fbe3715a3f9181a) reports that heretics, when refuted from Scripture, cited this verse to claim that the truth was handed down by word of mouth, not in writing; each then passed off his own invention as this wisdom. Against Marcion, [Tertullian](#c-e72448f15b2906ff) argues that the God whose wisdom Paul speaks is the Creator, who hid it under figures in Israel's ordinances, to be brought to light among "the perfect" when the time came.
+'''
