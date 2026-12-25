@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "ff1eccc01cad446e"
+covering_hash = "ff1eccc01cad446e"
+input_count = 6
+text = '''
+Paul is quoting Exodus 16:18, on the gathering of the manna. [Aquinas](#c-51bbd5bf665a1686) gives the plain sense: whoever collected more than an omer did not have "more than his sufficiency", and whoever collected less did not fall short of it. Others draw from the example lessons about greed, sharing, the world to come and grace.
+
+**A lesson against greed.** [Chrysostom](#c-8e328e7544d84c98), followed by [Theophylact](#c-332c118c87a6739d), says that God made the portions equal to punish insatiableness, and that Paul recalls it so that no one should desire more. Chrysostom adds that no one should grieve at having less, and that the same thing can be seen in ordinary life: since we all "fill but one belly", live the same length of time and clothe one body, the rich gain nothing by abundance and the poor lose nothing by poverty. [Theodoret](#c-a34df194057e7f63) looks instead to God's generosity: the one who gathered more gained nothing, because "the generous Giver joined the measure to the gift."
+
+**How equality comes about.** [Theophylact](#c-332c118c87a6739d) also takes the manna as a picture of sharing: when a rich man gives his surplus to one who has little, he no longer has excess and the other no longer has lack. For him this equality, which is one of surplus and need and not of the value of the things exchanged, "relates entirely to the present time"; in what is imperishable, the poor surpass the rich. [Ambrosiaster](#c-e4031c44aab0851a) looks to the world to come, where the saints have more to hope for than those who are rich now, and yet both "will be made equal": the rich sustain the saints in their want now, and through the saints' kindness will themselves become rich there, where they seem poor.
+
+**Nothing over, no lack.** [Ambrose](#c-cffa88b2457ee1fe) finds in the example an encouragement to all to show mercy, and offers several readings. The owner of much gold has nothing over because everything in this world "is as nothing", and the one with little has no lack because what he loses is nothing already. Or, the one who has much and does not give it away is always in want, "because he longs for more", while the one with little has no lack, since feeding the poor does not cost much. He also applies the words to grace. The poor person who gives spiritual blessings in return for money has nothing over, however much grace he has, because grace does not burden the mind but lightens it. Nor is grace ever superabundant, humanly speaking, for it is spiritual and no one can measure it; and if it dwelt in us fully, we would have to fear becoming elated at so great a gift. Yet he who has little of it has no lack, for what seems little to him "is much to him that lacks."
+'''

@@ -1,0 +1,20 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "d2df6d8a1549e11c"
+covering_hash = "d2df6d8a1549e11c"
+input_count = 5
+text = '''
+Paul is about to ask the Corinthians for alms, and he begins with what God's grace has done in Macedonia. [Chrysostom](#c-c55fd3a3d42af833), followed by [Theophylact](#c-9d25a57cd51e0092), admires the approach: the praises before this verse prepared the hearers, and even now Paul does not say outright that they should give, but tells what others did in order to stir the same zeal. [Aquinas](#c-72a2d582efd86f50) explains the need: the believers in Jerusalem had sold their possessions, laid the proceeds at the apostles' feet, and were now destitute.
+
+**"The grace of God."** Most of the comment turns on why Paul uses this word. [Chrysostom](#c-c55fd3a3d42af833) says Paul calls what the Macedonians did grace so that "they might not be uplifted".
+
+- [Theodoret](#c-7db230810b41d568) takes it of the acquisition of good things. Paul is "not casting out the free choice of the will", but teaching that it is through God's help that one is able to gather "the riches of virtue".
+- [Theophylact](#c-9d25a57cd51e0092) applies it to the disposition toward almsgiving. The name puts Paul's own words beyond reproach and calls the Corinthians to almsgiving "as to a gift of God".
+- [Aquinas](#c-72a2d582efd86f50) applies it to the giving of alms, "because every good we do is from God's grace". He adds that this grace was given to Paul rather than to the Macedonians, inasmuch as it was his care and urging that moved them to give.
+- [Ambrosiaster](#c-6c6b53a92d1fe276) looks to their endurance instead. Because the Macedonians had received the faith with a devoted mind, Paul says grace was given them, so that the tribulation of Paul and Silas should not scandalize them, but they should meet it with exultation, "confident of the promised hope".
+
+**"The churches of Macedonia."** [Theophylact](#c-9d25a57cd51e0092) notes that Paul names no particular city but praises all Macedonia, so that the Corinthians too would all be moved to similar zeal.
+'''

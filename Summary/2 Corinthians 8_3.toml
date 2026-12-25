@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "1a83f1f8b756a1e1"
+covering_hash = "1a83f1f8b756a1e1"
+input_count = 6
+text = '''
+[Chrysostom](#c-f9a4d00b1a54af70), followed by [Theophylact](#c-a9bbea5043713dd4), takes this verse as Paul's explanation of the one before: the Macedonians' liberality abounded in that they gave "beyond their power." How anyone can do that, and whether it deserves praise, is a question [Aquinas](#c-e7f0d6c41b3b6426) takes up at length.
+
+**"Beyond their power."** For [Ambrosiaster](#c-5c061c70d9d2e967), the Macedonians had given as much as was fitting and pleasing to God, who knew their strength; because they had given themselves to God with their whole heart, they wished to offer more than that strength allowed. [Theodoret](#c-9df0d3e31c7d7794) says it was in their eagerness that they surpassed their power. [Aquinas](#c-e7f0d6c41b3b6426) offers two explanations. The first is that they gave so much that they were in need later. The second, which he thinks better, distinguishes an internal power, the soul's readiness to give, from an external one, the amount of one's riches: they were willing to give according to the first and beyond the second.
+
+**Is such giving immoderate?** [Aquinas](#c-e7f0d6c41b3b6426) raises the objection that whoever gives beyond his power gives without measure and so deserves no praise. He answers that power can be considered absolutely or according to a proportion. Someone who gives more than others of his proportion does not sin, but one who gives "absolutely above his power" does give immoderately.
+
+**"Willing of themselves."** [Chrysostom](#c-f9a4d00b1a54af70) hears in these words "yet another excessiveness," on top of the amount given. [Theodoret](#c-9df0d3e31c7d7794) explains that they anticipated Paul's exhortation, begging to take thought for the care of the saints. [Theophylact](#c-a9bbea5043713dd4) also says that they were not exhorted, and adds Paul's purpose in saying so: to move the Corinthians "not so much to generous giving, as to giving with eagerness." [Aquinas](#c-4cd67c1d45f15ab0) sees Paul turning here from the quantity given to the will to give, and compares the offering for the Lord that was to be received from "every man whose heart makes him willing" (Exodus 25:2).
+'''

@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "fc182cbbb07f9276"
+covering_hash = "fc182cbbb07f9276"
+input_count = 6
+text = '''
+Paul praises this brother, as [Theodoret](#c-2c335fff954a8467) observes, without naming him. The comments here bear on who he is, why he is now "much more diligent", and what the "great confidence" rests on.
+
+**The unnamed brother.** [Theodoret](#c-2c335fff954a8467) notes that Paul "has not made plain who he is", and reports that some take him to be Apollos, since Paul had promised in the former Epistle to send him. [Aquinas](#c-6b559d6e796060f2), in the 13th century, names Apollos outright.
+
+**"Now much more diligent."** For [Aquinas](#c-6b559d6e796060f2) the words fit Apollos's history with Corinth: he preached there after Paul, but was disturbed at the Corinthians' sin, departed, and laid aside his earlier care for them. Hearing of their conversion, he became "more diligent than ever for their salvation". [Chrysostom](#c-749ea218f498b288) hears two praises, one for the man's own good works and one for his love towards the Corinthians, as Paul had already said of Titus.
+
+**"The great confidence."** [Ambrosiaster](#c-0e2d884d3f24155c) says it was received on hearing that the Corinthians had become better; hence the eagerness to go to them, "certain that they would obey in doing good works". [Aquinas](#c-978773ae3c8f292e) gives the confidence to the brother: Apollos, he says, is confident of them because of what Titus had said in their praise. [Theophylact](#c-969440fe741e5aa4) says the brother has become more zealous "as if in the hope that you will offer a more generous alms, which he serves".
+'''

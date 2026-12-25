@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-25"
+model = "claude-opus-5-6"
+input_hash = "ad5bf21c9406f40f"
+covering_hash = "ad5bf21c9406f40f"
+input_count = 9
+text = '''
+Paul does not name the brother he sends with Titus, and these commentaries differ over who he is. [Pelagius](#c-0d652317c918845f), whom a council condemned, says Luke; [Theodoret](#c-47b1eb6cacebbc36) says Barnabas. [Chrysostom](#c-332bf6a7459f9cb9), followed by [Theophylact](#c-5151344fde3bd18c), reports both opinions, and [Aquinas](#c-77b541fcce44c1de) explains the verse both ways.
+
+**Luke or Barnabas?** The answer affects what "the gospel" means here. For [Pelagius](#c-0d652317c918845f), Luke was honored because he had written a Gospel, and Acts as well. Those who say Barnabas, [Chrysostom](#c-332bf6a7459f9cb9) reports, take the word of preaching, since Paul "calls the unwritten preaching also Gospel." [Theodoret](#c-47b1eb6cacebbc36) argues for Barnabas from his history with Paul: the Spirit set the two apart together at Antioch, and at Jerusalem they were together given the right hand of fellowship and asked to remember the poor, the very care now in hand.
+
+**Why he is not named.** Titus is named and praised at length, but this brother is not. [Chrysostom](#c-332bf6a7459f9cb9) suggests that perhaps the Corinthians did not know him, so Paul says only enough to commend him and keep him from suspicion. [Ambrosiaster](#c-68290ce3cb1f17dd) says outright that he was unknown to them, and makes this the reason he is commended: the Corinthians are to know how good their own reputation is, since such men are sent to them.
+
+**"Whose praise is in the gospel throughout all the churches."** [Chrysostom](#c-332bf6a7459f9cb9) hears more in this than that the man preached: he preached as he ought, with fitting earnestness. And so as not to seem to flatter him, Paul calls as witnesses not one or two men but whole churches. [Aquinas](#c-77b541fcce44c1de) explains the fame either way: Luke's Gospel was approved by the apostles, while Barnabas preached to both Jews and Gentiles.
+
+**The phrase applied to Luke.** Two writers borrow these words for Luke while making another point. [Ignatius](#c-99cab94a38935da2) cites him as witness that Christ "first did and then taught," so that teaching is good if the speaker also acts. [Jerome](#c-08fd2c6fc77a9838) says that Acts seems a plain narrative until we realize that its author is this Luke, the physician; then we see that "all his words are medicine for the sick soul."
+'''
