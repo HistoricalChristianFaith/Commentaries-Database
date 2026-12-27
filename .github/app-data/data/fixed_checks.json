@@ -1,0 +1,24 @@
+{
+  "about": "Reads and searches with known answers, used by check_app_db.py. Verse text must match exactly; the rest are minimums.",
+  "verses": [
+    ["genesis", 1, 1, "In the beginning God created the heaven and the earth."],
+    ["john", 3, 16, "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."],
+    ["john", 11, 35, "Jesus wept."],
+    ["daniel", 13, 1, "There dwelt a man in Babylon, called Joacim:"],
+    ["daniel", 14, 1, "And king Astyages was gathered to his fathers, and Cyrus of Persia received his kingdom."],
+    ["baruch", 6, 1, "A copy of an epistle, which Jeremy sent unto them which were to be led captives into Babylon by the king of the Babylonians, to certify them, as it was commanded him of God."],
+    ["revelation", 22, 21, "The grace of our Lord Jesus Christ be with you all. Amen."]
+  ],
+  "chapter_commentaries": [["john", 1, 1000], ["genesis", 1, 600], ["daniel", 13, 50]],
+  "bible_searches": [
+    ["\"in the beginning was the word\"", 1, "john", 1, 1],
+    ["\"kingdom of heaven\"", 32, "matthew", 3, 2],
+    ["joacim", 5, "daniel", 13, 1]
+  ],
+  "commentary_searches": [
+    ["baptism", 2000, "baptism"],
+    ["BAPTISM", 2000, "baptism"],
+    ["\"mother of god\"", 50, "mother of god"],
+    ["consubstantial", 100, "consubstantial"]
+  ]
+}

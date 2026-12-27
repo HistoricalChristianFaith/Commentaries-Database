@@ -1,0 +1,55 @@
+# Sends new data to the iPhone app. Started by hand: Actions > Publish app data > Run workflow.
+# How it works, how to try it and how to undo it: .github/app-data/README.md
+
+name: Publish app data
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: build and check, publish nothing"
+        type: boolean
+        default: false
+      override_reason:
+        description: "Publish although a check failed. Say why (leave empty otherwise)"
+        type: string
+        default: ""
+      commit:
+        description: "Build an older commit of master, to undo a bad release (leave empty otherwise)"
+        type: string
+        default: ""
+  # Uncomment to also publish on the 1st of every month, if the checks pass:
+  # schedule: [{ cron: "17 9 1 * *" }]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-app-data
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: master
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Install what compile_data.py needs
+        run: |
+          python -m pip install --only-binary=:all: rtoml==0.12.0
+      - name: Build, check and publish
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          OVERRIDE_REASON: ${{ inputs.override_reason }}
+          COMMIT: ${{ inputs.commit }}
+        run: |
+          mode=--publish
+          if [ "$DRY_RUN" = true ]; then mode=--dry-run; fi
+          python .github/app-data/publish.py "$mode" --override="$OVERRIDE_REASON" --commit="$COMMIT"
