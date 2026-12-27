@@ -7,6 +7,10 @@ leave the `Summary/` folder and older notes unread.
 Read each commentary through, then look in ALL the summaries. Report a view only if every one of these is true:
 - it explains or applies words of one of these verses, and the commentary gives it some weight, not a passing remark
 - no summary tells it, from this commentary or from another one that says the same
+  What a father himself concludes about the persons, events or things of the verse is a view of its own, beside his argument about a word.
+  "The word need not mean that he was rich" doesn't tell that this father says he was poor: the weaker claim doesn't stand for the
+  stronger. So ask of each commentary: what does he himself conclude, and does a summary tell that conclusion, as his or as another's
+  who shares it?
 - a reader who later found it among the commentaries would say: the summary should have told me that. It says something about the verse that
   nothing in the summaries says, or it is what this father is chiefly concerned with here
 
