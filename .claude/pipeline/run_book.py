@@ -540,7 +540,7 @@ def averages(tool):
                 if x['job'].startswith((f'{r["book"]} {r["chapter"]} divide ', f'{r["book"]} {r["chapter"]} check ')):
                     whole = [whole[0] + (x['cost_usd'] or 0), whole[1] + x['seconds']]  # work on the chapter, for all its summaries
                     continue
-                stem = re.sub(r' (draft|quotations|review \d+)$', '', x['job'])
+                stem = re.sub(r' (draft|quotations|lead|(lead )?review \d+)$', '', x['job'])
                 drafted.add(stem)  # by any run: the log has the work on the chapter of all of them
                 if stem not in size:
                     continue

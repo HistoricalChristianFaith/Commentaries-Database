@@ -13,7 +13,8 @@
             Two must approve the same text where 13 or more commentaries count.
 4. CHECK    the chapter's summaries together: repeats, faults against the sources, lost views, and what a reader of one verse
             can't follow. An editor mends or rejects what is found, a reviewer judges the edits; two rounds at most.
-5. PUBLISH  this script writes the approved ones to Summary/ and makes one commit per chapter. It never pushes.
+5. LEAD     each opening paragraph is written last, from the finished ones below it, and reviewed.
+6. PUBLISH  this script writes the approved ones to Summary/ and makes one commit per chapter. It never pushes.
 
 The same command resumes after a stop. Exit: 0 done, 1 something failed or was not published, 2 usage or refusal,
 3 plan usage limit, 130 interrupted.
@@ -44,6 +45,7 @@ CHECK_ROUNDS = 2        # rounds of edits in the chapter check; one more check f
 CHECK_CHARS = 60_000    # commentary that one checker reads
 REPEATS_CHARS = 400_000  # summaries that one checker compares
 EDIT_CHARS, EDIT_FINDINGS = 150_000, 25  # commentary, and findings, that one editor works from
+LEAD_WORDS = 15, 110     # a lead that is written last; and at most half the length of what is below it, but 40 are always allowed
 CLEARER_WORDS = 6       # what an edit that only makes clearer may add
 LONG = 1.5              # a summary this many times over its target is pointed out in the report
 KEPT = (f'These verses have a published summary, and one stays while {KEEP_BLOCKS} commentaries, or {KEEP_CHARS:,} characters of them, '
@@ -90,6 +92,8 @@ CHECK_SCHEMAS = {'repeats': answers(findings=array(tellings=TELLINGS, problem=TE
 CHECK_EDIT_SCHEMA = answers(
     decisions=array(finding=NUMBER, decision={'enum': ['fix', 'reject']}, reason=TEXT, told_at=answers(verse=TEXT, sentence=TEXT)),
     edits=array(finding=NUMBER, verse=TEXT, old=TEXT, new=TEXT))
+LEAD_SCHEMA = answers(lead=TEXT, edits=EDITS)
+LEAD_REVIEW_SCHEMA = answers(decision={'enum': ['approve', 'edit']}, reason=TEXT, edits=EDITS)
 CHECK_REVIEW_SCHEMA = answers(decision={'enum': ['approve', 'edit']}, reason=TEXT, edits=array(verse=TEXT, old=TEXT, new=TEXT))
 
 
@@ -375,7 +379,7 @@ def edits_shown(edits):
 class Chapter(common.Chapter):
     """What the frame calls a proposal is here {'text': the summary, 'decline': or why there is none, 'counted': the labels}."""
     TOOL, HEADING, UNIT, PREFIX = 'write_summaries', 'Verse summaries', 'verse', 'sum_'
-    PROMPTS = {'read': 'sum_write', 'review': 'sum_review', 'divide': 'sum_divide',
+    PROMPTS = {'read': 'sum_write', 'review': 'sum_review', 'divide': 'sum_divide', 'lead': 'sum_lead', 'lead_review': 'sum_lead_review',
                **{f'check_{k}': f'sum_check_{k}' for k in (*CHECKS, 'edit', 'review')}}
     SECTIONS = [('Published', ['applied'], True), ('Approved, not yet published', ['approved'], True),
                 ('For the owner: not published', ['unresolved', 'stale', 'left'], True), ('Declined', ['declined'], True)]
@@ -579,16 +583,84 @@ class Chapter(common.Chapter):
         check = Check(self, outcomes)
         if not check.mine:
             return 0
-        code = check.run()
-        self.checked = None if code else check.log
-        return code
+        if code := check.run():
+            return code
+        got = self.claude.each(self.lead, list(check.mine.values()), self.jobs)
+        if code := self.stopped([f'the lead of {o["block"]["stem"]}' for o in check.mine.values()], got):
+            return code
+        for name, text in zip(check.mine, got):
+            if text:
+                check.text[name] = text
+            elif text is None:
+                check.log['old_leads'].append(name)
+        check.log['left'] = [check.as_it_stands(f, check.text) for f in check.log['left']]  # a new lead tells no lost view
+        check.take_over()
+        self.checked = check.log
+        return 0
+
+    # -------- the lead, written last
+
+    def lead(self, o):
+        """The summary with its opening paragraph written anew from what is below it; '' if there is none to write, None if none was approved."""
+        unit, text, counted = o['block'], o['proposal']['text'], o['proposal']['counted']
+        old, *below = paragraphs(text)
+        if not below or unit['published'] and text == unit['published']['text'].strip():
+            return ''
+        body, linked = '\n\n'.join(below), {h for _, h in LINK_RE.findall(text)}
+
+        def wrong(new, edits):
+            lead, *rest = paragraphs(new)
+            if not rest:
+                return ['nothing is left below the lead']
+            n, most = len(plain(lead).split()), min(LEAD_WORDS[1], max(40, len(plain(' '.join(rest)).split()) // 2))
+            bad = self.proposal(unit, new, counted, edits)[1]
+            bad += [f'#c-{h} was not linked in it before' for h in {h for _, h in LINK_RE.findall(new)} - linked]
+            bad += [f'the lead has {n} words: {LEAD_WORDS[0]} to {most} here'] if not LEAD_WORDS[0] <= n <= most else []
+            return bad + (['the lead has a question in it: state the views'] if '?' in lead else [])
+        cited = '\n\n'.join(f'### #c-{b["hash"]} {b["father"]}\ndate: {date_line(b)}\n' + (f'after the author\'s name: {b["note"]}\n' if b['note'] else '')
+                             + f'<<<\n{b["quote"]}\n>>>' for b in {b['hash']: b for b in unit['labels'].values() if b['hash'] in linked}.values())
+        verse = '## The verse\n' + '\n'.join(f'{cv(v)} {bible(self.book).text[v]}' for v in unit['verses'])
+        before = f'## The old lead\n<<<\n{old}\n>>>\n\n## The paragraphs below it\n<<<\n{body}\n>>>'
+
+        def judge(a):
+            new, bad = apply_edits(body, a['edits'])
+            lead = ' '.join(a['lead'].split())
+            new = f'{lead}\n\n{new}'
+            return {'text': new}, bad or wrong(new, [*a['edits'], {'new': lead}])
+
+        def failed(message):
+            return {'failed': message}
+        a = self.step(unit, 'lead', f'{self.prompts["lead"]}\n{verse}\n\n{before}\n\n## The commentaries it cites\n\n{cited}\n', LEAD_SCHEMA,
+                      common.READ_EFFORT, judge, failed)
+        history = []
+        for r in range(1, MAX_EDITS + 2):
+            if 'failed' in a:
+                break
+            new = a['text']
+
+            def judge_review(x):
+                bad = [] if x['reason'].strip() else ['"reason" is missing']
+                if x['decision'] == 'approve':
+                    return {'text': new, 'approved': True}, bad + (['"approve", but there are edits: which is it?'] if x['edits'] else [])
+                after, more = apply_edits(new, x['edits'])
+                return {'text': after, 'approved': False, 'history': f'- A reviewer changed it:{edits_shown(x["edits"])}\n  Reason: {x["reason"].strip()}'}, bad + (
+                    more or (['"edit", but "edits" changes nothing'] if after == new else wrong(after, x['edits'])))
+            a = self.step(unit, f'lead review {r}', f'{self.prompts["lead_review"]}\n{verse}\n\n# BEFORE\n\n{before}\n\n# THE NEW TEXT (its first paragraph is '
+                          f'the lead)\n<<<\n{new}\n>>>\n\n## The commentaries it cites\n\n{cited}\n'
+                          + ('\n# HISTORY (finish your own reading first)\n' + '\n'.join(history) + '\n' if history else ''),
+                          LEAD_REVIEW_SCHEMA, common.REVIEW_EFFORT, judge_review, failed)
+            if a.get('approved'):
+                return new
+            history.append(a.get('history', ''))
+        say(f'{unit["stem"]}: no new lead was approved; the old one stays')
+        return None
 
     def restore(self, journal):
         self.checked = journal.get('check')
 
     def write_result(self, *args, **kw):
         file = self.dir / 'result.json'
-        now = self.checked or {'verses': [], 'touched': [], 'rounds': [], 'changed': 0, 'rejected': 0, 'left': [], 'failed': []}
+        now = self.checked or {'verses': [], 'touched': [], 'rounds': [], 'changed': 0, 'rejected': 0, 'left': [], 'failed': [], 'old_leads': []}
         state = {cv_name(o['block']): o['block']['state'] for o in args[1] if o['status'] == 'applied'}  # published now, so checked again
         done, here = state.keys() & set(now['verses']), {b['hash'] for b in self.blocks}
 
@@ -615,7 +687,8 @@ class Chapter(common.Chapter):
             return []
         out = ['', '## The chapter check', '', *(f'- check {i}: ' + (', '.join(f'{n} {k}' for k, n in r.items() if n) or 'nothing found')
                                                 for i, r in enumerate(c['rounds'], 1)), f'- {c["changed"]} paragraphs changed, {c["rejected"]} findings rejected',
-               *(f'- a checker gave no valid answer, and part of its work is not done: {x}' for x in c['failed'])]
+               *(f'- a checker gave no valid answer, and part of its work is not done: {x}' for x in c['failed']),
+               *([f'- no new lead was approved, and the one from before stays: {", ".join(c["old_leads"])}'] if c.get('old_leads') else [])]
         if c['left']:
             out += ['', f'Still open ({len(c["left"])}); the summaries can be published as they are:', '']
             for f in c['left']:
@@ -967,7 +1040,7 @@ class Check:
         self.blocks = {b['hash']: b for o in self.mine.values() for b in o['block']['labels'].values()}
         self.seen, self.lost = set(), set()     # what was checked and has not changed since; the commentaries of lost views
         self.settled = []                       # [(finding, what came of it)]: rejected, or left open
-        self.log = {'verses': list(self.mine), 'touched': [], 'rounds': [], 'changed': 0, 'rejected': 0, 'left': [], 'failed': []}
+        self.log = {'verses': list(self.mine), 'touched': [], 'rounds': [], 'changed': 0, 'rejected': 0, 'left': [], 'failed': [], 'old_leads': []}
 
     # -------- what the agents see
 
@@ -1310,13 +1383,17 @@ class Check:
                 self.log['rejected'] += len(rejected)
                 self.log['left'] += left
                 self.settled += [(f, f'rejected: {why}') for f, why in rejected] + [(f, 'left for the owner') for f in left]
+        self.log['touched'] = [o['block']['stem'] for n, o in self.mine.items() if self.text[n] != o['proposal']['text']]
+        self.take_over()
+        return 0
+
+    def take_over(self):
+        """Give the outcomes the texts as they are here."""
         self.log['left'] = [f for f in self.log['left'] if stands(f, self.text)]
         for n, o in self.mine.items():
             if self.text[n] != o['proposal']['text']:
-                self.log['touched'].append(o['block']['stem'])
                 o['proposal'] = self.chapter.proposal(o['block'], self.text[n], o['proposal']['counted'])[0]
                 common.write_atomic(self.chapter.dir / f'draft_{o["block"]["ref"]}.md', self.text[n] + '\n')
-        return 0
 
 
 # ---------------------------------------------------------------- publish
