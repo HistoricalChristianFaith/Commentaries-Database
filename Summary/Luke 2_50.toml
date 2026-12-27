@@ -1,15 +1,13 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-24"
+generated = "2026-12-27"
 model = "claude-opus-5-6"
 input_hash = "a7e53755aff23962"
 covering_hash = "6c020a76f2e8dd9a"
 input_count = 4
 text = '''
-What was it that Mary and Joseph did not understand? [Origen](#c-f6fcf29d3f45ad7b) takes the verse as a prompt to look for more in Jesus' saying, which he reads as "I must be in my Father's house". Were they "so foolish and senseless", he asks, that they did not know whether it meant the temple or "something else more profound"? He has already given the simpler sense: the God of the temple is the Father of Christ, against heretics who deny it. The deeper sense he offers is that everyone who is "good and perfect" is God's possession, and that whoever belongs to the Father has Jesus in his midst. This, he suspects, is the truer and living temple. Jesus left the earthly one and came to the churches scattered throughout the world.
+Mary and Joseph did not understand because the saying was a mystery, says [Theophylact](#c-fec11094c5208521); [Bonaventure](#c-b733c99a92436119) likewise says that the word was hidden. [Bede](#c-8790f8b1ae0f54cb) holds that Jesus had spoken of his divinity. For [Origen](#c-f6fcf29d3f45ad7b) the saying points beyond the temple building: Jesus must be among those who belong to God, and they, he suspects, are the truer temple.
 
-For [Bede](#c-8790f8b1ae0f54cb), what his parents failed to grasp was a word "about his divinity". He sets this beside the next verse: though they did not understand, Jesus was "not ungrateful for their human diligence towards him", and went down with them and was subject to them, an example of what we owe our own parents.
-
-[Theophylact](#c-fec11094c5208521) says only that they did not understand because "this was a mystery". [Bonaventure](#c-b733c99a92436119) likewise says that "the word was hidden", and supports it from Scripture: Paul speaks of "wisdom hidden in mystery", and Tobit says it is good to hide a king's secret.
+[Origen](#c-f6fcf29d3f45ad7b) takes the verse as a prompt to search further. Were they "so foolish and senseless", he asks, that they did not know whether Jesus' answer, "I must be in my Father's house", meant the temple or something more profound? He looks for the deeper sense in people: everyone who is good and perfect is God the Father's possession, and Jesus must be among those who are the Father's, so that whoever belongs to God has Jesus in his midst. This, he suspects, is the "more rational and living and true temple of God", of which the building was a type. So Jesus later left the earthly temple, saying that it would be left desolate, and came to "the churches scattered throughout the whole world". [Bonaventure](#c-b733c99a92436119) sets beside the hidden word Paul's "wisdom hidden in mystery" and the saying in Tobit that it is good to hide a king's secret. [Bede](#c-8790f8b1ae0f54cb) dwells on what followed: though his parents had not understood, Jesus was "not ungrateful for their human diligence towards him", and went down with them and was subject to them.
 '''
