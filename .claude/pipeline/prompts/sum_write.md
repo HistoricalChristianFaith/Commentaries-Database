@@ -58,13 +58,16 @@ guide (long, or slow to reach the verse). Never decline because it is hard.
   "[Oecumenius](#c-...), in an excerpt his catena gives to Ammonius, ...". It is not the catenist's own view.
 - Place later or non-patristic voices where it matters ("Lewis, in the 20th century"; "Pelagius, whom a council
   condemned", if the packet says so).
+- Say nothing of how a father's text of the verse differs from the one printed here: tell his point as he makes it.
 - Never claim that all agree: no "the fathers", "unanimous", "consensus". Say who says what.
 
 ## Form
 
 - Markdown, no heading, no count of commentaries. A lead paragraph; then, if there is enough, short paragraphs each opening
-  with a bold label taken from what they discuss (a phrase of the verse, a live question). The lead says what the verse raises and where
-  the comment goes; it doesn't tell a view that a paragraph below tells again. With under 5 that count, prose
+  with a bold label taken from what they discuss (a phrase of the verse, a live question). Every sentence under a label fits it. The lead
+  sums up the fathers' main views, by name: no question, no "the comments ask". It is written anew at the end, from your paragraphs: so
+  put every reason, quotation and view into these, and nothing into the lead alone. If one paragraph is enough, write only that:
+  it is no lead, and holds everything. With under 5 that count, prose
   only. Above 40, go by the phrases of the verse.
 - The packet gives the usual length for the number that count. Stay within it: a reader wants a summary. Go past its upper end only for a
   view he would be sorry to miss, and by a quarter at most; stop short of it when there is no more to say. What each father adds decides

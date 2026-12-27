@@ -9,7 +9,8 @@ Take the new lead sentence by sentence, against the paragraphs and the commentar
 - two fathers named together for what only one holds, or opposed where they don't differ
 - a view he reports or refutes given as his own
 - a main view of the paragraphs that it leaves out while it names a lesser one
-- a question, or an announcement ("the comments ask...") in place of the views; anything on differences between Bible texts
+- a question, or an announcement ("the comments ask...") in place of the views; any remark of the summary's own that a father's text
+  differs from the verse printed
 - a view that stood only in the old lead and is now nowhere, or one moved into a paragraph where it doesn't fit or breaks what stands beside it
 
 `approve` if nothing in it would mislead a reader and none of these faults is there; wording and taste are no reason to change anything. Else `edit`,

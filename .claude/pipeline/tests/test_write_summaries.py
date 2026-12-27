@@ -754,6 +754,27 @@ text = '''
         self.assertIn('nothing is left below the lead', self.checks('lead')[1])
         self.assertEqual(self.summary()['text'].strip(), f'{self.old_lead}\n\n{self.body}')
 
+    def test_a_named_verse_is_written_anew(self):
+        self.pair()
+        self.go()
+        self.forget()
+        self.assertIn('nothing to write', self.go('--rewrite'))
+        prompt = self.pipe / 'prompts/sum_write.md'
+        prompt.write_text(prompt.read_text() + '\nBe brief.\n')
+        self.commit()
+        self.texts[2] = self.texts[2].replace('More.', 'Anew.')
+        self.plan(**self.written())
+        before = self.summary('4_1')
+        self.go('--rewrite', '--verses', '2')
+        self.assertEqual([c['ref'] for c in self.calls('write')], ['4_2'])
+        self.assertIn('Anew.', self.summary('4_2')['text'])
+        self.assertEqual(self.summary('4_1'), before)
+        self.assertIn('### Summary of 4:1 (published)', self.checks('repeats')[-1])
+        self.assertIn('nothing to write', self.go('--rewrite'))
+        self.forget()
+        self.go('--rewrite', '--verses', '2')          # and once more, with the same prompts: no old answer comes back
+        self.assertEqual([c['ref'] for c in self.calls('write')], ['4_2'])
+
     def test_no_lead_to_write(self):
         self.three('4_1')                              # a single paragraph
         self.go()

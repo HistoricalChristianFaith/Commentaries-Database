@@ -389,7 +389,7 @@ class Chapter(common.Chapter):
     @classmethod
     def options(cls, ap):
         ap.add_argument('--verses', default='', help='only these verses, like 5,7-9')
-        ap.add_argument('--rewrite', action='store_true', help='write published summaries afresh, unless this tool wrote them so')
+        ap.add_argument('--rewrite', action='store_true', help='write published summaries afresh; without --verses, not those this tool wrote so')
 
     @classmethod
     def configure(cls, args):
@@ -422,7 +422,7 @@ class Chapter(common.Chapter):
 
     def make_units(self, blocks):
         """Every verse or range that has a summary or has enough commentary for one, with its state."""
-        bib, units, taken, freed = bible(self.book), [], set(), set()
+        bib, units, taken, freed, wanted = bible(self.book), [], set(), set(), self.chosen()
         cover = {v: covering(blocks, [v]) for v in bib.order if v[0] == self.number}
         rows = [e for e in common.read_jsonl(common.DECISIONS) if e.get('tool') == self.TOOL]
         afresh = {(e['stem'], e['covering_hash'], e['text']) for e in rows if e['status'] == 'applied' and e['state'] in ('new', 'rewrite')
@@ -437,7 +437,7 @@ class Chapter(common.Chapter):
             alike = len({set_hash(cover.get(v, [])) for v in verses}) == 1
             if self.afresh and keeps and alike:
                 mine = (u['stem'], u['covering_hash'], u['published']['text'].strip()) in afresh
-                u.update({'state': 'current'} if mine and same else {'state': 'rewrite', 'published': None})
+                u.update({'state': 'current'} if mine and same and not (wanted or set()) & set(verses) else {'state': 'rewrite', 'published': None})
             elif same and len(verses) == 1 or keeps and not self.afresh:
                 u['state'] = 'current' if same else 'revise'
             else:
@@ -455,7 +455,7 @@ class Chapter(common.Chapter):
                 run = []
             if free:
                 run.append(v)
-        wanted, named = self.chosen(), units
+        named = units
         if wanted is not None:
             named = [u for u in units if wanted & set(u['verses'])]
             reach, before = set(wanted), 0
@@ -676,7 +676,12 @@ class Chapter(common.Chapter):
         self.checked = {**now, 'left': now['left'] + [f for f in before if lasts(f)]}
         super().write_result(*args, **kw)
         common.write_json(file, {**common.read_json(file), 'check': self.checked})
-        if args[0] == 'done':  # the next run asks again where there was no valid answer; until here a resumed one goes the same way
+        if args[0] == 'done':
+            for o in args[1]:  # a verse that is to be written anew is not to get these answers again
+                used = self.dir / f'unit_{o["block"]["ref"]}.json'
+                if o['status'] == 'applied' and used.exists():
+                    used.replace(self.dir / f'published_{o["block"]["ref"]}.json')
+            # the next run asks again where there was no valid answer; until here a resumed one goes the same way
             for f in self.dir.glob('unit_check_*.json'):
                 if any(isinstance(x['result'], dict) and 'failed' in x['result'] for x in common.read_json(f).values()):
                     f.unlink()

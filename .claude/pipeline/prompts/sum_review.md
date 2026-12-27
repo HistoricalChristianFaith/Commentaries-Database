@@ -18,7 +18,9 @@ Read the texts, then take the draft sentence by sentence, above all the lead and
   the verse, the point that best explains its words is rightly told here too, briefly. An open question to be treated here is set out in
   full; one treated elsewhere gets one sentence, or none if no commentary here has an answer. The list is an index and may be wrong: the
   texts decide
-- a lead that tells what a paragraph below tells again
+- in a summary of several paragraphs, a view that stands only in the lead: it belongs in a paragraph too (that the lead sums up what is below is no fault), or a lead that asks or
+  announces instead of saying what the fathers hold
+- a remark on how a father's text of the verse differs from the one printed: take it out, and leave his point
 - a length more than a quarter above the usual: cut the view that adds least, whole
 
 **Every quotation** is listed with what surrounds it. For each, `refers_to`: what the words refer to, whose they are, what

@@ -11,7 +11,9 @@ the name in brackets, `[AMMONIUS]`, belongs to the text BEFORE it.
 
 **Unclear ones** (`alone`): reword or cut, and add no claim: nothing about a father, his work or his agreement with another that the summary
 didn't say before. That is how errors come in: "allows a different sense" became "understands it much as Augustine does", which was false.
-If it can't be cleared up in as many words, take the sentence out, or reject the finding. Reject it too if a sensible reader would understand.
+Never explain that a father's text of the verse differs from the one printed; reject a finding that rests only on
+that, and keep his point. If it can't be cleared up in as many words, take the sentence
+out, or reject the finding. Reject it too if a sensible reader would understand.
 
 **Lost views** (`lost`): test whether it is really his, explains the verse named, and is worth a reader's time. If so, tell it there
 in one or two sentences, true to his words, with its link; make room by cutting what matters less. Else reject.
@@ -30,6 +32,6 @@ Work by exact `edits` on one verse's summary, each with the number of the `findi
 that the verse's summary didn't link before, except for a lost view. Keep every "perhaps", "if" and needed reason. Quotations stay exact. Put all corrections
 right before you shorten: what stays in full must be the correct telling.
 
-Then reread each edited summary alone: does the lead announce only what follows? Do "also", "adds", "this" and "he" point to what is there?
+Then reread each edited summary alone: does the lead state only views that the paragraphs hold? Do "also", "adds", "this" and "he" point to what is there?
 Does each label fit, and has each paragraph a link? For a `fix` that is no repeat, give `told_at` with an empty verse and sentence; for a
 repeat, a `sentence` that tells the point in full there, exactly as it stands after your edits.

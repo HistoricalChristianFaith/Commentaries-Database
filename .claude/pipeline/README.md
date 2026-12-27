@@ -76,7 +76,7 @@ only listed, unless named with `--verses`.
 With `--rewrite` a published summary is written anew, as if there were none, and is replaced only by an approved text. Those that
 this tool wrote from scratch, for the same commentaries and in the present generation, are skipped, so the command can be repeated.
 When the summaries are worth making anew after a change of prompts or steps, raise `GENERATION` in write_summaries.py: `--rewrite` then
-replaces what earlier generations wrote. A range whose verses
+replaces what earlier generations wrote. Verses named with `--verses` are written anew in any case. A range whose verses
 don't have exactly the same commentaries is split up, all at once or not at all. It takes no summary away: where the new process
 finds none worth having, the old one stays and the verse is on the owner's list. `--dry-run --rewrite` counts the work by size.
 
@@ -107,7 +107,7 @@ finds none worth having, the old one stays and the verse is on the owner's list.
 6. **Publish.** Once every summary of the run is settled, the script writes `Summary/<Book C_V>.toml` and makes one commit per
    chapter. A verse whose commentaries changed meanwhile is skipped and reported.
 
-The run folder is `runs/sum_<Book>_<ch>/`: `unit_<verse>.json` has each step's answer (`unit_divide_*` and `unit_check_*`
+The run folder is `runs/sum_<Book>_<ch>/`: `unit_<verse>.json` (`published_<verse>.json` once it is published) has each step's answer (`unit_divide_*` and `unit_check_*`
 those for the whole chapter), `draft_<verse>.md` the text as it stands (with `--no-apply`, read it there). Outcomes go to `decisions.jsonl`; a decline there is not asked again until the commentaries change.
 A published summary is never declined while the rule above keeps it. `--import-declines <file>` adds the old skill's declines to
 `decisions.jsonl` once (repeating it does no harm).
