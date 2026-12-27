@@ -5,11 +5,15 @@
                                                 [--no-apply] [--rewrite] [--model M]
     python3 .claude/pipeline/write_summaries.py --import-declines <file>    # once: the verse-summary skill's declines
 
-1. WRITE    one agent per verse (or run of verses with the same commentaries) reads them all and writes, revises or
+1. DIVIDE   an agent divides the points of the commentaries that several of the new summaries share, so that each verse
+            tells its own. The division is for this run only.
+2. WRITE    one agent per verse (or run of verses with the same commentaries) reads them all and writes, revises or
             declines a summary; then it is shown each of its quotations where it stands, and checks what it means.
-2. REVIEW   a fresh adversarial reviewer approves it, or edits it, and an edited text goes to another one.
+3. REVIEW   a fresh adversarial reviewer approves it, or edits it, and an edited text goes to another one.
             Two must approve the same text where 13 or more commentaries count.
-3. PUBLISH  this script writes the approved ones to Summary/ and makes one commit per chapter. It never pushes.
+4. CHECK    the chapter's summaries together: repeats, faults against the sources, lost views, and what a reader of one verse
+            can't follow. An editor mends or rejects what is found, a reviewer judges the edits; two rounds at most.
+5. PUBLISH  this script writes the approved ones to Summary/ and makes one commit per chapter. It never pushes.
 
 The same command resumes after a stop. Exit: 0 done, 1 something failed or was not published, 2 usage or refusal,
 3 plan usage limit, 130 interrupted.
@@ -32,8 +36,15 @@ MAX_CHARS = 300_000     # more commentary than this is written only when named w
 TWO_APPROVALS = 13      # with this many counted blocks, two reviewers must approve
 MAX_EDITS = 4
 AROUND = 300            # characters shown on either side of a quotation
-# (counted blocks up to, words from, to): a target, not a limit
+# (counted blocks up to, words from, to): the script refuses no summary for its length
 BANDS = [(4, 40, 240), (12, 120, 440), (30, 200, 520), (40, 250, 640), (10 ** 9, 400, 950)]
+GENERATION = 2          # --rewrite replaces what an earlier generation wrote: raise it when the summaries are to be made anew
+DIVIDE_CHARS = 160_000  # commentary that one agent divides
+CHECK_ROUNDS = 2        # rounds of edits in the chapter check; one more check follows, for the report
+CHECK_CHARS = 60_000    # commentary that one checker reads
+REPEATS_CHARS = 400_000  # summaries that one checker compares
+EDIT_CHARS, EDIT_FINDINGS = 150_000, 25  # commentary, and findings, that one editor works from
+CLEARER_WORDS = 6       # what an edit that only makes clearer may add
 LONG = 1.5              # a summary this many times over its target is pointed out in the report
 KEPT = (f'These verses have a published summary, and one stays while {KEEP_BLOCKS} commentaries, or {KEEP_CHARS:,} characters of them, '
         'speak of the verse: "decline" is not open then.')
@@ -42,6 +53,7 @@ NOWHERE = 'not word for word in any commentary here, nor in the verse'
 EDGE_RE = re.compile('^[\\s\u2010-\u2015-]|[\\s\u2010-\u2015-]$')
 TO_WRITE = ('new', 'revise', 'rewrite')
 COUNTED = ('expounds', 'applies')
+CHECKS = ('repeats', 'sources', 'lost', 'alone')
 LINK_RE = re.compile(r'\[([^\]]+)\]\(#c-([0-9a-f]{16})\)')
 QUOTE_RE = re.compile('["\u201c]([^"\u201c\u201d]*)["\u201d]')
 CUT_RE = re.compile(r'\.\s?\.\s?\.|\u2026')
@@ -64,11 +76,34 @@ QUOTE_SCHEMA = answers(quotations=QUOTATIONS, edits=EDITS)
 REVIEW_SCHEMA = answers(quotations=QUOTATIONS, reason=TEXT, decision={'enum': ['approve', 'edit', 'decline']}, edits=EDITS, summary=TEXT)
 
 
+def array(**properties):
+    return {'type': 'array', 'items': answers(**properties)}
+
+
+DIVIDE_SCHEMA = answers(commentaries=array(id=TEXT, points=array(gist=TEXT, home=TEXT)),
+                        questions=array(question=TEXT, home=TEXT, also={'type': 'array', 'items': TEXT}))
+NUMBER, WEIGHT, TELLINGS = {'type': 'integer'}, {'enum': ['misleads', 'minor']}, array(verse=TEXT, sentence=TEXT)
+CHECK_SCHEMAS = {'repeats': answers(findings=array(tellings=TELLINGS, problem=TEXT)),
+                 'sources': answers(findings=array(tellings=TELLINGS, source=TEXT, evidence=TEXT, problem=TEXT, weight=WEIGHT)),
+                 'lost': answers(findings=array(verse=TEXT, source=TEXT, evidence=TEXT, view=TEXT)),
+                 'alone': answers(findings=array(sentence=TEXT, problem=TEXT, weight=WEIGHT))}
+CHECK_EDIT_SCHEMA = answers(
+    decisions=array(finding=NUMBER, decision={'enum': ['fix', 'reject']}, reason=TEXT, told_at=answers(verse=TEXT, sentence=TEXT)),
+    edits=array(finding=NUMBER, verse=TEXT, old=TEXT, new=TEXT))
+CHECK_REVIEW_SCHEMA = answers(decision={'enum': ['approve', 'edit']}, reason=TEXT, edits=array(verse=TEXT, old=TEXT, new=TEXT))
+
+
 # ---------------------------------------------------------------- the commentaries on a chapter
 
 @functools.cache
 def metadata(father_folder):
     return tomllib.loads((father_folder / 'metadata.toml').read_text('utf-8'))
+
+
+def cv_name(unit):
+    """How the agents that see several verses name one summary: "4:1", or "4:1-3"."""
+    a, z = unit['verses'][0], unit['verses'][-1]
+    return cv(a) + (f'-{z[1]}' if z != a else '')
 
 
 def date_line(b):
@@ -340,10 +375,12 @@ def edits_shown(edits):
 class Chapter(common.Chapter):
     """What the frame calls a proposal is here {'text': the summary, 'decline': or why there is none, 'counted': the labels}."""
     TOOL, HEADING, UNIT, PREFIX = 'write_summaries', 'Verse summaries', 'verse', 'sum_'
-    PROMPTS = {'read': 'sum_write', 'review': 'sum_review'}
+    PROMPTS = {'read': 'sum_write', 'review': 'sum_review', 'divide': 'sum_divide',
+               **{f'check_{k}': f'sum_check_{k}' for k in (*CHECKS, 'edit', 'review')}}
     SECTIONS = [('Published', ['applied'], True), ('Approved, not yet published', ['approved'], True),
                 ('For the owner: not published', ['unresolved', 'stale', 'left'], True), ('Declined', ['declined'], True)]
     only, afresh = '', False
+    points, questions, checked = {}, [], None
 
     @classmethod
     def options(cls, ap):
@@ -384,7 +421,8 @@ class Chapter(common.Chapter):
         bib, units, taken, freed = bible(self.book), [], set(), set()
         cover = {v: covering(blocks, [v]) for v in bib.order if v[0] == self.number}
         rows = [e for e in common.read_jsonl(common.DECISIONS) if e.get('tool') == self.TOOL]
-        afresh = {(e['stem'], e['covering_hash'], e['text']) for e in rows if e['status'] == 'applied' and e['state'] in ('new', 'rewrite')}
+        afresh = {(e['stem'], e['covering_hash'], e['text']) for e in rows if e['status'] == 'applied' and e['state'] in ('new', 'rewrite')
+                  and e.get('generation', 1) == GENERATION}
         for f in sorted((common.ROOT / common.SUMMARY_FOLDER).glob(f'{self.book} {self.number}_*.toml')):
             if problem := common.range_problem(f.stem):
                 raise ToolError(f'{f}: {problem}')
@@ -455,6 +493,136 @@ class Chapter(common.Chapter):
             say(f'{self.name}: NOT PUBLISHED, changed while this ran, so run again: {", ".join(stale)}')
         return code or int(bool(stale))
 
+    # -------- who tells what
+
+    def prepare(self):
+        """Divide the points of the commentaries that several of the summaries to write afresh have in common. The division
+        serves this run only: a summary that is revised has its neighbours published, and the check compares it with them."""
+        units = {cv_name(u): u for u in self.units if u['state'] in ('new', 'rewrite')}
+        shared = {}
+        for name, u in units.items():
+            for b in u['labels'].values():
+                shared.setdefault((b['father'], b['hash']), (b, []))[1].append(name)
+        own = {name: sum(len(shared[b['father'], b['hash']][1]) == 1 for b in u['labels'].values()) for name, u in units.items()}
+        shared = sorted((x for x in shared.values() if len(x[1]) > 1), key=lambda x: (x[0]['first'], x[0]['last'], x[0]['father'], x[0]['index']))
+        if not shared:
+            return
+        text = bible(self.book).text
+
+        given, asked = [], []  # what the parts before have given to whom, and their open questions
+        names_of = {n: u['verses'] for n, u in units.items()}
+
+        def divide(job):
+            i, part = job
+            ids, may = {f'D{k:02}': x for k, x in enumerate(part, 1)}, {n for _, names in part for n in names}
+            verses = '\n'.join(f'- {n}: {" ".join(text[v] for v in u["verses"])} ({own[n]} commentaries of its own)' for n, u in units.items() if n in may)
+            prompt = (f'{self.prompts["divide"]}\n# {self.name}\n\n## The verses that have a summary\n\n{verses}\n\n'
+                      + (f'## Given already\n\n{told}\n\n' if (told := '\n'.join([
+                          *(f'- {v}: {b["father"]}: {gist}' for v, b, gist in given if v in may),
+                          *(f'- an open question, treated at {q["home"]}, named at {", ".join(q["also"]) or "no other"}: {q["question"]}'
+                            for q in asked if may & {q['home'], *q['also']})])) else '')
+                      + f'## The commentaries\n\n' + '\n\n'.join(
+                f'### {k}: {b["father"]}, {b["title"] or "(no title)"}\nfiled under: {b["stem"]}; may go to: {", ".join(names)}\n<<<\n{b["quote"]}\n>>>'
+                for k, (b, names) in ids.items()) + '\n')
+
+            def judge(a):
+                times = collections.Counter(c['id'].strip() for c in a['commentaries'])
+                bad = [f'{k}: answered {times[k]} times' for k in ids if times[k] != 1] + [f'there is no {k}' for k in times if k not in ids]
+                for c in a['commentaries']:
+                    for p in c['points']:
+                        p['home'] = label(p['home'], names_of)
+                        if c['id'].strip() in ids and p['home'] and p['home'] not in ids[c['id'].strip()][1]:
+                            bad.append(f'{c["id"]}: "{p["home"]}" is none of the verses it may go to')
+                homes, named = {q['home'] for q in asked}, {v for q in asked for v in q['also']}
+                for q in a['questions']:
+                    q['home'], q['also'] = label(q['home'], names_of), [label(v, names_of) for v in q['also']]
+                    bad += [f'"{v}" is not in the list of verses' for v in [q['home'], *q['also']] if v not in may | homes]
+                    q['also'] = [v for v in dict.fromkeys(q['also']) if v not in homes | named | {q['home']}]  # what a part before settled holds
+                    q['question'] = next((x['question'] for x in asked if x['home'] == q['home']), q['question'])
+                a['questions'] = [q for q in a['questions'] if q['home'] not in named and (q['home'] not in homes or q['also'])]
+                for v, times in collections.Counter(v for q in a['questions'] for v in [q['home'], *q['also']]).items():
+                    bad += [f'{v} has more than one open question: a verse has one at most'] if times > 1 else []
+                return a, bad
+            a = self.step({'ref': f'divide_{i}', 'stem': f'{self.name} divide {i}'}, 'divide', prompt, DIVIDE_SCHEMA, common.READ_EFFORT, judge)
+            return [(ids[c['id'].strip()][0], c['points']) for c in a['commentaries']], a['questions']
+        parts, got = Check.batches(shared, lambda x: len(x[0]['quote']), DIVIDE_CHARS), []
+        for job in enumerate(parts, 1):  # one after the other: each sees what the verses have got already
+            x, = self.claude.each(divide, [job], 1)
+            if isinstance(x, JobFailed):
+                raise ToolError(f'the points could not be divided among the verses: {x}')
+            if isinstance(x, Exception):
+                return  # the usage limit, which the writers meet too
+            got.append(x)
+            asked += x[1]
+            given += [(p['home'], b, p['gist'].strip()) for b, points in x[0] for p in points if p['home']]
+        self.points = {(b['father'], b['hash']): points for blocks, _ in got for b, points in blocks}
+        self.questions = [q for _, questions in got for q in questions]
+        say(f'{self.name}: {sum(map(len, self.points.values()))} points of {len(shared)} commentaries divided among {len(units)} summaries')
+
+    def who_tells(self, unit):
+        if unit['state'] not in ('new', 'rewrite'):
+            return []
+        here, out = cv_name(unit), []
+        for k, b in unit['labels'].items():
+            points = self.points.get((b['father'], b['hash']), [])
+            if points:
+                out.append(f'- {k} {b["father"]}')
+                out += [f'  - yours: {p["gist"].strip()}' for p in points if p['home'] == here]
+                out += [f'  - told elsewhere ({p["home"] or "no verse here"}): {p["gist"].strip()}' for p in points if p['home'] != here]
+        asked = [q for q in self.questions if q['home'] == here]
+        named = [q for q in self.questions if q['home'] != here and here in q['also']]
+        out += [f'- an open question, to be treated here in full: {q["question"].strip()}' for q in asked[:1]]
+        out += [f'- an open question, treated at {q["home"]}, to be named here in one sentence: {q["question"].strip()}' for q in named[:1] if not asked]
+        return ['', '## Who tells what', *out] if out else []
+
+    def together(self, outcomes):
+        check = Check(self, outcomes)
+        if not check.mine:
+            return 0
+        code = check.run()
+        self.checked = None if code else check.log
+        return code
+
+    def restore(self, journal):
+        self.checked = journal.get('check')
+
+    def write_result(self, *args, **kw):
+        file = self.dir / 'result.json'
+        now = self.checked or {'verses': [], 'touched': [], 'rounds': [], 'changed': 0, 'rejected': 0, 'left': [], 'failed': []}
+        state = {cv_name(o['block']): o['block']['state'] for o in args[1] if o['status'] == 'applied'}  # published now, so checked again
+        done, here = state.keys() & set(now['verses']), {b['hash'] for b in self.blocks}
+
+        def lasts(f):
+            if f in now['left'] or f.get('source', '') not in {'', *here} or not still_stands(self.book, f):
+                return False
+            if any(x.startswith(f['check'] + '_') for x in now['failed']):
+                return True                                  # its checker didn't finish
+            if f['check'] == 'lost':
+                return f['verse'] not in done or state[f['verse']] == 'revise'  # of a revision, lost views are not looked for
+            return not {t['verse'] for t in f['tellings']} & done
+        before = (common.read_json(file, {}).get('check') or {}).get('left', [])
+        self.checked = {**now, 'left': now['left'] + [f for f in before if lasts(f)]}
+        super().write_result(*args, **kw)
+        common.write_json(file, {**common.read_json(file), 'check': self.checked})
+        if args[0] == 'done':  # the next run asks again where there was no valid answer; until here a resumed one goes the same way
+            for f in self.dir.glob('unit_check_*.json'):
+                if any(isinstance(x['result'], dict) and 'failed' in x['result'] for x in common.read_json(f).values()):
+                    f.unlink()
+
+    def report_more(self, rows):
+        c = self.checked
+        if not c or not (c['rounds'] or c['left']):
+            return []
+        out = ['', '## The chapter check', '', *(f'- check {i}: ' + (', '.join(f'{n} {k}' for k, n in r.items() if n) or 'nothing found')
+                                                for i, r in enumerate(c['rounds'], 1)), f'- {c["changed"]} paragraphs changed, {c["rejected"]} findings rejected',
+               *(f'- a checker gave no valid answer, and part of its work is not done: {x}' for x in c['failed'])]
+        if c['left']:
+            out += ['', f'Still open ({len(c["left"])}); the summaries can be published as they are:', '']
+            for f in c['left']:
+                out.append(f'- {f["check"]}{", " + f["weight"] if "weight" in f else ""}: {" ".join(f["problem"].split())}')
+                out += [f'  - {t["verse"]}: {t["sentence"]}' for t in f['tellings']]
+        return out
+
     # -------- the packet
 
     def packet(self, unit, backwards=False):
@@ -466,7 +634,7 @@ class Chapter(common.Chapter):
             out.append('These verses have the same commentaries and get one summary: say which verse a reading is about when it matters.')
         if unit['had']:
             out += ['', KEPT if unit['published'] else WANTED]
-        out += ['', '## The usual length (a target, not a limit), by how many commentaries count', *(
+        out += ['', '## The usual length, by how many commentaries count', *(
             f'- {"up to " + str(most) if most < 10 ** 9 else "above 40"}: {lo}-{hi} words' for most, lo, hi in BANDS), '',
             f'## The commentaries ({len(labels)})', '']
         for k, b in reversed(labels.items()) if backwards else labels.items():
@@ -480,6 +648,7 @@ class Chapter(common.Chapter):
                      if (pr := parse_range(f.stem)) and pr[1] <= near[-1] and near[0] <= pr[2]]
             if files := [f for _, f in sorted(found) if f not in here]:
                 out.append(f'- {", ".join(files)}')
+        out += self.who_tells(unit)
         return '\n'.join(out) + '\n'
 
     def changes(self, unit):
@@ -507,8 +676,9 @@ class Chapter(common.Chapter):
 
     # -------- asking
 
-    def step(self, unit, step, prompt, schema, effort, judge):
-        """judge(answer) -> (result, what is wrong): the first result with nothing wrong, kept in the unit's file."""
+    def step(self, unit, step, prompt, schema, effort, judge, fallback=None):
+        """judge(answer) -> (result, what is wrong): the first result with nothing wrong, kept in the unit's file. If there is none,
+        fallback(message) gives the result, which is kept too, so that a run that resumes goes the same way."""
         path = self.dir / f'unit_{unit["ref"]}.json'
         key = sha16('|'.join([self.claude.model, effort, prompt]))
         saved = common.read_json(path, {})
@@ -525,7 +695,13 @@ class Chapter(common.Chapter):
             again = ('\n# YOUR LAST ANSWER WAS REFUSED\n\n' + json.dumps(answer, ensure_ascii=False, indent=1)
                      + '\n\nWhat is wrong with it:\n- ' + '\n- '.join(bad)
                      + '\n\nGive the whole answer again (with "old" as in the text before any of your edits), changed only for that.')
-        raise JobFailed('no valid answer: ' + '; '.join(bad))
+        message = 'no valid answer: ' + '; '.join(bad)
+        if not fallback:
+            raise JobFailed(message)
+        say(f'  {unit["stem"]} {step}: {message}'[:300] + '; going on without it')
+        result = fallback(message[:300])
+        common.write_json(path, {**saved, step: {'key': key, 'result': result}})
+        return result
 
     @staticmethod
     def proposal(unit, text, counted, edits=()):
@@ -636,7 +812,7 @@ class Chapter(common.Chapter):
     def one_review(self, unit, p, history, backwards, step):
         ids, shown = show_quotations(p['text'], unit)
         lo, hi = band(len(p['counted']))
-        draft = (f'# THE DRAFT ({len(plain(p["text"]).split())} words; the usual length is {lo}-{hi}: a target, not a limit)\n\n<<<\n{p["text"]}\n>>>\n\n'
+        draft = (f'# THE DRAFT ({len(plain(p["text"]).split())} words; the usual length is {lo}-{hi})\n\n<<<\n{p["text"]}\n>>>\n\n'
                  f'## Its quotations, where they stand\n\n{shown or "(none, or only words of the verse)"}\n' if p['text'] else
                  f'# THE DRAFT: a decline, that is, no summary for this verse\n\nReason: {p["decline"]}\n')
         if p['text'] and (old := faults(p['text'], unit)[1]):
@@ -682,7 +858,7 @@ class Chapter(common.Chapter):
         row = {'tool': self.TOOL, 'date': datetime.date.today().isoformat(), 'book': self.book, 'chapter': self.number,
                'status': o['status'], 'stem': u['stem'], 'file': u['file'], 'state': u['state'], 'covering_hash': u['covering_hash'],
                'covering': len(u['labels']), 'counted': [f'{u["labels"][k]["father"]} {u["labels"][k]["hash"]}' for k in p['counted']],
-               'text': p['text'], 'decline': p['decline'], 'reviews': o['reviews'], 'notes': o['notes']}
+               'generation': GENERATION, 'text': p['text'], 'decline': p['decline'], 'reviews': o['reviews'], 'notes': o['notes']}
         return {'key': sha16(json.dumps({k: v for k, v in row.items() if k != 'date'})), **row}
 
     def report_head(self, o):
@@ -716,19 +892,451 @@ class Chapter(common.Chapter):
             f'{sizes[most]} with {"up to " + str(most) if most < 10 ** 9 else "more"}' for most, *_ in BANDS) if writing else ''))
 
 
+# ---------------------------------------------------------------- the chapter check
+
+def label(text, names):
+    """The summary an agent means, by its name in `names` ({name: verses}); one verse of a range means the range."""
+    m = re.search(r'(\d+):(\d+)(?:-\d+)?$', text.replace('(published)', '').strip())
+    if not m or m[0] in names:
+        return m[0] if m else text.strip()
+    return next((n for n, verses in names.items() if (int(m[1]), int(m[2])) in verses), m[0])
+
+
+def bare_hash(text):
+    return text.strip().strip('()').removeprefix('#').removeprefix('c-')
+
+
+def held_back(outcomes, afresh):
+    """{index: why} of the approved outcomes that can't be published as things stand."""
+    left = {i: 'no new summary was found worth having; the published one stays, your decision' for i, o in enumerate(outcomes)
+            if o['status'] == 'approved' and afresh and not o['proposal']['text'] and o['block']['had'] and o['block']['state'] != 'remove'}
+    more = True
+    while more:  # a range is given up only when all its verses are settled; until then their new files wait too
+        more = False
+        status = ['left' if i in left else o['status'] for i, o in enumerate(outcomes)]
+        for i, o in enumerate(outcomes):
+            u = o['block']
+            beside = [(x['block'], s) for x, s in zip(outcomes, status) if x is not o and set(x['block']['verses']) & set(u['verses'])]
+            if status[i] != 'approved':
+                continue
+            if u['state'] == 'remove' and any(s in ('unresolved', 'stale', 'left') for _, s in beside):
+                left[i], more = 'kept until all its verses have summaries of their own', True
+            elif u['state'] != 'remove' and (over := [x for x, s in beside if x['state'] == 'remove' and s == 'left']):
+                left[i], more = f'approved, but held back while {over[0]["stem"]} stays', True
+    return left
+
+
+def words_citing(h, text):
+    return sum(len(plain(p).split()) for p in paragraphs(text) if h in {x for _, x in LINK_RE.findall(p)})
+
+
+def stands(f, texts):
+    """Whether a finding still holds of these texts: its sentences are there; or, of a lost view, no more is said where its source
+    is cited than when it was found (by the number of words: nothing else tells an added view from another edit)."""
+    if f['check'] == 'lost':
+        return bool(texts.get(f['verse'])) and words_citing(f['source'], texts[f['verse']]) <= f.get('cited', 0) + CLEARER_WORDS
+    return all(t['sentence'] in texts.get(t['verse'], '') for t in f['tellings'])
+
+
+def still_stands(book, f):
+    """The same of what is published."""
+    files = {v: common.ROOT / f'{common.SUMMARY_FOLDER}/{book} {v.replace(":", "_")}.toml' for v in (f.get('verse'), *(t['verse'] for t in f['tellings'])) if v}
+    return stands(f, {v: read_summary(common.read_text(p), p)['text'] for v, p in files.items() if p.is_file()})
+
+
+class Check:
+    """All the approved summaries of a run together, beside those published on the chapter's other verses. Checkers look for one
+    kind of fault each; an editor mends or rejects what they find, a fresh reviewer judges the edits; then what changed is
+    checked again. Whatever fails here, a summary stays as its own reviewers approved it."""
+
+    def __init__(self, chapter, outcomes):
+        self.chapter, self.bible = chapter, bible(chapter.book)
+        held = held_back(outcomes, chapter.afresh)  # what is held back is not published now, and what it would replace stays
+        live = [o for i, o in enumerate(outcomes) if o['status'] == 'approved' and i not in held]
+        self.mine = {cv_name(o['block']): o for o in live if o['proposal']['text']}
+        self.verses = {n: o['block']['verses'] for n, o in self.mine.items()}
+        self.text = {n: o['proposal']['text'] for n, o in self.mine.items()}
+        written, going = {v for vs in self.verses.values() for v in vs}, {o['block']['stem'] for o in live}
+        for f in (common.ROOT / common.SUMMARY_FOLDER).glob(f'{chapter.book} {chapter.number}_*.toml'):
+            verses = self.bible.around(*parse_range(f.stem)[1:], 0)
+            if f.stem not in going and not written & set(verses):
+                name = cv_name({'verses': verses})
+                self.verses[name], self.text[name] = verses, read_summary(common.read_text(f), f)['text'].strip()
+        self.names = sorted(self.text, key=lambda n: self.verses[n][0])
+        self.first = {n: self.links(t) for n, t in self.text.items()}
+        self.blocks = {b['hash']: b for o in self.mine.values() for b in o['block']['labels'].values()}
+        self.seen, self.lost = set(), set()     # what was checked and has not changed since; the commentaries of lost views
+        self.settled = []                       # [(finding, what came of it)]: rejected, or left open
+        self.log = {'verses': list(self.mine), 'touched': [], 'rounds': [], 'changed': 0, 'rejected': 0, 'left': [], 'failed': []}
+
+    # -------- what the agents see
+
+    @staticmethod
+    def links(text):
+        return [h for _, h in LINK_RE.findall(text)]
+
+    def filed(self, h):
+        """The summaries to write whose verses a commentary is filed on."""
+        return [n for n, o in self.mine.items() if any(b['hash'] == h for b in o['block']['labels'].values())]
+
+    def kjv(self, names):
+        return '## KJV\n' + '\n'.join(f'{cv(v)} {self.bible.text[v]}' for n in names for v in self.verses[n])
+
+    def summaries(self, texts, names):
+        return '\n\n'.join(f'### Summary of {n}{"" if n in self.mine else " (published)"}\n<<<\n{texts[n]}\n>>>' for n in names)
+
+    def commentaries(self, hashes):
+        return '\n\n'.join(f'### #c-{h} {b["father"]}\ndate: {date_line(b)}\nfiled under: {b["stem"]}\ntitle: {b["title"] or "(none)"}\n'
+                           + (f'after the author\'s name: {b["note"]}\n' if b['note'] else '') +
+                           f'source file: {common.writings_path(b["url"]) or "(none)"}\n<<<\n{b["quote"]}\n>>>'
+                           for h in dict.fromkeys(hashes) if (b := self.blocks.get(h)))
+
+    def paragraphs_on(self, h):
+        return [(n, p) for n in self.names for p in paragraphs(self.text[n]) if h in self.links(p)]
+
+    def settled_text(self, kind):
+        return '\n\n## Settled: judged already, not to be reported again\n\n' + ('\n'.join(
+            f'- {", ".join(self.names_of(f))}: {f["problem"]} ({why})' for f, why in self.settled if f['check'] == kind and stands(f, self.text)) or '(nothing)')
+
+    def ask(self, name, step, prompt, schema, judge, fallback, effort=common.REVIEW_EFFORT):
+        return self.chapter.step({'ref': f'check_{name}', 'stem': f'{self.chapter.name} check {name}'}, step, prompt, schema, effort, judge, fallback)
+
+    # -------- the checkers
+
+    @staticmethod
+    def batches(items, size, most):
+        out, total = [], 0
+        for x in items:
+            if not out or total + size(x) > most:
+                out.append([])
+                total = 0
+            out[-1].append(x)
+            total += size(x)
+        return out
+
+    def jobs(self, n):
+        """[(kind, number, what to look at)] for the n-th check: all of it, then only what has changed."""
+        out = []
+        if len(self.names) > 1:
+            windows, start = [], 0
+            while start < len(self.names):
+                end, size = start, 0
+                while end < len(self.names) and (end == start or size + len(self.text[self.names[end]]) <= REPEATS_CHARS):
+                    size += len(self.text[self.names[end]])
+                    end += 1
+                windows.append(self.names[start:end])
+                start = end if end == len(self.names) else max(start + 1, end - 5)
+            for w in windows:
+                asked = ('repeats', *((x, self.text[x]) for x in w))
+                if len(w) > 1 and any(x in self.mine for x in w) and asked not in self.seen:
+                    self.seen.add(asked)
+                    out.append(('repeats', w))
+        place = {h: (b['first'], b['last'], b['father'], h) for h, b in self.blocks.items()}
+        if n == 1:
+            fresh = {b['hash'] for o in self.mine.values() if o['block']['state'] != 'revise' for b in o['block']['labels'].values()}
+            out += [('lost', x) for x in self.batches(sorted(fresh, key=place.get), lambda h: len(self.blocks[h]['quote']), CHECK_CHARS)]
+        cited = {h: [x for x in self.paragraphs_on(h) if x[0] in self.mine] for h in self.blocks}
+        todo = sorted((h for h, ps in cited.items() if any(('sources', h, *x) not in self.seen for x in ps)),
+                      key=lambda h: (self.blocks[h]['father'], place[h]))
+        out += [('sources', x) for x in self.batches(
+            todo, lambda h: len(self.blocks[h]['quote']) + sum(len(p) for _, p in self.paragraphs_on(h)), CHECK_CHARS)]
+        out += [('alone', [x]) for x in self.names if x in self.mine and ('alone', x, self.text[x]) not in self.seen]
+        self.seen |= {('sources', h, *x) for h, ps in cited.items() for x in ps} | {('alone', x, self.text[x]) for x in self.mine}
+        count = collections.Counter()
+        numbered = []
+        for kind, what in out:
+            count[kind] += 1
+            numbered.append((n, kind, count[kind], what))
+        return numbered
+
+    def absent(self, texts, tellings):
+        return [f'"{t["sentence"][:100]}" is not in the summary of {t["verse"]}' for t in tellings
+                if not t['sentence'] or t['sentence'] not in texts.get(t['verse'], '')]
+
+    def look(self, job):
+        """What one checker finds: [{check, problem, tellings: [{verse, sentence}]}, with weight, source and evidence if it has them]."""
+        n, kind, i, what = job
+        prompt = self.chapter.prompts[f'check_{kind}']
+        if kind == 'repeats':
+            shown = f'{self.kjv(what)}\n\n## The summaries\n\n{self.summaries(self.text, what)}'
+        elif kind == 'alone':
+            shown = f'{self.kjv(what)}\n\n{self.summaries(self.text, what)}'
+        elif kind == 'sources':
+            names = [x for x in self.names if any(x == y for h in what for y, _ in self.paragraphs_on(h))]
+            shown = f'{self.kjv(names)}\n\n## The commentaries, with what the summaries say of them\n\n' + '\n\n'.join(
+                self.commentaries([h]) + '\n\nParagraphs that cite it:\n' + '\n'.join(
+                    f'- on {x}{"" if x in self.mine else " (published)"}: {p}' for x, p in self.paragraphs_on(h)) for h in what)
+        else:
+            near = {v for h in what for v in [*self.near(self.blocks[h]), *(v for n in self.filed(h) for v in self.verses[n])]}
+            names = [x for x in self.names if near & set(self.verses[x])]
+            shown = (f'{self.kjv(names)}\n\n## The summaries\n\n{self.summaries(self.text, names)}\n\n## The commentaries\n\n{self.commentaries(what)}')
+
+        usable = []  # of the last answer
+
+        def judge(a):
+            bad = []
+            usable.clear()
+            for x in a['findings']:
+                f, wrong = finding(x)
+                bad += wrong
+                if not wrong and (kind == 'lost' or any(t['verse'] in self.mine for t in f['tellings'])):
+                    usable.append(f)
+            return list(usable), bad
+
+        def finding(x):
+            bad = []
+            f = {'check': kind, 'problem': x.get('problem', '').strip(), 'tellings': [
+                {'verse': label(t['verse'], self.verses), 'sentence': t['sentence'].strip()} for t in x.get('tellings', [])]}
+            if kind == 'alone':
+                f['tellings'] = [{'verse': what[0], 'sentence': x['sentence'].strip()}]
+            if 'weight' in x:
+                f['weight'] = x['weight']
+            if 'source' in x:
+                f |= {'source': bare_hash(x['source']), 'evidence': x['evidence'].strip()}
+                if f['source'] not in what:
+                    return f, [f'{x["source"]} is none of these commentaries']
+                if not places(f['evidence'], self.blocks[f['source']]['quote']):
+                    bad.append(f'the evidence is not word for word in #c-{f["source"]}: "{f["evidence"][:100]}"')
+            if kind == 'lost':
+                verse = label(x['verse'], self.verses)
+                f |= {'verse': verse, 'problem': f'told at no verse; it belongs at {verse}: {x["view"].strip()}'}
+                if f['verse'] not in self.filed(f['source']):
+                    bad.append(f'#c-{f["source"]} is not filed on {f["verse"]}, or that has no summary that can be changed')
+            elif not f['tellings']:
+                bad.append('a finding without a sentence')
+            if kind == 'repeats' and len({t['verse'] for t in f['tellings']}) < 2:
+                bad.append('a repeat needs tellings at two verses')
+            return f, bad + self.absent(self.text, f['tellings'])
+        got = self.ask(f'{kind}_{n}_{i}', 'check', f'{prompt}\n{shown}{self.settled_text(kind)}\n', CHECK_SCHEMAS[kind], judge,
+                       lambda message: {'failed': message, 'usable': list(usable)}, 'medium' if kind == 'alone' else common.REVIEW_EFFORT)
+        if isinstance(got, dict):
+            self.log['failed'].append(f'{kind}_{n}_{i}: {got["failed"]}')
+            got = got['usable']
+        return [self.as_it_stands(f, self.text) for f in got]
+
+    @staticmethod
+    def as_it_stands(f, texts):
+        return {**f, 'cited': words_citing(f['source'], texts[f['verse']])} if f['check'] == 'lost' else f
+
+    def near(self, b):
+        """The verses of a commentary's range, as far as the chapter goes, with two on either side."""
+        inside = [v for v in self.bible.order if b['first'] <= v <= b['last'] and v[0] == self.chapter.number]
+        return self.bible.around(inside[0], inside[-1], 2)
+
+    # -------- mending
+
+    def names_of(self, f):
+        return list(dict.fromkeys([f['verse']] if f['check'] == 'lost' else [t['verse'] for t in f['tellings']]))
+
+    def needed(self, f, texts):
+        """The commentaries an editor has to read for a finding."""
+        out = [f['source']] if 'source' in f else []
+        for t in f['tellings']:
+            out += [h for p in paragraphs(texts[t['verse']]) if t['sentence'] in p for h in self.links(p)]
+        return [h for h in dict.fromkeys(out) if h in self.blocks]
+
+    def shares(self, found):
+        """The findings shared out among editors who work side by side: no two have a verse in common. Each share is a list of
+        parts, for one after the other, that keep within what an editor can read."""
+        size = lambda fs: sum(len(self.blocks[h]['quote']) for h in {h for f in fs for h in self.needed(f, self.text)})
+        groups = []
+        for f in found:
+            names, hit = set(self.names_of(f)), [g for g in groups if g[0] & set(self.names_of(f))]
+            groups = [g for g in groups if g not in hit] + [(names.union(*(g[0] for g in hit)), [x for g in hit for x in g[1]] + [f])]
+        order = {n: i for i, n in enumerate(self.names)}
+        first = lambda f: min(order[n] for n in self.names_of(f))
+        out = []
+        for _, fs in sorted(groups, key=lambda g: min(order[n] for n in g[0])):
+            fs = sorted(fs, key=first)
+            if out and len(out[-1]) == 1 and size(out[-1][0] + fs) <= EDIT_CHARS and len(out[-1][0] + fs) <= EDIT_FINDINGS:
+                out[-1][0].extend(fs)
+                continue
+            parts = [[]]
+            for f in fs:
+                if parts[-1] and (size(parts[-1] + [f]) > EDIT_CHARS or len(parts[-1]) == EDIT_FINDINGS):
+                    parts.append([])
+                parts[-1].append(f)
+            out.append(parts)
+        return out
+
+    def edited(self, texts, edits):
+        """(the texts with the edits made, what is wrong with them)."""
+        named = [(label(e['verse'], self.verses), e) for e in edits]
+        new, bad = dict(texts), [f'{e["verse"]} has no summary here that can be changed' for n, e in named if n not in self.mine or n not in texts]
+        for n in texts:
+            here = [e for x, e in named if x == n]
+            if not here or n not in self.mine:
+                continue
+            new[n], wrong = apply_edits(texts[n], here)
+            o = self.mine[n]
+            if not wrong:
+                wrong = self.chapter.proposal(o['block'], new[n], o['proposal']['counted'], here)[1]
+                wrong += [f'#c-{h} was not linked there before' for h in dict.fromkeys(self.links(new[n]))
+                          if h not in self.first[n] and h not in self.lost]
+            bad += [f'{n}: {x}' for x in wrong]
+        return new, bad
+
+    def listed(self, found, decisions=()):
+        out = []
+        for i, f in enumerate(found, 1):
+            out.append(f'{i}. [{f["check"]}{", " + f["weight"] if "weight" in f else ""}] {f["problem"]}')
+            out += [f'   - {t["verse"]}: {t["sentence"]}' for t in f['tellings']]
+            if 'source' in f:
+                out.append(f'   - the commentary, #c-{f["source"]}: "{f["evidence"]}"')
+            out += [f'   EDITOR: {d["decision"]}. {d["reason"]}' + (f' Told in full at {label(d["told_at"]["verse"], self.verses)}: {d["told_at"]["sentence"]}'
+                                                                 if d['decision'] == 'fix' and d['told_at']['sentence'].strip() else '')
+                    for d in decisions if d['finding'] == i]
+        return '\n'.join(out)
+
+    def mend(self, job):
+        """(the new texts of a share's verses, [(finding, why it was rejected)], the findings left open)."""
+        n, i, parts = job
+        names = [x for x in self.names if any(x in self.names_of(f) for fs in parts for f in fs)]
+        texts, rejected, left = {x: self.text[x] for x in names}, [], []
+        for part, found in enumerate(parts, 1):
+            found = [self.as_it_stands(f, texts) for f in found if f['check'] == 'lost' or stands(f, texts)]  # after the part before
+            if not found:
+                continue
+            new, decisions = self.mend_part(f'edit_{n}_{i}_{part}', found, {x: texts[x] for x in names if any(x in self.names_of(f) for f in found)})
+            if new is None:
+                left += found
+                continue
+            texts |= new
+            for d in decisions:  # by what stands in the end: a reviewer may have mended what was rejected, or undone what was mended
+                f = found[d['finding'] - 1]
+                if stands(f, texts):
+                    if d['decision'] == 'reject':
+                        rejected.append((f, d['reason'].strip()))
+                    else:
+                        left.append(f)
+        return texts, rejected, left
+
+    def mend_part(self, name, found, texts):
+        """(the texts as edited and approved, or None if they never are; the editor's decisions)."""
+        a = self.ask(name, 'edit', f'{self.chapter.prompts["check_edit"]}\n{self.kjv(texts)}\n\n## The summaries\n\n{self.summaries(texts, texts)}\n\n'
+                     f'## The findings\n\n{self.listed(found)}\n\n## The commentaries\n\n'
+                     f'{self.commentaries(h for f in found for h in self.needed(f, texts))}\n', CHECK_EDIT_SCHEMA,
+                     lambda a: (a, self.edit_faults(a, found, texts)), lambda message: {'failed': message})
+        if 'failed' in a:
+            return None, []
+        disputed = {x for d in a['decisions'] if d['decision'] == 'reject' and found[d['finding'] - 1].get('weight') == 'misleads'
+                    for x in self.names_of(found[d['finding'] - 1])}
+        return (self.reviewed(name, found, a['decisions'], texts, self.edited(texts, a['edits'])[0], disputed) if a['edits'] or disputed else texts), a['decisions']
+
+    def edit_faults(self, a, found, texts):
+        times = collections.Counter(d['finding'] for d in a['decisions'])
+        bad = [f'finding {i}: decided {times[i]} times' for i in range(1, len(found) + 1) if times[i] != 1]
+        bad += [f'there is no finding {i}' for i in {*times, *(e['finding'] for e in a['edits'])} if not 1 <= i <= len(found)]
+        new, wrong = self.edited(texts, a['edits'])
+        if bad or wrong:
+            return bad + wrong
+        count = lambda x: len(plain(x).split())
+        for d in a['decisions']:
+            f, edits = found[d['finding'] - 1], [e for e in a['edits'] if e['finding'] == d['finding']]
+            if d['decision'] == 'reject':
+                bad += [f'finding {d["finding"]} is rejected, but has an edit'] if edits else []
+            elif f['check'] == 'repeats' and (not d['told_at']['sentence'].strip()
+                                              or d['told_at']['sentence'].strip() not in new.get(label(d['told_at']['verse'], self.verses), '')):
+                bad.append(f'finding {d["finding"]}: its "told_at" sentence is not in the summary of {d["told_at"]["verse"]} as your edits leave it')
+            elif f['check'] == 'alone' and (more := sum(count(e['new']) - count(e['old']) for e in edits)) > CLEARER_WORDS:
+                bad.append(f'finding {d["finding"]}: what is unclear is mended by rewording or cutting, and these edits add {more} words: '
+                           'say no more than the summary did, take the sentence out, or reject the finding')
+        if any(d['decision'] == 'fix' for d in a['decisions']) != bool(a['edits']):
+            bad.append('findings are fixed by edits, and only then are there edits')
+        return bad
+
+    def reviewed(self, name, found, decisions, before, new, disputed):
+        """The texts as fresh reviewers approve them, or None if they never do. `disputed`: where the editor rejected a grave finding."""
+        history, told = [], {label(d['told_at']['verse'], self.verses) for d in decisions if d['decision'] == 'fix'}
+        for r in range(1, MAX_EDITS + 2):
+            changed = [x for x in before if new[x] != before[x] or x in disputed]
+            if not changed:
+                return new
+            touched_links = [h for x in changed for a, b in ((before[x], new[x]), (new[x], before[x]))
+                             for p in paragraphs(a) if p not in paragraphs(b) for h in self.links(p)]
+            prompt = (f'{self.chapter.prompts["check_review"]}\n{self.kjv(before)}\n\n## The findings, and what the editor decided\n\n'
+                      f'{self.listed(found, decisions)}\n\n## BEFORE\n\n{self.summaries(before, changed)}\n\n## AFTER\n\n{self.summaries(new, changed)}\n\n'
+                      f'## Unchanged, where a point is said to stand\n\n{self.summaries(new, [x for x in before if x in told and x not in changed]) or "(none)"}'
+                      f'\n\n## The commentaries of the changed paragraphs and of the findings\n\n'
+                      f'{self.commentaries([*touched_links, *(h for f in found for h in self.needed(f, before))])}\n'
+                      + ('\n# HISTORY: earlier reviewers of these edits\n' + '\n'.join(history) + '\n' if history else ''))
+
+            def judge(a):
+                bad = [] if a['reason'].strip() else ['"reason" is missing']
+                if a['decision'] == 'approve':
+                    return a, bad + (['"approve", but there are edits: which is it?'] if a['edits'] else [])
+                after, wrong = self.edited(new, a['edits'])
+                return a, bad + (wrong or ([] if after != new else ['"edit", but "edits" changes nothing']))
+            a = self.ask(name, f'review {r}', prompt, CHECK_REVIEW_SCHEMA, judge, lambda message: {'failed': message})
+            if 'failed' in a:
+                return None
+            if a['decision'] == 'approve':
+                return new
+            if r <= MAX_EDITS:
+                new = self.edited(new, a['edits'])[0]
+                history.append(f'- A reviewer changed it:{edits_shown(a["edits"])}\n  Reason: {a["reason"].strip()}')
+        return None
+
+    # -------- all of it
+
+    def run(self):
+        """0 with the outcomes' texts as the check leaves them, or the exit code of the chapter."""
+        name, each = self.chapter.name, lambda fn, jobs: self.chapter.claude.each(fn, jobs, self.chapter.jobs)
+        for n in range(1, CHECK_ROUNDS + 2):
+            jobs = self.jobs(n)
+            got = each(self.look, jobs)
+            if code := self.chapter.stopped([f'{name} check {kind}_{n}_{i}' for n, kind, i, _ in jobs], got):
+                return code
+            found, once = [], set()
+            for f in (f for fs in got for f in fs):  # two windows may report the same repeat
+                key = json.dumps([f['check'], '' if f['check'] == 'repeats' else f['problem'], sorted((t['verse'], t['sentence']) for t in f['tellings'])])
+                if key not in once:
+                    once.add(key)
+                    found.append(f)
+            self.lost |= {f['source'] for f in found if f['check'] == 'lost'}
+            count = collections.Counter(f['check'] for f in found)
+            self.log['rounds'].append({k: count[k] for k in CHECKS})
+            say(f'{name}: check {n}: ' + (', '.join(f'{count[k]} {k}' for k in CHECKS if count[k]) or 'nothing found'))
+            if not found or n > CHECK_ROUNDS:
+                self.log['left'] += found
+                break
+            shares = [(n, i, parts) for i, parts in enumerate(self.shares(found), 1)]
+            got = each(self.mend, shares)
+            if code := self.chapter.stopped([f'{name} check edit_{n}_{i}' for n, i, _ in shares], got):
+                return code
+            for texts, rejected, left in got:
+                self.log['changed'] += sum(len(set(paragraphs(self.text[x])) - set(paragraphs(t))) for x, t in texts.items())
+                self.text |= texts
+                self.log['rejected'] += len(rejected)
+                self.log['left'] += left
+                self.settled += [(f, f'rejected: {why}') for f, why in rejected] + [(f, 'left for the owner') for f in left]
+        self.log['left'] = [f for f in self.log['left'] if stands(f, self.text)]
+        for n, o in self.mine.items():
+            if self.text[n] != o['proposal']['text']:
+                self.log['touched'].append(o['block']['stem'])
+                o['proposal'] = self.chapter.proposal(o['block'], self.text[n], o['proposal']['counted'])[0]
+                common.write_atomic(self.chapter.dir / f'draft_{o["block"]["ref"]}.md', self.text[n] + '\n')
+        return 0
+
+
 # ---------------------------------------------------------------- publish
 
 class Apply(common.Apply):
     def settle(self):
         """({file: new text} for what can be published); the other outcomes become stale or are left."""
         blocks, now = chapter_blocks(self.chapter.book, self.chapter.number), {}
-        for o in [o for o in self.outcomes if o['status'] == 'approved']:
-            u, p = o['block'], o['proposal']
+        approved = [o for o in self.outcomes if o['status'] == 'approved']
+        for o in approved:
+            u = o['block']
             if set_hash(covering(blocks, u['verses'])) != u['covering_hash'] or self.disk(u['file']) != u['was']:
                 o['status'], o['notes'] = 'stale', ['its commentaries or its file changed while this ran: nothing was done; run again']
-            elif not p['text'] and self.chapter.afresh and u['had'] and u['state'] != 'remove':
-                o['status'], o['notes'] = 'left', ['no new summary was found worth having; the published one stays, your decision']
-            elif not p['text']:
+        if stale := [o['block']['stem'] for o in approved if o['status'] == 'stale']:
+            for o in approved:  # the check may have cut a point from it because the other tells it
+                if o['status'] == 'approved' and o['block']['stem'] in (self.chapter.checked or {}).get('touched', []):
+                    o['status'], o['notes'] = 'stale', [f'it was checked beside {stale[0]}, which changed while this ran: nothing was done; run again']
+        for o in [o for o in approved if o['status'] == 'approved']:
+            u, p = o['block'], o['proposal']
+            if not p['text']:
                 now[u['file']] = ''
             else:
                 old = u['published'] or {}
@@ -739,21 +1347,10 @@ class Apply(common.Apply):
                     [u['labels'][k] for k in p['counted']], u['labels'].values(), len(u['verses']) > 1)
                 if read_summary(now[u['file']], u['file'])['text'].strip() != p['text']:
                     raise ToolError(f'check failed: {u["file"]} would not hold its text')
-        def beside(u, statuses):
-            return any(x['status'] in statuses and x['block'] is not u and set(x['block']['verses']) & set(u['verses']) for x in self.outcomes)
-        held = True
-        while held:  # a range is given up only when all its verses are settled; until then their new files wait too
-            held = False
-            for o in [o for o in self.outcomes if o['status'] == 'approved']:
-                u, kept = o['block'], [x['block'] for x in self.outcomes if x['block']['state'] == 'remove' and x['status'] == 'left']
-                if u['state'] == 'remove' and beside(u, ('unresolved', 'stale', 'left')):
-                    o['notes'] = ['kept until all its verses have summaries of their own']
-                elif over := [k for k in kept if u['state'] != 'remove' and set(k['verses']) & set(u['verses'])]:
-                    o['notes'] = [f'approved, but held back while {over[0]["stem"]} stays']
-                else:
-                    continue
-                o['status'], held = 'left', True
-                now.pop(u['file'], None)
+        for i, why in held_back(self.outcomes, self.chapter.afresh).items():
+            o = self.outcomes[i]
+            o['status'], o['notes'] = 'left', [why]
+            now.pop(o['block']['file'], None)
         return now
 
     def write(self, journal, put):
@@ -779,6 +1376,7 @@ class Apply(common.Apply):
                    '(each approved by its reviewers)')
         journal = self.journal(message, now, [self.chapter.mark(o['block']) for o in self.outcomes
                                               if o['status'] in ('unresolved', 'left') and o['block']['state'] != 'too large'])
+        journal['check'] = self.chapter.checked
         if journal['files']:
             self.write(journal, put)
         finish(self.chapter, journal, self.commit)

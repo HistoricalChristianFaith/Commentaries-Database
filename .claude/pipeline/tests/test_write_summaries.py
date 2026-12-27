@@ -18,10 +18,38 @@ import write_summaries as ws
 RUNNER = filing.RUNNER.replace('check_filing', 'write_summaries')
 # plan.json: {"write" | "quotes" | "review": {"4_1": [answer, ...]}}: the n-th such job on a verse gets the n-th answer (the last
 # one repeats). What an answer leaves out is filled in: every block "expounds", a sound summary, every quotation ok, "approve".
+# The jobs on a whole chapter are kept apart, in checks/: {"divide" | "repeats" | "sources" | "lost" | "alone" | "mend" | "judge": [answer, ...]};
+# by themselves they give every point to the first verse, find nothing, reject every finding and approve every edit.
 FAKE = r'''#!/usr/bin/env python3
 import json, os, re, sys, time, uuid
 from pathlib import Path
 home, prompt = Path(os.environ['FAKE_DIR']), sys.stdin.read()
+whole = {'# Who tells what\n': 'divide', '# Checker: one': 'alone', '# Editor\n': 'mend', '# Reviewer of the edits\n': 'judge',
+         **{f'# Checker: {k}': k.split()[0] for k in ('repeats', 'sources', 'lost views')}}
+if kind := next((k for start, k in whole.items() if prompt.startswith(start)), ''):
+    (home / 'checks').mkdir(exist_ok=True)
+    n = sum(f.name.startswith(kind) for f in (home / 'checks').glob('*.json'))
+    name = f'{kind}_{uuid.uuid4().hex}'
+    (home / f'checks/{name}.tmp').write_text(json.dumps({'kind': kind, 'prompt': prompt}))
+    os.replace(home / f'checks/{name}.tmp', home / f'checks/{name}.json')
+    plan = json.loads((home / 'plan.json').read_text()).get(kind, [{}])
+    a = plan[min(n, len(plan) - 1)]
+    if a.get('special') == 'limit':
+        print(json.dumps({'type': 'result', 'is_error': True, 'api_error_status': 429, 'result': "You've hit your weekly limit \u00b7 resets Dec 22 at 6am"}))
+        sys.exit(1)
+    if kind == 'divide':
+        ids = re.findall(r'^### (D\d+): .*\n.*may go to: ([^,\n]+)', prompt, re.M)
+        done = {'commentaries': [{'id': k, 'points': [{'gist': f'point of {k}', 'home': v}]} for k, v in ids], 'questions': []}
+    elif kind == 'mend':
+        ids = re.findall(r'^(\d+)\. \[', prompt, re.M)
+        done = {'decisions': [{'finding': int(k), 'decision': 'reject', 'reason': 'no', 'told_at': {'verse': '', 'sentence': ''}} for k in ids], 'edits': []}
+    elif kind == 'judge':
+        done = {'decision': 'approve', 'reason': 'sound', 'edits': []}
+    else:
+        done = {'findings': []}
+    print(json.dumps({'type': 'result', 'is_error': False, 'result': '', 'total_cost_usd': 0.5, 'usage': {'input_tokens': 10, 'output_tokens': 5},
+                      'structured_output': {**done, **a}}))
+    sys.exit()
 kind = 'review' if prompt.startswith('# Summary reviewer') else 'quotes' if '# YOUR TASK: your draft' in prompt else 'write'
 ref = re.search(r'^# PACKET: .* (\S+)$', prompt, re.M)[1]
 calls = home / 'calls'
@@ -327,7 +355,7 @@ text = '''
         self.assertEqual(self.kinds().split().count('write'), 3)  # nothing was asked again
         self.assertEqual(self.report().count('LONG:'), 1)
         self.assertIn('LONG: 402 words, where 40-240 are usual', self.report())
-        for kind, words in (('write', '- up to 12: 120-440 words'), ('review', 'the usual length is 40-240: a target, not a limit')):
+        for kind, words in (('write', '- up to 12: 120-440 words'), ('review', 'the usual length is 40-240)')):
             self.assertIn(words, self.calls(kind)[0]['prompt'])
         self.put('Basil/Colossians 4_3.toml', block('new'))
         self.commit()
@@ -463,6 +491,468 @@ text = '''
         rows.write_text(json.dumps({**row, 'status': 'applied'}) + '\n')
         add(2)
         self.assertEqual(self.decisions(), [row])
+
+    # ---- dividing, and the chapter check
+
+    def checks(self, kind):
+        return [json.loads(f.read_text())['prompt'] for f in sorted((self.fake / 'checks').glob(f'{kind}_*.json'), key=lambda f: f.stat().st_mtime_ns)]
+
+    def pair(self):
+        """4:1 and 4:2, each with commentaries of its own, and one on both that both summaries tell; its text."""
+        both = 'both of them' + LONG
+        self.put('Basil/Colossians 4_1-2.toml', block(both))
+        for v in (1, 2):
+            q = self.three(f'4_{v}')
+            self.texts[v] = text(link(q[0]), more=f' {link(both, "Basil")} tells of the sea in {v}. More.')
+        self.plan(**self.written())
+        return both
+
+    texts = {}
+
+    def written(self, **kinds):
+        return {'write': {f'4_{v}': [{'summary': t}] for v, t in self.texts.items()}, **kinds}
+
+    def telling(self, v, both):
+        return {'verse': f'Colossians 4:{v}', 'sentence': f' {link(both, "Basil")} tells of the sea in {v}.'}
+
+    def repeat(self, both):
+        return {'findings': [{'tellings': [self.telling(1, both), self.telling(2, both)], 'problem': 'the sea twice'}]}
+
+    @staticmethod
+    def mend(*edits, told=('', ''), finding=1, decision='fix'):
+        return {'decisions': [{'finding': finding, 'decision': decision, 'reason': 'because', 'told_at': dict(zip(('verse', 'sentence'), told))}],
+                'edits': [{'finding': finding, 'verse': v, 'old': a, 'new': b} for v, a, b in edits]}
+
+    def test_dividing(self):
+        both = self.pair()
+        ask = {'question': 'who speaks', 'home': '4:1', 'also': ['4:2']}
+        points = [{'gist': 'the sea', 'home': '4:1'}, {'gist': 'the hill', 'home': 'Colossians 4:2'}, {'gist': 'a digression', 'home': ''}]
+        self.plan(**self.written(divide=[{'commentaries': []}, {'commentaries': [{'id': 'D01', 'points': [{'gist': 'x', 'home': '4:9'}]}]},
+                                         {'commentaries': [{'id': 'D01', 'points': points}], 'questions': [ask]}]))
+        self.go()
+        asked = self.checks('divide')
+        self.assertEqual(len(asked), 3)
+        self.assertIn('D01: answered 0 times', asked[1])
+        self.assertIn('"4:9" is none of the verses it may go to', asked[2])
+        self.assertIn('- 4:2: colossians 4:2 text (3 commentaries of its own)', asked[0])
+        self.assertEqual(asked[0].count('### D'), 1)  # only what they share
+        for kind in ('write', 'review'):
+            one, two = (next(c['prompt'] for c in self.calls(kind) if c['ref'] == r).split('## Who tells what')[1] for r in ('4_1', '4_2'))
+            for words in ('- yours: the sea', '- told elsewhere (4:2): the hill', '(no verse here): a digression', 'to be treated here in full: who speaks'):
+                self.assertIn(words, one)
+            for words in ('- yours: the hill', '- told elsewhere (4:1): the sea', 'treated at 4:1, to be named here in one sentence: who speaks'):
+                self.assertIn(words, two)
+        self.assertFalse(any('point' in f.name or 'divi' in f.name for f in self.repo.rglob('*') if 'runs' not in f.parts and 'prompts' not in f.parts))
+        self.forget()
+        self.put('Basil/Colossians 4_1-2.toml', block(both), block('more on both'))
+        self.commit()
+        self.plan()
+        self.go()                                      # revisions: nothing is divided
+        self.assertEqual((len(self.checks('divide')), 'Who tells what' in self.calls('write')[0]['prompt'].split('# PACKET')[1]), (3, False))
+
+    def test_dividing_fails(self):
+        self.pair()
+        self.plan(**self.written(divide=[{'commentaries': []}]))
+        self.assertIn('could not be divided', self.go(code=1))
+        self.plan(**self.written(divide=[{'special': 'limit'}]))
+        self.go(code=3)
+        self.assertEqual((self.calls(), self.commits()), ([], ['files']))
+
+    def test_nothing_shared_nothing_divided(self):
+        self.three('4_1')
+        self.go()
+        self.assertEqual([len(self.checks(k)) for k in ('divide', 'repeats', 'lost', 'sources', 'alone', 'mend')], [0, 0, 1, 1, 1, 0])
+
+    def test_a_repeat_is_mended(self):
+        both = self.pair()
+        first, gone = self.telling(1, both)['sentence'].strip(), self.telling(2, both)['sentence']
+        self.plan(**self.written(
+            repeats=[{'findings': [{'tellings': [self.telling(1, both), {'verse': '4:2', 'sentence': 'not there'}], 'problem': 'x'}]},
+                     self.repeat(both), {}],
+            mend=[self.mend(('4:2', gone, ''), told=('4:2', gone.strip())), self.mend(('4:2', gone, ''), told=('Colossians 4:1', first))],
+            judge=[{'decision': 'edit', 'reason': 'it reads badly', 'edits': [{'verse': '4:2', 'old': 'More.', 'new': 'No more.'}]}, {}]))
+        self.go()
+        self.assertIn('is not in the summary of 4:2', self.checks('repeats')[1])
+        self.assertIn('its "told_at" sentence is not in the summary', self.checks('mend')[1])
+        self.assertEqual(self.summary('4_1')['text'].strip(), self.texts[1])
+        self.assertEqual(self.summary('4_2')['text'].strip(), self.texts[2].replace(gone, '').replace('More.', 'No more.'))
+        judged = self.checks('judge')
+        self.assertEqual(len(judged), 2)
+        self.assertIn('## Unchanged, where a point is said to stand\n\n### Summary of 4:1', judged[0])
+        self.assertIn('Reason: it reads badly', judged[1].split('# HISTORY')[1])
+        self.assertEqual([len(self.checks(k)) for k in ('repeats', 'alone', 'lost', 'sources')], [3, 3, 1, 2])  # then only what changed
+        self.assertEqual(self.result()['check']['rounds'], [{'repeats': 1, 'sources': 0, 'lost': 0, 'alone': 0}, dict.fromkeys(ws.CHECKS, 0)])
+        self.assertIn('1 paragraphs changed, 0 findings rejected', self.report())
+        self.assertEqual((self.pipe / 'runs/sum_Colossians_4/draft_4_2.md').read_text().strip(), self.summary('4_2')['text'].strip())
+        self.assertIn('nothing to write', self.go())
+        self.assertIn('nothing to write', self.go('--rewrite'))  # it knows its own text again
+        self.clean()
+
+    def test_a_finding_against_the_sources(self):
+        both = self.pair()
+        told = [self.telling(2, both)]
+        right = {'tellings': told, 'source': f'#c-{common.quote_hash(both)}', 'evidence': 'both of them', 'problem': 'no sea', 'weight': 'misleads'}
+        self.plan(**self.written(
+            sources=[{'findings': [{**right, 'evidence': 'neither of them'}]}, {'findings': [right]}, {}],
+            mend=[self.mend(('4:2', 'tells of the sea', f'and {link("three 4_2" + LONG)} tell of nothing')), self.mend(('4:2', 'tells of the sea', 'speaks of both'))]))
+        self.go()
+        self.assertIn('the evidence is not word for word', self.checks('sources')[1])
+        self.assertIn('Paragraphs that cite it:\n- on 4:1: ', self.checks('sources')[0])
+        self.assertIn('was not linked there before', self.checks('mend')[1])
+        self.assertIn(f'the commentary, #c-{common.quote_hash(both)}: "both of them"', self.checks('judge')[0])
+        self.assertIn('speaks of both in 2', self.summary('4_2')['text'])
+
+    def test_a_lost_view_is_told(self):
+        self.pair()
+        three = 'three 4_2' + LONG
+        view = {'source': common.quote_hash(three), 'evidence': 'three 4_2 long', 'view': 'three is told'}
+        self.plan(**self.written(lost=[{'findings': [{**view, 'verse': '4:1'}]}, {'findings': [{**view, 'verse': '4:2'}]}],
+                                 mend=[self.mend(('4:2', 'More.', f'{link(three)} is told.'))]))
+        self.go()
+        self.assertIn('is not filed on 4:1', self.checks('lost')[1])
+        self.assertIn(f'{link(three)} is told.', self.summary('4_2')['text'])
+
+    def test_what_is_unclear_gets_no_new_claim(self):
+        self.pair()
+        self.plan(**self.written(
+            alone=[{'findings': [{'sentence': 'More.', 'problem': 'more of what?', 'weight': 'minor'}]}, {}],
+            mend=[self.mend(('4:1', 'More.', 'More, much as all of the others had said of it before him.')), self.mend(('4:1', 'More.', ''))]))
+        self.go('--jobs', '1')
+        self.assertIn('these edits add 12 words', self.checks('mend')[1])
+        self.assertNotIn('More', self.summary('4_1')['text'])
+
+    def both_decided(self, first, *edits):
+        """An editor's answer on two findings: `first` on the first, and the second is mended by the edits."""
+        a = self.mend(*edits, finding=2)
+        return {**a, 'decisions': [{**a['decisions'][0], 'finding': 1, 'decision': first}, *a['decisions']]}
+
+    unclear = {'findings': [{'sentence': 'More.', 'problem': 'more of what?', 'weight': 'minor'}]}
+
+    def test_rejected_findings(self):
+        both = self.pair()
+        self.plan(**self.written(repeats=[self.repeat(both)], alone=[self.unclear, {}], mend=[self.both_decided('reject', ('4:1', ' More.', '')), {}]))
+        self.go('--jobs', '1')
+        asked = self.checks('repeats')
+        self.assertNotIn('the sea twice', asked[0])
+        self.assertIn('4:1, 4:2: the sea twice (rejected: because)', asked[1].split('## Settled')[1])
+        self.assertEqual(len(asked), 2)  # and not again, as nothing changed after that
+        self.assertEqual((self.result()['check']['left'], self.result()['check']['rejected']), ([], 2))
+
+    def lost_view(self):
+        """A view of the commentary that both summaries link already, for something else."""
+        return {'findings': [{'verse': '4:2', 'source': common.quote_hash('both of them' + LONG), 'evidence': 'both of them', 'view': 'the hill'}]}
+
+    def left(self):
+        return [f['problem'].split(': ')[-1] for f in self.result()['check']['left']]
+
+    def test_a_lost_view_stays_open_until_it_is_told(self):
+        both = self.pair()
+        add = self.mend(('4:2', 'More.', f'{link(both, "Basil")} has a hill. More.'))
+        undo = {'decision': 'edit', 'reason': 'no', 'edits': [{'verse': '4:2', 'old': f'{link(both, "Basil")} has a hill. More.', 'new': 'More.'}]}
+        self.plan(**self.written(lost=[self.lost_view()], mend=[add], judge=[undo, {}]))
+        self.go()
+        self.assertEqual(self.left(), ['the hill'])
+        self.put('Basil/Colossians 4_2.toml', block('something new'))
+        self.commit()
+        self.plan(write={'4_2': [{'edits': [{'old': 'say word', 'new': 'said word'}]}]})
+        self.go()                                      # revised, in another paragraph or not: `lost` is not asked of a revision
+        self.assertEqual(self.checks('lost')[1:], [])
+        self.assertIn('said word', self.summary('4_2')['text'])
+
+    def test_another_edit_does_not_tell_a_lost_view(self):
+        both = self.pair()
+        shorter = self.mend(('4:2', 'tells of the sea', 'tells of it'), told=('4:1', self.telling(1, both)['sentence']))
+        self.plan(**self.written(lost=[self.lost_view()], repeats=[self.repeat(both), {}], mend=[shorter, {'decisions': []}]))
+        self.go('--jobs', '1', patch='write_summaries.EDIT_FINDINGS = 1')  # an editor for each: the first changes the paragraph
+        self.assertIn('tells of it', self.summary('4_2')['text'])
+        self.assertIn('the hill', self.checks('mend')[1])
+        self.assertEqual(self.left(), ['the hill'])
+
+    def test_open_findings_where_nothing_was_published_or_checked(self):
+        both = self.pair()
+        self.plan(**self.written(sources=[{'findings': [self.grave(both)]}, {}], mend=[{'decisions': []}]))
+        self.go()
+        self.assertEqual(self.left(), ['no sea'])
+        self.put('Basil/Colossians 4_2.toml', block('something new'))
+        self.commit()
+        late = 'import write_summaries as w; old = w.Apply.settle\ndef f(self):\n p = common.ROOT / "Abel/Colossians 4_2.toml"\n ' \
+               'p.write_text(p.read_text().replace("two 4", "2 4"))\n common.git("commit", "-qam", "x")\n return old(self)\nw.Apply.settle = f'
+        self.plan(write={'4_2': [{'edits': []}]})
+        self.go(patch=late, code=1)                    # stale: what is published is still as it was
+        self.assertEqual(self.left(), ['no sea'])
+        self.plan(write={'4_2': [{'edits': [{'old': 'say word', 'new': 'said word'}]}]},
+                  sources=[{'findings': [{**self.grave(both), 'evidence': 'not his words'}]}])
+        self.go()                                      # published, but the checker gave no valid answer
+        self.assertEqual(self.left(), ['no sea'])
+        self.put('Basil/Colossians 4_2.toml', block('something new'), block('and newer'))
+        self.commit()
+        self.plan(write={'4_2': [{'edits': []}]})
+        self.go()                                      # checked, and nothing found
+        self.assertEqual(self.left(), [])
+
+    def test_a_question_that_names_its_home_again(self):
+        self.pair()
+        self.plan(**self.written(divide=[{'questions': [{'question': 'who speaks', 'home': '4:1', 'also': ['4:1', '4:2', '4:2']}]}]))
+        self.go()
+        self.assertEqual(len(self.checks('divide')), 1)
+
+    def test_a_lost_view_that_no_editor_answers(self):
+        self.pair()
+        self.plan(**self.written(lost=[self.lost_view()], mend=[{'decisions': []}]))
+        self.go()
+        self.assertEqual(self.left(), ['the hill'])
+        self.three('4_9')
+        self.commit()
+        self.go()
+        self.assertEqual(self.left(), ['the hill'])
+        (self.repo / 'Basil/Colossians 4_1-2.toml').unlink()  # its commentary is gone
+        self.three('4_10')
+        self.commit()
+        old, new = text(link('one 4_1' + LONG)), 'x'
+        self.plan(write={f'4_{v}': [{'edits': [{'old': f' {link("both of them" + LONG, "Basil")} tells of the sea in {v}.', 'new': ''}]}] for v in (1, 2)})
+        self.go()
+        self.assertEqual(self.left(), [])
+
+    def test_a_reworded_sentence_is_checked_again(self):
+        both = self.pair()
+        reworded = self.mend(('4:2', 'tells of the sea', 'tells of a sea'), told=('4:1', self.telling(1, both)['sentence']))
+        self.plan(**self.written(sources=[{'findings': [self.grave(both)]}, {}], alone=[self.unclear, {}], repeats=[{}, self.repeat(both), {}],
+                                 mend=[self.mend(('4:1', ' More.', '')), *[{'decisions': []}] * 3, reworded]))
+        self.go('--jobs', '1', patch='write_summaries.EDIT_FINDINGS = 1')
+        self.assertIn('tells of a sea in 2', self.summary('4_2')['text'])
+        second, third = self.checks('sources')[1:]
+        self.assertNotIn('no sea', second.split('## Settled')[1] if 'tells of the sea in 2' not in second else '')
+        self.assertIn('tells of a sea in 2', third)    # asked of the new wording, without a word of what was open on the old
+        self.assertNotIn('no sea', third.split('## Settled')[1])
+
+    def test_an_upheld_finding_is_not_called_rejected(self):
+        both = self.pair()
+        self.plan(**self.written(sources=[{'findings': [self.grave(both)]}, {}],
+                                 judge=[{'decision': 'edit', 'reason': 'it is right', 'edits': [{'verse': '4:2', 'old': 'of the sea', 'new': 'of both'}]}, {}]))
+        self.go()
+        check = self.result()['check']
+        self.assertEqual((check['changed'], check['rejected'], check['left']), (1, 0, []))
+        self.assertNotIn('no sea', self.checks('sources')[1].split('## Settled')[1])
+
+    def test_the_second_pair_of_eyes_has_the_commentary(self):
+        both = self.pair()
+        grave = {'findings': [{'sentence': self.telling(1, both)['sentence'].strip(), 'problem': 'odd', 'weight': 'misleads'}]}
+        self.plan(**self.written(alone=[grave, {}]))
+        self.go('--jobs', '1')
+        self.assertIn('both of them long', self.checks('judge')[0].split('## The commentaries')[1])
+
+    def test_one_open_question_a_verse(self):
+        self.pair()
+        self.put('Abel/Colossians 4_1-2.toml', block('second on both' + LONG))
+        q = {'question': 'who speaks', 'home': '4:1', 'also': ['4:2']}
+        self.plan(**self.written(divide=[{'questions': [q, {**q, 'question': 'where'}]}, {'questions': [q]},
+                                         {'questions': [{**q, 'home': '4:2', 'also': ['4:1']}]}]))
+        self.go(patch='write_summaries.DIVIDE_CHARS = 1')
+        asked = self.checks('divide')
+        self.assertEqual(len(asked), 3)
+        self.assertIn('4:1 has more than one open question', asked[1])
+        self.assertIn('- an open question, treated at 4:1, named at 4:2: who speaks', asked[2])
+        two = next(c['prompt'] for c in self.calls('write') if c['ref'] == '4_2')  # the part before has settled it
+        self.assertIn('treated at 4:1, to be named here', two)
+        self.assertNotIn('to be treated here in full', two)
+
+    def test_stale_beside_what_the_check_changed(self):
+        both = self.pair()
+        self.three('4_9')
+        self.plan(**self.written(repeats=[self.repeat(both), {}],
+                                 mend=[self.mend(('4:2', self.telling(2, both)['sentence'], ''), told=('4:1', self.telling(1, both)['sentence']))]))
+        self.go('--no-apply')
+        code = 'import write_summaries as w; old = w.Apply.settle\ndef f(self):\n p = common.ROOT / "Abel/Colossians 4_1.toml"\n ' \
+               'p.write_text(p.read_text().replace("two 4", "2 4"))\n common.git("commit", "-qam", "x")\n return old(self)\nw.Apply.settle = f'
+        self.go(patch=code, code=1)
+        self.assertEqual({o['stem'][11:]: o['status'] for o in self.result()['outcomes']}, {'4_1': 'stale', '4_2': 'stale', '4_9': 'applied'})
+
+    def test_a_resumed_check_goes_the_same_way(self):
+        self.pair()
+        self.plan(**self.written(alone=[{'findings': [{'sentence': 'nowhere', 'problem': 'x', 'weight': 'minor'}]}] * 3 + [{}]))
+        self.go('--no-apply', '--jobs', '1')
+        n = len(self.checks('alone'))
+        self.plan(**self.written(alone=[self.unclear], mend=[self.mend(('4:1', 'More.', ''))]))
+        self.go()
+        self.assertEqual((len(self.checks('alone')), self.checks('mend')), (n, []))
+        self.assertEqual(self.summary('4_1')['text'].strip(), self.texts[1])
+
+    def test_a_trial_does_not_close_what_is_open(self):
+        both = self.pair()
+        self.plan(**self.written(sources=[{'findings': [self.grave(both)]}, {}], mend=[{'decisions': []}]))
+        self.go()
+        self.plan(**self.written())
+        self.go('--rewrite', '--no-apply', patch='write_summaries.GENERATION += 1; common.MODEL = "another"')
+        self.assertIn('no sea', self.left())
+
+    def test_names(self):
+        names = {'4:1-3': [(4, 1), (4, 2), (4, 3)], '4:4': [(4, 4)]}
+        for said, meant in (('4:2', '4:1-3'), ('Colossians 4:1-3', '4:1-3'), ('4:4 (published)', '4:4'), ('4:9', '4:9'), ('Susanna', 'Susanna'), ('', '')):
+            self.assertEqual(ws.label(said, names), meant)
+
+    def test_edits_that_are_never_approved(self):
+        both = self.pair()
+        gone = self.telling(2, both)['sentence']
+        flip = [{'decision': 'edit', 'reason': 'bad', 'edits': [{'verse': '4:2', 'old': a, 'new': b}]} for a, b in (('More', 'Less'), ('Less', 'More'))]
+        self.plan(**self.written(repeats=[self.repeat(both), {}], mend=[self.mend(('4:2', gone, ''), told=('4:1', self.telling(1, both)['sentence']))],
+                                 judge=flip * 3))
+        self.go()
+        self.assertEqual(len(self.checks('judge')), ws.MAX_EDITS + 1)
+        self.assertEqual(self.summary('4_2')['text'].strip(), self.texts[2])  # as its own reviewers approved it
+        self.assertEqual([f['problem'] for f in self.result()['check']['left']], ['the sea twice'])
+
+    def test_an_editor_without_a_valid_answer(self):
+        both = self.pair()
+        self.plan(**self.written(repeats=[self.repeat(both), {}], mend=[{'decisions': []}]))
+        self.assertIn('going on without it', self.go())
+        self.assertEqual((len(self.checks('mend')), len(self.commits())), (3, 2))
+        self.assertEqual([f['problem'] for f in self.result()['check']['left']], ['the sea twice'])
+        self.assertEqual(self.summary('4_2')['text'].strip(), self.texts[2])
+
+    def test_two_faults_in_one_sentence(self):
+        self.pair()
+        self.plan(**self.written(alone=[{'findings': [{'sentence': 'More.', 'problem': x, 'weight': 'minor'} for x in ('of what?', 'and why?')]}, {}]))
+        self.go('--jobs', '1')
+        for words in ('1. [alone, minor] of what?', '2. [alone, minor] and why?'):
+            self.assertIn(words, self.checks('mend')[0])
+
+    def test_a_checker_without_a_valid_answer(self):
+        both = self.pair()
+        good, bad = ({'sentence': x, 'problem': x, 'weight': 'minor'} for x in ('More.', 'nowhere there'))
+        self.plan(**self.written(alone=[{'findings': [good, bad]}] * 3 + [{}], repeats=[{'findings': [{'tellings': [], 'problem': 'x'}]}],
+                                 mend=[self.mend(('4:1', 'More.', ''))]))
+        self.assertIn('going on without it', self.go('--jobs', '1'))
+        self.assertNotIn('More', self.summary('4_1')['text'])
+        self.assertIsNotNone(self.summary('4_2'))
+        self.assertIn('a checker gave no valid answer', self.report())
+        self.assertIn(link(both, 'Basil'), self.summary('4_2')['text'])
+
+    def grave(self, both, v=2):
+        return {'tellings': [self.telling(v, both)], 'source': common.quote_hash(both), 'evidence': 'both of them', 'problem': 'no sea', 'weight': 'misleads'}
+
+    def test_a_correction_that_is_undone_stays_open(self):
+        both = self.pair()
+        self.plan(**self.written(sources=[{'findings': [self.grave(both)]}, {}], mend=[self.mend(('4:2', 'of the sea', 'of both'))],
+                                 judge=[{'decision': 'edit', 'reason': 'no', 'edits': [{'verse': '4:2', 'old': 'of both', 'new': 'of the sea'}]}, {}]))
+        self.go()
+        check = self.result()['check']
+        self.assertEqual((check['changed'], [f['problem'] for f in check['left']]), (0, ['no sea']))
+
+    def test_a_grave_finding_is_not_rejected_by_one_agent(self):
+        both = self.pair()
+        self.plan(**self.written(sources=[{'findings': [self.grave(both)]}, {}],
+                                 judge=[{'decision': 'edit', 'reason': 'it is right', 'edits': [{'verse': '4:2', 'old': 'of the sea', 'new': 'of both'}]}, {}]))
+        self.go()
+        self.assertIn('EDITOR: reject. no', self.checks('judge')[0])
+        self.assertEqual(len(self.checks('judge')), 2)
+        self.assertIn('tells of both in 2', self.summary('4_2')['text'])
+
+    def test_open_findings_last_until_the_text_changes(self):
+        both = self.pair()
+        self.plan(**self.written(sources=[{'findings': [self.grave(both)]}, {}], mend=[{'decisions': []}]))
+        self.go('--rewrite', code=9, patch='import os; write_summaries.finish = lambda *a: os._exit(9)')  # cut off before the record
+        self.assertIn('recording that', self.go())
+        self.three('4_9')
+        self.commit()
+        self.plan()
+        self.go()                                      # a run that has nothing to do with 4:2
+        self.assertEqual([f['problem'] for f in self.result()['check']['left']], ['no sea'])
+        self.assertIn('no sea', self.report())
+        path = self.repo / 'Summary/Colossians 4_2.toml'
+        path.write_text(path.read_text().replace('of the sea', 'of both'))
+        self.three('4_10')
+        self.commit()
+        self.go()
+        self.assertEqual(self.result()['check']['left'], [])
+
+    def test_what_is_held_back_is_no_neighbour(self):
+        both = self.three('4_1-3')
+        self.put('Abel/Colossians 4_2.toml', block('for the second'))
+        self.put('Abel/Colossians 4_3.toml', block('for the third'))
+        self.old('4_1-3', [*both, 'for the second', 'for the third'], text='the old range')
+        self.old('4_6', self.three('4_6'), text='the old one')
+        self.three('4_8')
+        flip = [edit(('.', '!')), edit(('!', '.'))] * 3
+        self.plan(review={'4_3': flip, '4_6': [{'decision': 'decline', 'reason': 'one reading restated'}, {}]},
+                  write={'4_6': [{'levels': {f'B0{i}': 'nothing' for i in (1, 2, 3)}}]})
+        self.go('--rewrite')
+        self.assertEqual({o['stem'][11:]: o['status'] for o in self.result()['outcomes']},
+                         {'4_1-3': 'left', '4_1': 'left', '4_2': 'left', '4_3': 'unresolved', '4_6': 'left', '4_8': 'applied'})
+        shown = self.checks('repeats')[0].split('## The summaries')[1]
+        for words in ('Summary of 4:1-3 (published)\n<<<\nthe old range', 'Summary of 4:6 (published)\n<<<\nthe old one', 'Summary of 4:8\n'):
+            self.assertIn(words, shown)
+        self.assertNotIn('Summary of 4:2', shown)
+
+    def test_lost_is_shown_every_verse_it_is_filed_on(self):
+        far = 'filed twice' + LONG
+        self.put('Basil/Colossians 4_1.toml', block(far))
+        self.put('Basil/Colossians 4_9.toml', block(far))
+        self.three('4_1')
+        self.three('4_9')
+        self.go(patch='write_summaries.CHECK_CHARS = 1')
+        for prompt in (p for p in self.checks('lost') if 'filed twice' in p.split('## The commentaries')[1]):
+            self.assertIn('Summary of 4:1\n', prompt)
+            self.assertIn('Summary of 4:9\n', prompt)
+
+    def test_the_same_question_is_not_asked_twice(self):
+        self.pair()
+        self.plan(**self.written(alone=[{'findings': [{'sentence': 'More.', 'problem': 'x', 'weight': 'minor'}]}, {}]))
+        self.go('--jobs', '1')                         # rejected: no text has changed
+        self.assertEqual([len(self.checks(k)) for k in ('repeats', 'alone', 'sources')], [1, 2, 1])
+
+    def test_parts_of_a_division_know_of_each_other(self):
+        self.pair()
+        self.put('Abel/Colossians 4_1-2.toml', block('second on both' + LONG))
+        self.go(patch='write_summaries.DIVIDE_CHARS = 1')
+        asked = self.checks('divide')
+        self.assertEqual((len(asked), '## Given already' in asked[0]), (2, False))
+        self.assertIn('## Given already\n\n- 4:1: Abel: point of D01', asked[1])
+
+    def test_a_published_neighbour_is_read_and_left_alone(self):
+        both = self.pair()
+        self.go('--verses', '1')
+        before = self.summary('4_1')
+        self.plan(**self.written(repeats=[self.repeat(both), {}], mend=[
+            self.mend(('4:1', self.telling(1, both)['sentence'], ''), told=('4:2', self.telling(2, both)['sentence'])),
+            self.mend(('4:2', self.telling(2, both)['sentence'], ''), told=('4:1', self.telling(1, both)['sentence']))]))
+        self.go('--verses', '2')
+        self.assertIn('### Summary of 4:1 (published)', self.checks('repeats')[0])
+        self.assertIn('4:1 has no summary here that can be changed', self.checks('mend')[1])
+        self.assertEqual(self.summary('4_1'), before)
+        self.assertNotIn('the sea', self.summary('4_2')['text'])
+
+    def test_the_check_resumes(self):
+        both = self.pair()
+        self.plan(**self.written(repeats=[self.repeat(both), {}], mend=[{'special': 'limit'}, self.mend(
+            ('4:2', self.telling(2, both)['sentence'], ''), told=('4:1', self.telling(1, both)['sentence']))]))
+        self.assertIn('resets Dec 22', self.go(code=3))
+        self.assertEqual(self.commits(), ['files'])
+        self.go()
+        self.assertEqual([len(self.checks(k)) for k in ('divide', 'lost', 'mend', 'repeats')], [1, 1, 2, 2])
+        self.assertNotIn('the sea', self.summary('4_2')['text'])
+
+    def test_a_new_generation_is_written_anew(self):
+        self.three()
+        self.go()
+        self.assertIn('nothing to write', self.go('--rewrite'))
+        self.assertIn('1 to write', self.go('--dry-run', '--rewrite', patch='write_summaries.GENERATION += 1'))
+        rows = self.decisions()
+        self.assertEqual(rows[0].pop('generation'), ws.GENERATION)
+        (self.pipe / 'decisions.jsonl').write_text(json.dumps(rows[0]) + '\n')  # as before there were any
+        self.assertIn('1 to write', self.go('--dry-run', '--rewrite'))
+        self.assertIn('nothing to write', self.go())
+
+    def test_shares(self):
+        check = object.__new__(ws.Check)
+        check.names = [f'4:{i}' for i in range(1, 9)]
+        check.text = dict.fromkeys(check.names, '')
+        check.blocks = {k: {'quote': 'x' * 60_000} for k in 'abcd'}
+
+        def f(source, *verses):
+            return {'check': 'sources', 'source': source, 'tellings': [{'verse': v, 'sentence': 's'} for v in verses]}
+        one, two, three, four = f('a', '4:1', '4:2'), f('b', '4:5'), f('c', '4:2', '4:3'), f('d', '4:3')
+        self.assertEqual(check.shares([one, two, three, four]), [[[one, three], [four]], [[two]]])
+        self.assertEqual(check.shares([two, one]), [[[one, two]]])
 
     # ---- the review
 

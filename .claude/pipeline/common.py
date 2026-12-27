@@ -849,6 +849,8 @@ class Chapter:
         outcomes = self.claude.each(self.review, items, self.jobs)
         if code := self.stopped([f'review of {b["file"]}' for b, _ in items], outcomes):
             return code
+        if code := self.together(outcomes):
+            return code
         if not apply:
             errors = []
             try:
@@ -880,6 +882,13 @@ class Chapter:
             return 1
         say(f'{self.name}: done; see {self.dir / "report.md"}')
         return 0
+
+    def together(self, outcomes):
+        """A tool's own work on all the outcomes at once, before they are applied: 0, or the exit code of the chapter."""
+        return 0
+
+    def restore(self, journal):
+        """Take what a tool put into its journal, for the record; the run that wrote it may have been cut off."""
 
     def stopped(self, names, results):
         if self.claude.stop.is_set():
@@ -1051,6 +1060,7 @@ def put_back(chapter, journal):
 def finish(chapter, journal, commit):
     """Record a finished chapter; safe to repeat."""
     outcomes = journal['outcomes']
+    chapter.restore(journal)
     known = {e.get('key') for e in read_jsonl(DECISIONS)}
     rows = [{**chapter.row(o), 'commit': commit} for o in outcomes]
     text = read_text(DECISIONS)

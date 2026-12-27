@@ -74,23 +74,38 @@ removed once fewer than 2 commentaries and fewer than 1,000 characters are left.
 only listed, unless named with `--verses`.
 
 With `--rewrite` a published summary is written anew, as if there were none, and is replaced only by an approved text. Those that
-this tool wrote from scratch, for the same commentaries, are skipped, so the command can be repeated; a range whose verses
+this tool wrote from scratch, for the same commentaries and in the present generation, are skipped, so the command can be repeated.
+When the summaries are worth making anew after a change of prompts or steps, raise `GENERATION` in write_summaries.py: `--rewrite` then
+replaces what earlier generations wrote. A range whose verses
 don't have exactly the same commentaries is split up, all at once or not at all. It takes no summary away: where the new process
 finds none worth having, the old one stays and the verse is on the owner's list. `--dry-run --rewrite` counts the work by size.
 
-1. **Write.** One agent per summary reads every commentary in full, says which of them speak of the verse, and writes,
+1. **Divide.** Where several of the summaries to write afresh have commentaries in common, an agent divides the points of these among the
+   verses, so that each verse tells its own and names in a sentence a question that is treated at another. The writers and reviewers get
+   it as an index ("Who tells what"). It serves this run only and isn't kept. A revision is not divided: the check below compares it
+   with its neighbours.
+2. **Write.** One agent per summary reads every commentary in full, says which of them speak of the verse, and writes,
    revises or declines. A script checks links, names and quotations, then shows it each quotation where it stands in its
    source, to check what the words mean there.
-2. **Review.** A fresh adversarial reviewer approves or edits, by exact replacements; an edited text goes to another. With
+3. **Review.** A fresh adversarial reviewer approves or edits, by exact replacements; an edited text goes to another. With
    13 or more commentaries that count, two must approve the same text, the second reading them in reverse order.
    A summary that a reviewer still faults after 4 edits is left for the owner. A decline is reviewed too.
-   What a father adds decides whether he is in it, and the usual length for the number of commentaries is a target, not a
-   limit: the report only points out a summary more than half again above it (`LONG`).
-3. **Publish.** Once every summary of the run is settled, the script writes `Summary/<Book C_V>.toml` and makes one commit per
+   The prompts hold a summary to the usual length for the number of commentaries, or a quarter more for a view worth it; the script
+   refuses none for its length, but the report points out one more than half again above it (`LONG`).
+4. **Check the chapter.** Now the approved summaries are read together, beside those already published on its other verses (which are
+   not changed). Four kinds of checker, a prompt each (`prompts/sum_check_*.md`): `repeats`, the same point told at several verses;
+   `sources`, each commentary against every sentence of the chapter about it; `lost`, a view worth having that no verse tells; `alone`,
+   what a reader of this one verse can't follow. An editor gets the findings on neighbouring verses together, and mends or rejects each;
+   what was only unclear may be reworded or cut, but gains no claim (the script counts the words). A fresh reviewer judges the edits, and
+   edited ones go to another. Then what changed is checked again: two rounds of edits at most. Where the edits are never approved, the
+   summaries stay as they were. What is still open is in the report, and what is more than minor in the book's list for the owner; it
+   doesn't stop the publishing. Of a finding marked "misleads" that the editor rejects, the reviewer judges too. To look for another kind of fault, add a checker: a prompt, its name in `CHECKS`, its answer in
+   `CHECK_SCHEMAS`, and what it is shown in `Check.jobs` and `Check.look`.
+5. **Publish.** Once every summary of the run is settled, the script writes `Summary/<Book C_V>.toml` and makes one commit per
    chapter. A verse whose commentaries changed meanwhile is skipped and reported.
 
-The run folder is `runs/sum_<Book>_<ch>/`: `unit_<verse>.json` has each step's answer, `draft_<verse>.md` the reviewed text (with
-`--no-apply`, read it there). Outcomes go to `decisions.jsonl`; a decline there is not asked again until the commentaries change.
+The run folder is `runs/sum_<Book>_<ch>/`: `unit_<verse>.json` has each step's answer (`unit_divide_*` and `unit_check_*`
+those for the whole chapter), `draft_<verse>.md` the text as it stands (with `--no-apply`, read it there). Outcomes go to `decisions.jsonl`; a decline there is not asked again until the commentaries change.
 A published summary is never declined while the rule above keeps it. `--import-declines <file>` adds the old skill's declines to
 `decisions.jsonl` once (repeating it does no harm).
 

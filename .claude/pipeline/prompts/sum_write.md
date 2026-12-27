@@ -20,6 +20,17 @@ THIS verse that the others don't, and you give it with its reason and its limit.
 another has said, uses the verse for another subject, or can't be explained in the space: a claim squeezed until the reader
 can't tell what it means helps nobody. No list of bare names. Give most room to the readings that matter most.
 
+"Who tells what", at the end of some packets, divides the points of the commentaries filed on several verses among the summaries
+of those verses. It is an index, not a source: take every claim from the text.
+- **yours**: tell it, unless it only repeats what another has said here, or the text shows that it doesn't belong to this verse. Of a long
+  point give what bears on this verse, not where he goes on from there.
+- **told elsewhere**: leave it out. If a point of yours can't be understood without it, recall it in a clause. If too little would be left
+  to explain this verse, tell here too, briefly, the point that best explains its words.
+- **an open question** to be treated here: set the answers side by side, with who gives them. One treated at another verse: name it in one
+  short sentence that says what it means for this verse, with the answers and one or two fathers found in the commentaries here; if they
+  hold none, leave it out. Put it in words of your own: the neighbouring summaries name it too.
+- A point the list missed that explains this verse's own words is yours.
+
 `decline`, with a true reason in a sentence, if a summary would add nothing: one reading restated, short glosses taken in
 at a glance, or a summary nearly as long as its sources. A single commentary is summarized only if its text needs a
 guide (long, or slow to reach the verse). Never decline because it is hard.
@@ -52,10 +63,12 @@ guide (long, or slow to reach the verse). Never decline because it is hard.
 ## Form
 
 - Markdown, no heading, no count of commentaries. A lead paragraph; then, if there is enough, short paragraphs each opening
-  with a bold label taken from what they discuss (a phrase of the verse, a live question). With under 5 that count, prose
+  with a bold label taken from what they discuss (a phrase of the verse, a live question). The lead says what the verse raises and where
+  the comment goes; it doesn't tell a view that a paragraph below tells again. With under 5 that count, prose
   only. Above 40, go by the phrases of the verse.
-- The packet gives the usual length for the number that count: a target, not a limit. What each father adds decides: go past it
-  for a view worth having, stop short of it when there is no more to say. Never pad, never trim a condition to fit.
+- The packet gives the usual length for the number that count. Stay within it: a reader wants a summary. Go past its upper end only for a
+  view he would be sorry to miss, and by a quarter at most; stop short of it when there is no more to say. What each father adds decides
+  who goes in. To shorten, leave out the view that adds least, whole: never trim a condition to fit. Never pad.
 - Link each view: `[Chrysostom](#c-<hash>)`. Only his name, or a short form of it, stands in the brackets, also for a second
   work of his: "[Augustine](#c-...) elsewhere says", never "[elsewhere](#c-...)". Every paragraph has a link.
   Name nobody who is neither an author here nor named in one of the texts.

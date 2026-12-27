@@ -240,7 +240,7 @@ hook = {str(self.top / 'hook.py')!r}
 if os.path.exists(hook):
     exec(open(hook).read())
 script = {str(TESTS / 'fake_claude.py')!r}
-if prompt.startswith('# Summary'):
+if prompt.startswith(('# Summary', '# Who tells what\\n', '# Checker: ', '# Editor\\n', '# Reviewer of the edits\\n')):
     script = {str(self.top / 'sum_claude')!r}
     os.environ['FAKE_DIR'] += '/sum'
 sys.exit(subprocess.run([sys.executable, script, *sys.argv[1:]], input=prompt, text=True).returncode)
@@ -273,7 +273,7 @@ sys.exit(subprocess.run([sys.executable, script, *sys.argv[1:]], input=prompt, t
         r = self.result()
         self.assertEqual([(t['tool'], t['applied'], len(t['finished']), len(t['commits'])) for t in r['tools']],
                          [('check_filing', 1, 4, 1), ('check_duplicates', 1, 4, 1), ('write_summaries', 1, 4, 1)])
-        self.assertEqual([t['calls'] for t in r['tools']], [6, 3, 2])
+        self.assertEqual([t['calls'] for t in r['tools']], [6, 3, 5])  # the summary: written, reviewed, and three checkers
         self.assertEqual(r['other_books'], [['Ephesians', 1, 1]])
         self.assertEqual([(w['tool'], w['chapter'], w['kind']) for w in r['waiting']],
                          [('check_filing', 2, 'only copy'), ('write_summaries', 3, 'LONG summary')])
@@ -513,6 +513,43 @@ if prompt.startswith('# Filing reviewer') and 'for abroad' in prompt:
         self.assertIn('check_filing: 1 of 4 chapters have work; 1 blocks to read', out)
         self.assertIn('about $0 at list price', out)
         self.assertIn('write_summaries: 0 of 4 chapters have work', out)
+
+    def test_what_the_chapter_check_leaves(self):
+        self.a_book()
+        plan = json.loads((self.fake / 'sum/plan.json').read_text())
+        said = plan['write']['3_1'][0]['summary']
+
+        def finding(problem, weight):
+            return {'sentence': said, 'problem': problem, 'weight': weight}
+        def changed(a, b):
+            return {'decision': 'edit', 'reason': 'no good', 'edits': [{'verse': '3:1', 'old': a, 'new': b}]}
+        told = {'verse': '', 'sentence': ''}
+        (self.fake / 'sum/plan.json').write_text(json.dumps({
+            **plan, 'alone': [{'findings': [finding('says what?', 'misleads'), finding('a trifle', 'minor')]}],
+            'mend': [{'decisions': [{'finding': i, 'decision': 'fix', 'reason': 'so', 'told_at': told} for i in (1, 2)],
+                      'edits': [{'finding': 1, 'verse': '3:1', 'old': ' says', 'new': ' said'}]}],
+            'judge': [changed(' said', ' told'), changed(' told', ' said')] * 3}))  # so the edits are never approved
+        self.go()
+        waits = [w for w in self.result()['waiting'] if w['kind'].startswith('chapter check')]
+        self.assertEqual([(w['kind'], w['why']) for w in waits], [('chapter check: alone', 'says what?')])
+        self.assertIn('a trifle', (self.pipe / 'runs/sum_Colossians_3/report.md').read_text())
+        out = self.go('--keep', waits[0]['id'])
+        self.assertNotIn('says what?', (self.pipe / 'runs/book_Colossians/report.md').read_text(), out)
+
+    def test_the_estimate_counts_the_work_on_the_chapter(self):
+        self.a_book()
+        self.go()
+        jobs = common.read_jsonl(self.pipe / 'runs/sum_Colossians_3/jobs.jsonl')
+        self.assertTrue({'Colossians 3_1 draft', 'Colossians 3 check lost_1_1 check'} <= {x['job'] for x in jobs})
+        code = "import run_book, json; print(json.dumps(run_book.averages('write_summaries')[0]))"
+        p = subprocess.run([sys.executable, '-c', f'import sys; sys.path.insert(0, {str(self.pipe)!r}); {code}'], env=self.env, capture_output=True, text=True)
+        cost = json.loads(p.stdout)['0'][0]
+        self.assertAlmostEqual(cost, sum(x['cost_usd'] for x in jobs))
+        self.put('Basil/Colossians 3_2.toml', *[block(q + summaries.LONG) for q in ('four', 'five', 'six')])
+        self.commit()
+        self.go()                                      # one more of the same kind: the mean stays what it was, more or less
+        p = subprocess.run([sys.executable, '-c', f'import sys; sys.path.insert(0, {str(self.pipe)!r}); {code}'], env=self.env, capture_output=True, text=True)
+        self.assertLess(json.loads(p.stdout)['0'][0], 1.5 * cost)
 
 
 class Pure(unittest.TestCase):

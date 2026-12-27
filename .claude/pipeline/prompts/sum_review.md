@@ -13,6 +13,13 @@ Read the texts, then take the draft sentence by sentence, above all the lead and
   belongs to the text before it)
 - a view missing that tells the reader something about this verse the others don't. Leaving out a father who only repeats,
   or uses the verse for another subject, is right; a sentence kept for such a one may be cut when you edit anyway
+- against "Who tells what", if the packet ends with it: a point told elsewhere is not missing, and more than a clause of it is a fault. One
+  of this verse's own that is left out is missing, unless it only repeats or doesn't belong here. If too little would be left to explain
+  the verse, the point that best explains its words is rightly told here too, briefly. An open question to be treated here is set out in
+  full; one treated elsewhere gets one sentence, or none if no commentary here has an answer. The list is an index and may be wrong: the
+  texts decide
+- a lead that tells what a paragraph below tells again
+- a length more than a quarter above the usual: cut the view that adds least, whole
 
 **Every quotation** is listed with what surrounds it. For each, `refers_to`: what the words refer to, whose they are, what
 follows the cut. `ok` is true only if the draft's sentence says just that.
@@ -22,7 +29,7 @@ must still be in the block itself.
 
 ## Decide
 
-- `approve`: nothing in it would mislead a reader. A sound text deserves it: style, wording and borderline points are no
+- `approve`: nothing in it would mislead a reader, and it has none of the faults above. A sound text deserves it: style, wording and borderline points are no
   reason to change anything (a point in `reason` is enough).
 - `edit`: `edits` that mend every fault you found: `old` copied exactly, occurring once in the draft; `new` in its place, as
   small as will do. Drop a view rather than a condition. Reread the sentences next to each ("this", "he", "also") so that

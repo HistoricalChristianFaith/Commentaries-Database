@@ -437,6 +437,14 @@ def waiting_summaries(book, n, ledger, model, jobs):
         out.append(item('write_summaries', n, 'held back' if any('held back' in x or 'kept until' in x for x in o['notes']) else o['status'],
                         [o['stem'], o['covering_hash'], o['status'], o['text'], o['decline']], [common.ROOT / o['file'], *([draft] if o['text'] else [])],
                         f'{o["stem"]}: {proposed}', reasons(o)))
+    check = read_json(run_dir('write_summaries', book, n) / 'result.json', {}).get('check') or {}
+    for f in [f for f in check.get('left', []) if f.get('weight') != 'minor']:  # the minor ones are in the chapter's report
+        if ws.still_stands(book, f):
+            told = [[t['verse'], t['sentence']] for t in f['tellings']] or [[f['verse'], f['source']]]
+            verses = list(dict.fromkeys(v for v, _ in told))
+            out.append(item('write_summaries', n, f'chapter check: {f["check"]}', ['check', f['check'], f['problem'], *told],
+                            [common.ROOT / f'{common.SUMMARY_FOLDER}/{book} {v.replace(":", "_")}.toml' for v in verses],
+                            f'{", ".join(verses)}: nothing, published as it is', f['problem']))
     for u in chapter.units if chapter else []:
         if u['state'] == 'too large':
             out.append(item('write_summaries', n, 'too large', [u['stem'], u['covering_hash']], [common.ROOT / u['file']],
@@ -525,17 +533,24 @@ def averages(tool):
         if r.get('status') not in ('done', 'reviewed') or name != f'{prefix}{r["book"]} {r["chapter"]}'.replace(' ', '_'):
             continue
         size = {o['stem']: band_of(o['covering']) for o in r['outcomes']} if tool == 'write_summaries' else {}
-        used = set()
+        used, whole, drafted = set(), [0, 0], set()
         for x in read_jsonl(f):
             key = 0
             if tool == 'write_summaries':
+                if x['job'].startswith((f'{r["book"]} {r["chapter"]} divide ', f'{r["book"]} {r["chapter"]} check ')):
+                    whole = [whole[0] + (x['cost_usd'] or 0), whole[1] + x['seconds']]  # work on the chapter, for all its summaries
+                    continue
                 stem = re.sub(r' (draft|quotations|review \d+)$', '', x['job'])
+                drafted.add(stem)  # by any run: the log has the work on the chapter of all of them
                 if stem not in size:
                     continue
                 key = size[stem]
                 used.add(stem)
             total[key][0] += x['cost_usd'] or 0
             total[key][1] += x['seconds']
+        for s in used:
+            for i in (0, 1):
+                total[size[s]][i] += whole[i] / len(drafted)
         units.update([size[s] for s in used] if size else {0: r['blocks']} if tool != 'write_summaries' else {})
         names.append(name)
     return {k: (cost / units[k], seconds / units[k]) for k, (cost, seconds) in total.items() if units[k]}, names
