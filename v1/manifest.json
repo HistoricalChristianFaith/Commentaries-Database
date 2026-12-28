@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "data_version": 20261228,
+  "source_commit": "b458d787cb",
+  "published": "2026-12-28",
+  "file": {
+    "url": "https://github.com/HistoricalChristianFaith/Commentaries-Database/releases/download/app-data-20261228/commentaries-20261228.sqlite.xz",
+    "bytes": 42738828,
+    "sha256": "de3ed8718c548b7fd3e5e9687f4d4296e4439e64717afcbe8dd02d730e48ae7b",
+    "unpacked_bytes": 253014016
+  },
+  "counts": {
+    "commentary": 139154,
+    "verse_summary": 5117,
+    "father": 342,
+    "bible_kjv": 35485
+  }
+}
