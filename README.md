@@ -116,7 +116,7 @@ See [LICENSE](LICENSE) for the full text. In short:
 The rule of thumb to identify fair-use excerpts is:
 
 - Any commentaries without a source_url set
-- Any father folders whose metadata.yaml has their default_year set to 1900 or after (e.g. C. S. Lewis, J. R. R. Tolkien, G. K. Chesterton)
+- Any father folder whose `metadata.toml` has `modern_author=true` (e.g. C. S. Lewis, J. R. R. Tolkien), compiled as `father_meta.modern_author`. Filter on it to leave these authors out. Some of their works, such as most of G. K. Chesterton's, are in the public domain
 
 ## Contributing
 
