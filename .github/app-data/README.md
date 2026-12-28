@@ -1,7 +1,8 @@
 # Data for the iPhone app
 
 The iPhone app carries its own copy of the commentaries and the King James text. The **Publish app data** workflow
-sends it a new copy. Nothing here runs when you push: `main.yml` still does that for the website.
+sends it a new copy, on the 1st of every month (09:17 UTC) and whenever you start it by hand. Nothing here runs when you
+push: `main.yml` still does that for the website. Every release is a full copy, about 43 MB, not just the changes.
 
 ## Publish
 

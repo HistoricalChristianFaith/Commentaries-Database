@@ -1,4 +1,5 @@
-# Sends new data to the iPhone app. Started by hand: Actions > Publish app data > Run workflow.
+# Sends new data to the iPhone app, on the 1st of every month and whenever it is started by hand:
+# Actions > Publish app data > Run workflow. If nothing changed since the last release, it publishes nothing.
 # How it works, how to try it and how to undo it: .github/app-data/README.md
 
 name: Publish app data
@@ -18,8 +19,8 @@ on:
         description: "Build an older commit of master, to undo a bad release (leave empty otherwise)"
         type: string
         default: ""
-  # Uncomment to also publish on the 1st of every month, if the checks pass:
-  # schedule: [{ cron: "17 9 1 * *" }]
+  schedule:
+    - cron: "17 9 1 * *"  # 09:17 UTC on the 1st. The inputs above are empty then, so it publishes for real.
 
 permissions:
   contents: write
