@@ -27,6 +27,11 @@ The checks do stop a release in which more than 25% of the texts changed or many
 `check_app_db.py`). If that was the intention, run it again with the reason under **override_reason**. The summary records it. It can't override a damaged database, a wrong
 layout or text the build script rejects.
 
+## Modern authors
+
+Fathers with `modern_author=true` in their `metadata.toml` (C. S. Lewis, for example) are left out of the app. Summaries that
+mention them stay, with the name as plain text instead of a link. The run's summary says how many texts were left out.
+
 ## Undo a bad release
 
 Phones only ever accept a higher number, so publish the older texts again:
@@ -35,6 +40,8 @@ Phones only ever accept a higher number, so publish the older texts again:
    and copy `source_commit` from the last good version.
 2. Run the workflow with it under **commit**. If a check fails because so much changes back, add an override reason.
 3. Correct `master` before the next normal run.
+
+Commits from before 28 December 2026 don't mark modern authors, so undoing to one of them puts those texts back in the app.
 
 This doesn't bring back an older `kjv.sqlite`: correct that in Commentaries-Interface and publish again. Don't edit or
 delete the `app-data` branch, its manifest or the newest `app-data-...` releases by hand.

@@ -307,7 +307,8 @@ abc1234. Next: Phase 3 (pilot).**", so the run can resume after a pause or a con
      lacking a key, as for a nested `Pseudo-<X>/` or `Pseudo-Augustine/`: ask); `father_category`
      one already in use (`grep -h father_category */metadata.toml | sort | uniq -c`), that of
      fathers of his time and tradition (a `Pseudo-<X>/` folder: `Pseudonymous Works`);
-     `condemned_by_council = true` only on the user's word. `compile_data.py` won't build without it;
+     `condemned_by_council = true` only on the user's word; `modern_author = true` for an author of the 20th century or
+     later (left out of the iPhone app). `compile_data.py` won't build without a `metadata.toml`;
    - the source_url exactly as `source_url_for()` builds it, compared with the old blocks' url;
    - the importer: Jerome's, or the father's own. **No importer fits** (a father with none, a
      layout none handles): read `reference/new-importer.md`;

@@ -6,6 +6,9 @@
 
 The same inputs give a byte-identical file (with the same SQLite version). Anything unexpected in the
 inputs stops the build with a list of what is wrong; no row is ever skipped quietly.
+
+Modern authors (modern_author in their metadata.toml) are left out, and the notes say how many texts
+that was. Summaries that mention them stay, with the name as plain text instead of a link.
 """
 import argparse
 import datetime
@@ -28,6 +31,7 @@ END_OF_CHAPTER = 99_999   # a location_end verse meaning "to the end of the chap
 UNKNOWN_YEAR = 9999
 KJV_HEADER_ROW = ('book', 'txt_location', 'txt')  # kjv.sqlite was imported from a CSV, header included
 CITATION = re.compile(r'\(#c-([^)\s]*)\)')
+LINK = re.compile(r'\[([^\]]+)\]\(#c-([0-9a-f]{16})\)')  # the same as SummaryMarkup in the app
 HASH = re.compile(r'[0-9a-f]{16}')
 
 
@@ -140,9 +144,13 @@ def check_place(problems, where, book, start, end, chapters):
 
 
 def read_fathers(db):
-    problems, fathers = Problems(), {}
-    for name, year, wiki, category, condemned in db.execute(
-            'SELECT name, default_year, wiki_url, father_category, condemned_by_council FROM father_meta'):
+    """Returns ({name: (year, wiki, category, condemned)}, {names of modern authors}), the modern ones in both."""
+    # Older commits of Commentaries-Database don't have the column: nobody is marked there.
+    columns = {row[1] for row in db.execute('PRAGMA table_info(father_meta)')}
+    modern_author = 'modern_author' if 'modern_author' in columns else '0'
+    problems, fathers, modern = Problems(), {}, set()
+    for name, year, wiki, category, condemned, is_modern in db.execute(
+            f'SELECT name, default_year, wiki_url, father_category, condemned_by_council, {modern_author} FROM father_meta'):
         name = father_key(name)
         if not filled(name) or name != name.strip():
             problems.add(f'father name {name!r} is empty or has spaces around it')
@@ -155,9 +163,13 @@ def read_fathers(db):
             continue
         if condemned not in (0, 1):
             problems.add(f'father {name}: condemned flag is {condemned!r}')
+        if is_modern not in (0, 1):
+            problems.add(f'father {name}: modern author flag is {is_modern!r}')
         fathers[name] = (int(year), wiki or None, category or None, condemned)
+        if is_modern:
+            modern.add(name)
     problems.stop_if_any('the fathers')
-    return fathers
+    return fathers, modern
 
 
 def read_commentary(db, fathers, chapters):
@@ -185,8 +197,10 @@ def read_commentary(db, fathers, chapters):
     return rows
 
 
-def read_summaries(db, known_hashes, chapters):
-    """Rows (book, start, end, text, generated, model, hidden)."""
+def read_summaries(db, known_hashes, left_out, chapters):
+    """Rows (book, start, end, text, generated, model, hidden).
+
+    A link to a text that was left out on purpose becomes plain text: "[Lewis](#c-...)" reads "Lewis"."""
     problems, rows = Problems(), []
     for file_name, book, start, end, text, generated, model in db.execute(
             'SELECT file_name, book, location_start, location_end, txt, generated, model FROM verse_summary'):
@@ -199,6 +213,8 @@ def read_summaries(db, known_hashes, chapters):
         for h in cited:
             if not HASH.fullmatch(h):
                 problems.add(f'{where}: malformed citation #c-{h}')
+        text = LINK.sub(lambda link: link[1] if link[2] in left_out else link[0], text)
+        cited = CITATION.findall(text)
         rows.append((book, start, end, text, generated, model, int(any(h not in known_hashes for h in cited))))
     problems.stop_if_any('the summaries')
     return rows
@@ -320,13 +336,19 @@ def build(compiled, kjv_path, out, data_version, source_commit, published, books
     chapters = {b['key']: len(b['site_verse_counts']) for b in books['books']}
     kjv = read_kjv(kjv_path, books)
     with closing(open_readonly(compiled)) as db:
-        fathers = read_fathers(db)
-        commentary = read_commentary(db, fathers, chapters)
-        summaries = read_summaries(db, {r[9] for r in commentary}, chapters)
+        fathers, modern = read_fathers(db)
+        everything = read_commentary(db, fathers, chapters)
+        commentary = [r for r in everything if r[4] not in modern]
+        # A text that someone else has too is still in the app, so its links still work.
+        known = {r[9] for r in commentary}
+        summaries = read_summaries(db, known, {r[9] for r in everything} - known, chapters)
+    fathers = {name: values for name, values in fathers.items() if name not in modern}
     verse_counts, notes = count_verses(books, kjv, [r[:3] for r in commentary] + [r[:3] for r in summaries])
     keys = Counter((r[0], r[1], r[2], r[3], r[4], r[9]) for r in commentary)
     if repeated := [k for k, n in keys.items() if n > 1]:
         notes.append(f'{len(repeated)} commentaries repeat exactly (same place, father, year and text), e.g. {repeated[0]}')
+    if modern:
+        notes.append(f'left out {len(everything) - len(commentary):,} commentaries by modern authors: {", ".join(sorted(modern))}')
     meta = dict(format=FORMAT, data_version=data_version, source_commit=source_commit, published=published)
     counts = write_database(out, books, meta, verse_counts, kjv, fathers, commentary, summaries)
     if kjv_only_out:

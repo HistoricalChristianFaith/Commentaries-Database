@@ -210,6 +210,7 @@ def process_toml():
             father_meta_data[fn]['wiki'],
             father_meta_data[fn].get('father_category', ''),
             1 if father_meta_data[fn].get('condemned_by_council', False) else 0,
+            1 if father_meta_data[fn].get('modern_author', False) else 0,
         ] for fn in father_meta_data
     ]
     summary_data = process_summaries(all_toml, canonical_books)
@@ -243,7 +244,8 @@ def to_sqlite(toml_data: Dict, out_path: Path):
             "default_year" VARCHAR,
             "wiki_url" VARCHAR,
             "father_category" VARCHAR,
-            "condemned_by_council" INTEGER
+            "condemned_by_council" INTEGER,
+            "modern_author" INTEGER
         )
         ;''')
         cursor.execute('''CREATE UNIQUE INDEX idx_father_meta_name ON father_meta (name);''')
@@ -286,8 +288,8 @@ def to_sqlite(toml_data: Dict, out_path: Path):
         cursor.execute('''CREATE INDEX idx_verse_summary_book_loc ON verse_summary (book, location_start, location_end);''')
 
         sqlite_insert_query = """INSERT INTO father_meta
-                            (name, default_year, wiki_url, father_category, condemned_by_council)
-                            VALUES (?, ?, ?, ?, ?);"""
+                            (name, default_year, wiki_url, father_category, condemned_by_council, modern_author)
+                            VALUES (?, ?, ?, ?, ?, ?);"""
         cursor.executemany(sqlite_insert_query, toml_data['father_meta_data'])
         sqlite_insert_query = """INSERT INTO commentary
                             (id, father_name, file_name, append_to_author_name, ts, book, location_start, location_end, txt, source_url, source_title, quote_hash) 

@@ -62,6 +62,7 @@ CREATE INDEX commentary_place ON commentary (book_id, location_start, location_e
 CREATE INDEX commentary_hash ON commentary (quote_hash);
 
 -- hidden = 1 when the text cites a quote_hash that no commentary has.
+-- Modern authors are left out of this database; where a summary names one, the link is already plain text.
 CREATE TABLE verse_summary (
   id INTEGER PRIMARY KEY,
   book_id INTEGER NOT NULL REFERENCES book(id),

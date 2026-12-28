@@ -5,6 +5,7 @@ import json
 import re
 import sqlite3
 import subprocess
+import sys
 from contextlib import closing
 from pathlib import Path
 
@@ -28,12 +29,12 @@ import hashlib, json, os, sqlite3, sys
 assert 'GITHUB_TOKEN' not in os.environ
 rows = json.load(open('Father/rows.toml'))
 db = sqlite3.connect(sys.argv[3])
-db.execute('CREATE TABLE father_meta (name, default_year, wiki_url, father_category, condemned_by_council)')
+db.execute('CREATE TABLE father_meta (name, default_year, wiki_url, father_category, condemned_by_council, modern_author)')
 db.execute('CREATE TABLE commentary (id, father_name, file_name, append_to_author_name, ts INTEGER, book, location_start INTEGER, '
            'location_end INTEGER, txt, source_url, source_title, quote_hash)')
 db.execute('CREATE TABLE verse_summary (book, location_start INTEGER, location_end INTEGER, file_name, txt, generated, model)')
 for name in {r[0] for r in rows}:
-    db.execute('INSERT INTO father_meta VALUES (?, 400, NULL, NULL, 0)', (name,))
+    db.execute('INSERT INTO father_meta VALUES (?, 400, NULL, NULL, 0, ?)', (name, name == 'Lewis'))
 for father, verse, text in rows:
     db.execute('INSERT INTO commentary VALUES (NULL, ?, NULL, NULL, 400, ?, ?, ?, ?, NULL, NULL, ?)', (
         father, 'genesis', 1000000 + verse, 1000000 + verse, text, hashlib.sha256(text.encode()).hexdigest()[:16]))
@@ -248,6 +249,15 @@ def test_other_commits_are_refused(world, commit, message):
     world.github.respond = lambda m, path, *rest: (200, b'{"status": "diverged"}') if '/compare/' in path else respond(m, path, *rest)
     with pytest.raises(Stop, match=message):
         world.run(commit=commit)
+
+
+def test_modern_authors_are_never_published(world):
+    world.write(rows() + [['Lewis', 1, 'a modern word']])
+    world.run()
+    assert json.loads(world.github.file('app-data', 'v1/manifest.json'))['counts']['commentary'] == 100
+    assert 'left out 1 commentaries by modern authors: Lewis' in '\n'.join(world.page)
+    world.phone()
+    assert b'a modern word' not in (world.folder / 'phone.sqlite').read_bytes()
 
 
 def test_a_missing_published_file_needs_an_override(world):
@@ -468,6 +478,19 @@ def test_unpack_refuses_what_the_app_refuses(tmp_path):
 def test_compile_data_ignores_this_folder():
     """It reads every .toml file in the repository, hidden folders included."""
     assert not list(HERE.rglob('*.toml'))
+
+
+@pytest.mark.parametrize('line, flag', [('', 0), ('modern_author = true', 1), ('modern_author = false', 0)])
+def test_compile_data_passes_on_who_is_modern(tmp_path, line, flag):
+    """The app leaves out whoever is marked."""
+    for name in ('compile_data.py', 'book_names.json'):
+        (tmp_path / name).write_bytes((HERE.parents[1] / name).read_bytes())
+    (tmp_path / 'Someone').mkdir()
+    (tmp_path / 'Someone' / 'metadata.toml').write_text(f"default_year = 1950\nwiki = ''\nfather_category = ''\n{line}\n")
+    (tmp_path / 'Someone' / 'John 1_1.toml').write_text("[[commentary]]\nquote = 'text'\n")
+    subprocess.run([sys.executable, 'compile_data.py', 'sqlite', '-o', 'out.sqlite'], cwd=tmp_path, check=True, capture_output=True)
+    with closing(sqlite3.connect(tmp_path / 'out.sqlite')) as db:
+        assert db.execute('SELECT modern_author FROM father_meta').fetchall() == [(flag,)]
 
 
 def test_the_command(world, monkeypatch, tmp_path, capsys):

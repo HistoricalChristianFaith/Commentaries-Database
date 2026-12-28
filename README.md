@@ -76,6 +76,7 @@ ORDER BY ts;
 | `wiki_url` | A link, usually to Wikipedia, about background on the author. |
 | `father_category` | Tradition or type, e.g. `Early Fathers (Pre-Nicaea)` or `Reformation & Modern`. See [Author metadata](#author-metadata-metadatatoml) for the full list. |
 | `condemned_by_council` | `1` for figures condemned as heretics by an ecumenical council (e.g. Arius, Pelagius), otherwise `0`. Useful for filtering or labelling. |
+| `modern_author` | `1` for authors of the 20th century or later (e.g. C. S. Lewis), otherwise `0`. The iPhone app leaves their excerpts out. It says nothing about copyright: some of their works are in the public domain, and some translations of older authors are not. |
 
 ### `verse_summary`: AI-generated summaries
 
@@ -211,6 +212,7 @@ Each author folder has a `metadata.toml` describing the author.
         - `Apocrypha, Pseudepigrapha & Early Documents`
 - **Optional:**
     - `condemned_by_council`: `true` for figures condemned as heretics by an ecumenical council (e.g. Arius, Pelagius, Valentinus). Omit it otherwise.
+    - `modern_author`: `true` for authors of the 20th century or later, which leaves them out of the iPhone app. Omit it otherwise.
 
 ```toml
 default_year = 430
