@@ -198,10 +198,12 @@ def read_commentary(db, fathers, chapters):
 
 
 def read_summaries(db, known_hashes, left_out, chapters):
-    """Rows (book, start, end, text, generated, model, hidden).
+    """Rows (book, start, end, text, generated, model, hidden), and how many summaries cite a removed text.
 
-    A link to a text that was left out on purpose becomes plain text: "[Lewis](#c-...)" reads "Lewis"."""
-    problems, rows = Problems(), []
+    A link to a text that isn't in the app becomes plain text: "[Lewis](#c-...)" reads "Lewis". The summary is
+    shown all the same, whether the text was left out on purpose or removed since the summary was written.
+    Only a citation that isn't a proper link, which would show as "(#c-...)", hides it."""
+    problems, rows, outdated = Problems(), [], 0
     for file_name, book, start, end, text, generated, model in db.execute(
             'SELECT file_name, book, location_start, location_end, txt, generated, model FROM verse_summary'):
         where = f'Summary/{file_name}'
@@ -213,11 +215,12 @@ def read_summaries(db, known_hashes, left_out, chapters):
         for h in cited:
             if not HASH.fullmatch(h):
                 problems.add(f'{where}: malformed citation #c-{h}')
-        text = LINK.sub(lambda link: link[1] if link[2] in left_out else link[0], text)
+        outdated += any(h not in known_hashes and h not in left_out for h in cited)
+        text = LINK.sub(lambda link: link[0] if link[2] in known_hashes else link[1], text)
         cited = CITATION.findall(text)
         rows.append((book, start, end, text, generated, model, int(any(h not in known_hashes for h in cited))))
     problems.stop_if_any('the summaries')
-    return rows
+    return rows, outdated
 
 
 def count_verses(books, kjv, places):
@@ -341,7 +344,7 @@ def build(compiled, kjv_path, out, data_version, source_commit, published, books
         commentary = [r for r in everything if r[4] not in modern]
         # A text that someone else has too is still in the app, so its links still work.
         known = {r[9] for r in commentary}
-        summaries = read_summaries(db, known, {r[9] for r in everything} - known, chapters)
+        summaries, outdated = read_summaries(db, known, {r[9] for r in everything} - known, chapters)
     fathers = {name: values for name, values in fathers.items() if name not in modern}
     verse_counts, notes = count_verses(books, kjv, [r[:3] for r in commentary] + [r[:3] for r in summaries])
     keys = Counter((r[0], r[1], r[2], r[3], r[4], r[9]) for r in commentary)
@@ -349,6 +352,8 @@ def build(compiled, kjv_path, out, data_version, source_commit, published, books
         notes.append(f'{len(repeated)} commentaries repeat exactly (same place, father, year and text), e.g. {repeated[0]}')
     if modern:
         notes.append(f'left out {len(everything) - len(commentary):,} commentaries by modern authors: {", ".join(sorted(modern))}')
+    if outdated:
+        notes.append(f'{outdated:,} summaries cite a commentary that is gone; they are shown, with its link as plain text')
     meta = dict(format=FORMAT, data_version=data_version, source_commit=source_commit, published=published)
     counts = write_database(out, books, meta, verse_counts, kjv, fathers, commentary, summaries)
     if kjv_only_out:
