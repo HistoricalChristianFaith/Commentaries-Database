@@ -211,14 +211,14 @@ def test_a_dry_run_changes_nothing(world, published):
 
 def test_a_failed_check_stops_and_an_override_publishes(world):
     world.run()
-    world.write(rows(90))
+    world.write(rows(100, changed=30))
     before = len(world.github.changes)
     with pytest.raises(Stop, match='check failed'):
         world.run()
     assert any('**FAIL**' in p for p in world.page)
     assert len(world.github.changes) == before and world.phone() == 20270115
-    assert world.run(override='Ten were duplicates') == 20270116 == world.phone()
-    assert any('Reason: Ten were duplicates' in p for p in world.page)
+    assert world.run(override='Thirty were revised') == 20270116 == world.phone()
+    assert any('Reason: Thirty were revised' in p for p in world.page)
 
 
 def test_what_cannot_be_overridden(world):

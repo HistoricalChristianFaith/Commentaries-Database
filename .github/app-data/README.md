@@ -19,8 +19,11 @@ reason, then just run it again. An unfinished release is harmless.
 
 ## Publish although a check failed
 
-The checks stop a release that loses many texts (limits: top of `check_app_db.py`). If that was the intention, run it
-again with the reason under **override_reason**. The summary records it. It can't override a damaged database, a wrong
+**Removed texts are not a failed check.** They go out like any other change, so after a large removal do a dry run first
+and read which fathers lost most.
+
+The checks do stop a release in which more than 25% of the texts changed or many became very short (limits: top of
+`check_app_db.py`). If that was the intention, run it again with the reason under **override_reason**. The summary records it. It can't override a damaged database, a wrong
 layout or text the build script rejects.
 
 ## Undo a bad release

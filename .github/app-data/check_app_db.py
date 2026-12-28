@@ -3,7 +3,9 @@
 
     python3 check_app_db.py new.sqlite --previous old.sqlite --summary summary.md
     python3 check_app_db.py new.sqlite --first-release
-    python3 check_app_db.py new.sqlite --previous old.sqlite --override "Removed 2,000 copyrighted texts"
+    python3 check_app_db.py new.sqlite --previous old.sqlite --override "Revised a third of the translations"
+
+Texts that disappear don't stop a release: the summary shows how many, and from which fathers.
 
 Exit status 0 means publish, 1 means stop. --override publishes despite the comparison limits and
 the fixed reads and searches, and records the reason in the summary. It can't rescue a database that is
@@ -24,9 +26,6 @@ from typing import NamedTuple
 
 from build_app_db import CITATION, FORMAT, HERE, SCHEMA, UNIT, fts_statements, open_readonly
 
-MAX_TOTAL_LOSS = 0.01        # of commentaries, or of characters
-FATHER_MIN = 200             # a father with at least this many commentaries...
-MAX_FATHER_LOSS = 0.25       # ...may not lose more than this share of them, or of their characters
 SHORT = 20                   # characters
 MAX_SHORT_RISE = 50
 MAX_CHANGED = 0.25           # of the previous release's texts
@@ -124,20 +123,6 @@ def structure_checks(path):
 
 def comparison_checks(new, old):
     checks = [Check('Data version goes up', new.version > old.version, f'{old.version} to {new.version}', False)]
-
-    def loss(before, after):
-        return (before - after) / before if before else 0
-
-    for name, before, after in (('Total commentaries', len(old.rows), len(new.rows)),
-                                ('Total characters', old.characters, new.characters)):
-        checks.append(Check(f'{name} fall by at most {MAX_TOTAL_LOSS:.0%}', loss(before, after) <= MAX_TOTAL_LOSS,
-                            f'{before:,} to {after:,} ({-loss(before, after):+.2%})'))
-    shrunk = []
-    for father, (count, characters) in sorted(old.fathers.items()):
-        now = new.fathers.get(father, (0, 0))
-        if count >= FATHER_MIN and max(loss(count, now[0]), loss(characters, now[1])) > MAX_FATHER_LOSS:
-            shrunk.append(f'{father}: {count:,} to {now[0]:,} commentaries, {characters:,} to {now[1]:,} characters')
-    checks.append(Check(f'No large father loses over {MAX_FATHER_LOSS:.0%}', not shrunk, '; '.join(shrunk) or 'ok'))
     checks.append(Check(f'Texts under {SHORT} characters rise by at most {MAX_SHORT_RISE}',
                         new.short - old.short <= MAX_SHORT_RISE, f'{old.short:,} to {new.short:,}'))
     changed = changed_share(new, old)

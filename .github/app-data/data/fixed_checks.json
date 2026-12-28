@@ -1,5 +1,5 @@
 {
-  "about": "Reads and searches with known answers, used by check_app_db.py. Verse text must match exactly; the rest are minimums.",
+  "about": "Reads and searches with known answers, used by check_app_db.py. Verse text must match exactly; the rest are low minimums, to show that reading and searching work, not to count texts.",
   "verses": [
     ["genesis", 1, 1, "In the beginning God created the heaven and the earth."],
     ["john", 3, 16, "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."],
@@ -9,16 +9,16 @@
     ["baruch", 6, 1, "A copy of an epistle, which Jeremy sent unto them which were to be led captives into Babylon by the king of the Babylonians, to certify them, as it was commanded him of God."],
     ["revelation", 22, 21, "The grace of our Lord Jesus Christ be with you all. Amen."]
   ],
-  "chapter_commentaries": [["john", 1, 1000], ["genesis", 1, 600], ["daniel", 13, 50]],
+  "chapter_commentaries": [["john", 1, 100], ["genesis", 1, 100], ["daniel", 13, 5]],
   "bible_searches": [
     ["\"in the beginning was the word\"", 1, "john", 1, 1],
     ["\"kingdom of heaven\"", 32, "matthew", 3, 2],
     ["joacim", 5, "daniel", 13, 1]
   ],
   "commentary_searches": [
-    ["baptism", 2000, "baptism"],
-    ["BAPTISM", 2000, "baptism"],
-    ["\"mother of god\"", 50, "mother of god"],
-    ["consubstantial", 100, "consubstantial"]
+    ["baptism", 200, "baptism"],
+    ["BAPTISM", 200, "baptism"],
+    ["\"mother of god\"", 5, "mother of god"],
+    ["consubstantial", 10, "consubstantial"]
   ]
 }
