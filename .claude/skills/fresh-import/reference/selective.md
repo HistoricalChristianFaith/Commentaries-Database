@@ -58,6 +58,8 @@ in `load_work`, so a block copying it fails the check.
 - A collection can reuse a passage in two of its works (sermons, orations): survey every pair of
   sections by loose word overlap, not only shared n-grams (a looser translation of the same text
   hides from n-grams), and ask the user which work files it before the pilot.
+  A treatise can also copy the father's own earlier work, perhaps already imported in another translation: file its copied
+  sections only under verses where that work has no block, and list those files in the notes.
 - A saying or event several Gospels tell (or two decalogues, Kings and Chronicles): tell the agents to file the stretch under
   EVERY book that tells it, even when the wording follows one of them (the user's rule); otherwise most parallels have to be added in review.
 - The agents take a note's "passing quotation" label as a decision: label only chains and proof-texts you are sure of, and
