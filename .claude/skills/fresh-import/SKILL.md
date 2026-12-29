@@ -403,7 +403,8 @@ abc1234. Next: Phase 3 (pilot).**", so the run can resume after a pause or a con
 Run the deletion(s) for real; verify every file parses, no targeted block remains, and each
 trimmed file holds exactly its other blocks (parsed, vs `git show HEAD:<path>` minus the deleted
 ones). Commit only those `<Father>/` files, staged by list, with rule 12's message, in ONE commit,
-never with skill edits. That commit is **BASE** for the audit and `oldranges`, and must exist
+never with skill edits. That commit is **BASE** (take its hash from `git log --grep`, not from HEAD: another
+session may have committed since; `oldranges` finding 0 old blocks is the sign) for the audit and `oldranges`, and must exist
 before the pilot: Jerome's importer finds it by message (or `--base`) and won't run without it;
 `--dry-run` shows the one it found. With no old blocks there is no deletion: BASE is the HEAD
 before the import (pass `--base`).
