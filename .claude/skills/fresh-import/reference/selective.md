@@ -58,8 +58,8 @@ in `load_work`, so a block copying it fails the check.
 - A collection can reuse a passage in two of its works (sermons, orations): survey every pair of
   sections by loose word overlap, not only shared n-grams (a looser translation of the same text
   hides from n-grams), and ask the user which work files it before the pilot.
-- A homily drawing on all four Gospels: tell the agents to file under the Gospel whose wording or
-  distinctive detail is used, and under every parallel only when nothing points to one.
+- A saying or event several Gospels tell (or two decalogues, Kings and Chronicles): tell the agents to file the stretch under
+  EVERY book that tells it, even when the wording follows one of them (the user's rule); otherwise most parallels have to be added in review.
 - The agents take a note's "passing quotation" label as a decision: label only chains and proof-texts you are sure of, and
   leave the rest to their judgment (Clement's John 1:17, argued from "servant" vs "Son", was skipped that way and found by `oldranges`). Likewise a list of verses to file is read as complete: call it examples (Tertullian's Old Testament readings inside his Gospel and Pauline expositions were skipped until the notes said so). Cite a footnote by its text, never its number: the pieces show notes as `[note: …]` hints without numbers. Agents leave out an exposition of a Septuagint plus with no KJV verse (Proverbs 9:12's "feedeth the winds"): tell them to file it under the verse it follows.
 - The prompt asks each agent to end with a list of the blocks it wrote and of the expositions it
