@@ -294,8 +294,8 @@ abc1234. Next: Phase 3 (pilot).**", so the run can resume after a pause or a con
 3. **Gather the facts** and show them in one short block:
    - father (top folder), title (`<h1>`), KJV book (from `book_names.json`), `WORKS` key (the
      book name, as in existing entries); size and `<h2>` section count. A work in a
-     `<Father>/Pseudo-<X>/` subfolder: ask which Commentaries-Database folder it goes in (the
-     main father's, as Pseudo-Cyprian's did, or a `Pseudo-<X>/` folder, as Pseudo-Basil's did);
+     `<Father>/Pseudo-<X>/` subfolder: ask which Commentaries-Database folder it goes in (a
+     `Pseudo-<X>/` folder, as Pseudo-Basil's and Pseudo-Cyprian's did, or the main father's);
      the importer's `FATHER` is that folder, the url keeps the Writings-Database path;
    - name a new importer by the father's full name (`process_macarius_egypt_…`): two fathers can share a first
      name, and another session may be writing the short name at the same time; add the work
