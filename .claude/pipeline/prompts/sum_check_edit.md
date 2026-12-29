@@ -13,10 +13,10 @@ the name in brackets, `[AMMONIUS]`, belongs to the text BEFORE it.
 didn't say before. That is how errors come in: "allows a different sense" became "understands it much as Augustine does", which was false.
 Never explain that a father's text of the verse differs from the one printed; reject a finding that rests only on
 that, and keep his point. If it can't be cleared up in as many words, take the sentence
-out, or reject the finding. Reject it too if a sensible reader would understand.
+out, or reject the finding. A label is reworded in about as many words, never taken out while its paragraph stays. Reject it too if a sensible reader would understand.
 
 **Lost views** (`lost`): test whether it is really his, explains the verse named, and is worth a reader's time. If so, tell it there
-in one or two sentences, true to his words, with its link; make room by cutting what matters less. Else reject.
+in one or two sentences, true to his words, with its link, under a label that covers it or in a paragraph of its own (with a label if the others have them); make room by cutting what matters less. Else reject.
 
 **Repeats**: the point stays in full at one verse (`told_at`): the one whose words the father quotes, explains or turns on in making it.
 At one other verse at most, shorten it to one sentence, if that verse raises the question or the sentence says something of its own words;
@@ -32,6 +32,9 @@ Work by exact `edits` on one verse's summary, each with the number of the `findi
 that the verse's summary didn't link before, except for a lost view. Keep every "perhaps", "if" and needed reason. Quotations stay exact. Put all corrections
 right before you shorten: what stays in full must be the correct telling.
 
-Then reread each edited summary alone: does the lead state only views that the paragraphs hold? Do "also", "adds", "this" and "he" point to what is there?
-Does each label fit, and has each paragraph a link? For a `fix` that is no repeat, give `told_at` with an empty verse and sentence; for a
+Then reread each edited summary alone: if it is an older one that opens by summing up its paragraphs, does it still tell
+something that your edits took out below? (A view that stood only in that opening before your edits stays there, also if it is a
+repeat: then shorten the other telling, or reject the finding.) Do "also", "adds", "this" and "he" point to what is there?
+Does each label still state just what its paragraph now says, no more (if not, change it with the same finding; one that only names a topic stays so; none names a commentator or counts heads: one that is disputed or would surprise opens with "One view:",
+one over several answers with "Answers differ on"), and has each paragraph a link? For a `fix` that is no repeat, give `told_at` with an empty verse and sentence; for a
 repeat, a `sentence` that tells the point in full there, exactly as it stands after your edits.

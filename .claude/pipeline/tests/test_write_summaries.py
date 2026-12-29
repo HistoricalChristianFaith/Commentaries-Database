@@ -25,7 +25,7 @@ import json, os, re, sys, time, uuid
 from pathlib import Path
 home, prompt = Path(os.environ['FAKE_DIR']), sys.stdin.read()
 whole = {'# Who tells what\n': 'divide', '# Checker: one': 'alone', '# Editor\n': 'mend', '# Reviewer of the edits\n': 'judge',
-         '# The lead of a summary\n': 'lead', '# Reviewer of a lead\n': 'leadjudge', **{f'# Checker: {k}': k.split()[0] for k in ('repeats', 'sources', 'lost views')}}
+         **{f'# Checker: {k}': k.split()[0] for k in ('repeats', 'sources', 'lost views')}}
 if kind := next((k for start, k in whole.items() if prompt.startswith(start)), ''):
     (home / 'checks').mkdir(exist_ok=True)
     n = sum(f.name.startswith(kind + '_') for f in (home / 'checks').glob('*.json'))
@@ -43,9 +43,7 @@ if kind := next((k for start, k in whole.items() if prompt.startswith(start)), '
     elif kind == 'mend':
         ids = re.findall(r'^(\d+)\. \[', prompt, re.M)
         done = {'decisions': [{'finding': int(k), 'decision': 'reject', 'reason': 'no', 'told_at': {'verse': '', 'sentence': ''}} for k in ids], 'edits': []}
-    elif kind == 'lead':
-        done = {'lead': re.search(r'## The old lead\n<<<\n(.*?)\n>>>', prompt, re.S)[1], 'edits': []}
-    elif kind in ('judge', 'leadjudge'):
+    elif kind == 'judge':
         done = {'decision': 'approve', 'reason': 'sound', 'edits': []}
     else:
         done = {'findings': []}
@@ -324,6 +322,9 @@ text = '''
                 (text(a, '[Abel](http://x)'), 'not of the form'),
                 (text(a, more='\n\nNo link in here.'), 'has no link: "No link'),
                 ('# Title\n\n' + text(a), 'no headings'),
+                (f'**Abel: it is so.** {text(a)}', 'the label names Abel'),
+                (f'Some differ:\n- {text(a)}\n- {text(b)}', 'no lists'),
+                (f'**{"word " * 15}more.** ' + text(a), 'a label has 16 words'),
                 (text(a, more=' So says Cyril.'), 'names Cyril, who'),
                 (text(a, more=' He "ran to the hill".'), 'not linked there)'),         # in a block linked nowhere
                 (text(a, more=f' He "ran to the hill".\n\n{c} too.'), 'not word for word'),  # linked in another paragraph
@@ -341,10 +342,12 @@ text = '''
                 ('', 'a paragraph has no link: ""')):
             with self.subTest(message):
                 self.bad_draft({'summary': summary}, message)
+        for mixed in (f'{text(a)}\n\n**He says it.** {text(b)}', f'**He says it.** {text(b)}\n\n{text(a)}'):
+            self.bad_draft({'summary': mixed}, "some paragraphs open with a bold label and this one doesn't: \"" + a[:20])
         self.bad_draft({'summary': text(a, b), 'levels': {'B02': 'nothing'}}, 'it links B02, which you labelled "nothing"')
         self.bad_draft({'summary': text(a), 'decline': 'one reading restated'}, 'not both')
         self.bad_draft({'summary': '', 'decline': 'no'}, 'needs a reason')
-        good = text(a, b, c, more=' Basil "ran to the hill \u2026 and slept" by \u201cthe sea\u201d, of four fathers, "Colossians 4:1" (\\d).\n\n**More**: ' + c)
+        good = '**All say it.** ' + text(a, b, c, more=' Basil "ran to the hill \u2026 and slept" by \u201cthe sea\u201d, of four fathers, "Colossians 4:1" (\\d).\n\n**More**: ' + c)
         self.plan(write={'4_1': [{'summary': 'No link.'}, {'summary': good}]})
         self.go()
         self.assertEqual(self.summary()['text'].strip(), good)  # its backslash too
@@ -474,6 +477,31 @@ text = '''
         with unittest.mock.patch.object(ws, 'paragraph_faults', lambda p, u: [('wrong', 'was never there')]):
             self.assertEqual(ws.faults('He "was never there".', unit)[1][0], 'wrong')
             self.assertIn('wrong', ws.faults('She "was never there".', unit, [{'new': 'She "was never there".'}])[0])
+
+    def test_the_form_of_a_published_summary_stays(self):
+        a, b, c = map(link, self.three())
+        old = f'{text(a)}\n\n**{"word " * 17}end.** {text(b)}'  # a lead, and a label too long
+        self.plan(write={'4_1': [{'summary': text(a, b)}]})
+        self.go()
+        self.assertNotIn('## A published summary, revised', self.calls('review')[0]['prompt'])
+        path = self.repo / 'Summary/Colossians 4_1.toml'
+        path.write_text(path.read_text().replace(text(a, b), old))
+        self.put('Basil/Colossians 4_1.toml', block('new'))
+        self.commit()
+        self.forget()
+        self.plan(write={'4_1': [{'edits': [{'old': 'word end.', 'new': 'word and end.'}]}, {'edits': [{'old': text(a), 'new': text(a, c)}]}]})
+        self.go()
+        self.assertIn('a label has 19 words', self.calls('write')[1]['prompt'].split('ANSWER WAS REFUSED')[1])
+        self.assertIn('## A published summary, revised', self.calls('review')[0]['prompt'])
+        self.assertIn(f'### Summary of 4:1\n{ws.OLDER}\n<<<', self.checks('alone')[-1])
+        self.assertEqual(self.summary()['text'].strip(), old.replace(text(a), text(a, c)))
+
+    def test_a_label_of_fifteen_words(self):
+        a, b, _ = map(link, self.three())
+        good = f'**{"word " * 14}end.** {text(a)}\n\n**He says it.** {text(b)}'
+        self.plan(write={'4_1': [{'summary': good}]})
+        self.go()
+        self.assertEqual((self.summary()['text'].strip(), self.kinds().split().count('write')), (good, 1))
 
     def test_import_declines(self):
         self.three()
@@ -692,68 +720,6 @@ text = '''
         self.go()                                      # checked, and nothing found
         self.assertEqual(self.left(), [])
 
-    def led(self, body=60):
-        """4:1 with a lead and two paragraphs, all from its first two commentaries; their links."""
-        q = self.three('4_1', 'one of the hill', 'two of the sea', 'three')
-        a, b = link(q[0]), link(q[1])
-        self.old_lead = f'Two things are asked of {a} and of {b}? ' + 'word ' * 30 + 'here.'
-        self.body = f'**The hill**: {a} has a hill.' + ' more' * body + f'.\n\n**The sea**: {b} has a sea.' + ' more' * body + '.'
-        return a, b
-
-    def lead_plan(self, **kinds):
-        self.plan(write={'4_1': [{'summary': f'{self.old_lead}\n\n{self.body}'}]}, **kinds)
-
-    def test_the_lead_is_written_last(self):
-        a, b = self.led()
-        good = f'{a} has a hill, and {b} perhaps a sea,' + ' so' * 30 + '.'
-        self.lead_plan(lead=[{'lead': good + ' Why?'}, {'lead': 'Short.'}, {'lead': good, 'edits': [{'old': 'has a hill.', 'new': 'has a hill, asked of him.'}]}],
-                       leadjudge=[{'decision': 'edit', 'reason': 'he is sure', 'edits': [{'old': 'perhaps a sea', 'new': 'a sea'}]}, {}])
-        self.go()
-        asked = self.checks('lead')
-        self.assertEqual(len(asked), 3)
-        self.assertIn('the lead has a question in it', asked[1])
-        self.assertRegex(asked[2], r'the lead has 1 words: 15 to \d\d here')
-        self.assertIn('Reason: he is sure', self.checks('leadjudge')[1].split('# HISTORY')[1])
-        self.assertEqual(self.summary()['text'].strip(), good.replace('perhaps a sea', 'a sea') + '\n\n' + self.body.replace('has a hill.', 'has a hill, asked of him.'))
-        self.assertEqual((self.pipe / 'runs/sum_Colossians_4/draft_4_1.md').read_text().strip(), self.summary()['text'].strip())
-        self.assertIn('nothing to write', self.go('--rewrite'))
-
-    def test_a_lead_that_is_not_approved(self):
-        a, b = self.led()
-        good = f'{a} has a hill, and {b} a sea,' + ' so' * 30 + '.'
-        flip = [{'decision': 'edit', 'reason': 'no', 'edits': [{'old': x, 'new': y}]} for x, y in ((' a hill, and', ' the hill, and'), (' the hill, and', ' a hill, and'))]
-        self.lead_plan(lead=[{'lead': good}], leadjudge=flip * 3)
-        self.go()
-        self.assertEqual(self.summary()['text'].strip(), f'{self.old_lead}\n\n{self.body}')
-        self.assertIn('no new lead was approved, and the one from before stays: 4:1', self.report())
-
-    def test_a_new_lead_tells_no_lost_view(self):
-        a, b = self.led()
-        good = f'{a} has a hill, and {b} a sea,' + ' so' * 30 + '.'
-        view = {'verse': '4:1', 'source': common.quote_hash('one of the hill' + LONG), 'evidence': 'one of the hill', 'view': 'its snow'}
-        self.old_lead = self.old_lead.replace(a, 'one')  # the old one doesn't cite him
-        self.lead_plan(lead=[{'lead': good}], lost=[{'findings': [view]}], mend=[{'decisions': []}])
-        self.go()
-        self.assertIn(good, self.summary()['text'])
-        self.assertEqual(self.left(), ['its snow'])
-
-    def test_the_limit_of_a_lead_counts_what_moves_below_it(self):
-        a, b = self.led(body=15)                       # some 40 words below: a lead of 40 at most
-        long = f'{a} has a hill, and {b} a sea,' + ' so' * 45 + '.'
-        self.lead_plan(lead=[{'lead': long}, {'lead': long, 'edits': [{'old': 'has a sea.', 'new': 'has a sea,' + ' moved' * 80 + '.'}]}])
-        self.go()
-        self.assertIn('15 to 40 here', self.checks('lead')[1])
-        self.assertIn(long, self.summary()['text'])
-
-    def test_something_stays_below_a_lead(self):
-        q = self.three('4_1', 'one of the hill', 'two', 'three')
-        a = link(q[0])
-        self.old_lead, self.body = f'Of {a}? ' + 'word ' * 30 + 'here.', f'{a} has a hill' + ' more' * 40 + '.'
-        self.lead_plan(lead=[{'lead': f'{a} has a hill,' + ' so' * 20 + '.', 'edits': [{'old': self.body, 'new': ''}]}])
-        self.go()
-        self.assertIn('nothing is left below the lead', self.checks('lead')[1])
-        self.assertEqual(self.summary()['text'].strip(), f'{self.old_lead}\n\n{self.body}')
-
     def test_a_named_verse_is_written_anew(self):
         self.pair()
         self.go()
@@ -774,31 +740,6 @@ text = '''
         self.forget()
         self.go('--rewrite', '--verses', '2')          # and once more, with the same prompts: no old answer comes back
         self.assertEqual([c['ref'] for c in self.calls('write')], ['4_2'])
-
-    def test_no_lead_to_write(self):
-        self.three('4_1')                              # a single paragraph
-        self.go()
-        self.assertEqual(self.checks('lead'), [])
-
-    def test_a_revision_gets_a_new_lead_only_if_it_changes(self):
-        a, b = self.led()
-        good = f'{a} has a hill, and {b} a sea,' + ' so' * 30 + '.'
-        self.lead_plan(lead=[{'lead': good}])
-        self.go()
-        for i, edits in enumerate(([], [{'old': 'has a hill. more', 'new': 'had a hill. more'}])):
-            self.put('Basil/Colossians 4_1.toml', *[block(f'new {k}') for k in range(i + 1)])
-            self.commit()
-            self.plan(write={'4_1': [{'edits': edits}]})
-            self.go()
-            self.assertEqual(len(self.checks('lead')), 1 + i)
-
-    def test_open_points_of_an_old_lead_are_gone_with_it(self):
-        a, b = self.led()
-        good = f'{a} has a hill, and {b} a sea,' + ' so' * 30 + '.'
-        self.lead_plan(lead=[{'lead': good}], mend=[{'decisions': []}], alone=[{'findings': [
-            {'sentence': x, 'problem': x, 'weight': 'minor'} for x in ('Two things are asked', 'has a sea')]}])
-        self.go()
-        self.assertEqual(self.left(), ['has a sea'])
 
     def test_a_question_that_names_its_home_again(self):
         self.pair()
@@ -924,7 +865,7 @@ text = '''
     def odd(self, *sentences, **kinds):
         """4:1 with a paragraph of two sentences for each of its commentaries, and these findings on it; its text."""
         a, b, c = map(link, self.three())
-        told = '\n\n'.join([f'{a} and {b} and {c} speak here' + ' word' * 20 + '.', f'**One**: {a} is odd. This is one.',
+        told = '\n\n'.join([f'**All**: {a} and {b} and {c} speak here' + ' word' * 20 + '.', f'**One**: {a} is odd. This is one.',
                             f'**Two**: {b} is dim. This is two.', f'**Three**: {c} is dark. This is three.'])
         self.plan(write={'4_1': [{'summary': told}]}, alone=[{'findings': [{'sentence': x, 'problem': f'why "{x}"?', 'weight': 'minor'} for x in sentences]}, {}], **kinds)
         return told
@@ -1512,6 +1453,21 @@ text = '''
 
 
 class Pure(unittest.TestCase):
+    def test_names_in_a_label(self):
+        unit = {'book': 'Titus', 'verses': [(3, 12)]}       # "When I shall send Artemas unto thee, or Tychicus, ... to Nicopolis"
+        def named(label, *names):
+            return ws.named_in_label(f'**{label}** ' + ' and '.join(f'[{n}](#c-{"0" * 16})' for n in names) + ' say so.', unit)
+        self.assertEqual(named('Clement and Chrysostom say so.', 'Clement of Rome', 'John Chrysostom'), ['Clement', 'Chrysostom'])
+        self.assertEqual(named("Leo's view: Rome fell, says John the Great.", 'Clement of Rome', 'John Chrysostom', 'Leo the Great'), ['Leo'])
+        self.assertEqual(named('Artemas is to take his place.', 'Artemas of Side', 'Jerome'), [])
+        self.assertEqual(named('Apollos lacks nothing.', 'Apollos of Side'), [])  # he stands in the next verse
+        label, linked = '**Jerome says it.** So he does.', f'[Jerome](#c-{"0" * 16})'
+        old = {**unit, 'labels': {}, 'published': {'text': f'{label} {linked}'}}
+        for published, there in ((None, True), (old['published'], False)):
+            found = [f for f, _ in ws.paragraph_faults(f'{label} {linked}\n- a list', {**old, 'published': published})]
+            self.assertEqual(['the label names Jerome' in ' '.join(found), 'no lists' in ' '.join(found)], [there, there])
+        self.assertEqual(ws.named_in_label(f'[Jerome](#c-{"0" * 16}) says **Jerome** so.', unit), [])
+
     def test_what_is_kept_is_tested_as_a_whole(self):
         check = object.__new__(ws.Check)
         check.verses, found = {'4:1': [(4, 1)]}, [{'check': 'alone', 'tellings': [{'verse': '4:1', 'sentence': x}]} for x in 'ab']

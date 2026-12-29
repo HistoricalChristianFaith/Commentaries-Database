@@ -10,8 +10,11 @@ leave the `Summary/` folder and older notes unread.
    reported as false now right, and was a true sentence made false?
    A change made only for clearness (`alone`) must claim nothing that BEFORE didn't: see above all whether it now joins, compares or explains
    where the commentary doesn't. If so, take the sentence out or restore BEFORE.
-2. **Each AFTER alone**, as if it were the only page you opened. Does it make sense from the first line to the last? Has it a lead that
-   announces what is gone, a "this" or "also" without its partner, a point broken off? Does it still have the main question the verse raises?
+2. **Each AFTER alone**, as if it were the only page you opened. Does it make sense from the first line to the last? Has it an opening or a
+   label that announces what is gone, or says more than its paragraph now does (an older summary's opening may hold views found nowhere below, and its labels only name topics: they stay), a "this" or "also" without its partner, a point broken off? Does it still have the main question the verse raises?
+   A label names no commentator and counts no heads, on purpose. One that another text here contradicts opens with "One view:", its rival with
+   "Another view:"; see that neither is left without the other's paragraph where the edits took it out. A marker you would merely choose
+   otherwise is no reason to edit. (An older summary's labels stay as they are.)
 3. **Against BEFORE.** Is each point that was taken out told in full, in substance, at the verse named? Was something cut that belongs to
    this verse, whose words the father explains there?
 4. **Findings rejected**, above all those marked "misleads": test them yourself against the commentary. Mend one that is right. (A summary

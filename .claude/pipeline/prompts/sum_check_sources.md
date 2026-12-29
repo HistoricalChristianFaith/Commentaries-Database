@@ -9,7 +9,9 @@ leave the `Summary/` folder and older notes unread.
 
 First read the commentary through and settle for yourself what he holds, whom he argues against, and with what conditions. Then go through
 each sentence about it clause by clause: is each noun, verb, "because", "after", "all" and "only" his? What he supposes ("if he had been
-asked, he would have...") is not what he says happened. Report:
+asked, he would have...") is not what he says happened. The bold label that opens a paragraph is a sentence like any other, and the most read:
+test it for what it says of him, or lets a reader think he says. (It names no commentator, on purpose; "One view:" marks one that is disputed or
+surprising.) Report:
 - a claim that isn't in it, or a cause, agent, scope or purpose that is changed
 - a condition, "perhaps" or second reading that is lost, so that he says more than he said
 - a view he reports, supposes or refutes that is given as his own, or an early view as his last

@@ -87,6 +87,10 @@ finds none worth having, the old one stays and the verse is on the owner's list.
 2. **Write.** One agent per summary reads every commentary in full, says which of them speak of the verse, and writes,
    revises or declines. A script checks links, names and quotations, then shows it each quotation where it stands in its
    source, to check what the words mean there.
+   There is no opening paragraph that sums up the rest: the paragraphs go by weight, the most important first, and each opens with a bold
+   label that states its main view as a sentence, so that the labels alone tell a reader what is there and which paragraphs to read (the script refuses one
+   of more than `LABEL_WORDS`, or that names a commentator of its paragraph). A disputed or surprising view opens with "One view:". Summaries of generations 1 and 2 have such a lead, often with views that stand nowhere below, and labels that name a
+   topic. A revision keeps both; never cut the lead off, but write them anew with `--rewrite`.
 3. **Review.** A fresh adversarial reviewer approves or edits, by exact replacements; an edited text goes to another. With
    13 or more commentaries that count, two must approve the same text, the second reading them in reverse order.
    A summary that a reviewer still faults after 4 edits is left for the owner. A decline is reviewed too.
@@ -103,10 +107,7 @@ finds none worth having, the old one stays and the verse is on the owner's list.
    summaries stay as they were there, and the report says why ("not applied"). What is still open is in the report, and what is more than minor in the book's list for the owner; it
    doesn't stop the publishing. Of a finding marked "misleads" that the editor rejects, the reviewer judges too. To look for another kind of fault, add a checker: a prompt, its name in `CHECKS`, its answer in
    `CHECK_SCHEMAS`, and what it is shown in `Check.jobs` and `Check.look`.
-5. **Write the leads.** Last of all, each opening paragraph is written anew from the finished paragraphs below it: it sums up the fathers'
-   main views, and doesn't ask or announce (the script refuses a question in it). A view that stood only in the old lead is kept, there or in a
-   paragraph. A fresh reviewer judges it. If none is approved, the old lead stays, with a note in the report.
-6. **Publish.** Once every summary of the run is settled, the script writes `Summary/<Book C_V>.toml` and makes one commit per
+5. **Publish.** Once every summary of the run is settled, the script writes `Summary/<Book C_V>.toml` and makes one commit per
    chapter. A verse whose commentaries changed meanwhile is skipped and reported.
 
 The run folder is `runs/sum_<Book>_<ch>/`: `unit_<verse>.json` (`published_<verse>.json` once it is published) has each step's answer (`unit_divide_*` and `unit_check_*`

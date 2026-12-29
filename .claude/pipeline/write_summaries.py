@@ -13,8 +13,7 @@
             Two must approve the same text where 13 or more commentaries count.
 4. CHECK    the chapter's summaries together: repeats, faults against the sources, lost views, and what a reader of one verse
             can't follow. An editor mends or rejects what is found, a reviewer judges the edits; two rounds at most.
-5. LEAD     each opening paragraph is written last, from the finished ones below it, and reviewed.
-6. PUBLISH  this script writes the approved ones to Summary/ and makes one commit per chapter. It never pushes.
+5. PUBLISH  this script writes the approved ones to Summary/ and makes one commit per chapter. It never pushes.
 
 The same command resumes after a stop. Exit: 0 done, 1 something failed or was not published, 2 usage or refusal,
 3 plan usage limit, 130 interrupted.
@@ -39,24 +38,27 @@ MAX_EDITS = 4
 AROUND = 300            # characters shown on either side of a quotation
 # (counted blocks up to, words from, to): the script refuses no summary for its length
 BANDS = [(4, 40, 240), (12, 120, 440), (30, 200, 520), (40, 250, 640), (10 ** 9, 400, 950)]
-GENERATION = 2          # --rewrite replaces what an earlier generation wrote: raise it when the summaries are to be made anew
+GENERATION = 3          # --rewrite replaces what an earlier generation wrote: raise it when the summaries are to be made anew
 DIVIDE_CHARS = 160_000  # commentary that one agent divides
 CHECK_ROUNDS = 2        # rounds of edits in the chapter check; one more check follows, for the report
 CHECK_CHARS = 60_000    # commentary that one checker reads
 REPEATS_CHARS = 400_000  # summaries that one checker compares
 EDIT_CHARS, EDIT_FINDINGS = 150_000, 25  # commentary, and findings, that one editor works from
-LEAD_WORDS = 15, 110     # a lead that is written last; and at most half the length of what is below it, but 40 are always allowed
 CLEARER_WORDS = 6       # what an edit that only makes clearer may add
+LABEL_WORDS = 15        # a label may have: the prompts say 12
 LONG = 1.5              # a summary this many times over its target is pointed out in the report
 KEPT = (f'These verses have a published summary, and one stays while {KEEP_BLOCKS} commentaries, or {KEEP_CHARS:,} characters of them, '
         'speak of the verse: "decline" is not open then.')
 WANTED = KEPT.replace('have a published summary, and one stays', 'are to have a summary')  # for one written afresh: nothing on the old one
+OLDER = ('It is a published summary, revised, and keeps the form it has: where it opens by summing up the rest, has labels that only name a topic, or '
+         'goes by the order of the verse, that stays. Its opening often has views that stand nowhere below.')
 NOWHERE = 'not word for word in any commentary here, nor in the verse'
 EDGE_RE = re.compile('^[\\s\u2010-\u2015-]|[\\s\u2010-\u2015-]$')
 TO_WRITE = ('new', 'revise', 'rewrite')
 COUNTED = ('expounds', 'applies')
 CHECKS = ('repeats', 'sources', 'lost', 'alone')
 LINK_RE = re.compile(r'\[([^\]]+)\]\(#c-([0-9a-f]{16})\)')
+LABEL_RE = re.compile(r'\s*\*\*(.+?)\*\*', re.S)
 QUOTE_RE = re.compile('["\u201c]([^"\u201c\u201d]*)["\u201d]')
 CUT_RE = re.compile(r'\.\s?\.\s?\.|\u2026')
 BANNED = ['all the fathers', 'the fathers agree', 'fathers are agreed', 'unanimous', 'universally', 'every father',
@@ -92,8 +94,6 @@ CHECK_SCHEMAS = {'repeats': answers(findings=array(tellings=TELLINGS, problem=TE
 CHECK_EDIT_SCHEMA = answers(
     decisions=array(finding=NUMBER, decision={'enum': ['fix', 'reject']}, reason=TEXT, told_at=answers(verse=TEXT, sentence=TEXT)),
     edits=array(finding=NUMBER, verse=TEXT, old=TEXT, new=TEXT))
-LEAD_SCHEMA = answers(lead=TEXT, edits=EDITS)
-LEAD_REVIEW_SCHEMA = answers(decision={'enum': ['approve', 'edit']}, reason=TEXT, edits=EDITS)
 CHECK_REVIEW_SCHEMA = answers(decision={'enum': ['approve', 'edit']}, reason=TEXT, edits=array(verse=TEXT, old=TEXT, new=TEXT))
 
 
@@ -294,6 +294,18 @@ def linked_labels(text, unit):
     return [k for k, b in unit['labels'].items() if b['hash'] in hashes]
 
 
+def named_in_label(p, unit):
+    """The commentators linked in a paragraph whom its label names, as [the name found]; not a name that the book of the Bible has too: it may be Peter himself."""
+    m, out = LABEL_RE.match(plain(p)), []
+    book = ' '.join(bible(unit['book']).text.values())
+    for name in dict.fromkeys(x for x, _ in LINK_RE.findall(p)) if m else ():
+        short = re.split(' (?:of|the) ', name)[0]           # "Clement of Rome", "Leo the Great"; of "John Chrysostom" the last word
+        found = next((x for x in (short, short.split(' ')[-1]) if x and re.search(rf'(?<![\w-]){re.escape(x)}(?![\w-])', m[1])), None)
+        if found and not re.search(rf'\b{re.escape(found)}\b', book):
+            out.append(found)
+    return list(dict.fromkeys(out))
+
+
 def paragraph_faults(p, unit):
     """[(what is wrong with a paragraph as far as a script can tell, the words it is about)]."""
     out, blocks, flat = [], list(unit['labels'].values()), plain(p)
@@ -311,6 +323,11 @@ def paragraph_faults(p, unit):
         out.append((f'a paragraph has no link: "{p[:70]}"', p))
     if p.lstrip().startswith('#'):
         out.append((f'no headings: "{p[:70]}"', p))
+    if not unit['published'] and re.search(r'^\s*(?:[-*+]|\d+\.)\s', p, re.M):
+        out.append((f'no lists, for the site shows only running paragraphs: "{p[:70]}"', p))
+    if (m := LABEL_RE.match(flat)) and len(m[1].split()) > LABEL_WORDS:
+        out.append((f'a label has {len(m[1].split())} words, 12 at most: "{m[1]}"', m[1]))
+    out += [(f'the label names {x}: say there what the view is, and below it whose it is', x) for x in named_in_label(p, unit) if not unit['published']]
     if re.search('["\u201c\u201d]', QUOTE_RE.sub('', flat)) or flat.count('\u201c') != flat.count('\u201d'):
         out.append((f'a double quotation mark without its partner, or inside another quotation (use single ones there): "{p[:70]}"', p))
     known = ' ' + ' '.join(norm(f'{b["father"]} {b["title"]} {b["note"]} {b["quote"]}') for b in blocks) + ' '
@@ -351,6 +368,9 @@ def faults(text, unit, edits=()):
         for fault in paragraph_faults(p, unit):
             stays = fault in before and not fault[0].startswith(NOWHERE) and not touched(fault[1], text, edits)
             (old if stays else must).append(fault[0])
+    bare = [p for p in paragraphs(text) if not LABEL_RE.match(p)]
+    if not unit['published'] and 0 < len(bare) < len(paragraphs(text)):
+        must.append(f'some paragraphs open with a bold label and this one doesn\'t: "{bare[0][:70]}"')
     return list(dict.fromkeys(must)), list(dict.fromkeys(old))
 
 
@@ -379,7 +399,7 @@ def edits_shown(edits):
 class Chapter(common.Chapter):
     """What the frame calls a proposal is here {'text': the summary, 'decline': or why there is none, 'counted': the labels}."""
     TOOL, HEADING, UNIT, PREFIX = 'write_summaries', 'Verse summaries', 'verse', 'sum_'
-    PROMPTS = {'read': 'sum_write', 'review': 'sum_review', 'divide': 'sum_divide', 'lead': 'sum_lead', 'lead_review': 'sum_lead_review',
+    PROMPTS = {'read': 'sum_write', 'review': 'sum_review', 'divide': 'sum_divide',
                **{f'check_{k}': f'sum_check_{k}' for k in (*CHECKS, 'edit', 'review')}}
     SECTIONS = [('Published', ['applied'], True), ('Approved, not yet published', ['approved'], True),
                 ('For the owner: not published', ['unresolved', 'stale', 'left'], True), ('Declined', ['declined'], True)]
@@ -585,82 +605,15 @@ class Chapter(common.Chapter):
             return 0
         if code := check.run():
             return code
-        got = self.claude.each(self.lead, list(check.mine.values()), self.jobs)
-        if code := self.stopped([f'the lead of {o["block"]["stem"]}' for o in check.mine.values()], got):
-            return code
-        for name, text in zip(check.mine, got):
-            if text:
-                check.text[name] = text
-            elif text is None:
-                check.log['old_leads'].append(name)
-        check.log['left'] = [check.as_it_stands(f, check.text) for f in check.log['left']]  # a new lead tells no lost view
-        check.take_over()
         self.checked = check.log
         return 0
-
-    # -------- the lead, written last
-
-    def lead(self, o):
-        """The summary with its opening paragraph written anew from what is below it; '' if there is none to write, None if none was approved."""
-        unit, text, counted = o['block'], o['proposal']['text'], o['proposal']['counted']
-        old, *below = paragraphs(text)
-        if not below or unit['published'] and text == unit['published']['text'].strip():
-            return ''
-        body, linked = '\n\n'.join(below), {h for _, h in LINK_RE.findall(text)}
-
-        def wrong(new, edits):
-            lead, *rest = paragraphs(new)
-            if not rest:
-                return ['nothing is left below the lead']
-            n, most = len(plain(lead).split()), min(LEAD_WORDS[1], max(40, len(plain(' '.join(rest)).split()) // 2))
-            bad = self.proposal(unit, new, counted, edits)[1]
-            bad += [f'#c-{h} was not linked in it before' for h in {h for _, h in LINK_RE.findall(new)} - linked]
-            bad += [f'the lead has {n} words: {LEAD_WORDS[0]} to {most} here'] if not LEAD_WORDS[0] <= n <= most else []
-            return bad + (['the lead has a question in it: state the views'] if '?' in lead else [])
-        cited = '\n\n'.join(f'### #c-{b["hash"]} {b["father"]}\ndate: {date_line(b)}\n' + (f'after the author\'s name: {b["note"]}\n' if b['note'] else '')
-                             + f'<<<\n{b["quote"]}\n>>>' for b in {b['hash']: b for b in unit['labels'].values() if b['hash'] in linked}.values())
-        verse = '## The verse\n' + '\n'.join(f'{cv(v)} {bible(self.book).text[v]}' for v in unit['verses'])
-        before = f'## The old lead\n<<<\n{old}\n>>>\n\n## The paragraphs below it\n<<<\n{body}\n>>>'
-
-        def judge(a):
-            new, bad = apply_edits(body, a['edits'])
-            lead = ' '.join(a['lead'].split())
-            new = f'{lead}\n\n{new}'
-            return {'text': new}, bad or wrong(new, [*a['edits'], {'new': lead}])
-
-        def failed(message):
-            return {'failed': message}
-        a = self.step(unit, 'lead', f'{self.prompts["lead"]}\n{verse}\n\n{before}\n\n## The commentaries it cites\n\n{cited}\n', LEAD_SCHEMA,
-                      common.READ_EFFORT, judge, failed)
-        history = []
-        for r in range(1, MAX_EDITS + 2):
-            if 'failed' in a:
-                break
-            new = a['text']
-
-            def judge_review(x):
-                bad = [] if x['reason'].strip() else ['"reason" is missing']
-                if x['decision'] == 'approve':
-                    return {'text': new, 'approved': True}, bad + (['"approve", but there are edits: which is it?'] if x['edits'] else [])
-                after, more = apply_edits(new, x['edits'])
-                return {'text': after, 'approved': False, 'history': f'- A reviewer changed it:{edits_shown(x["edits"])}\n  Reason: {x["reason"].strip()}'}, bad + (
-                    more or (['"edit", but "edits" changes nothing'] if after == new else wrong(after, x['edits'])))
-            a = self.step(unit, f'lead review {r}', f'{self.prompts["lead_review"]}\n{verse}\n\n# BEFORE\n\n{before}\n\n# THE NEW TEXT (its first paragraph is '
-                          f'the lead)\n<<<\n{new}\n>>>\n\n## The commentaries it cites\n\n{cited}\n'
-                          + ('\n# HISTORY (finish your own reading first)\n' + '\n'.join(history) + '\n' if history else ''),
-                          LEAD_REVIEW_SCHEMA, common.REVIEW_EFFORT, judge_review, failed)
-            if a.get('approved'):
-                return new
-            history.append(a.get('history', ''))
-        say(f'{unit["stem"]}: no new lead was approved; the old one stays')
-        return None
 
     def restore(self, journal):
         self.checked = journal.get('check')
 
     def write_result(self, *args, **kw):
         file = self.dir / 'result.json'
-        now = self.checked or {'verses': [], 'touched': [], 'rounds': [], 'changed': 0, 'rejected': 0, 'left': [], 'failed': [], 'old_leads': []}
+        now = self.checked or {'verses': [], 'touched': [], 'rounds': [], 'changed': 0, 'rejected': 0, 'left': [], 'failed': []}
         state = {cv_name(o['block']): o['block']['state'] for o in args[1] if o['status'] == 'applied'}  # published now, so checked again
         done, here = state.keys() & set(now['verses']), {b['hash'] for b in self.blocks}
 
@@ -694,8 +647,7 @@ class Chapter(common.Chapter):
         out = ['', '## The chapter check', '', *(f'- check {i}: {round_told(r)}' for i, r in enumerate(c['rounds'], 1)),
                f'- {c["changed"]} paragraphs changed, {c["rejected"]} findings rejected',
                *([f'- {undone} of the findings below had an editor, but no edits that could be used: "not applied" says why'] if undone else []),
-               *(f'- a checker gave no valid answer, and part of its work is not done: {x}' for x in c['failed']),
-               *([f'- no new lead was approved, and the one from before stays: {", ".join(c["old_leads"])}'] if c.get('old_leads') else [])]
+               *(f'- a checker gave no valid answer, and part of its work is not done: {x}' for x in c['failed'])]
         if c['left']:
             out += ['', f'Still open ({len(c["left"])}); the summaries can be published as they are:', '']
             for f in c['left']:
@@ -804,7 +756,8 @@ class Chapter(common.Chapter):
         ids, shown = show_quotations(p['text'], unit)
         if ids:
             p = self.step(unit, 'quotations', f'{packet}\n# YOUR TASK: your draft with its quotations\n\n<<<\n{p["text"]}\n>>>\n\n'
-                          f'{shown}', QUOTE_SCHEMA, common.READ_EFFORT, lambda a: self.judge_quotations(unit, p, ids, a))
+                          + (f'{OLDER} Edit only for a quotation that is not ok.\n\n' if unit['published'] else '') +
+                          shown, QUOTE_SCHEMA, common.READ_EFFORT, lambda a: self.judge_quotations(unit, p, ids, a))
         say(f'{self.name}: {ref} ' + (f'declined by its writer: {p["decline"]}' if p['decline'] else 'written'))
         return [(unit, p)]
 
@@ -896,6 +849,8 @@ class Chapter(common.Chapter):
         draft = (f'# THE DRAFT ({len(plain(p["text"]).split())} words; the usual length is {lo}-{hi})\n\n<<<\n{p["text"]}\n>>>\n\n'
                  f'## Its quotations, where they stand\n\n{shown or "(none, or only words of the verse)"}\n' if p['text'] else
                  f'# THE DRAFT: a decline, that is, no summary for this verse\n\nReason: {p["decline"]}\n')
+        if p['text'] and unit['published']:
+            draft += f'\n## A published summary, revised\n\n{OLDER} Judge whether what it says is true.\n'
         if p['text'] and (old := faults(p['text'], unit)[1]):
             draft += '\n## Faults the script finds in what stands from the published text: mend those that matter\n- ' + '\n- '.join(old) + '\n'
         prompt = (f'{self.prompts["review"]}\n{self.packet(unit, backwards)}\n{draft}'
@@ -1055,7 +1010,7 @@ class Check:
         self.seen, self.lost = set(), set()     # what was checked and has not changed since; the commentaries of lost views
         self.settled = []                       # [(finding, what came of it)]: rejected, or left open
         self.again = []                         # findings without edits that could be used: for another editor, in the next round
-        self.log = {'verses': list(self.mine), 'touched': [], 'rounds': [], 'changed': 0, 'rejected': 0, 'left': [], 'failed': [], 'old_leads': []}
+        self.log = {'verses': list(self.mine), 'touched': [], 'rounds': [], 'changed': 0, 'rejected': 0, 'left': [], 'failed': []}
 
     # -------- what the agents see
 
@@ -1071,7 +1026,8 @@ class Check:
         return '## KJV\n' + '\n'.join(f'{cv(v)} {self.bible.text[v]}' for n in names for v in self.verses[n])
 
     def summaries(self, texts, names):
-        return '\n\n'.join(f'### Summary of {n}{"" if n in self.mine else " (published)"}\n<<<\n{texts[n]}\n>>>' for n in names)
+        older = {n for n, o in self.mine.items() if o['block']['published']}
+        return '\n\n'.join(f'### Summary of {n}{"" if n in self.mine else " (published)"}\n' + (f'{OLDER}\n' if n in older else '') + f'<<<\n{texts[n]}\n>>>' for n in names)
 
     def commentaries(self, hashes):
         return '\n\n'.join(f'### #c-{h} {b["father"]}\ndate: {date_line(b)}\nfiled under: {b["stem"]}\ntitle: {b["title"] or "(none)"}\n'

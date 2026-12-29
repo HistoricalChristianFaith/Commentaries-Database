@@ -240,7 +240,7 @@ hook = {str(self.top / 'hook.py')!r}
 if os.path.exists(hook):
     exec(open(hook).read())
 script = {str(TESTS / 'fake_claude.py')!r}
-if prompt.startswith(('# Summary', '# Who tells what\\n', '# Checker: ', '# Editor\\n', '# Reviewer of the edits\\n', '# The lead of', '# Reviewer of a lead')):
+if prompt.startswith(('# Summary', '# Who tells what\\n', '# Checker: ', '# Editor\\n', '# Reviewer of the edits\\n')):
     script = {str(self.top / 'sum_claude')!r}
     os.environ['FAKE_DIR'] += '/sum'
 sys.exit(subprocess.run([sys.executable, script, *sys.argv[1:]], input=prompt, text=True).returncode)
