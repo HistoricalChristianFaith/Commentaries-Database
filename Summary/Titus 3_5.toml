@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-29"
+model = "claude-opus-5-6"
+input_hash = "0e3eb2b7ade6f6b4"
+covering_hash = "0e3eb2b7ade6f6b4"
+input_count = 24
+text = '''
+[Clement](#c-a6f31a0b07173be8) says we are justified by faith, not even by works done in holiness of heart; [Theophylact](#c-e9188a791cd7c8ef) says that grace accomplished everything. For [Chrysostom](#c-12316f8df6349276) and Theophylact, regeneration means that God did not repair us but made us anew by his Spirit. [Cyprian](#c-2aa0bc7bd3ee39e6) and [Augustine](#c-864137151f16fa04) take the washing to be baptism: Cyprian holds that only the Church, not heresy, can bear sons to God by it, Augustine that infants cannot be saved without it. Yet the baptized, Augustine says, are saved in hope, and their full salvation is still to come.
+
+**"Not by works of righteousness"**: [Clement](#c-a6f31a0b07173be8) says that those called in Christ are not justified by their own wisdom, godliness, or even works done "in holiness of heart", but by the faith through which God has justified all from the beginning. [Theophylact](#c-e9188a791cd7c8ef) adds that we had not even done works worthy of justification. [Bernard](#c-5ba9e354eed10c31), allowing that the command of charity may concern charity as an affection, which he says no one could fulfil in this life, holds that it was given to make us humble, not transgressors: feeling our transgression we cry out to heaven, God has mercy, and we shall know that his mercy, not our works, saved us.
+
+**"Regeneration, and renewing"**: [Chrysostom](#c-12316f8df6349276), followed by [Theophylact](#c-e9188a791cd7c8ef), says we were so sunk in wickedness that cleansing was not enough. A ruinous house is not propped up but pulled down to its foundations and rebuilt; so God made us anew, by his Spirit. [Chrysostom](#c-1ba2644f4aa9aeeb) elsewhere asks why this is not called the bath of remission of sins. A cleaned vessel still bears traces of its stain, he answers, but one melted down comes out like new; God plunges our nature into the water as into a furnace, with the Spirit's grace in place of flames. [Theodoret](#c-89eea4865efd4fd4) lists what baptism gives: forgiveness, a new creation, the gift of the Spirit, and the way of righteousness shown to us.
+
+**The washing, the Spirit and the Church**: [Origen](#c-ae7b146197f904b1) says regeneration came not with John's baptism but with Jesus, through his disciples. The Spirit is over and above the water, and "does not come to all after the water". [Cyprian](#c-2aa0bc7bd3ee39e6) reasons that if regeneration is in baptism, heresy, which is not the spouse of Christ, cannot bear sons to God; only the Church can.
+
+**"He saved us"**: [Augustine](#c-8d2765c25078862e) compares these words with the custom of the Christians of Carthage, who call baptism simply "salvation", and concludes that it is vain to promise infants salvation without baptism and the Lord's body and blood. Yet [Augustine](#c-864137151f16fa04) also says that this salvation consists in hope while we live here below, setting beside the verse Paul's "we are saved by hope". Against Faustus, [Augustine](#c-554d156a9d3f71b5) says the washing gives not salvation itself but the hope of it, a hope so certain that we are said to be saved already. [Augustine](#c-0d02ab4a15d65164) elsewhere says salvation is effected in baptism, because inherited sin and sins committed before it are remitted, but that hereafter it will be such that a person "cannot sin at all". The baptized, [Augustine](#c-5ceb89352b2c5b86) notes, are still exhorted to put off the old man; they have the first-fruits of the Spirit, and full adoption awaits the redemption of the body.
+'''
