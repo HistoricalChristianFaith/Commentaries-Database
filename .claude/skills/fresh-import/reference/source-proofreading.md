@@ -91,8 +91,9 @@ converting a full HTML document, a `collate-fathers` run, translating a missing 
   numbers ("of 5 these"). Search for single capitals and bare digits mid-sentence.
 - Punctuation: a period or comma between lower-case words ("which is. absolute"), a missing space
   after it ("name,but"), a space between a note mark and the punctuation after it (`</sup> )`).
-  Dashes typed as hyphens and quotes on the wrong side of their space need a character-level
-  alignment against CCEL. Read the agents' "kept as printed" lists after each run.
+  Dashes typed as hyphens need a character-level alignment against CCEL. Quotes on the wrong side
+  of their space (CCEL shares them): the odd ones of a paragraph open, the even ones close, so list
+  every mark whose neighbours disagree. Read the agents' "kept as printed" lists after each run.
 - Glued words: those CCEL shares ("ofthe") are words of ours that no scan's vocabulary holds;
   those CCEL splits vanish from a diff that skips hunks equal once spaces are removed, so list
   such hunks on their own.
