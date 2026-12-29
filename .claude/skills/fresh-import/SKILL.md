@@ -323,7 +323,8 @@ abc1234. Next: Phase 3 (pilot).**", so the run can resume after a pause or a con
      open --search "<Father> <Book>"`. A clear match is `#N`; none: say so (no number in the
      commits, nothing to close).
 4. **Read** the scripts in §2 and the `WORKS` entries of the closest earlier works (size,
-   structure; `RUNS.md` and *Models by layout* in `reference/new-importer.md` name them). Read
+   structure; `RUNS.md`, *Models by layout* in `reference/new-importer.md` and the importers'
+   `Layout:` docstring lines name them). Read
    their `RUNS.md` entries (source fixes, the user's decisions, what went wrong);
    `git log --oneline -i --grep "<book>.*fresh translation"` gives their commits and
    `gh issue view N --comments` their closing comment.
@@ -496,16 +497,19 @@ The `WORKS` entry (with its final notes) is the record a later import models its
    like "every old verse covered", "100% coverage" or "nothing to fix" must come from a command's
    output (`oldranges`, the audit, `--check`), never from a hand-written check.
 2. **Edit the docs only for what is general:** a new or changed rule (with the user's approval),
-   a tool's changed behaviour, a *Models by layout* row, or a lesson any future run should check
+   a tool's changed behaviour, a new layout family, or a lesson any future run should check
    for: in `SKILL.md` if every run needs it, else in the `reference/` file for its case. Nothing
    about this run alone (that is `RUNS.md`). Keep the docs from growing:
    - a lesson is one or two sentences (about 250 characters), no counts or dates; first look for a
      lesson it extends or repeats, in any of the files, and merge the two rather than add one;
      delete a lesson once a check or tool catches its problem;
-   - a new *Models by layout* row only when no row's layout fits (else add the keys to that row),
-     one or two sentences: the layout's distinguishing features and the importer and keys to copy.
-     How it parses belongs in the importer's docstring, but a rule anyone copying it must follow
-     stays in the tracked docs (`scripts/` is gitignored);
+   - a layout VARIANT is recorded only in its importer's docstring, as one `Layout: <what the source
+     looks like> -> <the keys and hooks that handle it>` line (what `grep '^Layout: '` finds): no doc
+     change, no commit. The *Models by layout* table changes only for a new FAMILY, one that no row
+     covers (or when an importer to copy is replaced by a better one): one row of at most 40 words.
+     Never lengthen a row to record a variant. A rule anyone copying the importer must follow goes
+     in the tracked docs (`scripts/` is gitignored): the list under the table, *Rules that go with
+     some of these*;
    - never a hand-kept list of importers that do something: give the `grep` that finds them;
    - a lesson about running `collate-fathers` goes in that skill's `VOLUMES.md` in the
      Writings-Database, not here.
