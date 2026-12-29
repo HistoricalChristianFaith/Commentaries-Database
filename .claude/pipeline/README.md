@@ -97,8 +97,10 @@ finds none worth having, the old one stays and the verse is on the owner's list.
    `sources`, each commentary against every sentence of the chapter about it; `lost`, a view worth having that no verse tells; `alone`,
    what a reader of this one verse can't follow. An editor gets the findings on neighbouring verses together, and mends or rejects each;
    what was only unclear may be reworded or cut, but gains no claim (the script counts the words). A fresh reviewer judges the edits, and
-   edited ones go to another. Then what changed is checked again: two rounds of edits at most. Where the edits are never approved, the
-   summaries stay as they were. What is still open is in the report, and what is more than minor in the book's list for the owner; it
+   edited ones go to another. Then what changed is checked again: two rounds of edits at most. If the script refuses an editor's answer three
+   times, it uses what is sound in the last one: findings that touch the same paragraph stand or fall together, since one edit may rest on
+   another. What was left out, and edits that no reviewer approved, go to another editor in the second round; if that fails too, the
+   summaries stay as they were there, and the report says why ("not applied"). What is still open is in the report, and what is more than minor in the book's list for the owner; it
    doesn't stop the publishing. Of a finding marked "misleads" that the editor rejects, the reviewer judges too. To look for another kind of fault, add a checker: a prompt, its name in `CHECKS`, its answer in
    `CHECK_SCHEMAS`, and what it is shown in `Check.jobs` and `Check.look`.
 5. **Write the leads.** Last of all, each opening paragraph is written anew from the finished paragraphs below it: it sums up the fathers'

@@ -690,8 +690,10 @@ class Chapter(common.Chapter):
         c = self.checked
         if not c or not (c['rounds'] or c['left']):
             return []
-        out = ['', '## The chapter check', '', *(f'- check {i}: ' + (', '.join(f'{n} {k}' for k, n in r.items() if n) or 'nothing found')
-                                                for i, r in enumerate(c['rounds'], 1)), f'- {c["changed"]} paragraphs changed, {c["rejected"]} findings rejected',
+        undone = sum('why' in f for f in c['left'])
+        out = ['', '## The chapter check', '', *(f'- check {i}: {round_told(r)}' for i, r in enumerate(c['rounds'], 1)),
+               f'- {c["changed"]} paragraphs changed, {c["rejected"]} findings rejected',
+               *([f'- {undone} of the findings below had an editor, but no edits that could be used: "not applied" says why'] if undone else []),
                *(f'- a checker gave no valid answer, and part of its work is not done: {x}' for x in c['failed']),
                *([f'- no new lead was approved, and the one from before stays: {", ".join(c["old_leads"])}'] if c.get('old_leads') else [])]
         if c['left']:
@@ -699,6 +701,7 @@ class Chapter(common.Chapter):
             for f in c['left']:
                 out.append(f'- {f["check"]}{", " + f["weight"] if "weight" in f else ""}: {" ".join(f["problem"].split())}')
                 out += [f'  - {t["verse"]}: {t["sentence"]}' for t in f['tellings']]
+                out += [f'  - not applied: {f["why"]}'] if 'why' in f else []
         return out
 
     # -------- the packet
@@ -1008,6 +1011,12 @@ def words_citing(h, text):
     return sum(len(plain(p).split()) for p in paragraphs(text) if h in {x for _, x in LINK_RE.findall(p)})
 
 
+def round_told(r):
+    """One round of the chapter check in words: {check: how many it found}, with `again` and `unread` if need be."""
+    return ((', '.join(f'{r[k]} {k}' for k in CHECKS if r.get(k)) or ('nothing had changed, so nothing was read again' if r.get('unread') else 'nothing found'))
+            + (f'; {r["again"]} from the check before go to another editor' if r.get('again') else ''))
+
+
 def stands(f, texts):
     """Whether a finding still holds of these texts: its sentences are there; or, of a lost view, no more is said where its source
     is cited than when it was found (by the number of words: nothing else tells an added view from another edit)."""
@@ -1045,6 +1054,7 @@ class Check:
         self.blocks = {b['hash']: b for o in self.mine.values() for b in o['block']['labels'].values()}
         self.seen, self.lost = set(), set()     # what was checked and has not changed since; the commentaries of lost views
         self.settled = []                       # [(finding, what came of it)]: rejected, or left open
+        self.again = []                         # findings without edits that could be used: for another editor, in the next round
         self.log = {'verses': list(self.mine), 'touched': [], 'rounds': [], 'changed': 0, 'rejected': 0, 'left': [], 'failed': [], 'old_leads': []}
 
     # -------- what the agents see
@@ -1073,8 +1083,9 @@ class Check:
         return [(n, p) for n in self.names for p in paragraphs(self.text[n]) if h in self.links(p)]
 
     def settled_text(self, kind):
+        known = [*self.settled, *((f, 'to be mended yet') for f in self.again)]
         return '\n\n## Settled: judged already, not to be reported again\n\n' + ('\n'.join(
-            f'- {", ".join(self.names_of(f))}: {f["problem"]} ({why})' for f, why in self.settled if f['check'] == kind and stands(f, self.text)) or '(nothing)')
+            f'- {", ".join(self.names_of(f))}: {f["problem"]} ({why})' for f, why in known if f['check'] == kind and stands(f, self.text)) or '(nothing)')
 
     def ask(self, name, step, prompt, schema, judge, fallback, effort=common.REVIEW_EFFORT):
         return self.chapter.step({'ref': f'check_{name}', 'stem': f'{self.chapter.name} check {name}'}, step, prompt, schema, effort, judge, fallback)
@@ -1264,22 +1275,23 @@ class Check:
             out += [f'   EDITOR: {d["decision"]}. {d["reason"]}' + (f' Told in full at {label(d["told_at"]["verse"], self.verses)}: {d["told_at"]["sentence"]}'
                                                                  if d['decision'] == 'fix' and d['told_at']['sentence'].strip() else '')
                     for d in decisions if d['finding'] == i]
+            if decisions and all(d['finding'] != i for d in decisions):
+                out.append('   EDITOR: nothing yet. The script refused the edits for this one, so none were made, and it is still open. '
+                           'See that no other edit or reason here rests on it.')
         return '\n'.join(out)
 
     def mend(self, job):
-        """(the new texts of a share's verses, [(finding, why it was rejected)], the findings left open)."""
+        """(the new texts of a share's verses, [(finding, why it was rejected)], the findings left open, those without usable edits)."""
         n, i, parts = job
         names = [x for x in self.names if any(x in self.names_of(f) for fs in parts for f in fs)]
-        texts, rejected, left = {x: self.text[x] for x in names}, [], []
+        texts, rejected, left, undone = {x: self.text[x] for x in names}, [], [], []
         for part, found in enumerate(parts, 1):
             found = [self.as_it_stands(f, texts) for f in found if f['check'] == 'lost' or stands(f, texts)]  # after the part before
             if not found:
                 continue
-            new, decisions = self.mend_part(f'edit_{n}_{i}_{part}', found, {x: texts[x] for x in names if any(x in self.names_of(f) for f in found)})
-            if new is None:
-                left += found
-                continue
+            new, decisions, no_edits = self.mend_part(f'edit_{n}_{i}_{part}', found, {x: texts[x] for x in names if any(x in self.names_of(f) for f in found)})
             texts |= new
+            undone += no_edits
             for d in decisions:  # by what stands in the end: a reviewer may have mended what was rejected, or undone what was mended
                 f = found[d['finding'] - 1]
                 if stands(f, texts):
@@ -1287,41 +1299,105 @@ class Check:
                         rejected.append((f, d['reason'].strip()))
                     else:
                         left.append(f)
-        return texts, rejected, left
+        return texts, rejected, left, [self.as_it_stands(f, texts) for f in undone]  # more may be said there now, but not of this
 
     def mend_part(self, name, found, texts):
-        """(the texts as edited and approved, or None if they never are; the editor's decisions)."""
+        """(the texts as edited and approved; the editor's decisions; the findings, each with why, for which nothing was done)."""
+        last = {}
+
+        def judge(a):
+            last['answer'] = a
+            return a, self.edit_faults(a, found, texts)
         a = self.ask(name, 'edit', f'{self.chapter.prompts["check_edit"]}\n{self.kjv(texts)}\n\n## The summaries\n\n{self.summaries(texts, texts)}\n\n'
-                     f'## The findings\n\n{self.listed(found)}\n\n## The commentaries\n\n'
+                     f'## The findings\n\n(All the edits for one `alone` finding together may add at most {CLEARER_WORDS} words; the script refuses more.)\n\n'
+                     f'{self.listed(found)}\n\n## The commentaries\n\n'
                      f'{self.commentaries(h for f in found for h in self.needed(f, texts))}\n', CHECK_EDIT_SCHEMA,
-                     lambda a: (a, self.edit_faults(a, found, texts)), lambda message: {'failed': message})
+                     judge, lambda message: {'failed': message, **last})
+        undone = []
         if 'failed' in a:
-            return None, []
+            a, wrong = self.sound_part(a.get('answer') or {'decisions': [], 'edits': []}, found, texts)
+            undone = [{**found[i - 1], 'why': why} for i, why in sorted(wrong.items())]
         disputed = {x for d in a['decisions'] if d['decision'] == 'reject' and found[d['finding'] - 1].get('weight') == 'misleads'
                     for x in self.names_of(found[d['finding'] - 1])}
-        return (self.reviewed(name, found, a['decisions'], texts, self.edited(texts, a['edits'])[0], disputed) if a['edits'] or disputed else texts), a['decisions']
+        if not a['edits'] and not disputed:
+            return texts, a['decisions'], undone
+        new = self.reviewed(name, found, a['decisions'], texts, self.edited(texts, a['edits'])[0], disputed)
+        if new is None:
+            return texts, [], undone + [{**found[d['finding'] - 1], 'why': 'no reviewer approved the edits'} for d in a['decisions']]
+        return new, a['decisions'], undone
 
-    def edit_faults(self, a, found, texts):
+    def tied(self, a, found, texts):
+        """The numbers of the findings, and any others in the answer, in groups: those that quote, edit or point to the same paragraph
+        are together, for a cut, a repair or a decision may rest on what another does there."""
+        def spot(verse, words):
+            verse = label(verse, self.verses)
+            ps = list(enumerate(paragraphs(texts.get(verse, ''))))
+            return {(verse, i) for i, p in ps if words.strip() in p} or {(verse, i) for i, _ in ps}  # not found: anywhere in the summary
+        spots = {i: set() for i in range(1, len(found) + 1)}
+        for i, f in enumerate(found, 1):
+            for t in f['tellings']:
+                spots[i] |= spot(t['verse'], t['sentence'])
+        for d in a['decisions']:
+            told = d['told_at']
+            spots.setdefault(d['finding'], set()).update(spot(told['verse'], told['sentence']) if told['sentence'].strip() else ())
+        for e in a['edits']:
+            spots.setdefault(e['finding'], set()).update(spot(e['verse'], e['old']))
+        groups = []
+        for i, here in spots.items():
+            hit = [g for g in groups if g[1] & here]
+            groups = [g for g in groups if g not in hit] + [({i}.union(*(g[0] for g in hit)), here.union(*(g[1] for g in hit)))]
+        return [numbers for numbers, _ in groups]
+
+    def sound_part(self, a, found, texts):
+        """What can be used of an answer that was refused: (the answer on the groups of findings with nothing wrong in them,
+        {the number of each other finding: why it has no edits, in words for the owner})."""
+        def only(numbers):
+            return {k: [x for x in a[k] if x['finding'] in numbers] for k in ('decisions', 'edits')}
+
+        def refuse(numbers, bad):
+            for i in numbers & set(range(1, len(found) + 1)):
+                own = [x for x in bad if not re.match(rf'finding (?!{i}\b)\d', x)]  # the numbers mean nothing outside this answer
+                said = '; '.join(re.sub(r'^finding \d+:? ', '', x).split(': say no more')[0] for x in own or bad)[:300]
+                wrong[i] = (f'the script refused the edits ({said})' if own else
+                            f'its edits belong together with those for another finding on the same paragraph, which the script refused ({said})')
+        kept, wrong = set(), {}
+        for g in self.tied(a, found, texts):
+            if bad := self.edit_faults(only(g), found, texts, g):
+                refuse(g, bad)
+            else:
+                kept |= g
+        if wrong:  # a rejection may rest on an edit that is not made now ("told by the edit for finding 2"); a lost view quotes no paragraph
+            for d in only(kept)['decisions']:
+                if d['decision'] == 'reject' and (found[d['finding'] - 1]['check'] == 'lost' or re.search(r'\bfindings? \d', d['reason'], re.I)):
+                    kept.discard(d['finding'])
+                    wrong[d['finding']] = 'it was rejected, but perhaps because of edits that the script refused'
+        if kept and (bad := self.edit_faults(only(kept), found, texts, kept)):  # nothing is used that was not tested as a whole
+            refuse(kept, bad)
+            kept = set()
+        return only(kept), wrong
+
+    def edit_faults(self, a, found, texts, numbers=None):
+        """What is wrong with an editor's answer on all the findings, or on those with these numbers."""
         times = collections.Counter(d['finding'] for d in a['decisions'])
-        bad = [f'finding {i}: decided {times[i]} times' for i in range(1, len(found) + 1) if times[i] != 1]
+        bad = [f'finding {i}: decided {times[i]} times' for i in numbers or range(1, len(found) + 1) if times[i] != 1]
         bad += [f'there is no finding {i}' for i in {*times, *(e['finding'] for e in a['edits'])} if not 1 <= i <= len(found)]
         new, wrong = self.edited(texts, a['edits'])
-        if bad or wrong:
+        if bad:
             return bad + wrong
         count = lambda x: len(plain(x).split())
         for d in a['decisions']:
             f, edits = found[d['finding'] - 1], [e for e in a['edits'] if e['finding'] == d['finding']]
             if d['decision'] == 'reject':
                 bad += [f'finding {d["finding"]} is rejected, but has an edit'] if edits else []
-            elif f['check'] == 'repeats' and (not d['told_at']['sentence'].strip()
+            elif f['check'] == 'repeats' and not wrong and (not d['told_at']['sentence'].strip()
                                               or d['told_at']['sentence'].strip() not in new.get(label(d['told_at']['verse'], self.verses), '')):
                 bad.append(f'finding {d["finding"]}: its "told_at" sentence is not in the summary of {d["told_at"]["verse"]} as your edits leave it')
             elif f['check'] == 'alone' and (more := sum(count(e['new']) - count(e['old']) for e in edits)) > CLEARER_WORDS:
-                bad.append(f'finding {d["finding"]}: what is unclear is mended by rewording or cutting, and these edits add {more} words: '
-                           'say no more than the summary did, take the sentence out, or reject the finding')
+                bad.append(f'finding {d["finding"]}: what is unclear is mended by rewording or cutting, and these edits add {more} words, '
+                           f'where {CLEARER_WORDS} at most are allowed: say no more than the summary did, take the sentence out, or reject the finding')
         if any(d['decision'] == 'fix' for d in a['decisions']) != bool(a['edits']):
             bad.append('findings are fixed by edits, and only then are there edits')
-        return bad
+        return wrong + bad
 
     def reviewed(self, name, found, decisions, before, new, disputed):
         """The texts as fresh reviewers approve them, or None if they never do. `disputed`: where the editor rejected a grave finding."""
@@ -1366,15 +1442,17 @@ class Check:
             if code := self.chapter.stopped([f'{name} check {kind}_{n}_{i}' for n, kind, i, _ in jobs], got):
                 return code
             found, once = [], set()
-            for f in (f for fs in got for f in fs):  # two windows may report the same repeat
+            again = [{k: x for k, x in f.items() if k != 'why'} for f in self.again if stands(f, self.text)]
+            for f in (*again, *(f for fs in got for f in fs)):  # two windows may report the same repeat
                 key = json.dumps([f['check'], '' if f['check'] == 'repeats' else f['problem'], sorted((t['verse'], t['sentence']) for t in f['tellings'])])
                 if key not in once:
                     once.add(key)
                     found.append(f)
             self.lost |= {f['source'] for f in found if f['check'] == 'lost'}
-            count = collections.Counter(f['check'] for f in found)
-            self.log['rounds'].append({k: count[k] for k in CHECKS})
-            say(f'{name}: check {n}: ' + (', '.join(f'{count[k]} {k}' for k in CHECKS if count[k]) or 'nothing found'))
+            count = collections.Counter(f['check'] for f in found if f not in again)
+            self.log['rounds'].append({**{k: count[k] for k in CHECKS}, **({'again': len(again)} if again else {}), **({} if jobs else {'unread': True})})
+            say(f'{name}: check {n}: {round_told(self.log["rounds"][-1])}')
+            self.again = []
             if not found or n > CHECK_ROUNDS:
                 self.log['left'] += found
                 break
@@ -1382,7 +1460,14 @@ class Check:
             got = each(self.mend, shares)
             if code := self.chapter.stopped([f'{name} check edit_{n}_{i}' for n, i, _ in shares], got):
                 return code
-            for texts, rejected, left in got:
+            for texts, rejected, left, undone in got:
+                if undone:
+                    say(f'{name}: {len(undone)} findings not applied, {"for another editor" if n < CHECK_ROUNDS else "left open"}: '
+                        + '; '.join(dict.fromkeys(f['why'] for f in undone))[:600])
+                if n < CHECK_ROUNDS:
+                    self.again += undone
+                else:
+                    left = left + undone
                 self.log['changed'] += sum(len(set(paragraphs(self.text[x])) - set(paragraphs(t))) for x, t in texts.items())
                 self.text |= texts
                 self.log['rejected'] += len(rejected)

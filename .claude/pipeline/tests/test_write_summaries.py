@@ -905,9 +905,10 @@ text = '''
         gone = self.telling(2, both)['sentence']
         flip = [{'decision': 'edit', 'reason': 'bad', 'edits': [{'verse': '4:2', 'old': a, 'new': b}]} for a, b in (('More', 'Less'), ('Less', 'More'))]
         self.plan(**self.written(repeats=[self.repeat(both), {}], mend=[self.mend(('4:2', gone, ''), told=('4:1', self.telling(1, both)['sentence']))],
-                                 judge=flip * 3))
+                                 judge=(flip * 3)[:ws.MAX_EDITS + 1] * 2))
         self.go()
-        self.assertEqual(len(self.checks('judge')), ws.MAX_EDITS + 1)
+        self.assertEqual((len(self.checks('mend')), len(self.checks('judge'))), (2, 2 * (ws.MAX_EDITS + 1)))  # a second editor had it
+        self.assertIn('not applied: no reviewer approved the edits', self.report())
         self.assertEqual(self.summary('4_2')['text'].strip(), self.texts[2])  # as its own reviewers approved it
         self.assertEqual([f['problem'] for f in self.result()['check']['left']], ['the sea twice'])
 
@@ -915,9 +916,198 @@ text = '''
         both = self.pair()
         self.plan(**self.written(repeats=[self.repeat(both), {}], mend=[{'decisions': []}]))
         self.assertIn('going on without it', self.go())
-        self.assertEqual((len(self.checks('mend')), len(self.commits())), (3, 2))
+        self.assertEqual((len(self.checks('mend')), len(self.commits())), (6, 2))  # three answers of each of two editors
+        self.assertIn('not applied: the script refused the edits (decided 0 times)', self.report())
         self.assertEqual([f['problem'] for f in self.result()['check']['left']], ['the sea twice'])
         self.assertEqual(self.summary('4_2')['text'].strip(), self.texts[2])
+
+    def odd(self, *sentences, **kinds):
+        """4:1 with a paragraph of two sentences for each of its commentaries, and these findings on it; its text."""
+        a, b, c = map(link, self.three())
+        told = '\n\n'.join([f'{a} and {b} and {c} speak here' + ' word' * 20 + '.', f'**One**: {a} is odd. This is one.',
+                            f'**Two**: {b} is dim. This is two.', f'**Three**: {c} is dark. This is three.'])
+        self.plan(write={'4_1': [{'summary': told}]}, alone=[{'findings': [{'sentence': x, 'problem': f'why "{x}"?', 'weight': 'minor'} for x in sentences]}, {}], **kinds)
+        return told
+
+    @staticmethod
+    def decide(**said):
+        """An editor's answer: n1=[(old, new), ...] mends finding 1 of 4:1 so, n2='reject' rejects finding 2."""
+        said = {int(k[1:]): v for k, v in said.items()}
+        return {'decisions': [{'finding': n, 'decision': 'reject' if v == 'reject' else 'fix', 'reason': f'reason {n}', 'told_at': {'verse': '', 'sentence': ''}}
+                              for n, v in said.items()],
+                'edits': [{'finding': n, 'verse': '4:1', 'old': a, 'new': b} for n, v in said.items() if v != 'reject' for a, b in v]}
+
+    three_odd = 'is odd.', 'is dim.', 'is dark.'
+    too_long = [('is dim.', 'is dim, as all of them said about it before.')]
+
+    def test_one_bad_edit_does_not_undo_the_others(self):
+        bad = self.decide(n1=[('is odd', 'is one')], n2=self.too_long, n3=[('is dark', 'is three')])
+        told = self.odd(*self.three_odd, mend=[bad] * 3 + [self.decide(n1=[('is dim', 'is two')])])
+        out = self.go('--jobs', '1')
+        self.assertIn('1 findings not applied, for another editor: the script refused the edits (what is unclear', out)
+        self.assertIn('these edits add 8 words, where 6 at most are allowed)', out)
+        self.assertEqual(self.summary()['text'].strip(), told.replace('is odd', 'is one').replace('is dim', 'is two').replace('is dark', 'is three'))
+        first, second = self.checks('judge')
+        self.assertIn('is dim. This is two.', first.split('## AFTER')[1])
+        self.assertRegex(first, r'2\. \[alone, minor\] why "is dim\."\?\n.*\n   EDITOR: nothing yet\.')
+        self.assertEqual((first.count('EDITOR: fix'), first.count('EDITOR: nothing yet')), (2, 1))
+        self.assertNotIn('nothing yet', second)
+        asked = self.checks('mend')
+        self.assertEqual(len(asked), 4)
+        self.assertIn('may add at most 6 words', asked[0])
+        self.assertIn('1. [alone, minor] why "is dim."?', asked[3])
+        self.assertNotIn('is odd', asked[3])
+        self.assertIn('why "is dim."? (to be mended yet)', self.checks('alone')[1])
+        check = self.result()['check']
+        self.assertEqual((check['changed'], check['left'], [r.get('again') for r in check['rounds']]), (3, [], [None, 1, None]))
+        self.assertIn('check 2: nothing found; 1 from the check before go to another editor', self.report())
+        self.assertNotIn('not applied', self.report())
+
+    def test_a_bad_edit_that_stays_bad_is_reported(self):
+        bad = self.decide(n1=[('is odd', 'is one')], n2=self.too_long, n3='reject')
+        told = self.odd(*self.three_odd, mend=[bad] * 3 + [self.decide(n1=self.too_long)])
+        self.go('--jobs', '1')
+        self.assertEqual(self.summary()['text'].strip(), told.replace('is odd', 'is one'))
+        check = self.result()['check']
+        self.assertEqual(([f['problem'] for f in check['left']], check['rejected'], len(self.checks('mend'))), (['why "is dim."?'], 1, 6))
+        self.assertIn('  - not applied: the script refused the edits (what is unclear is mended by rewording or cutting, and these edits add 8 words, '
+                      'where 6 at most are allowed)\n', self.report())
+        self.assertIn('- 1 of the findings below had an editor, but no edits that could be used', self.report())
+        self.assertIn('check 3: nothing had changed, so nothing was read again', self.report())
+        self.assertEqual(list((self.pipe / 'runs/sum_Colossians_4').glob('unit_check_edit_1*')), [])  # the refused answer is not used by a later run
+
+    def test_what_rests_on_a_refused_edit_goes_with_it(self):
+        sentences = 'is dim.', 'This is two.', 'is odd.'
+        for second in ('reject', [], [('This is two.', '')]):
+            with self.subTest(second):
+                self.setUp()
+                bad = self.decide(n1=self.too_long, n2=second, n3=[('is odd', 'is one')])
+                told = self.odd(*sentences, mend=[bad] * 3 + [self.decide(n1=[('is dim', 'is two')], n2='reject')])
+                self.go('--jobs', '1')
+                self.assertEqual(self.checks('judge')[0].count('EDITOR: nothing yet'), 2)
+                self.assertIn('This is two.', self.checks('judge')[0].split('## AFTER')[1])
+                self.assertIn('2. [alone, minor] why "This is two."?', self.checks('mend')[3])
+                self.assertEqual(self.summary()['text'].strip(), told.replace('is odd', 'is one').replace('is dim', 'is two'))
+                self.assertEqual((self.result()['check']['left'], self.result()['check']['rejected']), ([], 1))
+
+    def test_a_repeat_is_kept_or_dropped_whole(self):
+        both = self.pair()
+        gone, first = self.telling(2, both)['sentence'], self.telling(1, both)['sentence']
+        cut = self.mend(('4:2', gone, ''), told=('4:1', first))
+        bad = {'decisions': [*cut['decisions'], {**cut['decisions'][0], 'finding': 2, 'told_at': {'verse': '', 'sentence': ''}}],
+               'edits': [*cut['edits'], {'finding': 2, 'verse': '4:1', 'old': ' More.', 'new': ' More of it, as all of them said about it before.'}]}
+        self.plan(**self.written(repeats=[self.repeat(both), {}], alone=[self.unclear, {}], mend=[bad]))
+        self.go('--jobs', '1')
+        self.assertEqual([self.summary(f'4_{v}')['text'].strip() for v in (1, 2)], [self.texts[1], self.texts[2]])  # 4:1 tells it, so nothing is cut at 4:2
+        self.assertEqual((self.checks('judge'), sorted(self.left())), ([], ['more of what?', 'the sea twice']))
+
+    def test_findings_that_do_not_exist(self):
+        for n in (0, 9):
+            with self.subTest(n):
+                self.setUp()
+                bad = self.decide(n1=[('is odd', 'is one')], n2=self.too_long, n3=[('is dark', 'is three')], **{f'n{n}': [('This is three.', '')]})
+                told = self.odd(*self.three_odd, mend=[bad] * 3 + [{}])
+                self.go('--jobs', '1')
+                self.assertIn(f'there is no finding {n}', self.checks('mend')[1])
+                self.assertEqual(self.summary()['text'].strip(), told.replace('is odd', 'is one'))  # whose the odd edit is isn't known: 3 waits too
+                self.assertIn('2. [alone, minor] why "is dark."?', self.checks('mend')[3])
+
+    def test_all_faults_are_named_at_once(self):
+        bad = self.decide(n1=[('is nowhere', 'is one')], n2=self.too_long, n3='reject')
+        self.odd(*self.three_odd, mend=[bad, {}])
+        self.go('--jobs', '1')
+        for words in ('is there 0 times', 'these edits add 8 words'):
+            self.assertIn(words, self.checks('mend')[1])
+
+    def test_a_second_editor_after_edits_that_no_reviewer_approved(self):
+        flip = [{'decision': 'edit', 'reason': 'bad', 'edits': [{'verse': '4:1', 'old': a, 'new': b}]} for a, b in (('a plain', 'a bare'), ('a bare', 'a plain'))]
+        told = self.odd('is odd.', mend=[self.decide(n1=[('is odd', 'is a plain')]), self.decide(n1=[('is odd', 'is new')])], judge=[*flip, *flip, flip[0], {}])
+        out = self.go('--jobs', '1')
+        self.assertIn('1 findings not applied, for another editor: no reviewer approved the edits', out)
+        self.assertEqual(self.summary()['text'].strip(), told.replace('is odd', 'is new'))
+        self.assertEqual(self.result()['check']['left'], [])
+
+    def test_a_check_with_a_refused_answer_resumes(self):
+        bad = self.decide(n1=[('is odd', 'is one')], n2=self.too_long, n3=[('is dark', 'is three')])
+        told = self.odd(*self.three_odd, mend=[bad] * 3 + [{'special': 'limit'}, self.decide(n1=[('is dim', 'is two')])])
+        self.go('--jobs', '1', code=3)
+        self.assertIsNone(self.summary())
+        self.go('--jobs', '1')
+        self.assertEqual((len(self.checks('mend')), len(self.checks('judge'))), (5, 2))  # only the second editor was asked again
+        self.assertEqual(self.summary()['text'].strip(), told.replace('is odd', 'is one').replace('is dim', 'is two').replace('is dark', 'is three'))
+
+    def two_lost(self, *second):
+        """Two views lost from one commentary; the first is told by a sound edit, the edit for the second is refused."""
+        a = self.three()[0]
+        view = {'verse': '4:1', 'source': common.quote_hash(a), 'evidence': 'one 4_1 long'}
+        bad = self.decide(n1=[('This is one.', f'This is one, and {link(a)} tells at length of the hill as well.')],
+                          n2=[('This is two.', f'This is two, and {link(a)} tells of the river with all the fathers.')])
+        self.odd(lost=[{'findings': [{**view, 'view': 'the hill'}, {**view, 'view': 'the river'}]}], mend=[bad] * 3 + list(second))
+        return a
+
+    def test_a_lost_view_is_not_told_by_the_edit_for_another(self):
+        a = self.two_lost({})
+        self.go('--jobs', '1')
+        self.assertIn('the river', self.checks('mend')[3])      # which the second editor rejects
+        self.assertNotIn('the hill;', self.checks('mend')[3])
+        self.assertEqual(self.result()['check']['rejected'], 1)
+        self.assertIn(f'{link(a)} tells at length of the hill', self.summary()['text'])
+
+    def test_a_lost_view_that_is_refused_twice_is_reported(self):
+        a = 'one 4_1' + LONG
+        self.two_lost(self.decide(n1=[('This is two.', f'This is two, and {link(a)} tells of the river with all the fathers.')]))
+        self.go('--jobs', '1')
+        self.assertEqual((self.left(), len(self.checks('mend'))), (['the river'], 6))
+        self.assertIn('not applied: the script refused the edits (', self.report())
+
+    def test_a_rejection_that_rests_on_a_refused_edit_is_not_final(self):
+        source = {'verse': '4:1', 'source': common.quote_hash('one 4_1' + LONG), 'evidence': 'one 4_1 long', 'view': 'the hill'}
+        self.odd('is dim.', lost=[{'findings': [source]}], mend=[self.decide(n1='reject', n2=self.too_long)] * 3 + [self.decide(n1='reject', n2='reject')])
+        self.go('--jobs', '1')
+        self.assertEqual([x in self.checks('mend')[3] for x in ('the hill', 'why "is dim."?')], [True, True])
+
+        self.setUp()
+        bad = self.decide(n1=self.too_long, n2='reject', n3='reject')
+        bad['decisions'][1]['reason'] = 'Finding 1 settles it'
+        self.odd(*self.three_odd[1::-1], 'is dark.', mend=[bad] * 3 + [{}])
+        self.go('--jobs', '1')
+        self.assertEqual([x in self.checks('mend')[3] for x in ('why "is dim."?', 'why "is odd."?', 'why "is dark."?')], [True, True, False])
+
+    def test_a_repeat_goes_with_the_paragraph_it_points_to(self):
+        both = self.pair()
+        gone, first = self.telling(2, both)['sentence'], self.telling(1, both)['sentence']
+        repeat = {'findings': [{'tellings': [self.telling(2, both), {'verse': '4:9', 'sentence': 'The sea.'}], 'problem': 'the sea twice'}]}
+        q = self.three('4_9')
+        cut = self.mend(('4:2', gone, ''), told=('4:1', first), finding=2)  # the finding on 4:1 comes first
+        bad = {'decisions': [*cut['decisions'], {**cut['decisions'][0], 'finding': 1, 'told_at': {'verse': '', 'sentence': ''}}],
+               'edits': [*cut['edits'], {'finding': 1, 'verse': '4:1', 'old': ' More.', 'new': ' More of it, as all of them said about it before.'}]}
+        plan = self.written(repeats=[repeat, {}], alone=[self.unclear, {}], mend=[bad])
+        plan['write']['4_9'] = [{'summary': text(link(q[0]), more=' The sea.')}]
+        self.plan(**plan)
+        out = self.go('--jobs', '1')
+        self.assertIn(gone.strip(), self.summary('4_2')['text'])
+        self.assertIn('its edits belong together with those for another finding on the same paragraph, which the script refused (what is unclear', out)
+
+    def test_an_edit_that_fits_nowhere_holds_its_whole_summary(self):
+        bad = self.decide(n1=[('is odd', 'is one')], n2=[('is nowhere', 'is two')], n3='reject')
+        told = self.odd(*self.three_odd, mend=[bad] * 3 + [{}])
+        self.go('--jobs', '1')
+        self.assertEqual((self.summary()['text'].strip(), self.checks('judge')), (told, []))
+
+    def test_what_a_reviewer_mended_goes_to_no_second_editor(self):
+        bad = self.decide(n1=[('is odd', 'is one')], n2=self.too_long, n3='reject')
+        self.odd(*self.three_odd, mend=[bad] * 3, judge=[{'decision': 'edit', 'reason': 'so', 'edits': [{'verse': '4:1', 'old': 'is dim', 'new': 'is two'}]}, {}])
+        self.go('--jobs', '1')
+        self.assertEqual((len(self.checks('mend')), self.result()['check']['left']), (3, []))
+        self.assertNotIn('go to another editor', self.report())
+
+    def test_an_old_reason_does_not_stay(self):
+        bad = self.decide(n1=[('is odd', 'is one')], n2=self.too_long, n3='reject')
+        undo = {'decision': 'edit', 'reason': 'no', 'edits': [{'verse': '4:1', 'old': 'is two.', 'new': 'is dim.'}]}
+        self.odd(*self.three_odd, mend=[bad] * 3 + [self.decide(n1=[('**Two**', '**Too**'), ('is dim.', 'is two, too.')])],
+                 judge=[{}, {**undo, 'edits': [{'verse': '4:1', 'old': 'is two, too.', 'new': 'is dim.'}]}, {}])
+        self.go('--jobs', '1')
+        self.assertEqual([(f['problem'], 'why' in f) for f in self.result()['check']['left']], [('why "is dim."?', False)])
 
     def test_two_faults_in_one_sentence(self):
         self.pair()
@@ -1322,6 +1512,14 @@ text = '''
 
 
 class Pure(unittest.TestCase):
+    def test_what_is_kept_is_tested_as_a_whole(self):
+        check = object.__new__(ws.Check)
+        check.verses, found = {'4:1': [(4, 1)]}, [{'check': 'alone', 'tellings': [{'verse': '4:1', 'sentence': x}]} for x in 'ab']
+        answer = {'decisions': [{'finding': n, 'decision': 'fix', 'reason': '', 'told_at': {'verse': '', 'sentence': ''}} for n in (1, 2)], 'edits': []}
+        check.edit_faults = lambda a, found, texts, numbers: ['not together'] if len(numbers) > 1 else []
+        kept, wrong = check.sound_part(answer, found, {'4:1': 'a\n\nb'})
+        self.assertEqual((kept, sorted(wrong)), ({'decisions': [], 'edits': []}, [1, 2]))
+
     def test_places(self):
         text = 'Say \u201cyes\u201d, he said; and yes, he said it.'
         self.assertEqual([text[a:b] for a, b in ws.places('yes, he said', text)], ['yes\u201d, he said', 'yes, he said'])
