@@ -133,6 +133,8 @@ converting a full HTML document, a `collate-fathers` run, translating a missing 
 - Text can cross into the notes at a page break: look for stray text at the end of notes, for
   paragraphs ending without punctuation, and for a note run into the body after a bare
   `<sup>b</sup>` (list every `<sup>` that isn't a linked marker).
+- Notes rebuilt from the ThML bring in CCEL's own departures from the print (a changed or dropped word,
+  a wrong page number, lost commas): vote them against the scans too, like the body.
 - Repeated note references carry their own ids (`id="r18-2"`): make sure the marker regex catches
   them, and compare the body with the visible text using a LOOSER regex than the importer's (the
   reassembly check uses the importer's own and can't see this).
