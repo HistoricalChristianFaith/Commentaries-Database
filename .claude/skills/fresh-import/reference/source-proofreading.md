@@ -44,6 +44,9 @@ converting a full HTML document, a `collate-fathers` run, translating a missing 
     whole from CCEL's ThML by a script (`build_leo_letters_from_ccel.py`), then word-diffed
     against several archive.org scans, reviewing differences where three or more agree (the OCR
     reads a note mark as a trailing "s").
+    List scan-only runs of EVERY length: the longest, whole paragraphs that CCEL lacks too, are the
+    easiest to filter out as footnotes. An agent reading page images loses them after ~100 crops:
+    give each at most ~12 leaves.
 - **An OCR'd source with an authoritative transcription** (CCEL's NPNF pages): word-diff against
   it (tokenise both, `difflib`, map each difference back to an html offset so a fix keeps the
   markup). Strip CCEL's `<span class="pb">` first; reject its page-break word splits and own
