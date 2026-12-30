@@ -1,21 +1,25 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-29"
+generated = "2026-12-30"
 model = "claude-opus-5-6"
-input_hash = "4f6d20df55ec10f3"
-covering_hash = "4f6d20df55ec10f3"
-input_count = 8
+input_hash = "6fad05b78aa2d75d"
+covering_hash = "6fad05b78aa2d75d"
+input_count = 9
 text = '''
-More is required of a bishop than of a layman, says [Jerome](#c-5e200aeab904e0c2): a house open to everyone, chastity even in glance and thought, and justice toward all his people. [Chrysostom](#c-d4ea9669bb48001a) and [Theophylact](#c-20d265a53c33bf3d) would have him give away everything, to the needy or to strangers. "Sober" means free from drunkenness for [Origen](#c-9c4fa7727c77d8a3), but chaste or pure for Jerome and Theophylact. Temperance, for Jerome, Chrysostom and [Oecumenius](#c-b3248fdf747025bf), is mastery of all the passions.
+**A bishop must give freely and keep his house open to strangers.** For [Jerome](#c-5e200aeab904e0c2) this is the first thing enjoined on him: a layman fulfills the duty by receiving one, two or a few, but "a bishop, unless he receives all, is inhuman." He complains that in very many cities bishops or presbyters envy hospitable laymen and even expel them from the Church, as Diotrephes did. [John Chrysostom](#c-d4ea9669bb48001a) hears in the verse a man who gives away all his substance to those in need; [Theophylact of Ohrid](#c-20d265a53c33bf3d), one who not only takes no profit but gives everything away to strangers.
 
-**"A lover of hospitality."** For [Jerome](#c-5e200aeab904e0c2) this comes before all else, since the bishop's house "ought to be the common lodging of all". A layman fulfills the duty by receiving one or two or a few; a bishop is "inhuman" unless he receives everyone. Jerome complains that in very many cities bishops or presbyters envy hospitable laymen and even expel them from the Church, as if their goodness condemned the priests. [Chrysostom](#c-d4ea9669bb48001a) takes all the words from here to "holy" together, as meaning "giving away all his substance to them that need". [Theophylact](#c-20d265a53c33bf3d) says it of hospitality alone: the bishop is not only to take no profit, but to give everything away to strangers. The "lover of good men", Theophylact adds, is a person who is gentle, moderate and free from envy.
+**To be temperate is to master all the passions.** [Chrysostom](#c-d4ea9669bb48001a) says Paul means not one who fasts, but "one who commands his passions, his tongue, his hands, his eyes." [Oecumenius](#c-b3248fdf747025bf) and [Theophylact](#c-20d265a53c33bf3d) apply the word to food too, but not to food alone. [Jerome](#c-5e200aeab904e0c2) refuses to limit it to lust and the marriage bed: anger, sadness, fear and immoderate joy must not disturb the bishop either.
 
-**"Sober."** [Origen](#c-9c4fa7727c77d8a3) sees the Apostle confirming the Law's command that priests be sober, especially when they stand ready at the altar: sobriety is "the mother of all virtues", drunkenness of all vices. [Jerome](#c-5e200aeab904e0c2) argues that the Greek word here means "chaste", not "prudent". If laymen are told to abstain from their wives for the sake of prayer, he reasons, how much more should a bishop, who offers sacrifice every day; and his chastity must reach to the glance of the eye and the straying of thought. [Theophylact](#c-20d265a53c33bf3d) too explains the word as "pure".
+**Whoever consecrates Christ's body must be chaste even in thought.** [Jerome](#c-5e200aeab904e0c2) holds that the word the Latin renders "prudent" should be "chaste". If laymen are told to abstain from their wives for the sake of prayer, he asks, what of a bishop, who is to make offering to God every day? He must keep even his glance and his thoughts from straying.
 
-**"Just, holy."** To be just, says [Jerome](#c-5e200aeab904e0c2), is to render to each what he deserves without respect of persons, and a bishop has as many occasions for it as he has subjects. The Greek word for "holy", he adds, means devout toward God; [Theophylact](#c-20d265a53c33bf3d) similarly speaks of reverence "toward everything divine". [Oecumenius](#c-b3248fdf747025bf) explains it instead as "Pure from passions."
+**Justice is owed to people, holiness looks to God.** [Jerome](#c-5e200aeab904e0c2) explains that the just bishop renders to each what he deserves, without respect of persons, and that "holy" here means devout toward God. [Theophylact](#c-20d265a53c33bf3d) similarly speaks of impartiality toward people and reverence toward everything divine. [Oecumenius](#c-b3248fdf747025bf) instead explains "holy" as pure from passions.
 
-**"Temperate."** [Chrysostom](#c-d4ea9669bb48001a) says that Paul is not speaking of one who fasts, but of one who commands "his passions, his tongue, his hands, his eyes". Beyond food, [Oecumenius](#c-b3248fdf747025bf) includes all passions, [Theophylact](#c-20d265a53c33bf3d) tongue, hands and shameful glances. [Jerome](#c-5e200aeab904e0c2) rejects limiting the word to lust and the marriage bed: anger, sadness, fear and immoderate joy must not disturb the bishop either.
+**Seldom or never does one bishop have all these virtues.** Yet one who lacks one or two of them, [Jerome](#c-942d52e9c752b535) argues against the Pelagians, can still be called righteous, and "will be crowned for what he has." To have all and lack nothing belongs to Christ.
 
-**Who has all these virtues?** A bishop who lacks one or two of them, says [Jerome](#c-942d52e9c752b535) in his work against the Pelagians, can still be called righteous, and "will be crowned for what he has"; to have all and lack nothing belongs to Christ.
+**These virtues are not required of bishops alone.** [Tertullian](#c-5d38a5ff17d80d16) presses this on those who think the rule of a single marriage binds only bishops: let them then also refuse to be sober, orderly and hospitable, since these too are ascribed to bishops.
+
+**The sobriety commanded to priests under the Law still binds.** [Origen](#c-9c4fa7727c77d8a3) finds the Apostle confirming it for the New Testament. He calls sobriety "the mother of all virtues", as drunkenness is of all vices.
+
+**High birth and wealth are not among a bishop's required virtues.** If they come unsought, [Gregory of Nyssa](#c-83c79e2f17e04212) does not reject them, but counts them "merely as a shadow accidentally following the body."
 '''
