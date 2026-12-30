@@ -1,21 +1,19 @@
 # AI-generated summary of the commentaries filed on this verse (verse-summary skill).
 # Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
 [summary]
-generated = "2026-12-29"
+generated = "2026-12-30"
 model = "claude-opus-5-6"
-input_hash = "c43629f7c5328d97"
-covering_hash = "c43629f7c5328d97"
+input_hash = "0fc304f64d172808"
+covering_hash = "0fc304f64d172808"
 input_count = 8
 text = '''
-**A teacher's words gain their authority from his life.** [Jerome](#c-f16603cb30009c2c) says that practiced speech profits nothing unless a man teaches more by example than by word. If someone unchaste urges his hearers to purity, however eloquently, "his speech is weak and has no authority to exhort", while a pure man who is slow of speech can move others by his example. For [Theodoret of Cyrus](#c-b55d25b509f1989d), the word "becomes worthy of trust" when works bear witness to it. [Ambrosiaster](#c-947b2464a3a5654c) adds that the teacher shows how the things he teaches are done, so that they may not be too hard to bring about, and so that enemies of the faith may blush to see his words proved true by deeds.
+**A teacher's own life must show what he teaches.** [John Chrysostom](#c-651f4269c2c10c32), followed by [Theophylact of Ohrid](#c-9478183134b906b6), says that Titus's life is to be a common school, set before all like an original model from which anyone willing can learn virtue. [Theodoret of Cyrus](#c-b55d25b509f1989d) gives a reason: "when the word has the testimony of the works, it becomes worthy of trust." [Jerome](#c-f16603cb30009c2c) adds that an unchaste man, however eloquent, has no authority to urge purity, while a pure man who is slow of speech can draw others by his example. For [Ambrosiaster](#c-947b2464a3a5654c), the teacher is to be a pattern so that what he asks may not be arduous or difficult to bring about, since he shows how the things he teaches are done.
 
-**Titus's life is to be a model open to everyone.** [John Chrysostom](#c-651f4269c2c10c32), followed by [Theophylact of Ohrid](#c-9478183134b906b6), calls it a common school, set before all like an original image from which those who are willing can learn. Chrysostom says that they may "easily imprint upon themselves any of its excellences".
+**A good life and sound learning need each other.** [Hilary of Poitiers](#c-f4b535c981c943d2) reads the verse as part of Paul's training of a church leader. An innocent minister who is not instructed profits only himself, and an instructed one who is not innocent has nothing to support his teaching. His life should be adorned by his teaching, "and his teaching by his life."
 
-**A church leader needs both a good life and sound learning.** [Hilary of Poitiers](#c-f4b535c981c943d2) reads the verse as part of Paul's training of a bishop. An innocent minister profits only himself unless he is also instructed, and an instructed one "has nothing to support his teaching unless he be innocent". His life is to be adorned by his teaching, and his teaching by his life.
+**Answers differ on whether "uncorruptness" concerns doctrine, conduct or virginity.** [Theophylact](#c-9478183134b906b6) refers it to doctrine: what Titus teaches must not be "corrupt and false, but sound." [Theodoret](#c-b55d25b509f1989d) counts it among the marks of praiseworthy works. [Jerome](#c-f16603cb30009c2c) says that the word properly means virginity, and so he thinks that Titus was baptized and remained a virgin. He grants that it could also be taken as integrity of doctrine, were it not that the sound speech named next would then be a separate precept about doctrine.
 
-**Answers differ on whether "uncorruptness" concerns the teaching or the body.** [Theophylact](#c-9478183134b906b6) refers it to the teaching, which must not be "corrupt and false, but sound". [Jerome](#c-f16603cb30009c2c) takes it properly to mean virginity, and so thinks that Titus was baptized and remained a virgin. To Timothy, he notes, Paul said nothing of incorruption and named only "purity", which can also be found in celibacy without virginity, unless perhaps purity is of the mind and incorruption of the body. Jerome considers referring the word to doctrine too, but sets this aside because the "sound" speech that follows has its own precept about teaching.
+**Gravity in teaching is reverent, and gentle rather than lordly.** [Oecumenius](#c-6bbee56902b1a6dd) explains that Titus is to speak "not as a ruler, nor as one speaking to subjects, but gently as to children." [Theophylact](#c-9478183134b906b6) says that the teaching should have nothing youthful in it or disturbing to the foolish, but be wholly reverent and worthy of God.
 
-**Gravity makes teaching reverent, and gentle rather than lordly.** For [Theophylact](#c-9478183134b906b6), the teaching should have nothing youthful in it, but be wholly "reverent and worthy of God". [Oecumenius](#c-6bbee56902b1a6dd) explains that Titus is to speak not as a ruler to subjects, "but gently as to children".
-
-**Paul himself put the good of many before his own rest.** [Peter of Alexandria](#c-673fe15d87d4ac0d) recalls that Paul knew it was far better to depart and be with Christ, yet judged it more necessary to remain with the brethren and care for them. This same Paul, he says, would have the teacher be an example to the faithful in doctrine.
+**Clergy who deserted their flock and lapsed should not keep their office.** [Peter of Alexandria](#c-7ccdcc73d4b854af) applies the verse to clergy who had deserted of their own accord and lapsed, even though they afterwards took up the struggle again. Paul, who wants the teacher to be an example to the faithful, chose to remain with the brethren for their salvation rather than seek his own rest; these men left the flock destitute.
 '''
