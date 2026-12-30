@@ -67,6 +67,9 @@ converting a full HTML document, a `collate-fathers` run, translating a missing 
   snippet, correction, confidence); check each finding in context. When the original is online
   (First1KGreek has many Greek texts), give each its stretch of it: only that shows an uploader's
   interpolations and misread words that still make sense.
+- **Only scans exist** (a page to be built from them): OCR the page images with two more engines (macOS
+  Vision reads best), vote word by word, and find note marks from what the OCRs show between two words;
+  then readers check every page against its image. The print's own Scripture index tests the import's coverage.
 - **Votes:** count OCRs that share an origin as one (two scans of one printing; a later printing
   that shares fathers2's misreads), and read each doubtful reading on the page image: ThML has
   its own slips. Where every scan agrees with the source, it is the printer's own misprint:
