@@ -1,0 +1,19 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-31"
+model = "claude-opus-5-6"
+input_hash = "2664f1a61aceb71c"
+covering_hash = "2664f1a61aceb71c"
+input_count = 12
+text = '''
+**Answers differ on whether the angel is heavenly, human, or the church.** [Augustine of Hippo](#c-118b1bd55879a4ee) takes him as "those invested with authority in the Church": heavenly angels "retain their love unchanged", so the reproach that follows, "thou hast left thy first love", could not be said to them. For [Dionysius bar Salibi](#c-2984a8319d37f5c7) the message is for the minister of Ephesus and his congregation. [Oecumenius](#c-787480f0ee71430d) says that "angel" is an indirect way of naming the church itself: its protecting angel has not sinned and needs no repentance, and the words "what the Spirit says to the churches" are spoken to the churches themselves, not to their angels. [Alcuin of York](#c-7a2446daf4a6654d) sees the universal Church represented in the angel, in whom sometimes the whole body of the elect is praised, sometimes a part is censured as wicked. [Gregory of Nazianzus](#c-e328f24db99ac9d2), however, believes from John's Revelation "that each Church has its guardian" angel. [Andreas of Caesarea](#c-aaa9253f73f35842) has Christ speak to the church through the angel, as to a pupil through his tutor, since a teacher makes his pupil's faults and right actions his own.
+
+**Christ holds his Church in his power and is present in it.** The right hand that holds the stars means, for [Bede](#c-7eee0680af7f1402), that Christ governs his people by his power; walking among the candlesticks, [Bede](#c-09b018b5571d372a) adds, he "investigates the hearts and loins of each one". [Berengaudus](#c-6e1d22a99554b443) takes the stars as holy preachers, ruled by God and joined to him as branches to the vine. He and [Oecumenius](#c-787480f0ee71430d) both hear in the walking God's promise to dwell and walk among his people (Lev. 26:12). [Alcuin](#c-7a2446daf4a6654d) gives two readings. In one, Christ has predestined his elect to blessedness and is present everywhere, giving gifts of grace to every saint. In the other, if stars and candlesticks mean the whole Church, elect and reprobate together, the right hand is the divine power "which no one can escape", and he walks "visiting the just and forsaking the unjust".
+
+**One view: a person who has the Holy Spirit may address even angels.** [Origen of Alexandria](#c-34afa06174647170) takes the letters as really written to angels: John, a man who has the Holy Spirit, "writes to the angels and commands them something", which shows "that the angels too are instructed by human voices".
+
+**The stars may signify the ordered ranks of the heavens.** [Andreas](#c-aaa9253f73f35842) thinks it likely that the seven stars, that is, angels, point to the ordering of the rational ranks in the seven heavens, of which he says Irenaeus and Epiphanius spoke; that ordering lies in Christ's right hand.
+
+**The name Ephesus suits a church partly blamed and partly praised.** [Bede](#c-72af5bcca2646792) says that the Lord reproaches part of this church "according to the quality of its name" and praises part, for Ephesus is said to mean "a great fall and my will in it".
+'''

@@ -1,0 +1,17 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-31"
+model = "claude-opus-5-6"
+input_hash = "cf49bd324dfb90e4"
+covering_hash = "860ac8308ac45c50"
+input_count = 10
+text = '''
+**God gives time to repent because he wants to show mercy.** [Oecumenius](#c-cee8b121227a31bd) says that Jezebel was given this opportunity because the Lord does not wish "the death of the sinner, but rather repentance and life"; the punishment follows only if she refuses. [Cyprian](#c-59f93163b13cd1b4) draws a promise from the exhortation itself: the Lord threatens those who do not repent, but he would not call them to repentance "if it were not that He promises mercy to them that repent."
+
+**Answers differ on whether believers who fell can be restored to communion.** [Ambrosiaster](#c-0d3de803ac006cea) says that Christ here "promises fruit even to those doing penance on account of idolatry", and holds that fornicators too, once they have ceased from the sin and done penance, are to be admitted to communion, in accordance with the Church's judgment. [Tertullian](#c-c3e587d1e4c0c8b8), in *On Modesty*, denies that John here concedes to fornication what Paul refused. He takes Jezebel for a heretic, and a heretic who repents is pardoned and received through the true baptism. But if someone insists that she was a believer who fell away afterwards, then she must repent in order to cease from adultery, not in the hope of restoration to the Church; her pardon is reserved to God.
+
+**The time given for repentance can be abused.** [Alcuin](#c-ca511c1e6b3bec73) and [Berengaudus](#c-e3201d631b0095c6) both compare what Job says of the wicked man: God gave him a place for repentance, and he abused it in pride. [Andreas of Caesarea](#c-efc70925336c14eb), who sees a heresy in Jezebel, says that it received time for repentance but "did not use it well."
+
+**Negligent preachers are covertly blamed here together with Jezebel.** [Alcuin](#c-ca511c1e6b3bec73) asks why Christ says only that he gave "her" time, when he has just blamed the sluggish preacher for her fornication, and when those who consent to evil deserve punishment as well as those who do it. His answer is that the bad preachers, openly reproved before as negligent, are here silently reproved as unrepentant. It is not said openly, so that the holy preachers may not seem to be joined to the reprobate ones.
+'''

@@ -1,0 +1,15 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-31"
+model = "claude-opus-5-6"
+input_hash = "95307ac6c7060529"
+covering_hash = "95307ac6c7060529"
+input_count = 13
+text = '''
+**Answers differ on what the first love was.** For [Andreas of Caesarea](#c-4be9b87935d2250a) it was love shown to other people: the church had let "its love and beneficence toward its neighbors grow lukewarm", and is called back to these. [Oecumenius](#c-b4af7175c348b945), though he says that their love for those in need has not ceased, has Christ call them back to "the previous kindness taught by me, which you have neglected". [Berengaudus](#c-6c8c653117c05b1d) thinks instead of the zeal of a new convert: many are "fervent in the service of God" at the beginning of their conversion, but grow lukewarm in the course of time. [Dionysius bar Salibi](#c-2984a8319d37f5c7) speaks of love toward God, which he says is shortly to run out, although the Ephesians are patient and refute evil. [Augustine](#c-118b1bd55879a4ee) finds the first love in the verses just before: it was proved when they tolerated the false apostles for the sake of Christ's name, and it is to this that Christ commands them to return.
+
+**Answers differ on who is blamed for leaving that love.** [Berengaudus](#c-6c8c653117c05b1d) applies the charge to the bishop of Ephesus himself, and [Dionysius](#c-2984a8319d37f5c7) takes the message as meant for the minister and his congregation. [Alcuin of York](#c-c42d1c6414ee6c9a) will not have the blame fall on the one who was honoured "with such great praise in the previous verse". In his view the speech turns here from one kind of person to another, who deserves reprimand; and the threat that follows, to move the candlestick, is meant not for the whole church but for the unrepentant part of it.
+
+**The one fault is set in the midst of praise.** [Andreas](#c-bafb362d9924489b) observes that Christ approves the church in two things and finds fault with it in one, which he has placed in the middle, "setting the right actions on either side". Before it come its labour, its endurance for the faith and its estrangement from the evil; after it, its hatred of the works of the Nicolaitans.
+'''
