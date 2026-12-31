@@ -1,0 +1,23 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-31"
+model = "claude-opus-5-6"
+input_hash = "e54cc9f95320681f"
+covering_hash = "e54cc9f95320681f"
+input_count = 23
+text = '''
+**Through seven churches John writes to the whole Church.** [Augustine of Hippo](#c-f0c9b796a4445db4) reads it so because seven signifies the Church's perfection; [Bede](#c-f1edc6ebc5b7e1be), because seven often stands for totality, "as this whole age is revolved in seven days." [Berengaudus](#c-3c4773eaf2dae484) gives as the reason the seven gifts of the Holy Spirit, which enlighten the Church. For [Apringius of Beja](#c-9c9fcb188af1c0b7) seven signifies the present life, so John writes to all future ages until the end of the world. [Alcuin of York](#c-49800527bde6e58c) adds that seven actual churches are still meant: through the particular the universal is shown.
+
+**Answers differ on whom "which is, and which was, and which is to come" names.** [Berengaudus](#c-97b5cbeb44f4f3fa) takes it of the Father, who was before the world, now governs it, and will come after its end, with the Son and the Spirit, to reign with his saints. [Oecumenius](#c-ef5f2f70289064ca) hears all three Persons: the Father, who told Moses "I AM THE ONE WHO IS"; the Word, who was in the beginning; and the Spirit, who continually comes to souls worthy of him. [Andreas of Caesarea](#c-a556166bb2d09345) gives this reading too, but adds that perhaps the Father alone is meant, as containing the beginning, middle and end of all things. [Victorinus of Pettau](#c-cd680f7a26f062ec) applies the words to Christ, who endures continually, made all things with the Father, and will come to judgment. [Alcuin](#c-49800527bde6e58c) also refers them specifically to the Son, though [Alcuin](#c-fdf324488e77057d) elsewhere has the greeting come from God the eternal Father. [Andreas](#c-eab91fda43a7c1c4) reports that Gregory took such words of Christ, but finds that here the added "and from Jesus Christ" seems to point to another, since it would be superfluous if the Son alone had just been named; still, he says, expressions that befit God apply equally to all three Persons, except for what is proper to each and the Incarnation.
+
+**Answers differ on whether the seven spirits are the Holy Spirit or angels.** For [Apringius](#c-909145c68b8e2268) they are the one Holy Spirit, "one in name, sevenfold in power", whose powers Isaiah lists, from wisdom to the fear of the Lord. [Alcuin](#c-49800527bde6e58c) too reads one Spirit, sevenfold in working, who alone is placed before the throne, that is, the Church, because the remission of sins is ascribed especially to him; or else, he says, the whole Trinity is understood. [Oecumenius](#c-778bdc5db6a794eb) understands seven angels, named beside the Trinity as servants and not as equals, just as Paul charges Timothy before God, Christ "and the elect angels." [Nicholas of Lyra](#c-cdc970eb9af2ba5c) extends this to all the angels who minister to our salvation. [Andreas](#c-a556166bb2d09345) allows either: the angels who govern the churches, or perhaps the operations of the Spirit.
+
+**God's eternity is described in the terms of time.** [Nicholas of Lyra](#c-cdc970eb9af2ba5c), citing Boethius, says that eternity is endless life possessed all at once; since we understand only by succession, it is expressed to us as past, present and future.
+
+**Grace comes before peace because mercy must first reconcile us.** So [Alcuin](#c-49800527bde6e58c), who defines grace as "forgiveness granted freely". [Nicholas](#c-cdc970eb9af2ba5c) assigns grace to the present life and peace to the future.
+
+**Answers differ on what the name Asia signifies.** [Caesarius of Arles](#c-b8d3d2b8caa80451) translates it "elevated" and sees the human race: in this "prideful world" the sevenfold grace was given to the seven churches, that is, to us who have believed. [Apringius](#c-9c9fcb188af1c0b7) sees the Church, exalted by the Lord and always moving toward the things above. [Alcuin](#c-49800527bde6e58c), translating "pride", offers both the height of virtue where the Church stands and the former arrogance from which grace was to humble her.
+
+**Answers differ on whether this greeting points to John the evangelist.** [Dionysius of Alexandria](#c-1103c3a0b34d594a) contrasts this writer, who names himself at once, with the evangelist, who nowhere gives his name. [Dionysius bar Salibi](#c-9cf704c39479b82b) finds the Apostle's hand in "who is and who was", which recalls "In the beginning was the Word".
+'''
