@@ -1,18 +1,18 @@
 {
   "format": 1,
-  "data_version": 20261229,
-  "source_commit": "6556f4894a",
-  "published": "2026-12-28",
+  "data_version": 20261231,
+  "source_commit": "14b5d44116",
+  "published": "2026-12-31",
   "file": {
-    "url": "https://github.com/HistoricalChristianFaith/Commentaries-Database/releases/download/app-data-20261229/commentaries-20261229.sqlite.xz",
-    "bytes": 42223180,
-    "sha256": "a466967da870e52b50ac7e22e4b5b5be799661035217f67e6469752e3310c4b4",
-    "unpacked_bytes": 250396672
+    "url": "https://github.com/HistoricalChristianFaith/Commentaries-Database/releases/download/app-data-20261231/commentaries-20261231.sqlite.xz",
+    "bytes": 41227020,
+    "sha256": "bcdef904a83895a466e0441152cf28ceb009a3755fddad37b209b6970e0a4526",
+    "unpacked_bytes": 252387328
   },
   "counts": {
-    "commentary": 137235,
-    "verse_summary": 5117,
-    "father": 338,
+    "commentary": 139737,
+    "verse_summary": 5579,
+    "father": 339,
     "bible_kjv": 35485
   }
 }
