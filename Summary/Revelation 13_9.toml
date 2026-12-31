@@ -1,0 +1,13 @@
+# AI-generated summary of the commentaries filed on this verse (verse-summary skill).
+# Not a church father: compiled into the verse_summary table. Regenerated, never appended to.
+[summary]
+generated = "2026-12-31"
+model = "claude-opus-5-6"
+input_hash = "616c5eae793ea46f"
+covering_hash = "32d2eb3c6e896331"
+input_count = 3
+text = '''
+[Berengaudus](#c-042cbe5be6baff79) says that wherever Scripture sets down these words, they show "that what has gone before is obscure", and that they call for "the ears of the heart and of understanding". Here he looks back to the previous verse, on the Lamb slain from the beginning of the world. [Bede](#c-b88a29fc344f5955) too says that whenever Scripture interposes this saying, "it seeks an attentive listener due to the obscurity of the matter".
+
+[Oecumenius](#c-40944964efefc98c) takes the call as addressed to anyone who "has a mind able to comprehend the things said", and joins it to the warning that follows, against taking others captive.
+'''
